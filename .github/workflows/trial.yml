@@ -1,0 +1,33 @@
+name: Data trial
+
+# Phase 0: measures what Wikidata, OpenHistoricalMap and RoHGIS cover for five areas. Started by hand; commits
+# trial/results.json to the branch it ran on. trial/REPORT.md is written by a person from those numbers.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trial
+  cancel-in-progress: true
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyproj==3.7.0 numpy==2.2.1
+      - run: timeout 40m python trial/trial.py
+      - name: Commit the results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add trial
+          git diff --cached --quiet || git commit -m "Data trial results"
+          git push

@@ -18,4 +18,4 @@ It is a companion of [Meridian](https://github.com/costinfl/meridian) and works 
     node --test tests/*.test.mjs            # tests, no dependencies
     python -m http.server -d site 8000      # preview
 
-Status: phase 0 (data trial). There is no usable map yet.
+Status: the data trial is done ([trial/REPORT.md](trial/REPORT.md)); phase 1 (builders) is next. There is no usable map yet.

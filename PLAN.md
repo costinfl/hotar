@@ -20,20 +20,20 @@
 ### 0. Data trial
 Areas: Prahova, Cluj, Cernăuți, Cahul, Durostor.
 
-- [ ] Measure Wikidata: villages with coordinates, other-language names, dated P131 parents, per area
-- [ ] Measure OpenHistoricalMap: county and state relations by period, per area
-- [ ] Load RoHGIS counties and plăși; check them against known villages
+- [x] Measure Wikidata: villages with coordinates, other-language names, dated P131 parents, per area
+- [x] Measure OpenHistoricalMap: county and state relations by period, per area
+- [x] Load RoHGIS counties and plăși; check them against known villages
 - [ ] Ask about licences: RoHGIS datasets, Nacu 1938, GISta Hungarorum, Imperiia
 - [ ] Find sources for Austrian Bukovina and Ottoman Dobrogea
 
-Done when: a table per area says which level is covered in which years, and by what. **Decide here whether village-level
-depth can be imported or must be entered by hand; that sets the size of phase 4.**
+Result ([trial/REPORT.md](trial/REPORT.md)): points, names, states and the 1930 counties and plăși can be imported.
+**Village-level history cannot; phase 4 is transcription from published lists.**
 
 ### 1. Data model and builder
 - [x] Claim format, date rules, resolver, Sălciile test case
 - [ ] Builder for villages and names (extends IDX Finder's `places_build.py`: Moldova, Ukraine, Bulgaria; keeps
       non-Latin names, which IDX Finder drops)
-- [ ] Builder for units, states and borders
+- [ ] Builder for units, states and borders: OHM states (with the corrections in the report), RoHGIS 1930
 - [ ] One test case each for the other four areas
 
 Done when: all five test cases pass on built data.
@@ -50,6 +50,7 @@ Done when: all five test cases pass on built data.
 See ADR-0009 in Meridian.
 
 ### 4. Village-level depth
+Transcribed from published lists (laws, censuses, indexes of communes), one county and one year at a time.
 1968–today, 1950–1968, 1918–1950, 1864–1918, then earlier. Each period is released by county when it is complete.
 
 ### 5. Languages and corrections
@@ -59,4 +60,3 @@ See ADR-0009 in Meridian.
 
 ## Open questions
 - Which calendar did each administration use, and until when? Known: Romanian civil records are Julian to 31 March 1919.
-- Do Wikidata's items for a commune and its only village stay separate (Sălciile), and which one has the coordinates?

@@ -1,0 +1,995 @@
+{
+ "generated_at": "2026-12-26T15:08:28Z",
+ "wikidata": {
+  "Prahova": {
+   "qid": "Q188665",
+   "settlements": 496,
+   "with_coordinates": 481,
+   "no_longer_exist": 1,
+   "with_another_latin_name": 183,
+   "with_non_latin_name": 464,
+   "by_language": {
+    "ro": 493,
+    "hu": 109,
+    "de": 30,
+    "en": 480,
+    "uk": 456,
+    "ru": 17,
+    "bg": 41,
+    "sr": 424,
+    "sk": 6,
+    "pl": 420,
+    "cs": 10,
+    "tr": 9,
+    "he": 11,
+    "hy": 3,
+    "el": 4,
+    "la": 2,
+    "mo": 1
+   },
+   "with_dated_parent": 3,
+   "with_past_parent": 3,
+   "dated_parent_in_year": {
+    "1800": 3,
+    "1850": 3,
+    "1875": 3,
+    "1900": 3,
+    "1914": 3,
+    "1930": 3,
+    "1939": 3,
+    "1942": 3,
+    "1955": 3,
+    "1965": 3,
+    "1975": 2,
+    "2000": 2
+   },
+   "commonest_start_dates": [
+    [
+     "1968-02-16",
+     2
+    ],
+    [
+     "1952-09-19",
+     2
+    ],
+    [
+     "1950-09-05",
+     1
+    ],
+    [
+     "1950-09-06",
+     1
+    ],
+    [
+     "2014-01-01",
+     1
+    ]
+   ]
+  },
+  "Cluj": {
+   "qid": "Q182624",
+   "settlements": 485,
+   "with_coordinates": 473,
+   "no_longer_exist": 0,
+   "with_another_latin_name": 457,
+   "with_non_latin_name": 439,
+   "by_language": {
+    "ro": 482,
+    "hu": 468,
+    "de": 86,
+    "en": 468,
+    "uk": 431,
+    "ru": 19,
+    "bg": 25,
+    "sr": 392,
+    "sk": 4,
+    "pl": 425,
+    "cs": 15,
+    "tr": 5,
+    "yi": 2,
+    "he": 18,
+    "hy": 2,
+    "el": 2,
+    "la": 2,
+    "mo": 16
+   },
+   "with_dated_parent": 4,
+   "with_past_parent": 3,
+   "dated_parent_in_year": {
+    "1800": 1,
+    "1850": 1,
+    "1875": 2,
+    "1900": 2,
+    "1914": 2,
+    "1930": 3,
+    "1939": 3,
+    "1942": 3,
+    "1955": 4,
+    "1965": 4,
+    "1975": 4,
+    "2000": 4
+   },
+   "commonest_start_dates": [
+    [
+     "1924-01-01",
+     1
+    ],
+    [
+     "1968-02-16",
+     1
+    ],
+    [
+     "1950-01-01",
+     1
+    ],
+    [
+     "1918-01-01",
+     1
+    ],
+    [
+     "1948-01-01",
+     1
+    ],
+    [
+     "1867-01-01",
+     1
+    ]
+   ]
+  },
+  "Cernăuți": {
+   "qid": "Q168856",
+   "settlements": 437,
+   "with_coordinates": 433,
+   "no_longer_exist": 2,
+   "with_another_latin_name": 432,
+   "with_non_latin_name": 436,
+   "by_language": {
+    "ro": 430,
+    "hu": 17,
+    "de": 432,
+    "en": 433,
+    "uk": 436,
+    "ru": 426,
+    "bg": 7,
+    "sr": 3,
+    "sk": 2,
+    "pl": 273,
+    "cs": 83,
+    "tr": 283,
+    "crh": 19,
+    "gag": 1,
+    "yi": 7,
+    "he": 37,
+    "rue": 9,
+    "hy": 413,
+    "el": 276,
+    "la": 2,
+    "mo": 1
+   },
+   "with_dated_parent": 354,
+   "with_past_parent": 83,
+   "dated_parent_in_year": {
+    "1800": 49,
+    "1850": 54,
+    "1875": 57,
+    "1900": 57,
+    "1914": 58,
+    "1930": 48,
+    "1939": 43,
+    "1942": 70,
+    "1955": 80,
+    "1965": 84,
+    "1975": 85,
+    "2000": 86
+   },
+   "commonest_start_dates": [
+    [
+     "2020-07-18",
+     301
+    ],
+    [
+     "1940-01-01",
+     43
+    ],
+    [
+     "1918-01-01",
+     20
+    ],
+    [
+     "2020-07-17",
+     18
+    ],
+    [
+     "2020-01-01",
+     13
+    ],
+    [
+     "2020-07-19",
+     11
+    ]
+   ]
+  },
+  "Cahul": {
+   "qid": "Q2128882",
+   "settlements": 56,
+   "with_coordinates": 55,
+   "no_longer_exist": 0,
+   "with_another_latin_name": 9,
+   "with_non_latin_name": 56,
+   "by_language": {
+    "ro": 56,
+    "hu": 2,
+    "de": 43,
+    "en": 56,
+    "uk": 56,
+    "ru": 56,
+    "bg": 3,
+    "sr": 2,
+    "sk": 1,
+    "pl": 27,
+    "cs": 4,
+    "tr": 26,
+    "crh": 1,
+    "gag": 2,
+    "he": 2,
+    "rue": 1,
+    "hy": 1,
+    "el": 1,
+    "mo": 1
+   },
+   "with_dated_parent": 9,
+   "with_past_parent": 7,
+   "dated_parent_in_year": {
+    "1800": 5,
+    "1850": 6,
+    "1875": 6,
+    "1900": 6,
+    "1914": 6,
+    "1930": 5,
+    "1939": 5,
+    "1942": 6,
+    "1955": 6,
+    "1965": 6,
+    "1975": 6,
+    "2000": 6
+   },
+   "commonest_start_dates": [
+    [
+     "2003-03-20",
+     2
+    ],
+    [
+     "2007-04-27",
+     2
+    ],
+    [
+     "1940-11-11",
+     2
+    ],
+    [
+     "1995-08-31",
+     2
+    ],
+    [
+     "2003-11-01",
+     1
+    ],
+    [
+     "1918-04-09",
+     1
+    ]
+   ]
+  },
+  "Durostor": {
+   "qid": "Q2012423",
+   "settlements": 120,
+   "with_coordinates": 120,
+   "no_longer_exist": 1,
+   "with_another_latin_name": 119,
+   "with_non_latin_name": 119,
+   "by_language": {
+    "ro": 119,
+    "hu": 4,
+    "de": 10,
+    "en": 119,
+    "uk": 118,
+    "ru": 118,
+    "bg": 119,
+    "sr": 7,
+    "sk": 5,
+    "pl": 116,
+    "cs": 8,
+    "tr": 119,
+    "crh": 1,
+    "he": 7,
+    "hy": 2,
+    "el": 5,
+    "la": 3
+   },
+   "with_dated_parent": 1,
+   "with_past_parent": 0,
+   "dated_parent_in_year": {
+    "1800": 0,
+    "1850": 0,
+    "1875": 0,
+    "1900": 0,
+    "1914": 0,
+    "1930": 0,
+    "1939": 0,
+    "1942": 0,
+    "1955": 0,
+    "1965": 0,
+    "1975": 0,
+    "2000": 1
+   },
+   "commonest_start_dates": [
+    [
+     "2000-01-01",
+     1
+    ]
+   ]
+  }
+ },
+ "ohm": {
+  "relations": 1239,
+  "relations_from_1775": {
+   "3": 45,
+   "4": 117,
+   "2": 195,
+   "6": 81,
+   "8": 477,
+   "5": 157
+  },
+  "licence_tags": {
+   "(none: CC0)": 1062,
+   "CC0": 10
+  },
+  "tested": 268,
+  "not_closed": [
+   "2855671 Polska 1921-03-18–1922-04-18"
+  ],
+  "areas": {
+   "Prahova": {
+    "villages": 60,
+    "years": {
+     "1800": {
+      "2": {
+       "دولتْ علیّه عثمانیّه": 60
+      },
+      "3": {
+       "Wallachia": 60
+      }
+     },
+     "1850": {
+      "2": {
+       "دولتْ علیّه عثمانیّه": 60
+      },
+      "3": {
+       "Wallachia": 60
+      }
+     },
+     "1875": {
+      "2": {
+       "دولتْ علیّه عثمانیّه": 60
+      },
+      "3": {
+       "United Romanian Principalities": 60
+      }
+     },
+     "1900": {
+      "2": {
+       "Regatul României": 60
+      }
+     },
+     "1914": {
+      "2": {
+       "Regatul României": 60
+      }
+     },
+     "1930": {
+      "2": {
+       "Regatul României": 60
+      }
+     },
+     "1939": {
+      "2": {
+       "Regatul României": 60
+      }
+     },
+     "1942": {
+      "2": {
+       "Regatul României": 60
+      }
+     },
+     "1955": {
+      "2": {
+       "Republica Populară Română": 60
+      }
+     },
+     "1965": {
+      "2": {
+       "Republica Populară Romînă": 60
+      }
+     },
+     "1975": {
+      "2": {
+       "Republica Socialistă România": 60
+      }
+     },
+     "2000": {
+      "2": {
+       "România": 60
+      }
+     }
+    }
+   },
+   "Cluj": {
+    "villages": 60,
+    "years": {
+     "1800": {
+      "2": {
+       "Siebenbürgen": 60
+      }
+     },
+     "1850": {
+      "2": {
+       "Kaiserthum Oesterreich": 60
+      },
+      "3": {
+       "Siebenbürgen": 60
+      }
+     },
+     "1875": {
+      "2": {
+       "Österreich-Ungarn / Ausztria-Magyarország": 60
+      },
+      "4": {
+       "Magyar Királyság": 60
+      }
+     },
+     "1900": {
+      "2": {
+       "Österreich-Ungarn / Ausztria-Magyarország": 60
+      },
+      "4": {
+       "Magyar Királyság": 60
+      },
+      "5": {
+       "Kolozs vármegye": 30,
+       "Torda-Aranyos vármegye": 16,
+       "Szolnok-Doboka vármegye": 14
+      }
+     },
+     "1914": {
+      "2": {
+       "Österreich-Ungarn / Ausztria-Magyarország": 60
+      },
+      "3": {
+       "Transleithania": 60
+      },
+      "4": {
+       "Magyar Királyság": 60
+      },
+      "5": {
+       "Kolozs vármegye": 30,
+       "Torda-Aranyos vármegye": 16,
+       "Szolnok-Doboka vármegye": 14
+      }
+     },
+     "1930": {
+      "2": {
+       "Regatul României": 60
+      }
+     },
+     "1939": {
+      "2": {
+       "Regatul României": 60
+      }
+     },
+     "1942": {
+      "2": {
+       "Magyar Királyság": 34,
+       "Regatul României": 26
+      }
+     },
+     "1955": {
+      "2": {
+       "Republica Populară Română": 60
+      }
+     },
+     "1965": {
+      "2": {
+       "Republica Populară Romînă": 60
+      }
+     },
+     "1975": {
+      "2": {
+       "Republica Socialistă România": 60
+      }
+     },
+     "2000": {
+      "2": {
+       "România": 60
+      }
+     }
+    }
+   },
+   "Cernăuți": {
+    "villages": 60,
+    "years": {
+     "1800": {
+      "2": {
+       "Galizien und Lodomerien": 36,
+       "دولتْ علیّه عثمانیّه": 24
+      },
+      "5": {
+       "Bukowiner Kreis": 36
+      },
+      "6": {
+       "Хотинский уезд": 20
+      }
+     },
+     "1850": {
+      "2": {
+       "Kaiserthum Oesterreich": 36,
+       "دولتْ علیّه عثمانیّه": 4
+      },
+      "3": {
+       "Țara Moldovei": 4
+      },
+      "4": {
+       "Bukowina": 36
+      },
+      "6": {
+       "Хотинский уезд": 20
+      }
+     },
+     "1875": {
+      "2": {
+       "Österreich-Ungarn / Ausztria-Magyarország": 36,
+       "دولتْ علیّه عثمانیّه": 4
+      },
+      "3": {
+       "Cisleithanien": 36,
+       "United Romanian Principalities": 4
+      },
+      "4": {
+       "Bukowina": 36,
+       "Бессарабская губерния": 20
+      },
+      "6": {
+       "Хотинский уезд": 20
+      }
+     },
+     "1900": {
+      "2": {
+       "Österreich-Ungarn / Ausztria-Magyarország": 36,
+       "Regatul României": 4
+      },
+      "3": {
+       "Cisleithanien": 36
+      },
+      "4": {
+       "Bukowina": 36,
+       "Бессарабская губерния": 20
+      },
+      "6": {
+       "Хотинский уезд": 20
+      }
+     },
+     "1914": {
+      "2": {
+       "Österreich-Ungarn / Ausztria-Magyarország": 36,
+       "Regatul României": 4
+      },
+      "3": {
+       "Cisleithanien": 36
+      },
+      "4": {
+       "Bukowina": 36,
+       "Бессарабская губерния": 20
+      },
+      "6": {
+       "Хотинский уезд": 20
+      }
+     },
+     "1930": {
+      "2": {
+       "Regatul României": 60
+      }
+     },
+     "1939": {
+      "2": {
+       "Regatul României": 60
+      }
+     },
+     "1942": {
+      "2": {
+       "Regatul României": 60
+      },
+      "4": {
+       "Черновицкая область": 60
+      }
+     },
+     "1955": {
+      "3": {
+       "Украинская ССР": 60
+      },
+      "4": {
+       "Черновицкая область": 60
+      }
+     },
+     "1965": {
+      "3": {
+       "Украинская ССР": 60
+      },
+      "4": {
+       "Черновицкая область": 60
+      }
+     },
+     "1975": {
+      "3": {
+       "Украинская ССР": 60
+      },
+      "4": {
+       "Черновицкая область": 60
+      }
+     },
+     "2000": {
+      "2": {
+       "Україна": 60
+      },
+      "4": {
+       "Чернівецька область": 60
+      }
+     }
+    }
+   },
+   "Cahul": {
+    "villages": 55,
+    "years": {
+     "1800": {
+      "2": {
+       "دولتْ علیّه عثمانیّه": 55
+      },
+      "6": {
+       "Измаильский уезд": 50
+      }
+     },
+     "1850": {
+      "6": {
+       "Измаильский уезд": 50
+      }
+     },
+     "1875": {
+      "2": {
+       "دولتْ علیّه عثمانیّه": 55
+      },
+      "3": {
+       "United Romanian Principalities": 55
+      },
+      "6": {
+       "Измаильский уезд": 50
+      }
+     },
+     "1900": {
+      "4": {
+       "Бессарабская губерния": 55
+      },
+      "6": {
+       "Измаильский уезд": 50
+      }
+     },
+     "1914": {
+      "4": {
+       "Бессарабская губерния": 55
+      },
+      "6": {
+       "Измаильский уезд": 50
+      }
+     },
+     "1930": {
+      "2": {
+       "Regatul României": 55
+      }
+     },
+     "1939": {
+      "2": {
+       "Regatul României": 55
+      }
+     },
+     "1942": {
+      "2": {
+       "Regatul României": 55
+      }
+     },
+     "1955": {
+      "3": {
+       "Молдавская ССР": 55
+      }
+     },
+     "1965": {
+      "3": {
+       "Молдавская ССР": 55
+      }
+     },
+     "1975": {
+      "3": {
+       "Молдавская ССР": 55
+      }
+     },
+     "2000": {
+      "2": {
+       "Moldova": 55
+      },
+      "8": {
+       "Pelinei": 3,
+       "Lebedenco": 3,
+       "Doina": 3,
+       "Baurci-Moldoveni": 3
+      }
+     }
+    }
+   },
+   "Durostor": {
+    "villages": 60,
+    "years": {
+     "1800": {
+      "2": {
+       "دولتْ علیّه عثمانیّه": 60
+      }
+     },
+     "1850": {
+      "2": {
+       "دولتْ علیّه عثمانیّه": 60
+      },
+      "6": {
+       "Silistria (1850)": 15
+      }
+     },
+     "1875": {
+      "2": {
+       "دولتْ علیّه عثمانیّه": 60
+      }
+     },
+     "1900": {
+      "2": {
+       "دولتْ علیّه عثمانیّه": 60
+      }
+     },
+     "1914": {
+      "2": {
+       "Regatul României": 60
+      }
+     },
+     "1930": {
+      "2": {
+       "Regatul României": 60
+      }
+     },
+     "1939": {
+      "2": {
+       "Regatul României": 60
+      }
+     },
+     "1942": {
+      "2": {
+       "Царство България": 60
+      }
+     },
+     "1955": {
+      "2": {
+       "Народна република България": 60
+      }
+     },
+     "1965": {
+      "2": {
+       "Народна република България": 60
+      }
+     },
+     "1975": {
+      "2": {
+       "Народна република България": 60
+      }
+     },
+     "2000": {
+      "2": {
+       "България": 60
+      }
+     }
+    }
+   }
+  }
+ },
+ "rohgis": {
+  "29579": {
+   "file": 29579,
+   "features": 71,
+   "geometry": "Polygon",
+   "crs": "urn:ogc:def:crs:EPSG::3844",
+   "example": {
+    "Nume": "Durostor",
+    "Supraf": 3226,
+    "Directorat": "București",
+    "Pop_tot": 211433,
+    "Pop_urb": 31627,
+    "Pop_rur": 179806,
+    "Proc_urb": 14.96,
+    "Proc_rur": 85.04,
+    "Alfabet": 38.5,
+    "Et_ro": 19.0
+   },
+   "read_as": "EPSG:3844",
+   "areas": {
+    "Prahova": {
+     "Prahova / București": 55,
+     "Buzău / București": 4,
+     "Dâmbovița / București": 1
+    },
+    "Cluj": {
+     "Cluj / Cluj": 31,
+     "Turda / Cluj": 17,
+     "Someș / Cluj": 12
+    },
+    "Cernăuți": {
+     "Hotin / Chișinău": 20,
+     "Cernăuți / Cernăuți": 15,
+     "Storojineț / Cernăuți": 13,
+     "Rădăuți / Cernăuți": 8,
+     "Dorohoi / Cernăuți": 4
+    },
+    "Cahul": {
+     "Cahul / Chișinău": 51,
+     "Ismail / Chișinău": 4
+    },
+    "Durostor": {
+     "Durostor / București": 60
+    }
+   },
+   "Sălciile": [
+    {
+     "Nume": "Prahova",
+     "Supraf": 5040,
+     "Directorat": "București",
+     "Pop_tot": 477750,
+     "Pop_urb": 118098,
+     "Pop_rur": 359652,
+     "Proc_urb": 24.72,
+     "Proc_rur": 75.28,
+     "Alfabet": 57.9,
+     "Et_ro": 95.0
+    }
+   ]
+  },
+  "29576": {
+   "file": 29576,
+   "features": 494,
+   "geometry": "MultiPolygon",
+   "crs": "urn:ogc:def:crs:EPSG::3844",
+   "example": {
+    "id": 1,
+    "Nume": "Câmpu",
+    "Județ": "Buzău",
+    "Rang": "II",
+    "Pop_1930": 65558
+   },
+   "read_as": "EPSG:3844",
+   "areas": {
+    "Prahova": {
+     "Văleni / Prahova / II": 21,
+     "Ploești / Prahova / II": 11,
+     "Urlați / Prahova / II": 8,
+     "Câmpina / Prahova / II": 5,
+     "Tohani / Buzău / II": 4,
+     "Filipești / Prahova / II": 2,
+     "Drăgănești / Prahova / II": 2,
+     "Slănic / Prahova / III": 1,
+     "Urlați / Prahova / III": 1,
+     "Sinaia / Prahova / II": 1,
+     "Finta / Dâmbovița / II": 1,
+     "Câmpina / Prahova / III": 1
+    },
+    "Cluj": {
+     "Iara / Turda / II": 8,
+     "Cluj / Cluj / II": 7,
+     "Câmpia Turzii / Turda / II": 6,
+     "Dej / Someș / II": 6,
+     "Mociu / Cluj / II": 5,
+     "Cluj / Cluj / III": 5,
+     "Huedin / Cluj / II": 4,
+     "Gherla / Someș / II": 4,
+     "Hida / Cluj / II": 3,
+     "Gilău / Cluj / II": 3,
+     "Borșa / Cluj / II": 2,
+     "Turda / Turda / III": 2
+    },
+    "Cernăuți": {
+     "Hotin / Hotin / II": 10,
+     "Lipcani / Hotin / II": 6,
+     "Șipeniț / Cernăuți / II": 5,
+     "Putila / Rădăuți / II": 5,
+     "Nistru / Cernăuți / II": 5,
+     "Flondoreni / Storojineț / II": 5,
+     "Ceremuș / Storojineț / II": 4,
+     "Herța / Dorohoi / II": 4,
+     "Răstoace / Storojineț / II": 3,
+     "Secureni / Hotin / II": 3,
+     "Siret / Rădăuți / II": 3,
+     "Cosmin / Cernăuți / II": 2
+    },
+    "Cahul": {
+     "Ioan-Voevod / Cahul / II": 38,
+     "Traian / Cahul / II": 6,
+     "Ștefan cel Mare / Cahul / II": 6,
+     "Reni / Ismail / II": 4,
+     "Cahul / Cahul / III": 1
+    },
+    "Durostor": {
+     "Accadânlar / Durostor / II": 21,
+     "Silistra / Durostor / II": 15,
+     "Turtucaia / Durostor / II": 13,
+     "Curtbunar / Durostor / II": 9,
+     "Silistra / Durostor / III": 1,
+     "Turtucaia / Durostor / III": 1
+    }
+   },
+   "Sălciile": [
+    {
+     "id": 9,
+     "Nume": "Drăgănești",
+     "Județ": "Prahova",
+     "Rang": "II",
+     "Pop_1930": 28358
+    }
+   ]
+  },
+  "29573": {
+   "file": 29573,
+   "features": 171,
+   "geometry": "Point",
+   "crs": "urn:ogc:def:crs:EPSG::3844",
+   "example": {
+    "Nume": "Alba Iulia",
+    "Reședinț": "da",
+    "Statut": "oraș",
+    "Pop_tot": 12282,
+    "Județ": "Alba",
+    "Scaun ep": "episcopal"
+   }
+  }
+ },
+ "errors": [],
+ "seconds": {
+  "wikidata Prahova": 39,
+  "wikidata Cluj": 44,
+  "wikidata Cernăuți": 38,
+  "wikidata Cahul": 17,
+  "wikidata Durostor": 17,
+  "salciile": 3,
+  "rohgis": 8,
+  "openhistoricalmap": 74
+ },
+ "wikidata_salciile": [
+  {
+   "parent": "Q188665",
+   "parentName": "Prahova",
+   "item": "Q2605315",
+   "type": "commune of Romania",
+   "siruta": "135146"
+  },
+  {
+   "parent": "Q2605315",
+   "parentName": "Sălciile",
+   "item": "Q14242323",
+   "type": "village",
+   "siruta": "135155"
+  },
+  {
+   "parent": "Q2605315",
+   "parentName": "Sălciile",
+   "item": "Q14242323",
+   "type": "seat of the local council",
+   "siruta": "135155"
+  }
+ ]
+}

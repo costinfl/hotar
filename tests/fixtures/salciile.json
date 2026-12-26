@@ -32,11 +32,10 @@
     "Ținutul of 1938–1940 is not in the sources read.",
     "1940–1949: the Brașov administrative inspectorate is mentioned by acor; not modelled.",
     "1874–1877: Adâncata's plasă is unknown.",
-    "State changes have years only; the exact days need a source.",
-    "Whether Q2605315 is the commune or the village needs checking."
+    "State changes have years only; the exact days need a source."
   ],
   "entities": [
-    {"id": "siruta:135155", "level": "village", "type": "sat", "names": [{"name": "Sălciile", "lang": "ro"}], "coord": [44.8267, 26.494]},
+    {"id": "siruta:135155", "level": "village", "type": "sat", "names": [{"name": "Sălciile", "lang": "ro"}], "coord": [44.8267, 26.494], "xref": {"wikidata": "Q14242323"}},
     {"id": "siruta:135146", "level": "commune", "type": "comună", "names": [{"name": "Sălciile", "lang": "ro"}], "xref": {"wikidata": "Q2605315"}},
     {"id": "h:comuna-adancata", "level": "commune", "type": "comună", "names": [{"name": "Adâncata", "lang": "ro"}]},
     {"id": "h:comuna-ciorani", "level": "commune", "type": "comună", "names": [{"name": "Ciorani", "lang": "ro"}]},
