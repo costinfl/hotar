@@ -13,9 +13,18 @@ It is a companion of [Meridian](https://github.com/costinfl/meridian) and works 
 
 - [PLAN.md](PLAN.md): scope, phases, open questions
 - [docs/data-format.md](docs/data-format.md): claims, dates, published files
+- [docs/coverage.md](docs/coverage.md): what is known, county by county
 - [NOTICE.md](NOTICE.md): code and data licences
+
+Commands:
 
     node --test tests/*.test.mjs            # tests, no dependencies
     python -m http.server -d site 8000      # preview
+    python builders/build.py                # site/data/ from the sources; Python 3.12, no packages
+    node tools/coverage.mjs                 # docs/coverage.md from site/data/
 
-Status: the data trial is done ([trial/REPORT.md](trial/REPORT.md)); phase 1 (builders) is next. There is no usable map yet.
+The first build downloads the sources slowly into `store/` (about 25 minutes); later builds use those copies and need no
+network. Delete a file there to fetch it again. Readings that a person checked are in `builders/tables/`.
+
+Status: the first slice, the Old Kingdom around 1900–1904, works from data to map. The 1930 counties and plăși for all
+territories come next.

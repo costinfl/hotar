@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T16:59:20Z",
+ "generated_at": "2026-12-26T17:05:14Z",
  "links": "links.json",
  "files": [
   {
@@ -14,7 +14,7 @@
   {
    "path": "dictionary/c1900.json",
    "what": "units",
-   "bytes": 2440534,
+   "bytes": 2454286,
    "sources": [
     "dictionary"
    ]
@@ -22,7 +22,7 @@
   {
    "path": "wikidata/today.json",
    "what": "units",
-   "bytes": 2848930,
+   "bytes": 2798386,
    "sources": [
     "wikidata"
    ]

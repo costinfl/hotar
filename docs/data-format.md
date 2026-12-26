@@ -67,8 +67,8 @@ So on a given day a claim is **certain** (after the latest possible start, befor
 For each level above the place: every parent reached through claims that hold on that day. A parent is certain only if
 every claim on its path is. A level with no result is a gap. A preferred claim is listed first; the others stay.
 
-For a gap, `nearestTo` gives what the sources say for the closest other date, at most 25 years away, with that date. It is
-shown apart and never as the answer for the day asked.
+For a gap, `nearestTo` gives what the sources say for the closest other date, at most 25 years away, with that date
+(`span`, when the steps of the path hold on different dates). It is shown apart and never as the answer for the day asked.
 
 ## Published files
 

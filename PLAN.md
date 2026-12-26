@@ -34,23 +34,29 @@ must be transcribed.
 
 ### 1. Data model and builder
 - [x] Claim format, date rules, resolver, Sălciile test case
-- [ ] Builder for villages and names (extends IDX Finder's `places_build.py`: Moldova, Ukraine, Bulgaria; keeps
-      non-Latin names, which IDX Finder drops)
-- [ ] Builder for units, states and borders: OHM states (with the corrections in the report), RoHGIS 1930, HistoGIS
-      Bukovina districts and 1849 Transylvania, OHM Hungarian counties
-- [ ] Old Kingdom 1904: RoHGIS settlements → commune → county; commune names from the settlements and the dictionary
-- [ ] Old Kingdom c. 1900: plasă from the *Marele dicționar geografic*, by vote among a commune's articles; conflicts kept
+- [x] Builder for villages and names: Romania and the Herța area
+- [ ] The same for Moldova, Ukraine and Bulgaria
+- [x] States around the Old Kingdom, 1881–1913 (OHM)
+- [ ] States for the other periods (OHM, with the corrections in the report)
+- [ ] Slice 2: RoHGIS 1930. Slice 3: HistoGIS Bukovina districts and 1849 Transylvania, OHM Hungarian counties
+- [x] Old Kingdom 1904: RoHGIS settlements → commune → county; commune names from the settlements and the dictionary
+- [x] Old Kingdom c. 1900: plasă from the *Marele dicționar geografic*, by vote among a commune's articles; conflicts kept.
+      Result per county: [docs/coverage.md](docs/coverage.md)
+- [ ] The 409 communes of 1904 not matched to the dictionary, and settlements with only a neighbour today: by hand, in
+      `builders/tables/links.csv`
 - [ ] One test case each for the other four areas
 
 Done when: all five test cases pass on built data.
 
 ### 2. Site
-- [ ] Map without modern borders or labels (rivers and coast only); OpenStreetMap as an option
-- [ ] Year slider and exact date; the calendar follows the ruling state
-- [ ] Search by any name, in any script; spelling-variant key shared with IDX Finder, with its fixtures
-- [ ] Place page: chain on the date, full history, conflicting sources side by side
-- [ ] Link state in the URL: `#place=…&date=…&lang=…`
-- [ ] Romanian, Hungarian, German, English, Turkish, Crimean Tatar, Romani, Hebrew; right to left for Hebrew
+- [x] Map without modern borders or labels (rivers and coast only); OpenStreetMap as an option
+- [x] Year slider and exact date; the Julian date is shown for Romania before 1 April 1919
+- [ ] The calendar of the other states
+- [x] Search by any name, in any script; spelling-variant key shared with IDX Finder, with its fixtures
+- [x] Place page: chain on the date, full history, conflicting sources side by side
+- [x] Link state in the URL: `#place=…&date=…&lang=…`
+- [x] Romanian, Hungarian, German, English, Turkish, Crimean Tatar, Romani, Hebrew; right to left for Hebrew
+- [ ] The translations read by speakers
 
 ### 3. Meridian integration
 See ADR-0009 in Meridian.

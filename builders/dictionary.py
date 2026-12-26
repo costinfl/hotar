@@ -158,7 +158,9 @@ def build(out, settlements):
     claims += [{"child": sorted(ids), "parent": up, **WHEN} for up, ids in sorted(by_commune.items())]
     for d, c in sorted(communes.items()):
         entities.append({"id": d, "level": "commune", "type": c["type"], "names": names(c), **xref(c)})
-        seats = [r["id"] for r in by_code.get(pairs.get(d), []) if key(c["name"][0]) in r["keys"] and r["id"] not in taken]
+        inside, k = by_code.get(pairs.get(d), []), key(c["name"][0])
+        seats = [r for r in inside if k in r["keys"]] or [r for r in inside if any(close(k, o) for o in r["keys"])]
+        seats = [r["id"] for r in seats if r["id"] not in taken] if len(seats) == 1 else []
         if len(seats) == 1:
             tally["seat"] += 1
             claims.append({"child": seats[0], "parent": d, **WHEN, "note": "The dictionary has an article for the commune only; the village has the commune's name."})

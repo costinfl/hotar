@@ -80,14 +80,15 @@ def id_of(q, it):
     return f"siruta:{min(it['siruta'], key=int)}" if it["siruta"] else f"wikidata:{q}"
 
 
-def other_names(it):
-    """Names that say something the Romanian label does not: a transliteration into Latin letters is left out."""
+def other_names(it, seat_of=()):
+    """Names that say something the Romanian label does not: a transliteration into Latin letters is left out.
+    Wikidata often has the other names of a town or village (Mecidiye) only on the commune that is called after it."""
     out, seen = [{"name": it["label"], "lang": "ro"}], {re.sub(r"[^a-z]", "", plain(it["label"]))}
     for lang in LANGUAGES:
-        for name in it["names"].get(lang, []):
+        for name in [n for one in (it, *seat_of) for n in one["names"].get(lang, [])]:
             name = re.split(r",| \(", name)[0].strip()
             k = re.sub(r"[\W\d_]", "", plain(name))
-            if not k or k in seen or lang in ("en", "fr") or re.match(r"(comuna|municipiul|orasul|jude)", plain(name)): continue
+            if not k or k in seen or lang in ("en", "fr") or re.search(r"^(comuna|municipiul|orasul|jude|gmina|obec)\b|kozseg|општина|комуна|громада|община", plain(name)): continue
             seen.add(k); out.append({"name": name, "lang": lang})
     return out
 
@@ -100,7 +101,8 @@ def build(out, items, wanted):
     entities, used = {}, set()
     for q in sorted(wanted):
         it = items[q]; me = id_of(q, it)
-        entities[me] = {"id": me, "level": "village", "type": "municipiu" if q == "Q19660" else "sat", "names": other_names(it), "xref": {"wikidata": q}}
+        seat_of = [items[p] for p in it["parents"] if p in items and items[p]["level"] == "commune" and items[p]["label"] == it["label"]]
+        entities[me] = {"id": me, "level": "village", "type": "municipiu" if q == "Q19660" else "sat", "names": other_names(it, seat_of), "xref": {"wikidata": q}}
         if it["coords"]: entities[me]["coord"] = list(sorted(it["coords"])[0])
         communes = [p for p in it["parents"] if p in items and items[p]["level"] == "commune"]
         if it["county"] == UKRAINE: up["h:oblast-cernauti"].add(me)

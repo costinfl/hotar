@@ -1,16 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ro">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Hotar</title>
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:34rem;margin:15vh auto;padding:0 1.2rem;color:#222;background:#fbfaf7}a{color:#165d87}</style>
+<meta name="description" content="Localități și organizarea lor administrativă de-a lungul timpului.">
+<script src="theme.js"></script>
+<script src="lang.js"></script>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="app.css">
 </head>
 <body>
-<h1>Hotar</h1>
-<p>Localități și organizarea lor administrativă de-a lungul timpului. În lucru.</p>
-<p lang="en">Places and their administrative organisation through time. Work in progress.</p>
-<p><a href="https://github.com/costinfl/hotar">GitHub</a></p>
+<main>
+  <header>
+    <div class="top"><h1>Hotar</h1><span class="tools"><button class="theme-toggle" type="button"></button><span id="lang-menu"></span></span></div>
+    <p data-i18n="tagline"></p>
+  </header>
+  <div class="search">
+    <label for="q" data-i18n="lblSearch"></label>
+    <input id="q" type="search" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list" data-i18n-placeholder="phSearch">
+    <ul id="results" role="listbox" hidden></ul>
+  </div>
+  <section id="card" aria-live="polite" hidden></section>
+  <footer id="footer"></footer>
+</main>
+<section id="map-side">
+  <div id="map" role="application"></div>
+  <div id="time">
+    <div class="row">
+      <label for="year" data-i18n="lblYear"></label><button type="button" id="prev" aria-label="−1">−</button><output id="year-text" for="year"></output><button type="button" id="next" aria-label="+1">+</button>
+      <label for="date" data-i18n="lblDate"></label><input id="date" type="date" min="1775-01-01">
+      <label for="by" data-i18n="lblColour"></label><select id="by"></select>
+    </div>
+    <div class="slide" dir="ltr"><input id="year" type="range" min="1775" step="1"><div id="band" aria-hidden="true"></div></div>
+    <div class="row small"><span data-i18n="dataFor"></span><span id="periods"></span></div>
+    <div class="row small"><span id="julian"></span><span class="key"><i></i><span data-i18n="grey"></span></span><label class="check"><input type="checkbox" id="osm"><span data-i18n="osm"></span></label></div>
+  </div>
+</section>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script type="module" src="app.js"></script>
 </body>
 </html>

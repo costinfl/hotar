@@ -34,6 +34,12 @@ test("every source has a licence, and NOTICE.md clears its folder", () => {
   }
 });
 
+test("the credits survive the joining", () => {
+  for (const f of units) for (const [id, s] of Object.entries(read(f.path).sources)) if (s.licence) assert.deepEqual(all.sources[id], s);
+  assert.equal(all.sources.dictionary.credit, "Marius Comper");
+  assert.match(all.sources.dictionary.changes, /Only the plasă, commune and county were extracted/);
+});
+
 test("Sălciile on built data", () => {
   const id = all.alias.get("rohgis:001283");
   assert.equal(id, "siruta:135155");
@@ -48,6 +54,9 @@ test("a gap stays a gap, and the closest known date is given apart", () => {
   assert.equal(unitsOn(all, id, "1903-12-01").commune, undefined);
   assert.equal(nearestTo(all, id, "1903-12-01").commune[0].day, "1904-01-01");
   assert.equal(nearestTo(all, id, "1903-12-01", 0).commune, undefined);
+  // village in commune 1904, commune in plasă 1902: both dates and both sources are given
+  const [plasa] = nearestTo(all, id, "1904-06-01").district;
+  assert.ok(plasa.span[0] < "1903" && plasa.src.includes("dictionary"));
   assert.equal(nearestTo(all, id, "1904-06-01").commune, undefined);
 });
 

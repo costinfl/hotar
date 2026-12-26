@@ -1,0 +1,383 @@
+import { LEVELS, changeRange, holds, unitsOn, nearestTo, join } from "./resolve.js";
+import { searcher } from "./search.js";
+import { I18N } from "./i18n.js";
+
+const $ = (id) => document.getElementById(id);
+const L = window.L, SiteLang = window.SiteLang;
+const TODAY = new Date().toISOString().slice(0, 10), FIRST = 1775, START = "1904-07-01";
+const JULIAN_UNTIL = "1919-04-01", ROMANIA = new Set(["h:tara-romaneasca", "h:principatele-unite", "h:regatul-romaniei"]);
+const UNITS = LEVELS.slice(1), COLOURS = ["county", "district", "commune", "state"];
+const el = (tag, props = {}, ...children) => { const e = Object.assign(document.createElement(tag), props); e.append(...children.filter((c) => c != null)); return e; };
+
+let lang = SiteLang.pick(), day = START, by = "county", chosen = null;
+let data, byId, below, near = new Map(), nearOld = new Map(), similar = new Set(), find, borders = [], places = [], periods = [];
+const t = (key, values = {}) => I18N[lang][key].replace(/\{(\w+)\}/g, (_, k) => values[k]);
+
+// ---- names and dates
+
+const LANG_OF = { rom: "rmy" };
+function nameOf(e, own = false) {
+  if (!e.names.length) return t("unnamed", { code: e.code });
+  const wanted = own ? null : e.names.find((n) => n.lang === (LANG_OF[lang] ?? lang));
+  return (wanted ?? e.names.find((n) => n.lang === "ro") ?? e.names[0]).name;
+}
+const unitName = (e) => (e.level === "state" ? nameOf(e) : nameOf(e, true));
+const ARTICLED = { comună: "comuna", plasă: "plasa", plai: "plaiul", județ: "județul", raion: "raionul", regiune: "regiunea", oraș: "orașul", municipiu: "municipiul" };
+const withType = (e) => (e.level === "state" || e.type === "oblast" || !e.names.length ? unitName(e) : `${ARTICLED[e.type] ?? e.type} ${unitName(e)}`);
+function longDate(iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Intl.DateTimeFormat(SiteLang.locale(lang), { day: "numeric", month: "long", year: "numeric", timeZone: "UTC", calendar: "gregory" }).format(new Date(Date.UTC(y, m - 1, d)));
+}
+function short(text) {                                     // a date as written in the data
+  if (text.endsWith("~")) return t("about", { a: text.slice(0, -1) });
+  if (text.includes("..")) return text.split("..").map((x) => x.slice(0, 4)).join("/");
+  if (/^\d{4}-01-01$/.test(text)) return text.slice(0, 4);
+  return text.length === 10 ? longDate(text) : text;
+}
+function when(c) {
+  const years = (r) => r.split("..").map((x) => x.slice(0, 4));
+  if (c.from && c.from === c.to && c.from.includes("..")) { const [a, b] = years(c.from); return t("between", { a, b }); }
+  if (c.fromAttested && c.toAttested && c.from.endsWith("-01-01") && +c.to.slice(0, 4) === +c.from.slice(0, 4) + 1) return t("inYear", { a: c.from.slice(0, 4) });
+  if (c.from && !c.to) return t(c.fromAttested ? "attestedFrom" : "since", { a: short(c.from) });
+  if (!c.from) return c.to ? t("until", { b: short(c.to) }) : "";
+  return t("span", { a: short(c.from), b: short(c.to) });
+}
+function julian(iso) {                                     // the Julian date of a Gregorian day, 1775-1919
+  const [y, m, d] = iso.split("-").map(Number);
+  const lag = iso < "1800-03-12" ? 11 : iso < "1900-03-14" ? 12 : 13;
+  const date = new Date(Date.UTC(y, m - 1, d - lag));
+  if (iso === "1800-03-12") return `1800-02-29`;
+  if (iso === "1900-03-13") return `1900-02-29`;
+  return date.toISOString().slice(0, 10);
+}
+
+// ---- data
+
+async function load() {
+  const get = async (path) => { const r = await fetch(`data/${path}`); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.json(); };
+  const index = await get("index.json");
+  const of = (what) => index.files.filter((f) => f.what === what);
+  const [links, base, lines, ...files] = await Promise.all([get(index.links), ...["base", "borders"].map((w) => Promise.all(of(w).map((f) => get(f.path)))), ...of("units").map((f) => get(f.path))]);
+  data = join(files, links.same);
+  for (const f of [...base, ...lines]) Object.assign(data.sources, f.sources);
+  byId = new Map(data.entities.map((e) => [e.id, e]));
+  below = new Map();
+  for (const c of data.claims) { if (!below.has(c.parent)) below.set(c.parent, []); below.get(c.parent).push(c); }
+  const id = (x) => data.alias.get(x) ?? x;
+  for (const [old, now, km] of links.near) { near.set(id(old), [now, km]); nearOld.set(now, [...(nearOld.get(now) ?? []), [id(old), km]]); }
+  for (const [a, b, how] of links.same) if (how === "spelling") similar.add(id(b));
+  places = data.entities.filter((e) => e.level === "village" && e.coord);
+  borders = lines.flatMap((f) => f.lines);
+  const size = new Map(); for (const [k, v] of below) size.set(k, v.length);
+  find = searcher(data.entities, (e) => (e.level === "village" && e.coord ? 2 : 0) + ((size.get(e.id) ?? 0) > 5 ? 1 : 0) + (e.type === "oraș" || e.type === "municipiu" ? 1 : 0));
+  periods = coverage();
+  return base.flatMap((f) => f.lines);
+}
+
+/** The spans for which the sources speak about many places at once: shown under the slider. */
+function coverage() {
+  const spans = new Map();
+  for (const c of data.claims) if (byId.get(c.child)?.level === "village") {
+    const key = `${c.from ?? ""}|${c.to ?? ""}`;
+    if (!spans.has(key)) spans.set(key, []);
+    spans.get(key).push(c.child);
+  }
+  return [...spans].filter(([, list]) => list.length > 1000).map(([key, list]) => {
+    const [from, to] = key.split("|");
+    const a = changeRange(from)[0], b = to ? changeRange(to)[1] : TODAY;
+    const claimed = new Map();
+    for (let i = 0; i < list.length; i += Math.ceil(list.length / 40)) {
+      const claims = data.claims.length && unitsOn(data, list[i], from.includes("..") ? "1900-07-01" : a);
+      for (const l of UNITS) if (claims[l]) claimed.set(l, (claimed.get(l) ?? 0) + 1);
+    }
+    const levels = UNITS.filter((l) => (claimed.get(l) ?? 0) > 15);
+    const last = to && !to.includes("..") ? String(+to.slice(0, 4) - (to.endsWith("-01-01") ? 1 : 0)) : b.slice(0, 4);
+    return { from: a, year: a.slice(0, 4), last, now: !to, levels, day: !to ? TODAY : a.slice(0, 4) === last ? `${last}-07-01` : from.includes("..") ? "1900-07-01" : null };
+  }).sort((x, y) => (x.from < y.from ? -1 : 1));
+}
+
+const cache = new Map();
+/** place id → { level: [unit id, …] } for the map. Results change only on the dates of claims, so one is kept per span. */
+let cuts;
+function unitsOfAll() {
+  cuts ??= [...new Set(data.claims.flatMap((c) => [c.from, c.to].filter(Boolean).flatMap((d) => { const [a, b] = changeRange(d); return a === b ? [a] : [a, b]; })))].sort();
+  // the first and the last day of an uncertain change need their own span
+  const at = cuts.findIndex((c) => c > day), key = `${at}|${cuts.includes(day)}`;
+  if (!cache.has(key)) {
+    if (cache.size > 12) cache.delete(cache.keys().next().value);
+    cache.set(key, new Map(places.map((p) => [p.id, Object.fromEntries(Object.entries(unitsOn(data, p.id, day)).map(([l, u]) => [l, u.map((x) => x.id)]))])));
+  }
+  return cache.get(key);
+}
+
+// ---- map
+
+const map = L.map("map", { preferCanvas: true, zoomControl: false, minZoom: 5, maxZoom: 15 }).fitBounds([[43.6, 22.5], [48.3, 29.7]]);
+L.control.zoom({ position: "topright" }).addTo(map);
+map.attributionControl.setPrefix(false);
+for (const [name, z] of [["water", 300], ["borders", 350], ["points", 450]]) map.createPane(name).style.zIndex = z;
+const canvas = Object.fromEntries(["water", "borders", "points"].map((pane) => [pane, L.canvas({ pane, tolerance: pane === "points" ? 5 : 0 })]));
+const water = L.layerGroup().addTo(map), borderLayer = L.layerGroup().addTo(map), labels = L.layerGroup().addTo(map), dots = new Map();
+const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' });
+const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+let waterLines = [];
+
+const hues = new Map();
+function colour(id) {                                      // units next to each other in the list get distant hues
+  if (!hues.size) UNITS.forEach((level) => data.entities.filter((e) => e.level === level).forEach((e, i) => hues.set(e.id, [(i * 137.5) % 360, i % 3])));
+  const [h, tone] = hues.get(id) ?? [0, 0], dark = css("--map").startsWith("#1");
+  return `hsl(${h} ${[62, 48, 72][tone]}% ${(dark ? [62, 70, 56] : [42, 50, 34])[tone]}%)`;
+}
+const radius = () => Math.max(1.6, (map.getZoom() - 4.6) * 0.95);
+
+function drawWater() {
+  water.clearLayers();
+  for (const w of waterLines) L.polyline(w.line, { renderer: canvas.water, interactive: false, color: css("--water"), weight: w.kind === "river" ? 1 : 1.6 }).addTo(water);
+}
+function drawBorders() {
+  borderLayer.clearLayers(); labels.clearLayers();
+  for (const b of borders) if (holds(b, day)) L.polyline(b.line, { renderer: canvas.borders, interactive: false, color: css("--border"), weight: 1.8, dashArray: "7 4" }).addTo(borderLayer);
+  for (const s of data.entities) {
+    if (s.level !== "state" || !s.coord || !s.spans?.some(([from, to]) => holds({ from, to }, day))) continue;
+    const text = el("span", {}, nameOf(s), s.note === "bulgaria-1878-1908" ? el("small", {}, t("bulgaria")) : null);
+    L.tooltip({ permanent: true, direction: "center", className: "state", interactive: false }).setLatLng(s.coord).setContent(text).addTo(labels);
+  }
+}
+function drawPoints() {
+  const all = unitsOfAll(), r = radius(), none = css("--none"), pick = css("--pick"), group = chosen && groupOf(chosen, all), dim = group && byId.get(chosen).level !== "village";
+  for (const p of places) {
+    const units = all.get(p.id), here = units[by]?.[0], old = (p.id.startsWith("rohgis:") || p.old);
+    const dot = dots.get(p.id), shown = here || (old && day < "1950") || p.id === chosen;
+    const isOne = p.id === chosen, isGroup = group?.has(p.id);
+    dot.setStyle(!shown ? { opacity: 0, fillOpacity: 0, interactive: false } : {
+      opacity: dim && !isGroup ? 0.35 : 1, weight: isOne ? 3 : isGroup ? 1.6 : here ? 0 : 1, color: isOne || isGroup ? pick : none,
+      fillOpacity: here ? (dim && !isGroup ? 0.25 : 0.9) : 0, fillColor: here ? colour(here) : none,
+    });
+    dot.shown = !!shown;
+    dot.setRadius(isOne ? r + 4 : isGroup ? r + 1.4 : r);
+  }
+  if (chosen && dots.has(chosen)) dots.get(chosen).bringToFront();
+}
+/** The places to highlight: the members of a chosen unit, or the other villages of a chosen village's commune. */
+function groupOf(id, all) {
+  const e = byId.get(id), level = e.level === "village" ? "commune" : e.level;
+  const unit = e.level === "village" ? all.get(id)?.commune?.[0] : id;
+  if (!unit) return null;
+  return new Set(places.filter((p) => all.get(p.id)[level]?.includes(unit)).map((p) => p.id));
+}
+function addDots() {
+  for (const p of places) {
+    const dot = L.circleMarker(p.coord, { renderer: canvas.points, radius: 2, weight: 0, bubblingMouseEvents: false });
+    dot.on("click", () => { if (dot.shown) choose(p.id); });
+    dot.on("mouseover", () => {
+      if (!dot.shown) return;
+      const u = unitsOfAll().get(p.id);
+      const lines = [nameOf(p, true), ...["commune", "district", "county"].map((l) => u[l]?.map((x) => withType(byId.get(x))).join(" / "))].filter(Boolean);
+      dot.bindTooltip(el("span", {}, el("b", {}, lines[0]), ...lines.slice(1).flatMap((x) => [el("br"), x])), { direction: "top" }).openTooltip();
+    });
+    dot.on("mouseout", () => dot.unbindTooltip());
+    dot.addTo(map); dots.set(p.id, dot);
+  }
+}
+
+// ---- the card of a place or a unit
+
+let cited;
+function cite(src) {
+  const sup = el("sup");
+  for (const s of src) { if (!cited.includes(s)) cited.push(s); sup.append(el("a", { href: `#source-${s}`, title: data.sources[s]?.title ?? s, onclick: (ev) => { ev.preventDefault(); $(`source-${s}`)?.scrollIntoView({ block: "center" }); } }, `[${cited.indexOf(s) + 1}]`)); }
+  return sup;
+}
+const unitButton = (id) => { const e = byId.get(id), b = el("button", { type: "button", className: "unit", onclick: () => choose(id, true) }, withType(e)); if (e.names[0]) b.lang = e.level === "state" ? lang : "ro"; return b; };
+function chain(id) {
+  const now = unitsOn(data, id, day), close = nearestTo(data, id, day), list = el("dl"), e = byId.get(id);
+  let conflict = false;
+  for (const level of UNITS.slice(UNITS.indexOf(e.level) + 1)) {
+    if (level === "region" && !now.region) continue;
+    const dd = el("dd");
+    for (const u of now[level] ?? []) dd.append(el("div", {}, unitButton(u.id), cite(u.src), u.certain ? null : el("span", { className: "tag", title: t("possibleHint") }, t("possible")), u.preferred && now[level].length > 1 ? " " : null, u.preferred && now[level].length > 1 ? el("span", { className: "tag" }, t("preferred")) : null));
+    // two units of one source, both only possible, are a change on an unknown day and not a disagreement
+    if (now[level]?.length > 1 && (now[level].some((u) => u.preferred) || new Set(now[level].map((u) => u.src.join())).size > 1)) conflict = true;
+    if (!now[level]) {
+      dd.append(el("div", { className: "muted" }, t("gap")));
+      for (const u of close[level] ?? []) dd.append(el("div", { className: "near" }, t("nearest", { date: u.span[0].slice(0, 4) === u.span[1].slice(0, 4) ? longDate(u.day) : `${u.span[0].slice(0, 4)}–${u.span[1].slice(0, 4)}` }) + " ", unitButton(u.id), cite(u.src)));
+    }
+    list.append(el("div", {}, el("dt", {}, t(level)), dd));
+  }
+  return [list, conflict ? el("p", { className: "muted" }, t("disagree")) : null];
+}
+function history(id) {
+  const rows = [], seen = new Set(), queue = [[id, null]];
+  while (queue.length) {
+    const [child, via] = queue.shift();
+    if (seen.has(child)) continue;
+    seen.add(child);
+    for (const c of data.claims) if (c.child === child) { rows.push([c, via]); queue.push([c.parent, c.parent]); }
+  }
+  const start = (c) => (c.from ? changeRange(c.from)[0] : "");
+  rows.sort(([a], [b]) => LEVELS.indexOf(byId.get(a.parent).level) - LEVELS.indexOf(byId.get(b.parent).level) || (start(a) < start(b) ? -1 : start(a) > start(b) ? 1 : 0));
+  return el("details", {}, el("summary", {}, t("history")), el("ul", { className: "history" }, ...rows.map(([c, via]) =>
+    el("li", {}, unitButton(c.parent), " ", when(c), cite(c.src), via ? el("span", { className: "note" }, t("via", { name: withType(byId.get(via)) })) : null, c.note ? el("span", { className: "note", lang: "en", dir: "ltr" }, c.note) : null))));
+}
+function todayPart(e) {
+  const part = [el("h3", {}, t("today"))], units = unitsOn(data, e.id, TODAY);
+  const link = (x) => (x.xref?.wikidata ? el("a", { href: `https://www.wikidata.org/wiki/${x.xref.wikidata}`, target: "_blank", rel: "noopener" }, "Wikidata") : null);
+  const line = (x, u) => [el("bdi", {}, nameOf(x, true)), ...["commune", "county", "state"].flatMap((l) => (u[l] ?? []).slice(0, 1).flatMap((k) => [" · ", unitButton(k.id)])), " · ", link(x)];
+  if (Object.keys(units).length) {
+    part.push(el("div", {}, ...line(e, units)));
+    if (similar.has(e.id)) part.push(el("span", { className: "note" }, t("spelling")));
+  } else if (near.has(e.id)) { const [id, km] = near.get(e.id); part.push(el("div", { className: "near" }, `${t("todayNear")} (${km} km): `, ...line(byId.get(id), unitsOn(data, id, TODAY)))); }
+  else part.push(el("div", { className: "muted" }, t("noMatch")));
+  for (const [id, km] of (nearOld.get(e.id) ?? []).slice(0, 5)) part.push(el("div", { className: "near" }, `${t("oldNear")} (${km} km): `, el("button", { type: "button", className: "unit", onclick: () => choose(id) }, nameOf(byId.get(id), true))));
+  return part;
+}
+function membersPart(e) {
+  const all = unitsOfAll(), list = places.filter((p) => all.get(p.id)[e.level]?.includes(e.id)).sort((a, b) => nameOf(a, true).localeCompare(nameOf(b, true), "ro"));
+  return [el("h3", {}, t("members", { n: list.length.toLocaleString(SiteLang.locale(lang)) })), e.level === "state" ? null : el("p", { className: "note" }, t("borderUnknown")),
+    el("div", { className: "members", lang: "ro" }, ...list.slice(0, 300).map((p) => el("button", { type: "button", className: "unit", onclick: () => choose(p.id) }, nameOf(p, true))), list.length > 300 ? "…" : null)];
+}
+function drawCard() {
+  const card = $("card"), e = byId.get(chosen);
+  card.hidden = !e;
+  if (!e) return;
+  cited = [];
+  const others = e.names.filter((n) => n.name !== nameOf(e, e.level !== "state"));
+  const body = [
+    el("div", { className: "head" }, el("h2", { lang: e.level === "state" ? lang : "ro" }, unitName(e)), el("button", { type: "button", className: "icon", ariaLabel: t("close"), title: t("close"), onclick: () => choose(null) }, "×")),
+    el("div", { className: "muted" }, e.type, e.coord || e.level !== "village" ? "" : ` · ${t("noCoord")}`),
+    ...(e.level === "state" ? [] : [el("h3", {}, t("onDate", { date: longDate(day) })), ...chain(e.id)]),
+    ...(e.level === "village" ? todayPart(e) : membersPart(e)),
+    others.length ? el("h3", {}, t("otherNames")) : null,
+    others.length ? el("div", { className: "names" }, ...others.map((n) => el("span", { lang: n.lang === "rmy" ? "rom" : n.lang, dir: "auto", title: n.lang }, n.name))) : null,
+    history(e.id),
+  ];
+  const report = "https://github.com/costinfl/hotar/issues/new?" + new URLSearchParams({ title: `${unitName(e)} (${e.id})`, body: `${location.href}\n\n` });
+  card.replaceChildren(...body.filter(Boolean), el("h3", {}, t("sources")), el("ol", { className: "sources" }, ...cited.map((s) => sourceLine(s))), el("p", {}, el("a", { href: report, target: "_blank", rel: "noopener" }, t("report"))));
+}
+function sourceLine(id) {
+  const s = data.sources[id] ?? { title: id };
+  return el("li", { id: `source-${id}` }, s.credit ? `${s.credit}, ` : "", s.url ? el("a", { href: s.url, target: "_blank", rel: "noopener" }, s.title) : s.title,
+    s.licence ? el("span", {}, " · ", s.licence_url ? el("a", { href: s.licence_url, target: "_blank", rel: "noopener" }, s.licence) : s.licence) : null, s.changes ? el("span", { className: "note", lang: "en", dir: "ltr" }, s.changes) : null);
+}
+
+// ---- controls
+
+function choose(id, fit = false) {
+  chosen = id;
+  const e = byId.get(id);
+  if (e?.level === "village" && e.coord) { if (!map.getBounds().pad(-0.1).contains(e.coord) || map.getZoom() < 9) map.setView(e.coord, Math.max(map.getZoom(), 10)); }
+  else if (e && fit) {
+    const all = unitsOfAll(), points = places.filter((p) => all.get(p.id)[e.level]?.includes(id)).map((p) => p.coord);
+    if (points.length) map.fitBounds(points, { padding: [30, 30], maxZoom: 12 });
+  }
+  drawPoints(); drawCard(); remember();
+}
+let pending = 0;
+function setDay(next) {
+  if (!/^\d{4}-\d\d-\d\d$/.test(next)) return;
+  try { changeRange(next); } catch { return; }
+  day = next < `${FIRST}-01-01` ? `${FIRST}-01-01` : next > TODAY ? TODAY : next;
+  drawTime();
+  cancelAnimationFrame(pending);
+  pending = requestAnimationFrame(() => { drawBorders(); drawPoints(); drawCard(); remember(); });
+}
+function setYear(y) {
+  const rest = day.slice(4) === "-02-29" ? "-02-28" : day === TODAY ? "-07-01" : day.slice(4);
+  setDay(`${y}${rest}`);
+}
+function drawTime() {
+  $("year").value = day.slice(0, 4); $("year-text").textContent = day.slice(0, 4);
+  $("year").setAttribute("aria-valuetext", longDate(day));
+  if ($("date").value !== day) $("date").value = day;
+  const state = chosen ? unitsOn(data, chosen, day).state : null;
+  const romanian = state ? state.some((s) => ROMANIA.has(s.id)) : day >= "1881-03-26";
+  $("julian").textContent = romanian && day < JULIAN_UNTIL ? t("julian", { date: longDate(julian(day)) }) : "";
+}
+function drawPeriods() {
+  const span = +TODAY.slice(0, 4) - FIRST, weight = (p) => 0.2 + 0.25 * p.levels.length;
+  $("band").replaceChildren(...periods.map((p) => { const a = +p.year, b = p.now ? a : +p.last; const i = el("i"); i.style.cssText = `left:${(a - FIRST) / span * 100}%;width:${Math.max(0, b - a) / span * 100}%;opacity:${Math.min(1, weight(p))};${p.now ? "left:auto;right:0" : ""}`; return i; }));
+  $("periods").replaceChildren(...periods.map((p) => el("button", { type: "button", onclick: () => setDay(p.day ?? `${Math.max(+p.year + 1, Math.min(+p.last - 1, +day.slice(0, 4)))}-07-01`) },
+    `${p.now ? t("todayShort") : p.year === p.last ? p.year : `${p.year}–${p.last}`}: ${p.levels.map((l) => (lang === "de" ? t(l) : t(l).toLocaleLowerCase(SiteLang.locale(lang)))).join(", ")}`)));
+}
+function remember() {
+  const hash = new URLSearchParams();
+  if (chosen) hash.set("place", chosen);
+  hash.set("date", day); if (by !== "county") hash.set("by", by); hash.set("lang", lang);
+  history_.replaceState(null, "", "#" + hash.toString().replaceAll("%3A", ":"));
+}
+const history_ = window.history;
+function readHash() {
+  const hash = new URLSearchParams(location.hash.slice(1));
+  const id = hash.get("place"), known = id && (data.alias.get(id) ?? id);
+  chosen = byId.has(known) ? known : null;
+  if (COLOURS.includes(hash.get("by"))) by = hash.get("by");
+  if (I18N[hash.get("lang")]) lang = hash.get("lang");
+  return hash.get("date") ?? day;
+}
+
+function setUpSearch() {
+  const q = $("q"), box = $("results"); let active = -1, found = [];
+  const close = () => { box.hidden = true; q.setAttribute("aria-expanded", "false"); q.removeAttribute("aria-activedescendant"); };
+  const mark = (i) => { active = i; [...box.children].forEach((li, k) => li.setAttribute("aria-selected", k === i)); if (i >= 0) { q.setAttribute("aria-activedescendant", `r${i}`); box.children[i].scrollIntoView({ block: "nearest" }); } };
+  const pick = (i) => { if (!found[i]) return; close(); q.value = found[i].name; choose(found[i].entity.id, true); };
+  const run = () => {
+    found = find(q.value); active = -1;
+    if (q.value.trim().length < 2) return close();
+    box.replaceChildren(...(found.length ? found.map(({ entity: e, name }, i) => {
+      let u = unitsOn(data, e.id, day);
+      if (!Object.keys(u).some((l) => l !== "state")) u = Object.assign(Object.fromEntries(Object.entries(nearestTo(data, e.id, day, 300))), u);
+      const where = ["commune", "district", "county", "state"].filter((l) => LEVELS.indexOf(l) > LEVELS.indexOf(e.level) && u[l] && !(l === "state" && u.county)).map((l) => withType(byId.get(u[l][0].id)));
+      const main = nameOf(e, true);
+      return el("li", { id: `r${i}`, role: "option", onmousedown: (ev) => { ev.preventDefault(); pick(i); } }, el("b", { dir: "auto" }, name), name === main ? "" : ` → ${main}`, " ", el("span", { className: "muted" }, e.type), el("small", {}, where.join(" · ")));
+    }) : [el("li", { className: "muted" }, t("noResult"))]));
+    box.hidden = false; q.setAttribute("aria-expanded", "true");
+  };
+  let timer; q.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(run, 120); });
+  q.addEventListener("focus", () => { if (q.value.trim().length > 1 && box.hidden) run(); });
+  q.addEventListener("blur", () => setTimeout(close, 100));
+  q.addEventListener("keydown", (ev) => {
+    if (ev.key === "ArrowDown" || ev.key === "ArrowUp") { ev.preventDefault(); if (found.length) mark((active + (ev.key === "ArrowDown" ? 1 : -1) + found.length) % found.length); }
+    else if (ev.key === "Enter") { clearTimeout(timer); if (box.hidden || !found.length) run(); pick(Math.max(active, 0)); }
+    else if (ev.key === "Escape") close();
+  });
+}
+
+function translate() {
+  lang = SiteLang.apply(lang);
+  for (const e of document.querySelectorAll("[data-i18n]")) e.textContent = t(e.dataset.i18n);
+  for (const e of document.querySelectorAll("[data-i18n-placeholder]")) e.placeholder = t(e.dataset.i18nPlaceholder);
+  document.title = `${t("title")} · ${t("tagline")}`;
+  $("map").setAttribute("aria-label", t("place"));
+  $("by").replaceChildren(...COLOURS.map((l) => el("option", { value: l, selected: l === by }, t(l))));
+  if (!data) return;
+  const credits = Object.values(data.sources).filter((s) => s.licence).map((s) => `<a href="${s.url}" rel="noopener">${s.credit ? s.credit + ", " : ""}${s.title}</a> (${s.licence_url ? `<a href="${s.licence_url}" rel="noopener">${s.licence}</a>` : s.licence})`).join("; ");
+  $("footer").innerHTML = t("footer", { sources: credits }) + ` <a href="https://github.com/costinfl/hotar/blob/main/NOTICE.md">GitHub</a>`;
+  drawPeriods(); drawTime();
+}
+function drawAll() { drawWater(); drawBorders(); drawPoints(); drawCard(); }
+
+async function main() {
+  $("year").min = FIRST; $("year").max = TODAY.slice(0, 4); $("date").max = TODAY;
+  SiteLang.mount($("lang-menu"), (code) => { lang = code; translate(); drawBorders(); drawCard(); remember(); });
+  translate();
+  $("footer").textContent = t("loading");
+  try { waterLines = await load(); } catch (error) { $("footer").textContent = t("error", { e: error.message }); return; }
+  const old = new Set([...data.alias].filter(([from]) => from.startsWith("rohgis:")).map(([, to]) => to));
+  for (const p of places) p.old = old.has(p.id);
+  const wanted = readHash();
+  addDots(); translate(); setUpSearch(); drawWater();
+  if (chosen) choose(chosen, true);
+  setDay(wanted);
+  $("year").addEventListener("input", (e) => setYear(e.target.value));
+  $("prev").addEventListener("click", () => setYear(+day.slice(0, 4) - 1));
+  $("next").addEventListener("click", () => setYear(+day.slice(0, 4) + 1));
+  $("date").addEventListener("change", (e) => setDay(e.target.value));
+  $("by").addEventListener("change", (e) => { by = e.target.value; drawPoints(); remember(); });
+  $("osm").addEventListener("change", (e) => { if (e.target.checked) osm.addTo(map); else osm.remove(); });
+  map.on("zoomend", drawPoints);
+  window.addEventListener("hashchange", () => { const d = readHash(); translate(); if (chosen) choose(chosen, true); setDay(d); });
+  new MutationObserver(drawAll).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", drawAll);
+  document.body.dataset.ready = "1";
+}
+main();

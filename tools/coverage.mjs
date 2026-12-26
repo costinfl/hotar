@@ -1,0 +1,39 @@
+// Writes docs/coverage.md: what the published data knows about each county of the Old Kingdom. node tools/coverage.mjs
+import { readFileSync, writeFileSync } from "node:fs";
+import { unitsOn, join } from "../site/resolve.js";
+const read = (p) => JSON.parse(readFileSync(new URL(`../site/data/${p}`, import.meta.url), "utf8"));
+const index = read("index.json"), links = read("links.json");
+const all = join(index.files.filter((f) => f.what === "units").map((f) => read(f.path)), links.same);
+const id = (x) => all.alias.get(x) ?? x, byId = new Map(all.entities.map((e) => [e.id, e]));
+const settlements = read("rohgis/1904.json"), same = new Set(links.same.filter(([, b]) => /^rohgis:\d/.test(b) && !b.includes("c")).filter(([a]) => !a.startsWith("dict:")).map(([, b]) => b)), near = new Set(links.near.map(([a]) => a));
+const preferred = new Set(all.claims.filter((c) => /articles about the commune/.test(c.note ?? "")).map((c) => c.child));
+const row = () => ({ places: 0, communes: new Set(), named: 0, plasaCommune: 0, conflict: 0, c1900: 0, plasa: 0, today: 0, near: 0 });
+const table = new Map(), total = row(), countyOf = new Map();
+for (const c of settlements.claims) if (c.parent.startsWith("h:judet")) for (const k of c.child) countyOf.set(k, c.parent);
+for (const c of settlements.claims) if (!c.parent.startsWith("h:judet")) {
+  const county = countyOf.get(c.parent), r = table.get(county) ?? table.set(county, row()).get(county), commune = byId.get(id(c.parent));
+  const u = unitsOn(all, commune.id, "1900-07-01");
+  for (const t of [r, total]) { t.communes.add(c.parent); t.named += commune.names.length > 0; t.plasaCommune += !!u.district; t.conflict += preferred.has(commune.id); }
+  for (const v of c.child) {
+    const w = unitsOn(all, id(v), "1900-07-01");
+    for (const t of [r, total]) { t.places++; t.c1900 += !!w.commune; t.plasa += !!w.district; t.today += same.has(v); t.near += near.has(v); }
+  }
+}
+const pc = (a, b) => `${a} (${Math.round((100 * a) / b)}%)`;
+const line = (name, r) => `| ${name} | ${r.communes.size} | ${pc(r.named, r.communes.size)} | ${pc(r.plasaCommune, r.communes.size)} | ${r.conflict} | ${r.places} | ${pc(r.c1900, r.places)} | ${pc(r.plasa, r.places)} | ${pc(r.today, r.places)} | ${pc(r.near, r.places)} |`;
+const rows = [...table].map(([c, r]) => [byId.get(c).names[0].name, r]).sort((a, b) => a[0].localeCompare(b[0], "ro"));
+writeFileSync(new URL("../docs/coverage.md", import.meta.url), `# Coverage: Old Kingdom, 1898–1904
+
+Made by \`node tools/coverage.mjs\` from the published data. The rest is a gap, and the site shows it as one.
+
+- **Communes 1904**: codes in RoHGIS. **Named**, **with plasă**: matched to a commune of the dictionary, which gives both.
+- **Conflicts**: the dictionary's articles about one commune name more than one plasă. All are kept; the majority is marked.
+- **Places**: RoHGIS settlements that have a commune. **Commune c. 1900**, **plasă c. 1900**: from the dictionary.
+- **Today**: the same settlement is found in Wikidata by name. **Only near**: a village with another name is within 1.5 km; it may be
+  the same place renamed, so it is shown as not confirmed.
+
+| County | Communes 1904 | Named | With plasă | Conflicts | Places | Commune c. 1900 | Plasă c. 1900 | Today | Only near |
+|---|---|---|---|---|---|---|---|---|---|
+${rows.map(([n, r]) => line(n, r)).join("\n")}
+${line("**All**", total)}
+`);

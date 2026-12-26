@@ -24,7 +24,7 @@
       "note": "Date only; the text has not been read."
     },
     "dictionary": {
-      "title": "Marele dicționar geografic al Romîniei, 1898–1902, vol. 5, p. 332",
+      "title": "Marele dicționar geografic al Romîniei, 1898–1902",
       "url": "https://mariuscomper.uk/satul-tau-la-1900/"
     },
     "meridian": {
@@ -82,7 +82,7 @@
     {"child": "siruta:135155", "parent": "h:plasa-podgoria-cricov", "from": "1882", "to": "1892-11-01", "src": ["acor"]},
     {"child": "siruta:135155", "parent": "h:plasa-campu-prahova", "from": "1892-11-01", "to": "1899", "src": ["acor"], "note": "Seat at Drăgănești. Whether 1 November is Julian or Gregorian is not stated."},
     {"child": "siruta:135155", "parent": "h:plasa-podgoria-cricov", "from": "1899", "to": "1908", "src": ["acor"]},
-    {"child": "siruta:135155", "parent": "h:plasa-campu-prahova", "from": "1898..1902", "to": "1898..1902", "src": ["dictionary"], "note": "\"Pl. Cîmpul\"; the article gives school figures for 1899–1900 but has no date of its own. Disagrees with acor, which has Podgoria-Cricov from 1899."},
+    {"child": "siruta:135155", "parent": "h:plasa-campu-prahova", "from": "1898..1902", "to": "1898..1902", "src": ["dictionary"], "note": "Vol. 5, p. 332: \"pl. Cîmpul\"; the article gives school figures for 1899–1900 but has no date of its own. Disagrees with acor, which has Podgoria-Cricov from 1899."},
     {"child": "siruta:135155", "parent": "h:plasa-fulga-prahova", "from": "1908", "to": "1911", "src": ["acor"], "note": "The source gives 1908–1910; 1911 is not covered."},
     {"child": "siruta:135155", "parent": "h:plasa-draganesti-prahova", "from": "1912", "to": "1950-09-06", "src": ["acor", "enwiki-rpr"]},
     {"child": "siruta:135155", "parent": "h:raion-urlati", "from": "1950-09-06", "to": "1952", "src": ["rowiki", "enwiki-rpr"], "note": "Disagrees with acor, which names raion Cricov."},

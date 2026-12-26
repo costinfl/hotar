@@ -99,7 +99,9 @@ function closest(claim, day) {
 
 /**
  * For the levels that are a gap on this day: what the sources say for the closest other date, at most `years` away.
- * { commune: [{ id, day, src }], … }. This is not an answer for `day`, and must be shown as another date's.
+ * { commune: [{ id, day, span, src }], … }. This is not an answer for `day`, and must be shown as another date's.
+ * One claim may hold in 1904 (village in commune) and the next in 1902 (commune in plasă): `span` is the first and last of
+ * these days, `day` the one farthest from the day asked, and `src` has the sources of every step.
  */
 export function nearestTo(data, placeId, day, years = 25) {
   const { entity, byChild } = indexOf(data);
@@ -108,7 +110,10 @@ export function nearestTo(data, placeId, day, years = 25) {
     for (const claim of byChild.get(id) ?? []) {
       if (path.includes(claim.parent)) continue;
       const here = closest(claim, day);
-      const now = here.away > far.away ? { ...here, src: claim.src } : { ...far, src: far.away ? far.src : claim.src };
+      const now = {
+        ...(here.away > far.away ? here : { day: far.day, away: far.away }), src: [...new Set([...far.src, ...claim.src])],
+        span: far.span ? [here.day < far.span[0] ? here.day : far.span[0], here.day > far.span[1] ? here.day : far.span[1]] : [here.day, here.day],
+      };
       if (now.away > years * 365.25) continue;
       const level = entity.get(claim.parent)?.level;
       if (level && !known[level]) {
@@ -121,7 +126,7 @@ export function nearestTo(data, placeId, day, years = 25) {
   };
   walk(placeId, { day, away: 0, src: [] }, [placeId]);
   const out = {};
-  for (const l of LEVELS) if (best[l]) out[l] = best[l].map(({ id, day: on, src }) => ({ id, day: on, src }));
+  for (const l of LEVELS) if (best[l]) out[l] = best[l].map(({ id, day: on, span, src }) => ({ id, day: on, span, src }));
   return out;
 }
 
@@ -144,13 +149,12 @@ export function join(files, same = []) {
   }
   const entities = new Map(), claims = new Map(), sources = {};
   for (const file of files) {
-    Object.assign(sources, file.sources);
+    for (const [id, s] of Object.entries(file.sources)) if (!sources[id] || (s.licence && !sources[id].licence)) sources[id] = s;   // the file that has the data has the licence
     const from = Object.keys(file.sources);
     for (const e of file.entities) {
       const id = root(e.id);
       let kept = entities.get(id);
       if (!kept) entities.set(id, kept = { ...e, id, names: [], xref: {} });
-      if (id === e.id) { kept.type = e.type; kept.level = e.level; }
       for (const k of ["coord", "code"]) if (!kept[k] && e[k]) kept[k] = e[k];
       Object.assign(kept.xref, e.xref);
       for (const n of e.names) {
