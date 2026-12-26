@@ -1,0 +1,32 @@
+
+===== rohgis 0413
+nume,nume_alt,rd_a,rd_c,tip,lat,long
+Rîmnicu Sărat,,000001,01001,06,45.3816,27.0411
+Jitia,Între Rîmnice,000002,01016,07,45.5862,26.7452
+Dealul Sării,,000003,01016,07,45.5718,26.7570
+Neculele,,000004,01016,07,45.6282,26.7114
+Măgura,,000005,01016,07,45.6013,26.7418
+Vintileasca,,000006,01016,07,45.6081
+10036 dict_keys(['nume', 'nume_alt', 'rd_a', 'rd_c', 'tip', 'lat', 'long'])
+placed 10032 alt 248 commune 1904 9987 Counter({'07': 9965, '06': 71})
+communes 2975 per county [('', 1), ('00', 48), ('01', 255), ('02', 164), ('03', 582), ('04', 456), ('05', 236), ('06', 485), ('07', 381), ('08', 273), ('09', 211), ('10', 250), ('11', 593), ('12', 305), ('13', 267), ('14', 497), ('15', 439), ('16', 443), ('17', 496), ('18', 231), ('19', 247), ('20', 220), ('21', 298), ('22', 293), ('23', 225), ('24', 279), ('25', 460), ('26', 249), ('27', 181), ('28', 219), ('29', 252), ('30', 107), ('31', 237), ('32', 156)]
+placed with commune 9984 villages per commune 3.3734453781512603
+first of each commune [('02026', ['Fleașca', 'Scărlătești']), ('02032', ['Gropeni', 'Titcovu']), ('02004', ['Însurăței', 'Caragica']), ('02005', ['Lacul Rezii', 'Padina', 'Viișoara']), ('02006', ['Mihai Bravu', 'Victoria']), ('02055', ['Viziru', 'Giurgeni', 'Golășeii Noi', 'Țăcău']), ('02048', ['Rușețu']), ('02049', ['Strîmbu'])]
+[{'nume': 'Sălciile', 'nume_alt': '', 'rd_a': '001283', 'rd_c': '04039', 'tip': '07', 'lat': '44.8159', 'long': '26.4863'}, {'nume': 'Sălciile', 'nume_alt': '', 'rd_a': '005074', 'rd_c': '15100', 'tip': '07', 'lat': '44.5101', 'long': '23.7505'}]
+Sălciile 04039 [('Sălciile', '001283')]
+Sălciile 15100 [('Adîncata', '005073'), ('Sălciile', '005074'), ('Pometești', '005075'), ('Popeasa', '005076'), ('Adîncata de Sus', '005077'), ('Țandăra', '005078')]
+sample [{'nume': 'Banița', 'nume_alt': '', 'rd_a': '001001', 'rd_c': '03029', 'tip': '07', 'lat': '45.1012', 'long': '27.1040'}, {'nume': 'Ploiești', 'nume_alt': '', 'rd_a': '001002', 'rd_c': '04001', 'tip': '06', 'lat': '44.9392', 'long': '26.0254'}, {'nume': 'Cîmpina', 'nume_alt': '', 'rd_a': '001003', 'rd_c': '04002', 'tip': '06', 'lat': '45.1247', 'long': '25.7316'}, {'nume': 'Broaștele', 'nume_alt': '', 'rd_a': '001004', 'rd_c': '04002', 'tip': '07', 'lat': '45.1313', 'long': '25.7418'}, {'nume': 'Măcelaru', 'nume_alt': '', 'rd_a': '001005', 'rd_c': '04002', 'tip': '07', 'lat': '45.1406', 'long': '25.7210'}, {'nume': 'Slobozia', 'nume_alt': '', 'rd_a': '001006', 'rd_c': '04002', 'tip': '07', 'lat': '45.1127', 'long': '25.7492'}]
+rd_a that equal a commune code 0 [('Poșta', '002001', '06085'), ('Cornetul din Vale', '002002', '06087'), ('Colibași', '002003', '06096'), ('Gostinari', '002004', '06097'), ('Gostinari-Văcărești', '002005', '06097'), ('Ciorogîrla', '002006', '06042'), ('Cațichea', '002007', '06042'), ('Dîrvari', '002008', '06042'), ('Mănăstirea Ciorogîrla', '002009', '06042'), ('Tîntava Banului', '002010', '06046'), ('Tîntava-Bălășoaia', '002011', '06046'), ('Copăcenii de Sus', '002012', '06062')]
+
+===== dictionary plasa
+shards 99
+counties {'Argeş': 11, 'Bacău': 25, 'Botoşani': 19, 'Brăila': 2, 'Buzău': 3, 'Constanţa': 31, 'Covurluiu': 30, 'Dîmboviţa': 7, 'Dolj': 15, 'Dorohoiu': 18, 'Fălciu': 27, 'Gorj': 16, 'Ialomiţa': 5, 'Iaşi': 21, 'Ilfov': 6, 'Mehedinţi': 17, 'Muscel': 10, 'Neamţu': 22, 'Olt': 12, 'Prahova': 4, 'Putna': 28, 'R.-Sărat': 1, 'Roman': 23, 'Romanaţi': 13, 'Suceava': 20, 'Tecuciu': 29, 'Teleorman': 9, 'Tulcea': 32, 'Tutova': 26, 'Vasluiu': 24, 'Vîlcea': 14, 'Vlaşca': 8}
+shard type dict 422 {'1070': {'v': 1, 'l': 153, 'p': '119', 't': ['Arman-Ceşme, pîrîUy în pi. Babadag, jud. Tulcea, pe teritoriul cotn. Atmagea şi Ciucurova; el este o parte din pîrîul Slava, care poartă diferite numiri pe unde trece, aşa numele de Arman- Ceşme îl ţine aproape de la izvorul său, care are numele de Saca
+SĂLCIILE com. rur. Prahova {"v": 5, "l": 336, "p": "332", "t": ["Sălciile, com. rur.y în jud. Prahova, pi. Cîmpul.", "E situată pe şes, la 46 kil. de capitala jud. şi la 18 kil. de reşedinţa plăşiî, şi e străbătută prin centru în direcţia N.-S. de un iaz.", "Are o populaţie de 1782 locuitorî, o biserică, deservită de I preot; o şcoală, înfiinţată la 1863 şi frecuentată de 61 copiî (1899—900); 4 cîrciumî, o moară cu aburî.", "Locuitoriî, în număr de 286, s'au împroprietărit
+SĂLCIILE sat Dolj {"v": 5, "l": 337, "p": "333", "t": ["Sălciile, sat, jud. Dolj, pi. Amaradia, com. Adîncata, situat pe malul stîng al rîuluî Amaradia la 3 V2 kil. Ia N.-E. de Adîncatad.-j.", "Are o populaţie de 81 suflete."]}
+sampled {'cătun': 295, 'com. rur.': 424, 'both': 850, 'sat': 1193}
+states a plasa {'com. rur.': 354, 'sat': 1047, 'cătun': 159}
+mentions a commune {'cătun': 263, 'com. rur.': 404, 'sat': 1068}
+one RoHGIS match {'cătun': 140, 'com. rur.': 256, 'sat': 627}
+several {'cătun': 5, 'com. rur.': 28, 'sat': 80}
+[(('Argeş', 'Oltul'), 29), (('Argeş', 'Piteşti'), 23), (('Argeş', 'Topologul'), 23), (('Prahova', 'Cricovul'), 18), (('Vasluiu', 'Racova'), 17), (('Prahova', 'Teleajenul'), 17), (('Ilfov', 'Znagovul'), 17), (('Ilfov', 'Mostiştea'), 17), (('Ilfov', 'Sabarul'), 16), (('Roman', 'Fundul'), 15), (('Roman', 'Siretul-d.-s.'), 15), (('Ialomiţa', 'Borcea'), 15), (('Dolj', 'Jiul-d.-s.'), 14), (('Bacău', 'Trotuşul'), 14), (('Mehedinţi', 'Cloşani'), 13), (('Bacău', 'Tazlăul-d.-s.'), 13), (('Vasluiu', 'Funduri'), 13), (('Neamţu', 'Piatra-Muntele'), 12), (('Tutova', 'Tutova'), 12), (('Ilfov', 'Dîmboviţa'), 12), (('Argeş', 'Argeş'), 12), (('Vlaşca', 'Glavaciocul'), 12), (('Dolj', 'Amaradia'), 12), (('Gorj', 'Gilortul'), 11), (('Prahova', 'Podgoria'), 11)]

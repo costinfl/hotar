@@ -9,7 +9,10 @@ different licences is never mixed in one published file.
 |---|---|---|
 | Wikidata | CC0 | usable |
 | OpenHistoricalMap | CC0 unless an element is tagged otherwise | usable; check each element's `license` tag |
-| RoHGIS (geo-spatial.org): counties 1930, plăși 1929–1933 | CC BY-SA 3.0 (site footer) | confirm per dataset; publish as its own files |
+| RoHGIS (rohgis.ro): settlements 1904–1913; counties and plăși 1930 (with A. Nacu) | CC BY 4.0 | usable with attribution; take it from rohgis.ro, not from the older CC BY-SA copy on geo-spatial.org |
+| HistoGIS, Austrian Academy of Sciences | CC BY 4.0 | usable with attribution |
+| *Marele dicționar geografic al Romîniei*, 1898–1902 | public domain | usable |
+| Marius Comper, mariuscomper.uk: articles of the dictionary | CC BY 4.0 (site-wide terms, mariuscomper.uk/ai/) | usable with attribution |
 | A. Nacu, plăși 1938 (Harvard Dataverse) | not confirmed | do not publish yet |
 | GISta Hungarorum | not confirmed | ask permission |
 | Harvard Imperiia | not confirmed | check the terms |

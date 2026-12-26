@@ -23,17 +23,23 @@ Areas: Prahova, Cluj, Cernăuți, Cahul, Durostor.
 - [x] Measure Wikidata: villages with coordinates, other-language names, dated P131 parents, per area
 - [x] Measure OpenHistoricalMap: county and state relations by period, per area
 - [x] Load RoHGIS counties and plăși; check them against known villages
-- [ ] Ask about licences: RoHGIS datasets, Nacu 1938, GISta Hungarorum, Imperiia
-- [ ] Find sources for Austrian Bukovina and Ottoman Dobrogea
+- [x] RoHGIS licence: CC BY 4.0 (rohgis.ro)
+- [ ] Ask about licences: Nacu 1938 and 1943, GISta Hungarorum, Imperiia (none of them blocks phase 1)
+- [x] Austrian Bukovina: HistoGIS, CC BY 4.0
+- [ ] Find a source for Ottoman Dobrogea
 
-Result ([trial/REPORT.md](trial/REPORT.md)): points, names, states and the 1930 counties and plăși can be imported.
-**Village-level history cannot; phase 4 is transcription from published lists.**
+Result ([trial/REPORT.md](trial/REPORT.md), see "Second look"): points, names, states, 1930 counties and plăși, and the Old
+Kingdom around 1900–1904 down to the commune can be imported under open licences. Communes in 1930 and all of 1950–1968
+must be transcribed.
 
 ### 1. Data model and builder
 - [x] Claim format, date rules, resolver, Sălciile test case
 - [ ] Builder for villages and names (extends IDX Finder's `places_build.py`: Moldova, Ukraine, Bulgaria; keeps
       non-Latin names, which IDX Finder drops)
-- [ ] Builder for units, states and borders: OHM states (with the corrections in the report), RoHGIS 1930
+- [ ] Builder for units, states and borders: OHM states (with the corrections in the report), RoHGIS 1930, HistoGIS
+      Bukovina districts and 1849 Transylvania, OHM Hungarian counties
+- [ ] Old Kingdom 1904: RoHGIS settlements → commune → county; commune names from the settlements and the dictionary
+- [ ] Old Kingdom c. 1900: plasă from the *Marele dicționar geografic*, by vote among a commune's articles; conflicts kept
 - [ ] One test case each for the other four areas
 
 Done when: all five test cases pass on built data.
