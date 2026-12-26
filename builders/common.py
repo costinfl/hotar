@@ -5,6 +5,9 @@ import json, math, re, time, unicodedata, urllib.error, urllib.parse, urllib.req
 from functools import cache
 from pathlib import Path
 
+# The Wikidata item of each state in its own time, checked by hand. OpenHistoricalMap tags the Kingdom of Romania as today's Romania.
+STATES = {"h:monarhia-habsburgica": "Q153136", "h:imperiul-austriac": "Q131964", "h:austro-ungaria": "Q28513", "h:tara-romaneasca": "Q389004", "h:principatele-unite": "Q958291", "h:regatul-romaniei": "Q203493",
+          "h:rpr": "Q2685298", "h:rsr": "Q842794", "h:romania": "Q218", "h:moldova": "Q217", "h:ucraina": "Q212", "h:bulgaria": "Q219"}
 ROOT = Path(__file__).resolve().parent.parent
 STORE = ROOT / "store"
 AGENT = "Hotar build/0.1 (+https://github.com/costinfl/hotar)"
@@ -88,6 +91,8 @@ def km(a, b):
 
 def write(path, head, **lists):
     """One JSON file: the head's keys, then each list with one record per line, so that a change can be reviewed."""
+    for e in lists.get("entities", []):
+        if e["id"] in STATES: e["xref"] = {**e.get("xref", {}), "wikidata": STATES[e["id"]]}
     dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
     parts = [f"{dump(k)}:{dump(v)}" for k, v in head.items()]
     for name, rows in lists.items():

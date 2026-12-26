@@ -58,12 +58,12 @@
     {"id": "h:judet-prahova", "level": "county", "type": "județ", "names": [{"name": "Prahova", "lang": "ro"}]},
     {"id": "h:regiune-prahova", "level": "region", "type": "regiune", "names": [{"name": "Prahova", "lang": "ro"}]},
     {"id": "h:regiune-ploiesti", "level": "region", "type": "regiune", "names": [{"name": "Ploiești", "lang": "ro"}]},
-    {"id": "h:tara-romaneasca", "level": "state", "type": "principat", "names": [{"name": "Țara Românească", "lang": "ro"}]},
-    {"id": "h:principatele-unite", "level": "state", "type": "principat", "names": [{"name": "Principatele Unite", "lang": "ro"}]},
-    {"id": "h:regatul-romaniei", "level": "state", "type": "regat", "names": [{"name": "Regatul României", "lang": "ro"}]},
-    {"id": "h:rpr", "level": "state", "type": "republică", "names": [{"name": "Republica Populară Română", "lang": "ro"}]},
-    {"id": "h:rsr", "level": "state", "type": "republică", "names": [{"name": "Republica Socialistă România", "lang": "ro"}]},
-    {"id": "h:romania", "level": "state", "type": "republică", "names": [{"name": "România", "lang": "ro"}]}
+    {"id": "h:tara-romaneasca", "level": "state", "type": "principat", "names": [{"name": "Țara Românească", "lang": "ro"}], "xref": {"wikidata": "Q389004"}},
+    {"id": "h:principatele-unite", "level": "state", "type": "principat", "names": [{"name": "Principatele Unite", "lang": "ro"}], "xref": {"wikidata": "Q958291"}},
+    {"id": "h:regatul-romaniei", "level": "state", "type": "regat", "names": [{"name": "Regatul României", "lang": "ro"}], "xref": {"wikidata": "Q203493"}},
+    {"id": "h:rpr", "level": "state", "type": "republică", "names": [{"name": "Republica Populară Română", "lang": "ro"}], "xref": {"wikidata": "Q2685298"}},
+    {"id": "h:rsr", "level": "state", "type": "republică", "names": [{"name": "Republica Socialistă România", "lang": "ro"}], "xref": {"wikidata": "Q842794"}},
+    {"id": "h:romania", "level": "state", "type": "republică", "names": [{"name": "România", "lang": "ro"}], "xref": {"wikidata": "Q218"}}
   ],
   "claims": [
     {"child": "siruta:135155", "parent": "siruta:135146", "from": "1864", "to": "1874", "src": ["acor"]},

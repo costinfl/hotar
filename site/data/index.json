@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T18:23:25Z",
+ "generated_at": "2026-12-26T18:51:53Z",
  "links": "links.json",
  "periods": [
   {
@@ -122,7 +122,7 @@
   {
    "path": "wikidata/today.json",
    "what": "units",
-   "bytes": 5148170,
+   "bytes": 5148197,
    "sources": [
     "wikidata"
    ]
@@ -130,7 +130,7 @@
   {
    "path": "wikidata/abroad.json",
    "what": "units",
-   "bytes": 1152465,
+   "bytes": 1152546,
    "sources": [
     "wikidata"
    ]
@@ -138,7 +138,7 @@
   {
    "path": "curated/salciile.json",
    "what": "units",
-   "bytes": 9667,
+   "bytes": 9863,
    "sources": [
     "acor",
     "dictionary",
@@ -152,7 +152,7 @@
   {
    "path": "ohm/states.json",
    "what": "units",
-   "bytes": 165901,
+   "bytes": 165904,
    "sources": [
     "ohm"
    ]
@@ -160,7 +160,7 @@
   {
    "path": "rohgis/1930.json",
    "what": "units",
-   "bytes": 597128,
+   "bytes": 597158,
    "sources": [
     "rohgis1930"
    ]
@@ -176,7 +176,7 @@
   {
    "path": "ohm/provinces.json",
    "what": "units",
-   "bytes": 1073215,
+   "bytes": 1073307,
    "sources": [
     "ohm"
    ]

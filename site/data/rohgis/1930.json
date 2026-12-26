@@ -1,7 +1,7 @@
 {"format":1,
 "sources":{"rohgis1930":{"title":"RoHGIS, Județele și plășile din Regatul României, 1930","url":"https://rohgis.ro","file":"https://gitlab.com/m8ro/rohgis","licence":"CC BY 4.0","licence_url":"https://creativecommons.org/licenses/by/4.0/","changes":"Areas converted to WGS84 and simplified; settlements placed by their point."}},
 "entities":[
-{"id":"h:regatul-romaniei","level":"state","type":"stat","names":[{"name":"Regatul României","lang":"ro"}]},
+{"id":"h:regatul-romaniei","level":"state","type":"stat","names":[{"name":"Regatul României","lang":"ro"}],"xref":{"wikidata":"Q203493"}},
 {"id":"h:directorat-bucuresti","level":"region","type":"directorat","names":[{"name":"București","lang":"ro"}]},
 {"id":"h:directorat-cernauti","level":"region","type":"directorat","names":[{"name":"Cernăuți","lang":"ro"}]},
 {"id":"h:directorat-chisinau","level":"region","type":"directorat","names":[{"name":"Chișinău","lang":"ro"}]},

@@ -79,3 +79,13 @@ test("a plasă marked as preferred won a vote, with the reason", () => {
   for (const c of all.claims) if (c.preferred) assert.match(c.note, /\d+ of \d+ articles/);
   assert.ok(byId.get("h:plasa-campu-prahova") && byId.get("h:plasa-cricov-prahova"));
 });
+
+test("each state has its own Wikidata item: the Kingdom of Romania is not today's Romania", () => {
+  const items = new Map();
+  for (const e of units.flatMap((f) => read(f.path).entities)) if (e.level === "state") {
+    assert.match(e.xref?.wikidata ?? "", /^Q\d+$/, e.id);
+    assert.equal(items.get(e.xref.wikidata) ?? e.id, e.id, e.xref.wikidata);
+    items.set(e.xref.wikidata, e.id);
+  }
+  assert.equal(items.get("Q203493"), "h:regatul-romaniei"); assert.equal(items.get("Q218"), "h:romania");
+});
