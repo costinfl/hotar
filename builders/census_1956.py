@@ -29,12 +29,17 @@ FULL = {"Autonomă Maghiară": ("h:regiune-autonoma-maghiara", [("Regiunea Auton
 def spelling_1956(name): return re.sub(r"[ -]", "-", name.replace("â", "î").replace("Â", "Î"))
 
 
+def modern_names(items):
+    """Names of units in today's spelling: Tîrgu-Jiu → Târgu Jiu, as a place of that name is written today."""
+    spelled = {spelling_1956(it["label"]): it["label"] for it in items.values()}
+    return lambda name: NAMED.get(name) or spelled.get(spelling_1956(name)) or re.sub(r"(?<=\w)î(?=\w)", "â", name)
+
+
 def build(out, items):
     """Returns the links of its communes to today's, for links.json."""
     rows = list(csv.DictReader(open(ROOT / "builders/tables/census_1956.csv", encoding="utf-8")))
     today = {id_of(q, it): it for q, it in items.items()}
-    spelled = {spelling_1956(it["label"]): it["label"] for it in items.values()}
-    def modern(name): return NAMED.get(name) or spelled.get(spelling_1956(name)) or re.sub(r"(?<=\w)î(?=\w)", "â", name)
+    modern = modern_names(items)
     entities, up, same = {}, defaultdict(set), {}
     def unit(id_, level, kind, name, **more):
         if entities.setdefault(id_, e := {"id": id_, "level": level, "type": kind, "names": name if isinstance(name, list) else [{"name": name, "lang": "ro"}], **more}) != e: raise SystemExit(f"two units of 1956 have one id: {id_}")

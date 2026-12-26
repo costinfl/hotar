@@ -17,6 +17,7 @@ A folder is published only if it is in this table; `tests/build.test.mjs` checks
 | `histogis/` | HistoGIS, Austrian Academy of Sciences: counties and seats 1815–1854, Bukovina's districts 1868–1918 | CC BY 4.0 | histogis.acdh.oeaw.ac.at |
 | `ohm/` | OpenHistoricalMap | CC0 1.0 | unless an element is tagged otherwise; the builder stops if one is |
 | `census/` | Census of 21 February 1956, Direcția Centrală de Statistică; scan at the Central University Library of Cluj (dspace.bcucluj.ro/handle/123456789/164628) | CC0 1.0 | our own transcription of facts only: which village was in which commune, raion and region. The scan, its text and its population figures are not republished |
+| `rowiki/` | Romanian Wikipedia, the articles on communes; each claim names its article and revision | CC BY-SA 4.0 | only the raion, the region and the years are taken; also `builders/tables/rowiki_1950.csv` |
 | `base/` | Natural Earth: rivers, lakes, coast | public domain | |
 | `curated/` | claims read by hand in books and on web pages | CC0 1.0 | each claim cites its source; no text is copied |
 

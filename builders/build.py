@@ -6,13 +6,13 @@
 Each source has its own folder and licence. To drop one, delete its line below and its folder, and build again."""
 import json, shutil, sys, time
 from datetime import datetime, timezone
-import abroad, base_map, census_1956, dictionary, habsburg, histogis, link, ohm_states, rohgis_1904, rohgis_1930, wikidata
+import abroad, base_map, census_1956, dictionary, habsburg, histogis, link, ohm_states, rohgis_1904, rohgis_1930, rowiki_1950, wikidata
 from common import ROOT, STORE
 
 FILES = [  # path, what it holds
     ("rohgis/1904.json", "units"), ("dictionary/c1900.json", "units"), ("wikidata/today.json", "units"), ("wikidata/abroad.json", "units"), ("curated/salciile.json", "units"),
     ("ohm/states.json", "units"), ("rohgis/1930.json", "units"), ("rohgis/1930-areas.json", "areas"),
-    ("ohm/provinces.json", "units"), ("ohm/areas.json", "areas"), ("histogis/1815-1918.json", "units"), ("histogis/areas.json", "areas"), ("census/1956.json", "units"), ("ohm/borders.json", "borders"), ("base/water.json", "base"),
+    ("ohm/provinces.json", "units"), ("ohm/areas.json", "areas"), ("histogis/1815-1918.json", "units"), ("histogis/areas.json", "areas"), ("census/1956.json", "units"), ("rowiki/1950.json", "units"), ("ohm/borders.json", "borders"), ("base/water.json", "base"),
 ]
 # What the slider offers: where, first and last year, the day to show for a single year, the levels known.
 PERIODS = [
@@ -25,6 +25,7 @@ PERIODS = [
     {"area": "areaKingdom", "from": 1904, "last": 1904, "day": "1904-07-01", "levels": ["commune", "county", "state"]},
     {"area": "areaAll", "from": 1919, "last": 1940, "levels": ["state"]},
     {"area": "areaAll", "from": 1930, "last": 1930, "day": "1930-07-01", "levels": ["district", "county", "region", "state"]},
+    {"area": "areaKingdomPart", "from": 1950, "last": 1967, "day": "1951-07-01", "levels": ["district", "region"]},          # only where an article states it
     {"area": "areaRomania", "from": 1956, "last": 1956, "day": "1956-02-21", "levels": ["commune", "district", "region", "state"]},
     {"area": "areaAll", "now": True, "levels": ["commune", "county", "state"]},
 ]
@@ -47,6 +48,7 @@ def main():
     others = {q: it for q, it in others.items() if area.get(q) is not None}      # only what was in Romania in 1930
     old_kingdom = {q: it for q, it in others.items() if units[area[q]]["county"] == "Dorohoi"}       # the Herța area, now in Ukraine
     same = link.build(out, settlements, items | old_kingdom, from_dictionary + census_1956.build(out, items))
+    rowiki_1950.build(out, items)
     wikidata.build(out, items, {q for q, it in items.items() if it["level"] == "village"})
     wikidata.build_abroad(out, others, units_abroad, above)
     places = {wikidata.id_of(q, it): sorted(it["coords"])[0] for q, it in (items | others).items() if it["level"] == "village" and it["coords"]}
