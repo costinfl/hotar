@@ -1,0 +1,72 @@
+// The published files: sound, each source on its own and with a licence, and joined as the site joins them.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync, readdirSync } from "node:fs";
+import { unitsOn, nearestTo, check, join } from "../site/resolve.js";
+
+const root = new URL("..", import.meta.url);
+const text = (path) => readFileSync(new URL(path, root), "utf8");
+const read = (path) => JSON.parse(text(`site/data/${path}`));
+const index = read("index.json"), links = read("links.json");
+const units = index.files.filter((f) => f.what === "units");
+const all = join(units.map((f) => read(f.path)), links.same);
+const byId = new Map(all.entities.map((e) => [e.id, e]));
+const show = (units) => Object.fromEntries(Object.entries(units).map(([level, list]) => [level, list.map((u) => u.id.replace(/^h:/, "") + (u.certain === false ? "?" : ""))]));
+
+test("the joined data is sound", () => assert.deepEqual(check(all).slice(0, 5), []));
+
+test("every file is listed, and only listed files are published", () => {
+  const found = readdirSync(new URL("site/data", root), { recursive: true }).map((f) => f.replaceAll("\\", "/")).filter((f) => f.endsWith(".json"));
+  assert.deepEqual(found.sort(), ["index.json", "links.json", ...index.files.map((f) => f.path)].sort());
+});
+
+test("every source has a licence, and NOTICE.md clears its folder", () => {
+  const cleared = new Map([...text("NOTICE.md").matchAll(/^\| `([a-z]+)\/` \|[^|]*\|\s*([^|]+?)\s*\|/gm)].map((m) => [m[1], m[2]]));
+  for (const f of index.files) {
+    const folder = f.path.split("/")[0], sources = read(f.path).sources;
+    assert.ok(cleared.has(folder), `${folder}/ is not in the table of NOTICE.md`);
+    if (folder === "curated") continue;      // our own claims: each cites what was read, nothing is copied
+    assert.equal(Object.keys(sources).length, 1, `${f.path}: one source per file`);
+    for (const s of Object.values(sources)) {
+      assert.ok(s.licence && s.url && s.title, `${f.path}: no licence, link or title`);
+      assert.equal(s.licence, cleared.get(folder), `${f.path}: not the licence in NOTICE.md`);
+    }
+  }
+});
+
+test("Sălciile on built data", () => {
+  const id = all.alias.get("rohgis:001283");
+  assert.equal(id, "siruta:135155");
+  assert.deepEqual(show(unitsOn(all, id, "1892-11-01")).district, ["plasa-campu-prahova"]);
+  assert.deepEqual(show(unitsOn(all, id, "1900-06-01")), { commune: ["siruta:135146"], district: ["plasa-podgoria-cricov", "plasa-campu-prahova?"], county: ["judet-prahova"], state: ["regatul-romaniei"] });
+  assert.deepEqual(unitsOn(all, id, "1904-06-01").commune[0].src.sort(), ["acor", "rohgis"]);
+  assert.deepEqual(show(unitsOn(all, id, "2027-01-01")), { commune: ["siruta:135146"], county: ["judet-prahova"], state: ["romania"] });
+});
+
+test("a gap stays a gap, and the closest known date is given apart", () => {
+  const id = all.alias.get("rohgis:001006") ?? "rohgis:001006";        // Slobozia, commune of Cîmpina
+  assert.equal(unitsOn(all, id, "1903-12-01").commune, undefined);
+  assert.equal(nearestTo(all, id, "1903-12-01").commune[0].day, "1904-01-01");
+  assert.equal(nearestTo(all, id, "1903-12-01", 0).commune, undefined);
+  assert.equal(nearestTo(all, id, "1904-06-01").commune, undefined);
+});
+
+test("any source can be left out", () => {
+  for (const f of units) {
+    const rest = join(units.filter((u) => u !== f).map((u) => read(u.path)), links.same);
+    assert.deepEqual(check(rest).slice(0, 3), [], `without ${f.path}`);
+  }
+});
+
+test("coverage does not shrink unnoticed", () => {
+  const places = read("rohgis/1904.json").entities.filter((e) => e.level === "village").map((e) => all.alias.get(e.id) ?? e.id);
+  const have = (day, level) => places.filter((p) => unitsOn(all, p, day)[level]).length / places.length;
+  assert.ok(have("1904-06-01", "commune") > 0.99);
+  assert.ok(have("1904-06-01", "state") > 0.99);
+  assert.ok(have("1900-06-01", "district") > 0.6, String(have("1900-06-01", "district")));
+});
+
+test("a plasă marked as preferred won a vote, with the reason", () => {
+  for (const c of all.claims) if (c.preferred) assert.match(c.note, /\d+ of \d+ articles/);
+  assert.ok(byId.get("h:plasa-campu-prahova") && byId.get("h:plasa-cricov-prahova"));
+});

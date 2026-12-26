@@ -41,13 +41,27 @@ export function holds(claim, day) {
   return day >= start1 && day < end0 ? "certain" : "possible";
 }
 
+const indexes = new WeakMap();
+/** Entities by id and claims by child, made once per data set. A data set is not changed after its first use. */
+function indexOf(data) {
+  let index = indexes.get(data);
+  if (!index) {
+    index = { entity: new Map(data.entities.map((e) => [e.id, e])), byChild: new Map() };
+    for (const claim of data.claims) {
+      const list = index.byChild.get(claim.child);
+      if (list) list.push(claim); else index.byChild.set(claim.child, [claim]);
+    }
+    indexes.set(data, index);
+  }
+  return index;
+}
+
 /**
  * The units above a place on a day, by level: { commune: [{ id, certain, preferred, src }], … }.
  * A level that is absent is a gap in the data.
  */
 export function unitsOn(data, placeId, day) {
-  const level = new Map(data.entities.map((e) => [e.id, e.level]));
-  const byChild = Map.groupBy ? Map.groupBy(data.claims, (c) => c.child) : data.claims.reduce((m, c) => m.set(c.child, [...(m.get(c.child) ?? []), c]), new Map());
+  const { entity, byChild } = indexOf(data);
   const found = new Map();
   const walk = (id, certain, path) => {
     for (const claim of byChild.get(id) ?? []) {
@@ -66,10 +80,101 @@ export function unitsOn(data, placeId, day) {
   walk(placeId, true, [placeId]);
   const out = {};
   for (const l of LEVELS) {
-    const units = [...found.values()].filter((u) => level.get(u.id) === l);
+    const units = [...found.values()].filter((u) => entity.get(u.id)?.level === l);
     if (units.length) out[l] = units.sort((a, b) => b.preferred - a.preferred || b.certain - a.certain || a.id.localeCompare(b.id));
   }
   return out;
+}
+
+const toTime = (day) => Date.parse(`${day}T00:00:00Z`);
+/** The day closest to `day` on which the claim holds or may hold, and how many days away it is. */
+function closest(claim, day) {
+  if (holds(claim, day)) return { day, away: 0 };
+  const start = claim.from ? changeRange(claim.from)[0] : null;
+  if (start && day < start) return { day: start, away: (toTime(start) - toTime(day)) / 864e5 };
+  const [end0, end1] = changeRange(claim.to);
+  const last = end0 === end1 ? new Date(toTime(end1) - 864e5).toISOString().slice(0, 10) : end1;
+  return { day: last, away: (toTime(day) - toTime(last)) / 864e5 };
+}
+
+/**
+ * For the levels that are a gap on this day: what the sources say for the closest other date, at most `years` away.
+ * { commune: [{ id, day, src }], … }. This is not an answer for `day`, and must be shown as another date's.
+ */
+export function nearestTo(data, placeId, day, years = 25) {
+  const { entity, byChild } = indexOf(data);
+  const known = unitsOn(data, placeId, day), best = {};
+  const walk = (id, far, path) => {
+    for (const claim of byChild.get(id) ?? []) {
+      if (path.includes(claim.parent)) continue;
+      const here = closest(claim, day);
+      const now = here.away > far.away ? { ...here, src: claim.src } : { ...far, src: far.away ? far.src : claim.src };
+      if (now.away > years * 365.25) continue;
+      const level = entity.get(claim.parent)?.level;
+      if (level && !known[level]) {
+        const old = best[level];
+        if (!old || now.away < old[0].away) best[level] = [{ id: claim.parent, ...now }];
+        else if (now.away === old[0].away && !old.some((u) => u.id === claim.parent)) old.push({ id: claim.parent, ...now });
+      }
+      walk(claim.parent, now, [...path, claim.parent]);
+    }
+  };
+  walk(placeId, { day, away: 0, src: [] }, [placeId]);
+  const out = {};
+  for (const l of LEVELS) if (best[l]) out[l] = best[l].map(({ id, day: on, src }) => ({ id, day: on, src }));
+  return out;
+}
+
+const RANK = ["siruta", "cuatm", "katottg", "ekatte", "h", "rohgis", "dict"];
+const rank = (id) => { const i = RANK.indexOf(id.split(":")[0]); return i < 0 ? RANK.length : i; };
+
+/**
+ * One data set from the files of several sources. `same` is a list of [id, id] pairs that are the same place or unit;
+ * a pair that names an id of a missing source is ignored, so any source can be left out.
+ * `alias` maps each replaced id to the id that is kept (official codes first).
+ */
+export function join(files, same = []) {
+  const present = new Set(files.flatMap((f) => f.entities.map((e) => e.id)));
+  const alias = new Map();
+  const root = (id) => { while (alias.has(id)) id = alias.get(id); return id; };
+  for (const [a, b] of same) {
+    if (!present.has(a) || !present.has(b)) continue;
+    const [x, y] = [root(a), root(b)].sort((p, q) => rank(p) - rank(q) || (p < q ? -1 : 1));
+    if (x !== y) alias.set(y, x);
+  }
+  const entities = new Map(), claims = new Map(), sources = {};
+  for (const file of files) {
+    Object.assign(sources, file.sources);
+    const from = Object.keys(file.sources);
+    for (const e of file.entities) {
+      const id = root(e.id);
+      let kept = entities.get(id);
+      if (!kept) entities.set(id, kept = { ...e, id, names: [], xref: {} });
+      if (id === e.id) { kept.type = e.type; kept.level = e.level; }
+      for (const k of ["coord", "code"]) if (!kept[k] && e[k]) kept[k] = e[k];
+      Object.assign(kept.xref, e.xref);
+      for (const n of e.names) {
+        const old = kept.names.find((o) => o.name === n.name && o.lang === n.lang && o.from === n.from && o.to === n.to);
+        const src = n.src ?? from;
+        if (old) old.src = [...new Set([...old.src, ...src])]; else kept.names.push({ ...n, src });
+      }
+    }
+  }
+  for (const file of files) {
+    for (const c of file.claims) for (const one of [c.child].flat()) {
+      const claim = { ...c, child: root(one), parent: root(c.parent) };
+      if (claim.child === claim.parent || !entities.has(claim.child) || !entities.has(claim.parent)) continue;   // its other end is in a file that was left out
+      const key = [claim.child, claim.parent, claim.from, claim.to].join(" ");
+      const old = claims.get(key);
+      if (!old) claims.set(key, claim);
+      else {
+        old.src = [...new Set([...old.src, ...claim.src])];
+        if (claim.note && claim.note !== old.note) old.note = old.note ? `${old.note} ${claim.note}` : claim.note;
+        if (claim.preferred) old.preferred = true;
+      }
+    }
+  }
+  return { format: 1, sources, entities: [...entities.values()], claims: [...claims.values()], alias: new Map([...alias.keys()].map((id) => [id, root(id)])) };
 }
 
 /** Problems in a data set, as sentences; [] when it is sound. */
@@ -78,7 +183,7 @@ export function check(data) {
   for (const e of data.entities) {
     if (byId.has(e.id)) out.push(`${e.id}: used twice`);
     if (!LEVELS.includes(e.level)) out.push(`${e.id}: unknown level ${e.level}`);
-    if (!e.names?.length) out.push(`${e.id}: no name`);
+    if (!e.names?.length && !e.code) out.push(`${e.id}: no name`);
     byId.set(e.id, e);
   }
   data.claims.forEach((c, i) => {

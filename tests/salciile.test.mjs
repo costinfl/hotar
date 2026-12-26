@@ -18,6 +18,8 @@ const CASES = {
   "1875-06-01": { commune: ["comuna-adancata"], county: ["judet-prahova"], state: ["principatele-unite"] },
   "1892-10-31": { commune: ["siruta:135146"], district: ["plasa-podgoria-cricov"], county: ["judet-prahova"], state: ["regatul-romaniei"] },
   "1892-11-01": { commune: ["siruta:135146"], district: ["plasa-campu-prahova"], county: ["judet-prahova"], state: ["regatul-romaniei"] },
+  // the dictionary of 1898-1902 is a second witness, and disagrees
+  "1900-06-01": { commune: ["siruta:135146"], district: ["plasa-podgoria-cricov", "plasa-campu-prahova?"], county: ["judet-prahova"], state: ["regatul-romaniei"] },
   "1909-06-01": { commune: ["siruta:135146"], district: ["plasa-fulga-prahova"], county: ["judet-prahova"], state: ["regatul-romaniei"] },
   "1930-06-01": { commune: ["comuna-ciorani?", "siruta:135146?"], district: ["plasa-draganesti-prahova"], county: ["judet-prahova"], state: ["regatul-romaniei"] },
   // the sources disagree on the first raion: both are shown

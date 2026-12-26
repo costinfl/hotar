@@ -3,19 +3,45 @@
 **Code** is dedicated to the public domain under [CC0 1.0](LICENSE).
 
 **Data** keeps the licence of its source. Every claim names its source, and every source its licence. Data under
-different licences is never mixed in one published file.
+different licences is never mixed in one published file: each source has its own folder under `site/data/`.
+
+## Published
+
+A folder is published only if it is in this table; `tests/build.test.mjs` checks it.
+
+| Folder | Source | Licence | Notes |
+|---|---|---|---|
+| `rohgis/` | RoHGIS (rohgis.ro): settlements 1904–1913 | CC BY 4.0 | attribution; taken from gitlab.com/m8ro/rohgis, not from the older CC BY-SA copy on geo-spatial.org |
+| `dictionary/` | *Marele dicționar geografic al Romîniei*, 1898–1902, articles as split by Marius Comper | CC BY 4.0 | see below |
+| `wikidata/` | Wikidata | CC0 1.0 | |
+| `ohm/` | OpenHistoricalMap | CC0 1.0 | unless an element is tagged otherwise; the builder stops if one is |
+| `base/` | Natural Earth: rivers, lakes, coast | public domain | |
+| `curated/` | claims read by hand in books and on web pages | CC0 1.0 | each claim cites its source; no text is copied |
+
+`links.json` (which entries of two sources are the same place) is our own work, CC0 1.0.
+
+**The dictionary.** The book is in the public domain. Its articles were split and published by **Marius Comper**,
+[Satul tău la 1900](https://mariuscomper.uk/satul-tau-la-1900/), under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (site-wide terms: mariuscomper.uk/ai/). Only the names, plasă,
+commune and county were extracted, with the volume and page; the texts of the articles are not republished.
+
+The map can also show tiles of [OpenStreetMap](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors),
+only when the visitor asks for them. Leaflet (BSD 2-Clause) is in `site/vendor/leaflet/`.
+
+## Not published yet
 
 | Source | Licence | State |
 |---|---|---|
-| Wikidata | CC0 | usable |
-| OpenHistoricalMap | CC0 unless an element is tagged otherwise | usable; check each element's `license` tag |
-| RoHGIS (rohgis.ro): settlements 1904–1913; counties and plăși 1930 (with A. Nacu) | CC BY 4.0 | usable with attribution; take it from rohgis.ro, not from the older CC BY-SA copy on geo-spatial.org |
-| HistoGIS, Austrian Academy of Sciences | CC BY 4.0 | usable with attribution |
-| *Marele dicționar geografic al Romîniei*, 1898–1902 | public domain | usable |
-| Marius Comper, mariuscomper.uk: articles of the dictionary | CC BY 4.0 (site-wide terms, mariuscomper.uk/ai/) | usable with attribution |
-| A. Nacu, plăși 1938 (Harvard Dataverse) | not confirmed | do not publish yet |
+| RoHGIS: counties and plăși 1930 (with A. Nacu) | CC BY 4.0 | cleared, slice 2 |
+| HistoGIS, Austrian Academy of Sciences | CC BY 4.0 | cleared, slice 3 |
+| A. Nacu, plăși 1938, 1943 and c. 1848 (Harvard Dataverse) | not confirmed | the author has been contacted |
 | GISta Hungarorum | not confirmed | ask permission |
 | Harvard Imperiia | not confirmed | check the terms |
 
-Facts read in a book or on a web page (a village belonged to a plasă in 1908) are entered as claims with a citation;
-the source's text is not copied.
+Sources that are not confirmed may be used locally, in the git-ignored `store/`, with `python builders/build.py --local`.
+They do not reach the repository, the workflow artifacts or the site until this file records a licence.
+
+## Corrections and removal
+
+This project is independent and not affiliated with any of these sources. If a source's owner asks us to correct or remove
+data, we will. [Open an issue](https://github.com/costinfl/hotar/issues/new).

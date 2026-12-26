@@ -1,0 +1,69 @@
+{
+ "format": 1,
+ "generated_at": "2026-12-26T16:59:20Z",
+ "links": "links.json",
+ "files": [
+  {
+   "path": "rohgis/1904.json",
+   "what": "units",
+   "bytes": 2119134,
+   "sources": [
+    "rohgis"
+   ]
+  },
+  {
+   "path": "dictionary/c1900.json",
+   "what": "units",
+   "bytes": 2440534,
+   "sources": [
+    "dictionary"
+   ]
+  },
+  {
+   "path": "wikidata/today.json",
+   "what": "units",
+   "bytes": 2848930,
+   "sources": [
+    "wikidata"
+   ]
+  },
+  {
+   "path": "curated/salciile.json",
+   "what": "units",
+   "bytes": 9667,
+   "sources": [
+    "acor",
+    "dictionary",
+    "enwiki-rpr",
+    "lege2",
+    "meridian",
+    "primaria",
+    "rowiki"
+   ]
+  },
+  {
+   "path": "ohm/states.json",
+   "what": "units",
+   "bytes": 165286,
+   "sources": [
+    "ohm"
+   ]
+  },
+  {
+   "path": "ohm/borders.json",
+   "what": "borders",
+   "bytes": 63596,
+   "sources": [
+    "ohm"
+   ]
+  },
+  {
+   "path": "base/water.json",
+   "what": "base",
+   "bytes": 58549,
+   "sources": [
+    "naturalearth"
+   ]
+  }
+ ]
+}
