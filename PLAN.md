@@ -65,7 +65,10 @@ Done when: all five test cases pass on built data.
 - [ ] The translations read by speakers
 
 ### 3. Meridian integration
-See ADR-0009 in Meridian.
+See ADR-0009 in Meridian. Meridian reads `data/index.json`, `links.json` and every file listed there as `units`, with a
+copy of `resolve.js` (its tests use `tests/fixtures/salciile.json`). A change to the format, to `resolve.js` or to the ids
+must be followed there. States carry their own Wikidata items (`STATES` in `builders/common.py`): Meridian's context lanes
+depend on them.
 
 ### 4. Village-level depth
 Transcribed from published lists (laws, censuses, indexes of communes), one county and one year at a time.
