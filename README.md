@@ -26,5 +26,6 @@ Commands:
 The first build downloads the sources slowly into `store/` (about 25 minutes); later builds use those copies and need no
 network. Delete a file there to fetch it again. Readings that a person checked are in `builders/tables/`.
 
-Status: two slices work from data to map: the Old Kingdom around 1900–1904, down to the commune, and the counties, plăși and
-towns of 1930 for all territories, with their borders. Austria-Hungary comes next.
+Status: three slices work from data to map: the Old Kingdom around 1900–1904, down to the commune, and the counties, plăși and
+towns of 1930 for all territories, and the Habsburg lands from 1775 to 1918 by province and county (districts in Bukovina),
+the last two with their borders. Most of Transylvania has no county source yet for 1854–1876.

@@ -38,9 +38,13 @@ must be transcribed.
 - [x] The same for the parts of Moldova, Ukraine and Bulgaria that were in Romania in 1930
 - [ ] Transnistria and the rest of Ukraine's and Bulgaria's border areas, if a period needs them
 - [x] States around the Old Kingdom, 1881–1913 (OHM)
-- [ ] States for the other periods (OHM, with the corrections in the report)
+- [x] States of the Habsburg lands 1775–1918, and Romania 1913–1940 (OHM)
+- [ ] States of Moldavia, Wallachia, Dobrogea and Bessarabia before 1881, and of all territories after 1940 (OHM, with the
+      corrections in the report)
 - [x] Slice 2: RoHGIS 1930: 71 counties, 322 plăși, 172 towns, with their areas
-- [ ] Slice 3: HistoGIS Bukovina districts and 1849 Transylvania, OHM Hungarian counties
+- [x] Slice 3: Habsburg lands 1775–1918: provinces, Hungarian counties and Bukovina's districts 1854–1867 (OHM); counties and
+      seats 1815–1854 and Bukovina's districts 1868–1918 (HistoGIS)
+- [ ] Transylvania's counties and seats before 1815 and 1854–1876, Hungarian járás: not in the sources used so far
 - [x] Old Kingdom 1904: RoHGIS settlements → commune → county; commune names from the settlements and the dictionary
 - [x] Old Kingdom c. 1900: plasă from the *Marele dicționar geografic*, by vote among a commune's articles; conflicts kept.
       Result per county: [docs/coverage.md](docs/coverage.md)

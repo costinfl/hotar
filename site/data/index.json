@@ -1,7 +1,107 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T17:42:12Z",
+ "generated_at": "2026-12-26T18:23:25Z",
  "links": "links.json",
+ "periods": [
+  {
+   "area": "areaHabsburg",
+   "from": 1775,
+   "last": 1814,
+   "levels": [
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaHabsburg",
+   "from": 1815,
+   "last": 1849,
+   "levels": [
+    "county",
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaHabsburg",
+   "from": 1850,
+   "last": 1875,
+   "levels": [
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaHabsburg",
+   "from": 1876,
+   "last": 1918,
+   "levels": [
+    "county",
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaKingdom",
+   "from": 1881,
+   "last": 1913,
+   "levels": [
+    "state"
+   ]
+  },
+  {
+   "area": "areaKingdom",
+   "from": 1898,
+   "last": 1902,
+   "day": "1900-07-01",
+   "levels": [
+    "commune",
+    "district",
+    "county",
+    "state"
+   ]
+  },
+  {
+   "area": "areaKingdom",
+   "from": 1904,
+   "last": 1904,
+   "day": "1904-07-01",
+   "levels": [
+    "commune",
+    "county",
+    "state"
+   ]
+  },
+  {
+   "area": "areaAll",
+   "from": 1919,
+   "last": 1940,
+   "levels": [
+    "state"
+   ]
+  },
+  {
+   "area": "areaAll",
+   "from": 1930,
+   "last": 1930,
+   "day": "1930-07-01",
+   "levels": [
+    "district",
+    "county",
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaAll",
+   "now": true,
+   "levels": [
+    "commune",
+    "county",
+    "state"
+   ]
+  }
+ ],
  "files": [
   {
    "path": "rohgis/1904.json",
@@ -68,9 +168,41 @@
   {
    "path": "rohgis/1930-areas.json",
    "what": "areas",
-   "bytes": 619685,
+   "bytes": 619700,
    "sources": [
     "rohgis1930"
+   ]
+  },
+  {
+   "path": "ohm/provinces.json",
+   "what": "units",
+   "bytes": 1073215,
+   "sources": [
+    "ohm"
+   ]
+  },
+  {
+   "path": "ohm/areas.json",
+   "what": "areas",
+   "bytes": 213278,
+   "sources": [
+    "ohm"
+   ]
+  },
+  {
+   "path": "histogis/1815-1918.json",
+   "what": "units",
+   "bytes": 189410,
+   "sources": [
+    "histogis"
+   ]
+  },
+  {
+   "path": "histogis/areas.json",
+   "what": "areas",
+   "bytes": 92767,
+   "sources": [
+    "histogis"
    ]
   },
   {

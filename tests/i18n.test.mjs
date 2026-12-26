@@ -18,7 +18,7 @@ for (const c of codes) test(`strings: ${c}`, () => {
   for (const [k, s] of Object.entries(I18N[c])) { assert.ok(s.trim(), k); assert.deepEqual(holes(s), holes(I18N.ro[k]), k); }
 });
 test("every string is used, and every string used exists", () => {
-  const code = read("app.js") + read("index.html");
+  const code = read("app.js") + read("index.html") + read("data/index.json");
   const levels = ["village", "commune", "district", "county", "region", "state"];
   for (const k of Object.keys(I18N.ro)) assert.ok(levels.includes(k) || new RegExp(`\\b${k}\\b`).test(code), `${k} is not used`);
   for (const m of code.matchAll(/\bt\("(\w+)"/g)) assert.ok(m[1] in I18N.ro, m[1]);

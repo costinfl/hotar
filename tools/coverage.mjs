@@ -35,6 +35,13 @@ for (const c of file30.claims) if (c.note) for (const r of [rows30.get(up30.get(
   for (const k of c.child) r[today[k.split(":")[0]]]++;
 }
 const line30 = (n, r) => `| ${n} | ${r.plasi} | ${r.towns} | ${r.places} | ${r.inTown} | ${pc(r.edge, r.places)} | ${r.ro || ""} | ${r.md || ""} | ${r.ua || ""} | ${r.bg || ""} | ${r.gone || ""} |`;
+
+// Habsburg lands: the share of places with a county or district
+const habsburg = [...new Set(read("ohm/provinces.json").claims.filter((c) => c.parent === "h:austro-ungaria").flatMap((c) => c.child).map(id))];
+const land = (p) => { const on = (d) => unitsOn(all, p, d).region?.[0].id; return on("1900-07-01") === "h:bucovina" ? "Bukovina" : on("1866-07-01") === "h:transilvania" ? "Transylvania" : on("1776-07-01") === "h:regatul-ungariei" ? "Crișana, Sătmar, Maramureș" : "Banat"; };
+const lands = new Map(["Transylvania", "Crișana, Sătmar, Maramureș", "Banat", "Bukovina"].map((n) => [n, []])), years = [1776, 1800, 1812, 1830, 1852, 1856, 1865, 1870, 1874, 1880, 1900, 1917];
+for (const p of habsburg) lands.get(land(p)).push(p);
+const share = (list, y) => { const n = list.filter((p) => { const u = unitsOn(all, p, `${y}-07-01`); return u.county || u.district || u.commune; }).length; return n ? `${Math.round((100 * n) / list.length)}%` : "–"; };
 writeFileSync(new URL("../docs/coverage.md", import.meta.url), `# Coverage
 
 ## Old Kingdom, 1898–1904
@@ -62,4 +69,13 @@ Every place gets its county and plasă from the area its point is in. A town was
 |---|---|---|---|---|---|---|---|---|---|---|
 ${[...rows30.values()].sort((a, b) => a.name.localeCompare(b.name, "ro")).map((r) => line30(r.name, r)).join("\n")}
 ${line30("**All**", sum30)}
+
+## Habsburg lands, 1775–1918
+
+The share of places with a county, seat, Kreis, frontier regiment or, in Bukovina, district. The state is known for every place
+and year, the province for nearly all. Transylvania is taken with its borders of 1866.
+
+| Land | Places | ${years.join(" | ")} |
+|---|---|${years.map(() => "---").join("|")}|
+${[...lands].map(([n, list]) => `| ${n} | ${list.length} | ${years.map((y) => share(list, y)).join(" | ")} |`).join("\n")}
 `);

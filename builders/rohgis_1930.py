@@ -170,7 +170,7 @@ def build(out, places, units, counties, finder):
     arcs, rings = arcs_of(units)
     lines = [[[round(v, 4) for v in finder.wgs[p]] for p in thin(a)] for a in arcs]
     areas = [{"unit": u["id"], "county": county_id(u["county"]), "from": YEAR["from"], "to": YEAR["to"], "rings": r} for u, r in zip(units, rings)]
-    size2 = write(out / "rohgis/1930-areas.json", head, arcs=lines, areas=areas)
+    size2 = write(out / "rohgis/1930-areas.json", {**head, "rim": "state"}, arcs=lines, areas=areas)
     count = Counter(note for (_, note), kids in inside.items() for _ in kids)
     print(f"rohgis 1930: {len(counties)} counties, {sum(not u['town'] for u in units)} plăși, {sum(u['town'] for u in units)} towns, {len(arcs)} arcs with {sum(map(len, lines))} points; "
           f"{len(places)} places: {count[INSIDE]} inside, {count[CLOSE]} close to an edge, {count[EDGE]} just outside, {len(missing)} not in any: {missing[:8]}; {size/1e6:.1f} + {size2/1e6:.1f} MB")

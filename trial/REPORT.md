@@ -96,6 +96,9 @@ Cluj, all get a county or seat in 1849, but only "Königreich Ungarn" in 1885 an
 build. Two datasets may help later: `prima-atestare` (15,457 places, first mention, 781 with old names) and
 `moldova-sat-cu-sat` (1,525 localities in Moldova with commune, raion and official code).
 
+**After slice 3** (what is published is in [docs/coverage.md](../docs/coverage.md)): OpenHistoricalMap has more than this trial
+found: dated counties, provinces and states for nearly the whole Habsburg period, and Bukovina's districts for 1854–1867.
+
 ### Revised coverage
 
 | Period | Old Kingdom | Transylvania, Banat | Bukovina | Bessarabia | Southern Dobrogea |

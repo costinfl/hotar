@@ -81,3 +81,4 @@ footer { margin-top:auto; padding-top:18px; color:var(--muted); font-size:12.5px
   header p { margin-bottom:8px; }
 }
 #julian:empty { display:none; }
+.gloss { color:var(--muted); font-size:.85em; margin-inline-start:4px; }

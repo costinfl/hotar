@@ -6,12 +6,26 @@
 Each source has its own folder and licence. To drop one, delete its line below and its folder, and build again."""
 import json, shutil, sys, time
 from datetime import datetime, timezone
-import abroad, base_map, dictionary, link, ohm_states, rohgis_1904, rohgis_1930, wikidata
+import abroad, base_map, dictionary, habsburg, histogis, link, ohm_states, rohgis_1904, rohgis_1930, wikidata
 from common import ROOT, STORE
 
 FILES = [  # path, what it holds
     ("rohgis/1904.json", "units"), ("dictionary/c1900.json", "units"), ("wikidata/today.json", "units"), ("wikidata/abroad.json", "units"), ("curated/salciile.json", "units"),
-    ("ohm/states.json", "units"), ("rohgis/1930.json", "units"), ("rohgis/1930-areas.json", "areas"), ("ohm/borders.json", "borders"), ("base/water.json", "base"),
+    ("ohm/states.json", "units"), ("rohgis/1930.json", "units"), ("rohgis/1930-areas.json", "areas"),
+    ("ohm/provinces.json", "units"), ("ohm/areas.json", "areas"), ("histogis/1815-1918.json", "units"), ("histogis/areas.json", "areas"), ("ohm/borders.json", "borders"), ("base/water.json", "base"),
+]
+# What the slider offers: where, first and last year, the day to show for a single year, the levels known.
+PERIODS = [
+    {"area": "areaHabsburg", "from": 1775, "last": 1814, "levels": ["region", "state"]},
+    {"area": "areaHabsburg", "from": 1815, "last": 1849, "levels": ["county", "region", "state"]},
+    {"area": "areaHabsburg", "from": 1850, "last": 1875, "levels": ["region", "state"]},        # counties only in part
+    {"area": "areaHabsburg", "from": 1876, "last": 1918, "levels": ["county", "region", "state"]},
+    {"area": "areaKingdom", "from": 1881, "last": 1913, "levels": ["state"]},
+    {"area": "areaKingdom", "from": 1898, "last": 1902, "day": "1900-07-01", "levels": ["commune", "district", "county", "state"]},
+    {"area": "areaKingdom", "from": 1904, "last": 1904, "day": "1904-07-01", "levels": ["commune", "county", "state"]},
+    {"area": "areaAll", "from": 1919, "last": 1940, "levels": ["state"]},
+    {"area": "areaAll", "from": 1930, "last": 1930, "day": "1930-07-01", "levels": ["district", "county", "region", "state"]},
+    {"area": "areaAll", "now": True, "levels": ["commune", "county", "state"]},
 ]
 LOCAL = []  # sources whose licence is not confirmed: (path, what, builder). See NOTICE.md; none is needed for the site.
 
@@ -37,6 +51,10 @@ def main():
     places = {wikidata.id_of(q, it): sorted(it["coords"])[0] for q, it in (items | others).items() if it["level"] == "village" and it["coords"]}
     places |= {r["id"]: r["coord"] for r in settlements if r["coord"] and r["id"] not in same}
     rohgis_1930.build(out, places, units, counties, finder)
+    then = {r["id"]: r["coord"] for r in settlements}
+    places |= {wikidata.id_of(same[r][0], (items | others)[same[r][0]]): then[r] for r in same if then.get(r)}      # nearer to the time than today's point
+    _, drawn = habsburg.build(out, places)
+    histogis.build(out, places, drawn)
     (out / "curated").mkdir(exist_ok=True)
     shutil.copyfile(ROOT / "tests/fixtures/salciile.json", out / "curated/salciile.json")
     files = list(FILES)
@@ -46,7 +64,7 @@ def main():
     for path, what in files:
         body = json.loads((out / path).read_text(encoding="utf-8"))
         listing.append({"path": path, "what": what, "bytes": (out / path).stat().st_size, "sources": sorted(body["sources"])})
-    index = {"format": 1, "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "links": "links.json", "files": listing}
+    index = {"format": 1, "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "links": "links.json", "periods": PERIODS, "files": listing}
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 

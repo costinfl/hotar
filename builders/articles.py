@@ -5,6 +5,7 @@ read from the text first."""
 import csv, json, re
 from collections import namedtuple
 from difflib import SequenceMatcher
+from functools import cache
 from common import ROOT, cached, plain
 
 BASE = "https://mariuscomper.uk/satul-tau-la-1900/assets/data/"
@@ -48,6 +49,7 @@ def titles(name):
     return [f"{m[2]}-{m[1]}"] if m[3] else [m[1], m[2]]
 
 
+@cache
 def key(name):
     """One key for the spellings of a name: no diacritics, no hyphens, no article or case ending."""
     words = [re.sub(r"[^a-z]", "", w) for w in re.split(r"[-\s]+", plain(name))]
@@ -56,6 +58,7 @@ def key(name):
     return re.sub(r"(ului|ilor|elor|ul|ei|ii|u|a|e|i|l)$", "", word) if len(word) > 4 else word
 
 
+@cache
 def close(a, b):
     """The same word but for one or two misread letters."""
     if a == b: return True
@@ -68,6 +71,7 @@ def cut(name):
     return re.split(r"[ -](?:Are|Este|E|Vez\w*|Ve[zd]i|Și|Şi|La|Se|Sat\w*|In|Din|Pe|Com|Cu|Aci|Aici|Lîngă|Numele|Teritoriul|Locuitorii|Situat\w*)(?= |-|$)", name)[0]
 
 
+@cache
 def county_of(text):
     word = re.sub(r"[^a-z]", "", plain(text))
     if re.match(r"r(im\w*)?s[ăa]?r", word): return "01"

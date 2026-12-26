@@ -1,0 +1,64 @@
+id,unit,name,lang,ro,de,hu
+12272,h:kreis-bukowiner,Bukowiner Kreis,de,Districtul Bucovina,,
+12303,h:varmegye-csanad,Csanád vármegye,hu,Comitatul Cenad,,
+12305,h:varmegye-ugocsa,Ugocsa vármegye,hu,Comitatul Ugocea,,
+12306,h:varmegye-torontal,Torontál vármegye,hu,Comitatul Torontal,,
+12307,h:varmegye-temes,Temes vármegye,hu,Comitatul Timiș,,
+12309,h:varmegye-arad,Arad vármegye,hu,Comitatul Arad,,
+12319,h:szek-udvarhely,Udvarhelyszék,hu,Scaunul Odorhei,Stuhl Oderhellen,
+12320,h:szek-aranyos,Aranyosszék,hu,Scaunul Arieș,Stuhl Aranyos,
+12321,h:stuhl-reps,Repser Stuhl,de,Scaunul Rupea,,Kőhalomszék
+12322,h:szek-maros,Marosszék,hu,Scaunul Mureș,Stuhl Maros,
+12323,h:varmegye-kukullo,Küküllő vármegye,hu,Comitatul Târnava,Kokelburger Komitat,
+12324,h:varmegye-doboka,Doboka vármegye,hu,Comitatul Dăbâca,Dobokaer Komitat,
+12325,h:varmegye-torda,Torda vármegye,hu,Comitatul Turda,Thorenburger Komitat,
+12326,h:szek-haromszek,Háromszék,hu,Trei Scaune,Drei Stühle,
+12327,h:varmegye-bihar,Bihar vármegye,hu,Comitatul Bihor,,
+12328,h:varmegye-belso-szolnok,Belső-Szolnok vármegye,hu,Comitatul Solnocul Interior,Komitat Inner-Szolnok,
+12329,h:varmegye-maramaros,Máramaros vármegye,hu,Comitatul Maramureș,,
+12330,h:distrikt-bistritz,Bistritzer Distrikt,de,Districtul Bistrița,,Beszterce vidéke
+12382,h:videk-fogaras,Fogaras vidéke,hu,Districtul Făgăraș,Fogarascher Distrikt,
+12383,h:stuhl-muhlbach,Mühlbacher Stuhl,de,Scaunul Sebeș,,Szászsebesszék
+12385,h:varmegye-krasso,Krassó vármegye,hu,Comitatul Caraș,,
+12389,h:varmegye-szatmar,Szatmár vármegye,hu,Comitatul Sătmar,,
+12391,h:kovarvidek,Kővárvidék,hu,Țara Chioarului,,
+12392,h:varmegye-zarand,Zaránd vármegye,hu,Comitatul Zarand,,
+12395,h:stuhl-mediasch,Mediascher Stuhl,de,Scaunul Mediaș,,Medgyesszék
+12396,h:szek-csik,Csíkszék,hu,Scaunul Ciuc,Stuhl Tschik,
+12397,h:stuhl-schassburg,Schäßburger Stuhl,de,Scaunul Sighișoara,,Segesvárszék
+12398,h:stuhl-gross-schenk,Groß-Schenker Stuhl,de,Scaunul Cincu,,Nagysinkszék
+12399,h:distrikt-kronstadt,Kronstädter Distrikt,de,Districtul Brașov,,Brassó vidéke
+12400,h:stuhl-broos,Brooser Stuhl,de,Scaunul Orăștie,,Szászvárosszék
+12401,h:varmegye-hunyad,Hunyad vármegye,hu,Comitatul Hunedoara,,
+12402,h:stuhl-reussmarkt,Reußmarkter Stuhl,de,Scaunul Miercurea,,Szerdahelyszék
+12403,h:stuhl-leschkirch,Leschkircher Stuhl,de,Scaunul Nocrich,,Újegyházszék
+12404,h:varmegye-kraszna,Kraszna vármegye,hu,Comitatul Crasna,,
+12405,h:varmegye-kozep-szolnok,Közép-Szolnok vármegye,hu,Comitatul Solnocul de Mijloc,,
+12406,h:varmegye-also-feher,Alsó-Fehér vármegye,hu,Comitatul Alba de Jos,,
+12407,h:varmegye-kolozs,Kolozs vármegye,hu,Comitatul Cluj,,
+12408,h:stuhl-hermannstadt,Hermannstädter Stuhl,de,Scaunul Sibiu,,Szebenszék
+12409,h:varmegye-felso-feher,Felső-Fehér vármegye,hu,Comitatul Alba de Sus,Komitat Oberweißenburg,
+12424,h:varmegye-szabolcs,Szabolcs vármegye,hu,,,
+12657,h:kreis-klausenburg,Kreis Klausenburg,de,Cercul Cluj,,
+12658,h:kreis-maros-vasarhely,Kreis Maros-Vásárhely,de,Cercul Târgu Mureș,,
+12659,h:kreis-dees,Kreis Dées,de,Cercul Dej,,
+12660,h:kreis-hermannstadt,Kreis Hermannstadt,de,Cercul Sibiu,,
+12666,h:kreis-karlsburg,Kreis Karlsburg,de,Cercul Alba Iulia,,
+12668,h:kreis-karlsburg,Kreis Karlsburg,de,Cercul Alba Iulia,,
+11361,h:bezirk-radautz,Bezirk Radautz,de,Districtul Rădăuți,,
+11362,h:stadt-czernowitz,Stadt Czernowitz,de,Orașul Cernăuți,,
+11378,h:bezirk-suczawa,Bezirk Suczawa,de,Districtul Suceava,,
+11383,h:bezirk-kimpolung,Bezirk Kimpolung,de,Districtul Câmpulung,,
+11415,h:bezirk-czernowitz-umgebung,Bezirk Czernowitz (Umgebung),de,Districtul Cernăuți (rural),,
+11416,h:bezirk-kotzmann,Bezirk Kotzmann,de,Districtul Cozmeni,,
+11425,h:bezirk-storoschinetz,Bezirk Storoschinetz,de,Districtul Storojineț,,
+11426,h:bezirk-sereth,Bezirk Sereth,de,Districtul Siret,,
+11494,h:bezirk-wysznitz,Bezirk Wysznitz,de,Districtul Vijnița,,
+11751,h:bezirk-radautz,Bezirk Radautz,de,Districtul Rădăuți,,
+11752,h:bezirk-gurahumora,Bezirk Gurahumora,de,Districtul Gura Humorului,,
+11756,h:bezirk-suczawa,Bezirk Suczawa,de,Districtul Suceava,,
+11838,h:bezirk-zastawna,Bezirk Zastawna,de,Districtul Zastavna,,
+11839,h:bezirk-storoschinetz,Bezirk Storoschinetz,de,Districtul Storojineț,,
+11840,h:bezirk-wysznitz,Bezirk Wysznitz,de,Districtul Vijnița,,
+11843,h:bezirk-waskoutz-am-czeremosz,Bezirk Waskoutz am Czeremosz,de,Districtul Vășcăuți,,
+11844,h:bezirk-kotzmann,Bezirk Kotzmann,de,Districtul Cozmeni,,

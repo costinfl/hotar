@@ -2,6 +2,7 @@
 
 Everything a builder downloads stays in store/ (git-ignored). Only site/data/ is published."""
 import json, math, re, time, unicodedata, urllib.error, urllib.parse, urllib.request
+from functools import cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -68,6 +69,7 @@ def sparql(path, query, pause=3):
     return json.loads(file.read_text(encoding="utf-8"))
 
 
+@cache
 def plain(text):
     """Lower case, no diacritics; â and î are one letter (Romînia, România)."""
     text = text.lower().replace("â", "i").replace("î", "i")
