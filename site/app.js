@@ -337,7 +337,8 @@ function setDay(next) {
 }
 function setYear(y) {
   const rest = day.slice(4) === "-02-29" ? "-02-28" : day === TODAY ? "-07-01" : day.slice(4);
-  setDay(`${y}${rest}`);
+  const only = periods.find((p) => p.day && p.from === +y && p.last === +y);      // a census speaks about one day of its year
+  setDay(only?.day ?? `${y}${rest}`);
 }
 function drawTime() {
   $("year").value = day.slice(0, 4); $("year-text").textContent = day.slice(0, 4);

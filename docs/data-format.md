@@ -18,7 +18,8 @@ Version 1. `tests/fixtures/salciile.json` is a complete example; `site/resolve.j
   it, and names in other languages are shown beside it.
 - `exonyms`: a province, shown like a state by its name in the language of the page.
 - A source without official codes uses its own prefix: `rohgis:001283` (settlement), `rohgis:c04039` (commune of 1904),
-  `dict:29968` (article of the dictionary), `wikidata:Q…`.
+  `dict:29968` (article of the dictionary), `wikidata:Q…`. A village that is only in the census of 1956 is `h:sat-<name>-<commune>-raion-<raion>`
+  and has no `coord`; the communes and towns of 1956 are `h:comuna-<name>-raion-<raion>` and `h:oras-<name>-raion-<raion>` (or `-regiune-<region>`).
 
 A unit that keeps its name but is abolished and founded again is one entity with two claims. Two units with one name in
 different counties are two entities (plasa Câmpu in Ialomița, plasa Câmpu in Prahova).
@@ -60,6 +61,7 @@ Two common cases:
 | The source | Written as | Shown as |
 |---|---|---|
 | describes one year (communes of 1904) | `from: 1904-01-01`, `to: 1905-01-01`, both attested | certain in 1904, nothing before or after |
+| describes one day (the census of 1956) | `from: 1956-02-21`, `to: 1956-02-22`, both attested | certain on that day; for other days it is the nearest known |
 | is undated, but published over some years (the dictionary) | `from` and `to`: `1898..1902` | possible from 1898 to 1902 |
 
 An absent `to` always means "still in force", so a source about the past must give one.

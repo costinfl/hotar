@@ -138,3 +138,30 @@ and year, the province for nearly all. Transylvania is taken with its borders of
 | Crișana, Sătmar, Maramureș | 950 | 47% | 50% | 50% | 100% | 31% | 50% | 31% | 31% | 31% | 100% | 100% | 100% |
 | Banat | 682 | 28% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
 | Bukovina | 486 | – | 100% | 100% | 100% | – | 100% | 100% | 99% | 99% | 99% | 99% | 99% |
+
+## 21 February 1956
+
+Every town and village of the census, with its commune, raion and region. It says nothing about any other day.
+**Today**: found among today's villages. **1904 only**: a settlement of 1904 that is no village today. **Not found**: shown without
+a point on the map; the rows without `today` in `builders/tables/census_1956.csv`.
+
+| Region | Raions | Towns | Communes | Places | Today | 1904 only | Not found |
+|---|---|---|---|---|---|---|---|
+| Bacău | 10 | 11 | 217 | 1081 | 837 (77%) | 179 | 65 (6%) |
+| Baia Mare | 9 | 6 | 166 | 472 | 462 (98%) |  | 10 (2%) |
+| București | 19 | 9 | 412 | 1036 | 820 (79%) | 146 | 70 (7%) |
+| București (the city) | 8 | 1 | 13 | 34 | 22 (65%) | 9 | 3 (9%) |
+| Cluj | 14 | 11 | 327 | 1605 | 1436 (89%) |  | 169 (11%) |
+| Constanța | 7 | 12 | 163 | 380 | 337 (89%) | 11 | 32 (8%) |
+| Craiova | 20 | 9 | 445 | 1649 | 1384 (84%) | 216 | 49 (3%) |
+| Galați | 12 | 8 | 257 | 687 | 591 (86%) | 61 | 35 (5%) |
+| Hunedoara | 8 | 12 | 147 | 603 | 576 (96%) |  | 27 (4%) |
+| Iași | 10 | 5 | 220 | 964 | 859 (89%) | 68 | 37 (4%) |
+| Oradea | 11 | 7 | 239 | 738 | 717 (97%) |  | 21 (3%) |
+| Pitești | 14 | 11 | 356 | 1534 | 1364 (89%) | 131 | 39 (3%) |
+| Ploiești | 12 | 16 | 362 | 1184 | 1050 (89%) | 102 | 32 (3%) |
+| Regiunea Autonomă Maghiară | 10 | 12 | 226 | 615 | 576 (94%) |  | 39 (6%) |
+| Stalin | 8 | 17 | 216 | 485 | 453 (93%) |  | 32 (7%) |
+| Suceava | 12 | 10 | 223 | 794 | 686 (86%) | 47 | 61 (8%) |
+| Timișoara | 16 | 14 | 325 | 796 | 733 (92%) |  | 63 (8%) |
+| **All** | 200 | 171 | 4314 | 14657 | 12903 (88%) | 970 | 784 (5%) |

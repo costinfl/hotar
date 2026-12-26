@@ -42,6 +42,14 @@ const land = (p) => { const on = (d) => unitsOn(all, p, d).region?.[0].id; retur
 const lands = new Map(["Transylvania", "Crișana, Sătmar, Maramureș", "Banat", "Bukovina"].map((n) => [n, []])), years = [1776, 1800, 1812, 1830, 1852, 1856, 1865, 1870, 1874, 1880, 1900, 1917];
 for (const p of habsburg) lands.get(land(p)).push(p);
 const share = (list, y) => { const n = list.filter((p) => { const u = unitsOn(all, p, `${y}-07-01`); return u.county || u.district || u.commune; }).length; return n ? `${Math.round((100 * n) / list.length)}%` : "–"; };
+// 1956: every region of the census
+const file56 = read("census/1956.json"), up56 = new Map(file56.claims.flatMap((c) => c.child.map((k) => [k, c.parent]))), rows56 = new Map(), row56 = () => ({ raions: 0, towns: 0, communes: 0, places: 0, now: 0, old: 0, gone: 0 }), sum56 = row56();
+const regionOf = (k) => { while (up56.get(k) !== "h:rpr") k = up56.get(k); return k; };
+for (const e of file56.entities) if (e.level === "region") rows56.set(e.id, { name: e.type === "oraș" ? "București (the city)" : e.names[0].name, ...row56() });
+for (const e of file56.entities) if (e.level === "district" || e.level === "commune") for (const r of [rows56.get(regionOf(e.id)), sum56]) r[e.level === "district" ? "raions" : e.type === "oraș" ? "towns" : "communes"]++;
+for (const k of up56.keys()) if (!k.startsWith("h:") || k.startsWith("h:sat-")) for (const r of [rows56.get(regionOf(k)), sum56]) { r.places++; r[k.startsWith("h:") ? "gone" : k.startsWith("rohgis:") ? "old" : "now"]++; }
+const line56 = (n, r) => `| ${n} | ${r.raions} | ${r.towns} | ${r.communes} | ${r.places} | ${pc(r.now, r.places)} | ${r.old || ""} | ${pc(r.gone, r.places)} |`;
+
 writeFileSync(new URL("../docs/coverage.md", import.meta.url), `# Coverage
 
 ## Old Kingdom, 1898–1904
@@ -78,4 +86,15 @@ and year, the province for nearly all. Transylvania is taken with its borders of
 | Land | Places | ${years.join(" | ")} |
 |---|---|${years.map(() => "---").join("|")}|
 ${[...lands].map(([n, list]) => `| ${n} | ${list.length} | ${years.map((y) => share(list, y)).join(" | ")} |`).join("\n")}
+
+## 21 February 1956
+
+Every town and village of the census, with its commune, raion and region. It says nothing about any other day.
+**Today**: found among today's villages. **1904 only**: a settlement of 1904 that is no village today. **Not found**: shown without
+a point on the map; the rows without \`today\` in \`builders/tables/census_1956.csv\`.
+
+| Region | Raions | Towns | Communes | Places | Today | 1904 only | Not found |
+|---|---|---|---|---|---|---|---|
+${[...rows56.values()].sort((a, b) => a.name.localeCompare(b.name, "ro")).map((r) => line56(r.name, r)).join("\n")}
+${line56("**All**", sum56)}
 `);

@@ -1,0 +1,78 @@
+"""Communes, raions and regions on 21 February 1956 → site/data/census/1956.json.
+
+The census lists every village under its commune, raion and region. The list was transcribed from the scan (the method is
+in docs/sources-1950-1968.md) into builders/tables/census_1956.csv, one row for each village or town:
+
+- commune, village: as printed, in the spelling of 1956 (î, hyphens);
+- today: the same place in the other files: a village today, or a settlement of 1904 that is no village today;
+- match: how it was found (name, other name, spelling, 1904, part, by hand). "part": several places of the census are one today.
+
+A place without `today` gets an id of its own and no point on the map. Nothing is said about any other day."""
+import csv, re
+from collections import Counter, defaultdict
+from articles import key
+from common import ROOT, slug, write
+from wikidata import id_of
+
+DAY = {"from": "1956-02-21", "to": "1956-02-22", "fromAttested": True, "toAttested": True, "src": ["census1956"]}
+SOURCE = {
+    "title": "Recensămîntul populației din 21 februarie 1956, Direcția Centrală de Statistică",
+    "url": "https://dspace.bcucluj.ro/handle/123456789/164628", "credit": "scan: Biblioteca Centrală Universitară „Lucian Blaga” Cluj-Napoca",
+    "licence": "CC0 1.0", "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Only which village was in which commune, raion and region was transcribed; names of raions and regions in today's spelling.",
+}
+CAPITAL = "Orașul București"
+NAMED = {"Ploești": "Ploiești", "Orașul Stalin": "Orașul Stalin"}                # not found by the spelling rule below
+FULL = {"Autonomă Maghiară": ("h:regiune-autonoma-maghiara", [("Regiunea Autonomă Maghiară", "ro"), ("Magyar Autonóm Tartomány", "hu")])}
+
+
+def spelling_1956(name): return re.sub(r"[ -]", "-", name.replace("â", "î").replace("Â", "Î"))
+
+
+def build(out, items):
+    """Returns the links of its communes to today's, for links.json."""
+    rows = list(csv.DictReader(open(ROOT / "builders/tables/census_1956.csv", encoding="utf-8")))
+    today = {id_of(q, it): it for q, it in items.items()}
+    spelled = {spelling_1956(it["label"]): it["label"] for it in items.values()}
+    def modern(name): return NAMED.get(name) or spelled.get(spelling_1956(name)) or re.sub(r"(?<=\w)î(?=\w)", "â", name)
+    entities, up, same = {}, defaultdict(set), {}
+    def unit(id_, level, kind, name, **more):
+        if entities.setdefault(id_, e := {"id": id_, "level": level, "type": kind, "names": name if isinstance(name, list) else [{"name": name, "lang": "ro"}], **more}) != e: raise SystemExit(f"two units of 1956 have one id: {id_}")
+        return id_
+
+    unit("h:rpr", "state", "republică", "Republica Populară Română")
+    halves = defaultdict(list)
+    for r in rows:
+        if r["match"] == "part" and r["village"]: halves[r["today"]].append(r["village"])
+    for r in rows:
+        if r["region"] == CAPITAL: region = unit("h:oras-bucuresti-republican", "region", "oraș", "București")
+        elif r["region"] in FULL:
+            id_, names = FULL[r["region"]]; region = unit(id_, "region", "regiune", [{"name": n, "lang": l} for n, l in names], full=True)
+        else: region = unit("h:regiune-" + slug(modern(r["region"])), "region", "regiune", modern(r["region"]))
+        up["h:rpr"].add(region)
+        raion = r["raion"] and unit("h:raion-" + slug(modern(r["raion"])), "district", "raion", modern(r["raion"]))
+        if raion: up[region].add(raion)
+        town = r["kind"] == "town"
+        where = "raion-" + slug(modern(r["raion"])) if raion else region[2:]
+        commune = unit(f"h:{'oras' if town else 'comuna'}-{slug(modern(r['commune']))}-{where}", "commune", "oraș" if town else "comună", modern(r["commune"]), **({} if raion else {"skips": ["district"]}))
+        up[raion or region].add(commune)
+        name, place = r["village"] or r["commune"], r["today"]
+        if not place:
+            place = base = f"h:sat-{slug(name)}-{commune[2:]}"; n = 1
+            while place in entities: n += 1; place = f"{base}-{n}"
+            unit(place, "village", "oraș" if town else "sat", name)
+        elif place in today:
+            it = today[place]
+            known = {key(n) for n in [it["label"], *it["names"].get("ro", [])]}
+            if key(name) not in known and r["match"] != "part": entities[place] = {"id": place, "level": "village", "type": "sat", "names": [{"name": name, "lang": "ro"}]}
+            if not town and key(name) == key(it["label"]) == key(r["commune"]):
+                for p in it["parents"]:
+                    if p in items and "Q659103" in items[p]["classes"] and key(items[p]["label"]) == key(name): same[id_of(p, items[p])] = commune
+        elif not place.startswith("rohgis:"): raise SystemExit(f"census 1956: {place} ({name}) is not in Wikidata's list")
+        note = f"Part of it: the census lists {' and '.join(dict.fromkeys(halves[place]))}." if halves.get(place) else ""
+        up[commune, note].add(place) if note else up[commune].add(place)
+    claims = [{"child": sorted(kids), "parent": p if isinstance(p, str) else p[0], **DAY, **({} if isinstance(p, str) else {"note": p[1]})} for p, kids in up.items()]
+    size = write(out / "census/1956.json", {"format": 1, "sources": {"census1956": SOURCE}}, entities=[entities[i] for i in sorted(entities)], claims=claims)
+    count = Counter(e["type"] if e["level"] != "village" else "no place today" for e in entities.values() if e["level"] != "village" or e["id"].startswith("h:"))
+    print(f"census 1956: {len(rows)} places, {dict(count)}, {len(same)} communes are communes today, {size/1e6:.1f} MB")
+    return [[a, b, "name and seat"] for a, b in sorted(same.items())]

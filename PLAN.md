@@ -72,7 +72,11 @@ depend on them.
 
 ### 4. Village-level depth
 Transcribed from published lists (laws, censuses, indexes of communes), one county and one year at a time.
-1968–today, 1950–1968, 1918–1950, 1864–1918, then earlier. Each period is released by county when it is complete.
+- [x] 21 February 1956, all of Romania, from the census ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
+- [ ] The 784 places of 1956 not found today: by hand, in `builders/tables/census_1956.csv`
+- [ ] The years around 1956, only where an article on ro.wikipedia states them (own file, CC BY-SA)
+
+Order: 1968–today, 1950–1968, 1918–1950, 1864–1918, then earlier. Each period is released by county when it is complete.
 
 ### 5. Languages and corrections
 - [ ] Ukrainian, Russian, Bulgarian; then Serbian, Slovak, Polish, Czech, Croatian, Gagauz, Yiddish, Armenian, Greek
