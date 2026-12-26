@@ -1,5 +1,5 @@
 {"format":1,
-"sources":{"ohm":{"title":"OpenHistoricalMap","url":"https://www.openhistoricalmap.org","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Borders clipped and simplified."}},
+"sources":{"ohm":{"title":"OpenHistoricalMap","url":"https://www.openhistoricalmap.org","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Borders clipped and simplified; missing state names added."}},
 "lines":[
 {"from":"1878-07-13","to":"1913-08-30","line":[[43.7427,25.8064],[43.7539,25.8421],[43.763,25.86],[43.7685,25.8637]]},
 {"from":"1878-07-13","to":"1913-08-30","line":[[43.9261,26.0728],[43.9497,26.0859],[43.9698,26.1072],[43.9833,26.1442],[43.9866,26.1655],[43.9846,26.1971],[44.0029,26.2637],[44.0117,26.2744],[44.0292,26.3183]]},

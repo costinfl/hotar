@@ -11,7 +11,7 @@ A folder is published only if it is in this table; `tests/build.test.mjs` checks
 
 | Folder | Source | Licence | Notes |
 |---|---|---|---|
-| `rohgis/` | RoHGIS (rohgis.ro): settlements 1904–1913 | CC BY 4.0 | attribution; taken from gitlab.com/m8ro/rohgis, not from the older CC BY-SA copy on geo-spatial.org |
+| `rohgis/` | RoHGIS (rohgis.ro): settlements 1904–1913; counties and plăși of 1930 | CC BY 4.0 | attribution; taken from gitlab.com/m8ro/rohgis, not from the older CC BY-SA copy on geo-spatial.org |
 | `dictionary/` | *Marele dicționar geografic al Romîniei*, 1898–1902, articles as split by Marius Comper | CC BY 4.0 | see below |
 | `wikidata/` | Wikidata | CC0 1.0 | |
 | `ohm/` | OpenHistoricalMap | CC0 1.0 | unless an element is tagged otherwise; the builder stops if one is |
@@ -32,7 +32,6 @@ only when the visitor asks for them. Leaflet (BSD 2-Clause) is in `site/vendor/l
 
 | Source | Licence | State |
 |---|---|---|
-| RoHGIS: counties and plăși 1930 (with A. Nacu) | CC BY 4.0 | cleared, slice 2 |
 | HistoGIS, Austrian Academy of Sciences | CC BY 4.0 | cleared, slice 3 |
 | A. Nacu, plăși 1938, 1943 and c. 1848 (Harvard Dataverse) | not confirmed | the author has been contacted |
 | GISta Hungarorum | not confirmed | ask permission |

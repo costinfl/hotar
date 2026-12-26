@@ -52,7 +52,8 @@ Transylvania c. 1848) could fill 1938–1944; Harvard refuses automated requests
 
 ## RoHGIS (geo-spatial.org)
 
-- 71 counties (1930) and 494 plăși (1929–1933), in EPSG:3844.
+- 71 counties (1930) and 494 plăși (1929–1933), in EPSG:3844. *Corrected later: 322 plăși and 172 towns; the towns were
+  outside the plăși.*
 - Every sampled village falls in a county, and at least 283 of 295 in a plasă (the report keeps the 12 commonest per area).
 - It reaches Northern Bukovina, Bessarabia and Southern Dobrogea.
 - Sălciile falls in plasa Drăgănești, Prahova, as the local sources say.

@@ -37,4 +37,4 @@ def build(out, settlements, items, more):
     pairs = [[id_of(q, items[q]), r, how] for r, (q, how) in sorted(same.items())] + [[f["today"], f["rohgis"], f["reason"]] for f in fixed.values() if f["rohgis"] not in around] + more
     size = write(out / "links.json", {"format": 1}, same=pairs, near=[[r, id_of(q, items[q]), round(d, 1)] for r, (d, q) in sorted(near.items())])
     print(f"links: {len(settlements)} settlements: {dict(Counter(how for _, how in same.values()))}, near another village {len(near)}, none {len(settlements) - len(same) - len(near)}, {size/1e6:.1f} MB")
-    return {q for q, _ in same.values()} | {q for _, q in near.values()}, same, near
+    return same

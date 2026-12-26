@@ -26,5 +26,5 @@ Commands:
 The first build downloads the sources slowly into `store/` (about 25 minutes); later builds use those copies and need no
 network. Delete a file there to fetch it again. Readings that a person checked are in `builders/tables/`.
 
-Status: the first slice, the Old Kingdom around 1900–1904, works from data to map. The 1930 counties and plăși for all
-territories come next.
+Status: two slices work from data to map: the Old Kingdom around 1900–1904, down to the commune, and the counties, plăși and
+towns of 1930 for all territories, with their borders. Austria-Hungary comes next.

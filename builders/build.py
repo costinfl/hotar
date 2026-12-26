@@ -6,12 +6,12 @@
 Each source has its own folder and licence. To drop one, delete its line below and its folder, and build again."""
 import json, shutil, sys, time
 from datetime import datetime, timezone
-import base_map, dictionary, link, ohm_states, rohgis_1904, wikidata
+import abroad, base_map, dictionary, link, ohm_states, rohgis_1904, rohgis_1930, wikidata
 from common import ROOT, STORE
 
 FILES = [  # path, what it holds
-    ("rohgis/1904.json", "units"), ("dictionary/c1900.json", "units"), ("wikidata/today.json", "units"), ("curated/salciile.json", "units"),
-    ("ohm/states.json", "units"), ("ohm/borders.json", "borders"), ("base/water.json", "base"),
+    ("rohgis/1904.json", "units"), ("dictionary/c1900.json", "units"), ("wikidata/today.json", "units"), ("wikidata/abroad.json", "units"), ("curated/salciile.json", "units"),
+    ("ohm/states.json", "units"), ("rohgis/1930.json", "units"), ("rohgis/1930-areas.json", "areas"), ("ohm/borders.json", "borders"), ("base/water.json", "base"),
 ]
 LOCAL = []  # sources whose licence is not confirmed: (path, what, builder). See NOTICE.md; none is needed for the site.
 
@@ -25,8 +25,18 @@ def main():
     base_map.build(out)
     from_dictionary, _ = dictionary.build(out, settlements)
     items = wikidata.load(quiet=True)
-    wanted, _, _ = link.build(out, settlements, items, from_dictionary)
-    wikidata.build(out, items, wanted)
+    units, counties = rohgis_1930.load()
+    finder = rohgis_1930.Finder(units)
+    others, units_abroad, above = abroad.load(wikidata.LANGUAGES)
+    area = {q: finder.at(sorted(it["coords"])[0]) for q, it in others.items() if it["coords"]}
+    others = {q: it for q, it in others.items() if area.get(q) is not None}      # only what was in Romania in 1930
+    old_kingdom = {q: it for q, it in others.items() if units[area[q]]["county"] == "Dorohoi"}       # the Herța area, now in Ukraine
+    same = link.build(out, settlements, items | old_kingdom, from_dictionary)
+    wikidata.build(out, items, {q for q, it in items.items() if it["level"] == "village"})
+    wikidata.build_abroad(out, others, units_abroad, above)
+    places = {wikidata.id_of(q, it): sorted(it["coords"])[0] for q, it in (items | others).items() if it["level"] == "village" and it["coords"]}
+    places |= {r["id"]: r["coord"] for r in settlements if r["coord"] and r["id"] not in same}
+    rohgis_1930.build(out, places, units, counties, finder)
     (out / "curated").mkdir(exist_ok=True)
     shutil.copyfile(ROOT / "tests/fixtures/salciile.json", out / "curated/salciile.json")
     files = list(FILES)

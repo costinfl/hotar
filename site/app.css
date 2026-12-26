@@ -80,3 +80,4 @@ footer { margin-top:auto; padding-top:18px; color:var(--muted); font-size:12.5px
   .row label[for="date"], .row label[for="by"] { margin-inline-start:0; }
   header p { margin-bottom:8px; }
 }
+#julian:empty { display:none; }

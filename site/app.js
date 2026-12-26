@@ -10,7 +10,7 @@ const UNITS = LEVELS.slice(1), COLOURS = ["county", "district", "commune", "stat
 const el = (tag, props = {}, ...children) => { const e = Object.assign(document.createElement(tag), props); e.append(...children.filter((c) => c != null)); return e; };
 
 let lang = SiteLang.pick(), day = START, by = "county", chosen = null;
-let data, byId, below, near = new Map(), nearOld = new Map(), similar = new Set(), find, borders = [], places = [], periods = [];
+let areas = [], arcs = [], shapes = [], data, byId, below, above, near = new Map(), nearOld = new Map(), similar = new Set(), find, borders = [], places = [], periods = [];
 const t = (key, values = {}) => I18N[lang][key].replace(/\{(\w+)\}/g, (_, k) => values[k]);
 
 // ---- names and dates
@@ -19,7 +19,7 @@ const LANG_OF = { rom: "rmy" };
 function nameOf(e, own = false) {
   if (!e.names.length) return t("unnamed", { code: e.code });
   const wanted = own ? null : e.names.find((n) => n.lang === (LANG_OF[lang] ?? lang));
-  return (wanted ?? e.names.find((n) => n.lang === "ro") ?? e.names[0]).name;
+  return (wanted ?? e.names.find((n) => n.lang === "ro") ?? e.names.find((n) => !own && n.lang === "en") ?? e.names[0]).name;
 }
 const unitName = (e) => (e.level === "state" ? nameOf(e) : nameOf(e, true));
 const ARTICLED = { comună: "comuna", plasă: "plasa", plai: "plaiul", județ: "județul", raion: "raionul", regiune: "regiunea", oraș: "orașul", municipiu: "municipiul" };
@@ -57,15 +57,25 @@ async function load() {
   const get = async (path) => { const r = await fetch(`data/${path}`); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.json(); };
   const index = await get("index.json");
   const of = (what) => index.files.filter((f) => f.what === what);
-  const [links, base, lines, ...files] = await Promise.all([get(index.links), ...["base", "borders"].map((w) => Promise.all(of(w).map((f) => get(f.path)))), ...of("units").map((f) => get(f.path))]);
+  const [links, base, lines, zones, ...files] = await Promise.all([get(index.links), ...["base", "borders", "areas"].map((w) => Promise.all(of(w).map((f) => get(f.path)))), ...of("units").map((f) => get(f.path))]);
   data = join(files, links.same);
-  for (const f of [...base, ...lines]) Object.assign(data.sources, f.sources);
+  for (const f of [...base, ...lines, ...zones]) Object.assign(data.sources, f.sources);
   byId = new Map(data.entities.map((e) => [e.id, e]));
-  below = new Map();
-  for (const c of data.claims) { if (!below.has(c.parent)) below.set(c.parent, []); below.get(c.parent).push(c); }
+  below = new Map(); above = new Map();
+  for (const c of data.claims) { if (!below.has(c.parent)) below.set(c.parent, []); below.get(c.parent).push(c); if (!above.has(c.child)) above.set(c.child, []); above.get(c.child).push(c); }
   const id = (x) => data.alias.get(x) ?? x;
   for (const [old, now, km] of links.near) { near.set(id(old), [now, km]); nearOld.set(now, [...(nearOld.get(now) ?? []), [id(old), km]]); }
   for (const [a, b, how] of links.same) if (how === "spelling") similar.add(id(b));
+  for (const f of zones) {
+    const first = arcs.length;
+    arcs.push(...f.arcs.map((line) => ({ line, sides: [] })));
+    const at = (n) => (n < 0 ? ~(~n + first) : n + first);
+    for (const a of f.areas) {
+      const area = { ...a, unit: id(a.unit), county: id(a.county), rings: a.rings.map((r) => r.map(at)) };
+      areas.push(area);
+      for (const n of area.rings.flat()) arcs[n < 0 ? ~n : n].sides.push(area);
+    }
+  }
   places = data.entities.filter((e) => e.level === "village" && e.coord);
   borders = lines.flatMap((f) => f.lines);
   const size = new Map(); for (const [k, v] of below) size.set(k, v.length);
@@ -105,19 +115,26 @@ function unitsOfAll() {
   const at = cuts.findIndex((c) => c > day), key = `${at}|${cuts.includes(day)}`;
   if (!cache.has(key)) {
     if (cache.size > 12) cache.delete(cache.keys().next().value);
-    cache.set(key, new Map(places.map((p) => [p.id, Object.fromEntries(Object.entries(unitsOn(data, p.id, day)).map(([l, u]) => [l, u.map((x) => x.id)]))])));
+    // places with the same claims on this day (one commune) have the same units: worked out once
+    const same = new Map();
+    cache.set(key, new Map(places.map((p) => {
+      let claims = "";
+      for (const c of above.get(p.id) ?? []) { const how = holds(c, day); if (how) claims += `${c.parent} ${how} ${!!c.preferred},`; }
+      if (!same.has(claims)) same.set(claims, claims ? Object.fromEntries(Object.entries(unitsOn(data, p.id, day)).map(([l, u]) => [l, u.map((x) => x.id)])) : {});
+      return [p.id, same.get(claims)];
+    })));
   }
   return cache.get(key);
 }
 
 // ---- map
 
-const map = L.map("map", { preferCanvas: true, zoomControl: false, minZoom: 5, maxZoom: 15 }).fitBounds([[43.6, 22.5], [48.3, 29.7]]);
+const map = L.map("map", { preferCanvas: true, zoomControl: false, minZoom: 5, maxZoom: 15, zoomSnap: 0.5 }).fitBounds([[43.5, 20.4], [48.5, 30.2]]);
 L.control.zoom({ position: "topright" }).addTo(map);
 map.attributionControl.setPrefix(false);
-for (const [name, z] of [["water", 300], ["borders", 350], ["points", 450]]) map.createPane(name).style.zIndex = z;
-const canvas = Object.fromEntries(["water", "borders", "points"].map((pane) => [pane, L.canvas({ pane, tolerance: pane === "points" ? 5 : 0 })]));
-const water = L.layerGroup().addTo(map), borderLayer = L.layerGroup().addTo(map), labels = L.layerGroup().addTo(map), dots = new Map();
+for (const [name, z] of [["areas", 290], ["water", 300], ["borders", 350], ["points", 450]]) map.createPane(name).style.zIndex = z;
+const canvas = Object.fromEntries(["areas", "water", "borders", "points"].map((pane) => [pane, L.canvas({ pane, tolerance: pane === "points" ? 5 : 0 })]));
+const water = L.layerGroup().addTo(map), areaLayer = L.layerGroup().addTo(map), borderLayer = L.layerGroup().addTo(map), labels = L.layerGroup().addTo(map), dots = new Map();
 const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' });
 const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 let waterLines = [];
@@ -128,7 +145,7 @@ function colour(id) {                                      // units next to each
   const [h, tone] = hues.get(id) ?? [0, 0], dark = css("--map").startsWith("#1");
   return `hsl(${h} ${[62, 48, 72][tone]}% ${(dark ? [62, 70, 56] : [42, 50, 34])[tone]}%)`;
 }
-const radius = () => Math.max(1.6, (map.getZoom() - 4.6) * 0.95);
+const radius = () => Math.max(shapes.length ? 1 : 1.6, (map.getZoom() - (shapes.length ? 5 : 4.6)) * 0.95);
 
 function drawWater() {
   water.clearLayers();
@@ -143,11 +160,44 @@ function drawBorders() {
     L.tooltip({ permanent: true, direction: "center", className: "state", interactive: false }).setLatLng(s.coord).setContent(text).addTo(labels);
   }
 }
+const unitOf = (a) => (by === "county" ? a.county : by === "state" ? null : a.unit);
+const isChosen = (a) => chosen && (a.unit === chosen || a.county === chosen);
+const areasNow = () => areas.filter((a) => holds(a, day));
+/** The areas of the day, if a source has them: a fill for each unit, then the lines between units, counties and states. */
+function drawAreas() {
+  areaLayer.clearLayers();
+  shapes = areasNow();
+  if (!shapes.length) return;
+  const now = new Set(shapes), pick = css("--pick"), line = css("--border");
+  const ring = (r) => r.flatMap((n) => { const p = arcs[n < 0 ? ~n : n].line; return (n < 0 ? [...p].reverse() : p).slice(0, -1); });
+  for (const a of shapes) {
+    a.shape ??= a.rings.map(ring);
+    const unit = unitOf(a);
+    L.polygon(a.shape, { renderer: canvas.areas, interactive: false, stroke: false, fillColor: unit ? colour(unit) : line, fillOpacity: isChosen(a) ? 0.5 : unit ? 0.2 : 0.06, fillRule: "evenodd" }).addTo(areaLayer);
+  }
+  const edge = { units: [], counties: [], state: [], chosen: [] };
+  for (const arc of arcs) {
+    const sides = arc.sides.filter((a) => now.has(a));
+    if (!sides.length) continue;
+    edge[sides.length === 1 ? "state" : sides[0].county !== sides[1].county ? "counties" : "units"].push(arc.line);
+    if (sides.filter(isChosen).length === 1) edge.chosen.push(arc.line);
+  }
+  const draw = (lines, color, weight, more) => lines.length && L.polyline(lines, { renderer: canvas.areas, interactive: false, color, weight, ...more }).addTo(areaLayer);
+  if (map.getZoom() >= 7 || by === "district" || by === "commune") draw(edge.units, line, 0.6, { opacity: 0.5 });
+  draw(edge.counties, line, 1.2, { opacity: 0.8 });
+  draw(edge.state, line, 1.8, { dashArray: "7 4" });
+  draw(edge.chosen, pick, 2.4);
+}
+/** The area under a point of the map (even-odd rule). */
+function areaAt({ lat, lng }) {
+  return shapes.find((a) => a.shape.reduce((n, r) => { for (let i = 0, j = r.length - 1; i < r.length; j = i++) if ((r[i][0] > lat) !== (r[j][0] > lat) && lng < (r[j][1] - r[i][1]) * (lat - r[i][0]) / (r[j][0] - r[i][0]) + r[i][1]) n++; return n; }, 0) % 2);
+}
 function drawPoints() {
   const all = unitsOfAll(), r = radius(), none = css("--none"), pick = css("--pick"), group = chosen && groupOf(chosen, all), dim = group && byId.get(chosen).level !== "village";
   for (const p of places) {
-    const units = all.get(p.id), here = units[by]?.[0], old = (p.id.startsWith("rohgis:") || p.old);
-    const dot = dots.get(p.id), shown = here || (old && day < "1950") || p.id === chosen;
+    const units = all.get(p.id), old = p.id.startsWith("rohgis:") || p.old;
+    const here = units[by]?.[0] ?? (units.commune && byId.get(units.commune[0]).skips?.includes(by) ? units.commune[0] : undefined);
+    const dot = dots.get(p.id), shown = here || units.county || (old && day < "1950") || p.id === chosen;
     const isOne = p.id === chosen, isGroup = group?.has(p.id);
     dot.setStyle(!shown ? { opacity: 0, fillOpacity: 0, interactive: false } : {
       opacity: dim && !isGroup ? 0.35 : 1, weight: isOne ? 3 : isGroup ? 1.6 : here ? 0 : 1, color: isOne || isGroup ? pick : none,
@@ -171,11 +221,12 @@ function addDots() {
     dot.on("click", () => { if (dot.shown) choose(p.id); });
     dot.on("mouseover", () => {
       if (!dot.shown) return;
+      dots.hovered = true;
       const u = unitsOfAll().get(p.id);
       const lines = [nameOf(p, true), ...["commune", "district", "county"].map((l) => u[l]?.map((x) => withType(byId.get(x))).join(" / "))].filter(Boolean);
       dot.bindTooltip(el("span", {}, el("b", {}, lines[0]), ...lines.slice(1).flatMap((x) => [el("br"), x])), { direction: "top" }).openTooltip();
     });
-    dot.on("mouseout", () => dot.unbindTooltip());
+    dot.on("mouseout", () => { dots.hovered = false; dot.unbindTooltip(); });
     dot.addTo(map); dots.set(p.id, dot);
   }
 }
@@ -198,7 +249,9 @@ function chain(id) {
     for (const u of now[level] ?? []) dd.append(el("div", {}, unitButton(u.id), cite(u.src), u.certain ? null : el("span", { className: "tag", title: t("possibleHint") }, t("possible")), u.preferred && now[level].length > 1 ? " " : null, u.preferred && now[level].length > 1 ? el("span", { className: "tag" }, t("preferred")) : null));
     // two units of one source, both only possible, are a change on an unknown day and not a disagreement
     if (now[level]?.length > 1 && (now[level].some((u) => u.preferred) || new Set(now[level].map((u) => u.src.join())).size > 1)) conflict = true;
-    if (!now[level]) {
+    const outside = !now[level] && [...(now.commune ?? []).map((u) => u.id), e.id].some((u) => byId.get(u).skips?.includes(level));
+    if (outside) dd.append(el("div", { className: "muted" }, t("townOutside")));
+    else if (!now[level]) {
       dd.append(el("div", { className: "muted" }, t("gap")));
       for (const u of close[level] ?? []) dd.append(el("div", { className: "near" }, t("nearest", { date: u.span[0].slice(0, 4) === u.span[1].slice(0, 4) ? longDate(u.day) : `${u.span[0].slice(0, 4)}–${u.span[1].slice(0, 4)}` }) + " ", unitButton(u.id), cite(u.src)));
     }
@@ -222,7 +275,7 @@ function history(id) {
 function todayPart(e) {
   const part = [el("h3", {}, t("today"))], units = unitsOn(data, e.id, TODAY);
   const link = (x) => (x.xref?.wikidata ? el("a", { href: `https://www.wikidata.org/wiki/${x.xref.wikidata}`, target: "_blank", rel: "noopener" }, "Wikidata") : null);
-  const line = (x, u) => [el("bdi", {}, nameOf(x, true)), ...["commune", "county", "state"].flatMap((l) => (u[l] ?? []).slice(0, 1).flatMap((k) => [" · ", unitButton(k.id)])), " · ", link(x)];
+  const line = (x, u) => [el("bdi", {}, nameOf(x, true)), ...["commune", "district", "county", "region", "state"].flatMap((l) => (u[l] ?? []).slice(0, 1).flatMap((k) => [" · ", unitButton(k.id)])), " · ", link(x)];
   if (Object.keys(units).length) {
     part.push(el("div", {}, ...line(e, units)));
     if (similar.has(e.id)) part.push(el("span", { className: "note" }, t("spelling")));
@@ -233,7 +286,7 @@ function todayPart(e) {
 }
 function membersPart(e) {
   const all = unitsOfAll(), list = places.filter((p) => all.get(p.id)[e.level]?.includes(e.id)).sort((a, b) => nameOf(a, true).localeCompare(nameOf(b, true), "ro"));
-  return [el("h3", {}, t("members", { n: list.length.toLocaleString(SiteLang.locale(lang)) })), e.level === "state" ? null : el("p", { className: "note" }, t("borderUnknown")),
+  return [el("h3", {}, t("members", { n: list.length.toLocaleString(SiteLang.locale(lang)) })), e.level === "state" || shapes.some(isChosen) ? null : el("p", { className: "note" }, t("borderUnknown")),
     el("div", { className: "members", lang: "ro" }, ...list.slice(0, 300).map((p) => el("button", { type: "button", className: "unit", onclick: () => choose(p.id) }, nameOf(p, true))), list.length > 300 ? "…" : null)];
 }
 function drawCard() {
@@ -270,7 +323,7 @@ function choose(id, fit = false) {
     const all = unitsOfAll(), points = places.filter((p) => all.get(p.id)[e.level]?.includes(id)).map((p) => p.coord);
     if (points.length) map.fitBounds(points, { padding: [30, 30], maxZoom: 12 });
   }
-  drawPoints(); drawCard(); remember();
+  drawAreas(); drawPoints(); drawCard(); remember();
 }
 let pending = 0;
 function setDay(next) {
@@ -279,7 +332,7 @@ function setDay(next) {
   day = next < `${FIRST}-01-01` ? `${FIRST}-01-01` : next > TODAY ? TODAY : next;
   drawTime();
   cancelAnimationFrame(pending);
-  pending = requestAnimationFrame(() => { drawBorders(); drawPoints(); drawCard(); remember(); });
+  pending = requestAnimationFrame(() => { drawAreas(); drawBorders(); drawPoints(); drawCard(); remember(); });
 }
 function setYear(y) {
   const rest = day.slice(4) === "-02-29" ? "-02-28" : day === TODAY ? "-07-01" : day.slice(4);
@@ -354,7 +407,7 @@ function translate() {
   $("footer").innerHTML = t("footer", { sources: credits }) + ` <a href="https://github.com/costinfl/hotar/blob/main/NOTICE.md">GitHub</a>`;
   drawPeriods(); drawTime();
 }
-function drawAll() { drawWater(); drawBorders(); drawPoints(); drawCard(); }
+function drawAll() { hues.clear(); drawAreas(); drawWater(); drawBorders(); drawPoints(); drawCard(); }
 
 async function main() {
   $("year").min = FIRST; $("year").max = TODAY.slice(0, 4); $("date").max = TODAY;
@@ -366,16 +419,30 @@ async function main() {
   for (const p of places) p.old = old.has(p.id);
   const wanted = readHash();
   addDots(); translate(); setUpSearch(); drawWater();
-  if (chosen) choose(chosen, true);
+  map.invalidateSize({ animate: false }).fitBounds([[43.5, 20.4], [48.5, 30.2]], { animate: false });     // the controls have their full height now
   setDay(wanted);
+  if (chosen) choose(chosen, true);
   $("year").addEventListener("input", (e) => setYear(e.target.value));
   $("prev").addEventListener("click", () => setYear(+day.slice(0, 4) - 1));
   $("next").addEventListener("click", () => setYear(+day.slice(0, 4) + 1));
   $("date").addEventListener("change", (e) => setDay(e.target.value));
-  $("by").addEventListener("change", (e) => { by = e.target.value; drawPoints(); remember(); });
+  $("by").addEventListener("change", (e) => { by = e.target.value; drawAreas(); drawPoints(); remember(); });
   $("osm").addEventListener("change", (e) => { if (e.target.checked) osm.addTo(map); else osm.remove(); });
-  map.on("zoomend", drawPoints);
-  window.addEventListener("hashchange", () => { const d = readHash(); translate(); if (chosen) choose(chosen, true); setDay(d); });
+  map.on("zoomend", () => { drawAreas(); drawPoints(); });
+  const hint = L.tooltip({ direction: "top", offset: [0, -6] });
+  let over = null, moving = 0;
+  map.on("mousemove", (e) => {
+    cancelAnimationFrame(moving);
+    moving = requestAnimationFrame(() => {
+      const a = e.originalEvent.pointerType === "touch" || dots.hovered ? null : areaAt(e.latlng);
+      if (!a) { over = null; hint.remove(); return; }
+      if (a !== over) hint.setContent([...new Set([a.unit, a.county])].map((u) => withType(byId.get(u))).join(" · "));
+      over = a; hint.setLatLng(e.latlng).addTo(map);
+    });
+  });
+  map.on("mouseout", () => { cancelAnimationFrame(moving); over = null; hint.remove(); });
+  map.on("click", (e) => { const a = areaAt(e.latlng); if (a) choose(by === "county" ? a.county : a.unit); });
+  window.addEventListener("hashchange", () => { const d = readHash(); translate(); setDay(d); if (chosen) choose(chosen, true); });
   new MutationObserver(drawAll).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", drawAll);
   document.body.dataset.ready = "1";

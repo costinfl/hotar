@@ -4,12 +4,11 @@ A commune and its village are separate items: Sălciile is Q2605315 (commune) an
 import re
 from collections import defaultdict
 from datetime import date
-from articles import key
-from common import ROOT, STORE, plain, slug, sparql, write
+from common import STORE, plain, slug, sparql, write
 
 COMMUNE = {"Q659103", "Q16858213", "Q640364"}          # commune, town, municipality of Romania
 VILLAGE = {"Q532", "Q15921247", "Q34841063", "Q486972", "Q5084"}
-UKRAINE = "Q212"
+TOWNS = {"Suceava", "Ocnele Mari", "Băile Govora", "Băile Olănești"}
 ROMANIA = {"ro": "România", "hu": "Románia", "de": "Rumänien", "en": "Romania", "tr": "Romanya", "crh": "Romaniya", "rmy": "Rumuniya", "he": "רומניה"}
 SOURCE = {"title": "Wikidata", "url": "https://www.wikidata.org", "licence": "CC0 1.0", "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/", "changes": "Names that only repeat the Romanian one are left out."}
 LANGUAGES = ["ro", "hu", "de", "tr", "crh", "rmy", "he", "yi", "uk", "ru", "bg", "sr", "pl", "el", "hy", "gag", "tt", "la", "en", "fr"]
@@ -48,23 +47,15 @@ def load(quiet=False):
         if not quiet: print(f"wikidata {title}: {len(facts)} rows, {len(names)} names", flush=True)
     for it in items.values(): it["level"] = "commune" if it["classes"] & COMMUNE else "village"
     items = {q: it for q, it in items.items() if it["label"] and it["classes"] & (COMMUNE | VILLAGE)}
-    items.update(herta())
     items["Q19660"] = capital()
+    # a town's own settlement without a link to the town (Suceava), or no settlement at all (Băile Govora)
+    seats = {(p, plain(it["label"]).replace("-", " ")) for it in items.values() if it["level"] == "village" for p in it["parents"]}
+    for q, it in list(items.items()):
+        if it["level"] == "commune" and it["label"] in TOWNS and (q, plain(it["label"]).replace("-", " ")) not in seats:
+            alone = [v for v in items.values() if v["level"] == "village" and v["label"] == it["label"] and v["county"] == it["county"] and not any(p in items and items[p]["level"] == "commune" for p in v["parents"])]
+            if alone: alone[0]["parents"].add(q)
+            else: items[q + "-town"] = {**it, "level": "village", "siruta": set(), "id": f"wikidata:{q}", "parents": {q}}
     return items
-
-
-def herta():
-    """The Herța area, in the county of Dorohoi until 1940 and in Ukraine today."""
-    near = """PREFIX geo: <http://www.opengis.net/ont/geosparql#> PREFIX bd: <http://www.bigdata.com/rdf#> PREFIX wikibase: <http://wikiba.se/ontology#>
-      SELECT ?v ?s ?c ?n WHERE { SERVICE wikibase:around { ?v wdt:P625 ?c . bd:serviceParam wikibase:center "Point(26.25 48.15)"^^geo:wktLiteral ; wikibase:radius "22" . }
-      ?v wdt:P17 wd:Q212 ; wdt:P9435 ?s . { ?v rdfs:label ?n } UNION { ?v skos:altLabel ?n } FILTER(lang(?n) IN (%s)) }""" % ",".join(f'"{l}"' for l in LANGUAGES)
-    items = {}
-    for r in sparql("wikidata/herta.json", near):
-        m = re.fullmatch(r"Point\(([-\d.]+) ([-\d.]+)\)", r["c"])
-        it = items.setdefault(r["v"].rsplit("/", 1)[-1], {"level": "village", "classes": set(), "parents": set(), "coords": {(float(m[2]), float(m[1]))}, "siruta": set(), "katotth": r["s"], "county": UKRAINE, "label": None, "names": defaultdict(list)})
-        if r["n@"] == "ro" and not it["label"]: it["label"] = r["n"]
-        if r["n"] not in it["names"][r["n@"]]: it["names"][r["n@"]].append(r["n"])
-    return {q: it for q, it in items.items() if it["label"]}
 
 
 def capital():
@@ -76,37 +67,52 @@ def capital():
 
 
 def id_of(q, it):
-    if it.get("katotth"): return "katottg:" + it["katotth"]
+    if it.get("id"): return it["id"]
     return f"siruta:{min(it['siruta'], key=int)}" if it["siruta"] else f"wikidata:{q}"
 
 
 def other_names(it, seat_of=()):
     """Names that say something the Romanian label does not: a transliteration into Latin letters is left out.
     Wikidata often has the other names of a town or village (Mecidiye) only on the commune that is called after it."""
-    out, seen = [{"name": it["label"], "lang": "ro"}], {re.sub(r"[^a-z]", "", plain(it["label"]))}
+    out, seen = [{"name": it["label"], "lang": it.get("label_lang", "ro")}], {re.sub(r"[\W\d_]", "", plain(it["label"]))}
     for lang in LANGUAGES:
         for name in [n for one in (it, *seat_of) for n in one["names"].get(lang, [])]:
             name = re.split(r",| \(", name)[0].strip()
             k = re.sub(r"[\W\d_]", "", plain(name))
-            if not k or k in seen or lang in ("en", "fr") or re.search(r"^(comuna|municipiul|orasul|jude|gmina|obec)\b|kozseg|општина|комуна|громада|община", plain(name)): continue
+            if not k or k in seen or re.match(r"[a-z]", name) or lang in ("en", "fr") or re.search(r"^(comuna|municipiul|orasul|jude|gmina|obec)\b|kozseg|општина|комуна|громада|община", plain(name)): continue
             seen.add(k); out.append({"name": name, "lang": lang})
     return out
 
 
+def build_abroad(out, items, units, above):
+    """The same for the villages in Moldova, Ukraine and Bulgaria: see abroad.py."""
+    up, used = defaultdict(set), {}
+    for it in items.values():
+        up[it["up"]].add(it["id"]); unit = it["up"]
+        while unit: used[unit] = units[unit]; over = above.get(unit); over and up[over].add(unit); unit = over
+    entities = [{"id": it["id"], "level": "village", "type": "sat", "names": other_names(it), "xref": {"wikidata": q}, "coord": list(sorted(it["coords"])[0])} for q, it in sorted(items.items(), key=lambda x: x[1]["id"])]
+    claims = [{"child": sorted(kids), "parent": p, **today()} for p, kids in sorted(up.items())]
+    size = write(out / "wikidata/abroad.json", {"format": 1, "sources": {"wikidata": SOURCE}}, entities=entities + [used[u] for u in sorted(used)], claims=claims)
+    print(f"wikidata, abroad: {len(items)} settlements, {len(used)} units, {size/1e6:.1f} MB")
+
+
+def today():
+    day = date.fromtimestamp((STORE / "wikidata/counties.json").stat().st_mtime).isoformat()
+    return {"from": day, "fromAttested": True, "src": ["wikidata"]}
+
+
 def build(out, items, wanted):
     """The settlements in `wanted` (Wikidata ids), the units above them, and today's claims."""
-    day = date.fromtimestamp((STORE / "wikidata/counties.json").stat().st_mtime).isoformat()
-    when = {"from": day, "fromAttested": True, "src": ["wikidata"]}
+    when = today()
     county, up = counties(), defaultdict(set)
     entities, used = {}, set()
     for q in sorted(wanted):
         it = items[q]; me = id_of(q, it)
         seat_of = [items[p] for p in it["parents"] if p in items and items[p]["level"] == "commune" and items[p]["label"] == it["label"]]
-        entities[me] = {"id": me, "level": "village", "type": "municipiu" if q == "Q19660" else "sat", "names": other_names(it, seat_of), "xref": {"wikidata": q}}
+        entities[me] = {"id": me, "level": "village", "type": "municipiu" if q == "Q19660" else "sat", "names": other_names(it, seat_of), "xref": {"wikidata": q.split("-")[0]}}
         if it["coords"]: entities[me]["coord"] = list(sorted(it["coords"])[0])
         communes = [p for p in it["parents"] if p in items and items[p]["level"] == "commune"]
-        if it["county"] == UKRAINE: up["h:oblast-cernauti"].add(me)
-        elif q == "Q19660": up["h:romania"].add(me)
+        if q == "Q19660": up["h:romania"].add(me)
         elif communes:
             for p in communes:
                 c = items[p]; pid = id_of(p, c)
@@ -118,10 +124,6 @@ def build(out, items, wanted):
         entities[cid] = {"id": cid, "level": "county", "type": "județ", "names": [{"name": county[c], "lang": "ro"}], "xref": {"wikidata": c}}
         up["h:romania"].add(cid)
     entities["h:romania"] = {"id": "h:romania", "level": "state", "type": "republică", "names": [{"name": n, "lang": l} for l, n in ROMANIA.items()]}
-    if "h:oblast-cernauti" in up:
-        entities["h:oblast-cernauti"] = {"id": "h:oblast-cernauti", "level": "county", "type": "oblast", "names": [{"name": "Чернівецька область", "lang": "uk"}, {"name": "Regiunea Cernăuți", "lang": "ro"}]}
-        entities["h:ucraina"] = {"id": "h:ucraina", "level": "state", "type": "republică", "names": [{"name": "Україна", "lang": "uk"}, {"name": "Ucraina", "lang": "ro"}, {"name": "Ukraine", "lang": "en"}, {"name": "Ukraine", "lang": "de"}, {"name": "Ukrajna", "lang": "hu"}, {"name": "Ukrayna", "lang": "tr"}, {"name": "Ukraina", "lang": "crh"}, {"name": "אוקראינה", "lang": "he"}]}
-        up["h:ucraina"].add("h:oblast-cernauti")
     claims = [{"child": sorted(kids), "parent": p, **when} for p, kids in sorted(up.items())]
     size = write(out / "wikidata/today.json", {"format": 1, "sources": {"wikidata": SOURCE}}, entities=list(entities.values()), claims=claims)
     print(f"wikidata: {len(wanted)} settlements, {len(entities)} entities, {size/1e6:.1f} MB")

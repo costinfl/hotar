@@ -35,10 +35,12 @@ must be transcribed.
 ### 1. Data model and builder
 - [x] Claim format, date rules, resolver, Sălciile test case
 - [x] Builder for villages and names: Romania and the Herța area
-- [ ] The same for Moldova, Ukraine and Bulgaria
+- [x] The same for the parts of Moldova, Ukraine and Bulgaria that were in Romania in 1930
+- [ ] Transnistria and the rest of Ukraine's and Bulgaria's border areas, if a period needs them
 - [x] States around the Old Kingdom, 1881–1913 (OHM)
 - [ ] States for the other periods (OHM, with the corrections in the report)
-- [ ] Slice 2: RoHGIS 1930. Slice 3: HistoGIS Bukovina districts and 1849 Transylvania, OHM Hungarian counties
+- [x] Slice 2: RoHGIS 1930: 71 counties, 322 plăși, 172 towns, with their areas
+- [ ] Slice 3: HistoGIS Bukovina districts and 1849 Transylvania, OHM Hungarian counties
 - [x] Old Kingdom 1904: RoHGIS settlements → commune → county; commune names from the settlements and the dictionary
 - [x] Old Kingdom c. 1900: plasă from the *Marele dicționar geografic*, by vote among a commune's articles; conflicts kept.
       Result per county: [docs/coverage.md](docs/coverage.md)

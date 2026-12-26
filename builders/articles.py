@@ -5,7 +5,7 @@ read from the text first."""
 import csv, json, re
 from collections import namedtuple
 from difflib import SequenceMatcher
-from common import ROOT, STORE, cached, plain
+from common import ROOT, cached, plain
 
 BASE = "https://mariuscomper.uk/satul-tau-la-1900/assets/data/"
 KINDS = {"sat": "village", "cătun": "village", "com. rur.": "commune", "com. urb.": "commune", "oraş": "commune", "tîrg": "village"}

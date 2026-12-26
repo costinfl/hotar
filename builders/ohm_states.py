@@ -19,9 +19,15 @@ LABEL = {"h:regatul-romaniei": [44.55, 25.0], "h:austro-ungaria": [46.6, 23.6], 
          "h:imperiul-otoman": [43.25, 25.4], "h:bulgaria-tarat": [43.25, 25.4], "h:serbia-principat": [43.9, 21.6], "h:serbia-regat": [43.9, 21.6]}
 NOTE = {"h:imperiul-otoman": "bulgaria-1878-1908"}   # shown by the site next to the label: see lang.js
 FROM = {ROMANIA: ("1881-03-26", "1881-03-14", "The Kingdom was proclaimed on 14 March 1881 in the Julian calendar; the source gives the Julian day.")}
+# names that the source does not have
+MORE = {
+    "h:regatul-romaniei": {"crh": "Romaniya Qırallığı"}, "h:serbia-principat": {"hu": "Szerb Fejedelemség", "crh": "Sırbistan Prensligi"},
+    "h:serbia-regat": {"crh": "Sırbistan Qırallığı"}, "h:austro-ungaria": {"he": "אוסטרו-הונגריה"}, "h:imperiul-otoman": {"hu": "Oszmán Birodalom", "crh": "Osmanlı İmperiyası"},
+    "h:bulgaria-tarat": {"crh": "Bulğaristan Çarlığı"}, "h:imperiul-rus": {"ro": "Imperiul Rus", "hu": "Orosz Birodalom", "tr": "Rusya İmparatorluğu", "crh": "Rusiye İmperiyası", "he": "האימפריה הרוסית"},
+}
 LANGUAGES = ["ro", "hu", "de", "en", "tr", "crh", "rmy", "he", "ru", "uk", "bg", "sr"]
 SOURCE = {"title": "OpenHistoricalMap", "url": "https://www.openhistoricalmap.org", "licence": "CC0 1.0",
-          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/", "changes": "Borders clipped and simplified."}
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/", "changes": "Borders clipped and simplified; missing state names added."}
 
 
 def load():
@@ -101,7 +107,10 @@ def build(out, settlements):
             if merged and a[:4] <= merged[-1][1][:4]: merged[-1][1] = max(merged[-1][1], b)
             else: merged.append([a, b])
         return merged
-    for unit, e in entities.items(): e["spans"] = union(spans[unit])
+    for unit, e in entities.items():
+        e["spans"] = union(spans[unit])
+        have = {n["lang"] for n in e["names"]}
+        e["names"] += [{"name": n, "lang": l} for l, n in MORE.get(unit, {}).items() if l not in have]
     borders = [{"from": a, "to": b, "line": run} for ref in sorted(lines) for run in lines[ref] for a, b in union(dates[ref])]
 
     placed = [r for r in settlements if r["coord"]]

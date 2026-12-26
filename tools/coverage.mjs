@@ -22,7 +22,22 @@ for (const c of settlements.claims) if (!c.parent.startsWith("h:judet")) {
 const pc = (a, b) => `${a} (${Math.round((100 * a) / b)}%)`;
 const line = (name, r) => `| ${name} | ${r.communes.size} | ${pc(r.named, r.communes.size)} | ${pc(r.plasaCommune, r.communes.size)} | ${r.conflict} | ${r.places} | ${pc(r.c1900, r.places)} | ${pc(r.plasa, r.places)} | ${pc(r.today, r.places)} | ${pc(r.near, r.places)} |`;
 const rows = [...table].map(([c, r]) => [byId.get(c).names[0].name, r]).sort((a, b) => a[0].localeCompare(b[0], "ro"));
-writeFileSync(new URL("../docs/coverage.md", import.meta.url), `# Coverage: Old Kingdom, 1898–1904
+
+// 1930: every county, and in which country its places are today
+const rows30 = new Map(), sum30 = { plasi: 0, towns: 0, places: 0, inTown: 0, edge: 0, ro: 0, md: 0, ua: 0, bg: 0, gone: 0 };
+const file30 = read("rohgis/1930.json"), up30 = new Map(file30.claims.flatMap((c) => c.child.map((k) => [k, c.parent])));
+for (const e of file30.entities) if (e.level === "county") rows30.set(e.id, { name: e.names[0].name, ...Object.fromEntries(Object.keys(sum30).map((k) => [k, 0])) });
+const today = { siruta: "ro", wikidata: "ro", cuatm: "md", katottg: "ua", ekatte: "bg", rohgis: "gone" };
+for (const e of file30.entities) if (up30.get(e.id)?.startsWith("h:judet")) for (const r of [rows30.get(up30.get(e.id)), sum30]) r[e.type === "oraș" ? "towns" : "plasi"]++;
+for (const c of file30.claims) if (c.note) for (const r of [rows30.get(up30.get(c.parent)), sum30]) {
+  r.places += c.child.length; if (c.parent.startsWith("h:oras")) r.inTown += c.child.length;
+  if (c.note.includes("less than 500 m")) r.edge += c.child.length;
+  for (const k of c.child) r[today[k.split(":")[0]]]++;
+}
+const line30 = (n, r) => `| ${n} | ${r.plasi} | ${r.towns} | ${r.places} | ${r.inTown} | ${pc(r.edge, r.places)} | ${r.ro || ""} | ${r.md || ""} | ${r.ua || ""} | ${r.bg || ""} | ${r.gone || ""} |`;
+writeFileSync(new URL("../docs/coverage.md", import.meta.url), `# Coverage
+
+## Old Kingdom, 1898–1904
 
 Made by \`node tools/coverage.mjs\` from the published data. The rest is a gap, and the site shows it as one.
 
@@ -36,4 +51,15 @@ Made by \`node tools/coverage.mjs\` from the published data. The rest is a gap, 
 |---|---|---|---|---|---|---|---|---|---|
 ${rows.map(([n, r]) => line(n, r)).join("\n")}
 ${line("**All**", total)}
+
+## 1930, all territories
+
+Every place gets its county and plasă from the area its point is in. A town was outside the plăși, so its places have none.
+**Near an edge**: the point is less than 500 m from the next unit, so the neighbour is possible; the site says so.
+**No match today**: settlements of 1904 without a village of the same name today. Communes of 1930 are not known yet.
+
+| County | Plăși | Towns | Places | In a town | Near an edge | Romania | Moldova | Ukraine | Bulgaria | No match today |
+|---|---|---|---|---|---|---|---|---|---|---|
+${[...rows30.values()].sort((a, b) => a.name.localeCompare(b.name, "ro")).map((r) => line30(r.name, r)).join("\n")}
+${line30("**All**", sum30)}
 `);

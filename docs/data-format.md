@@ -12,6 +12,8 @@ Version 1. `tests/fixtures/salciile.json` is a complete example; `site/resolve.j
 - `type`: the local word: `plasă`, `raion`, `járás`, `uezd`, `kaza`…
 - `names`: `{ "name", "lang", "from"?, "to"?, "src"? }`, in the original script. It is empty only for a unit that its
   source gives as a number, which is then in `code`.
+- `skips`: levels that do not exist above this unit. A town of 1930 has `["district"]`: it was outside the plăși, so the
+  missing plasă is a fact and not a gap.
 - A source without official codes uses its own prefix: `rohgis:001283` (settlement), `rohgis:c04039` (commune of 1904),
   `dict:29968` (article of the dictionary), `wikidata:Q…`.
 
@@ -80,6 +82,7 @@ removed by deleting its folder and its line in `builders/build.py`.
 | `index.json` | manifest: `format`, `generated_at`, and each file with `what` it holds, its size and its sources |
 | `links.json` | `same`: `[id, id, reason]`, one place or unit in two sources; `near`: `[id, id, km]`, today's closest village when the name does not match (not a claim) |
 | `<source>/*.json`, `what: units` | `sources`, `entities`, `claims` |
+| `rohgis/1930-areas.json`, `what: areas` | `arcs`: lines `[[lat, lon], …]`, each shared by the units on both sides; `areas`: `{ unit, county, from, to, rings }`, a ring is a list of arc numbers, `~n` (−n−1) is arc n backwards. Even-odd rule: a ring inside another one is a hole |
 | `ohm/borders.json`, `what: borders` | `lines`: `{ from, to, line: [[lat, lon], …] }`; dates as in claims |
 | `base/water.json`, `what: base` | `lines`: `{ kind, line }` |
 
