@@ -108,7 +108,7 @@ neither the scan nor its text is republished.
   - *Ciunga* (Alba) is Uioara de Jos, *Bișa* (Târnava Mare) Stejărenii, until 1964 Beșa, and Sălaj's *Poptelec* is Popeni; the place it had is *Popteleac* in Someș. *Oarda-de-Jos*
     (Alba) is part of Oarda; it stood on Uioara de Jos. *Petribaca* (Turda) is Petrilaca. No. 152 of Arad is one commune, Revetiș, with the villages Revetiș and Cociuba.
   - By hand: *Cătunul Boziaș* (Caraș) is Baziaș, a hamlet of Socol; *Bănești* (Bihor) Benești; the second *Dobeni* of Odorhei (no. 50, printed so) Doboșeni, which the table lacks otherwise.
-  - 25 villages of Suciu and the lists of 1956 were merged by the law of 1968; its annex says into which. They are in `joined_1931.csv`, with two more: *Colonia Mică* (Gelu) and *Sânpetrul-Nou*
+  - 24 villages of Suciu and the lists of 1956 were merged by the law of 1968; its annex says into which. They are in `joined_1931.csv`, with two more: *Colonia Mică* (Gelu) and *Sânpetrul-Nou*
     (Sânpetru Mare), and *Tufări-Comarnic* (Orșova).
   - 11 stay open. Suciu gives *Regele Ferdinand* (Bihor) as the name of Cauaceu in 1930, but the table lists *Canaceu* too; *Cădaciu* (Odorhei) is two villages, -Mare and -Mic; *Vulcez* and
     *Goizești* are in Suciu without their fate; *Oladova*, *Principele Mihai*, *Chiniș*, *Cuntău* and the hamlets *Tufeni*, *Săpoaia* and *Sever Bocu* are not in it.
