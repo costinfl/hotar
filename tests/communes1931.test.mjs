@@ -70,9 +70,10 @@ test("every place has its commune and county; a place in two communes is one the
     if (id.startsWith("h:judet-")) { assert.deepEqual(claims.map((c) => c.parent), ["h:regatul-romaniei"]); continue; }
     if (claims[0].parent.startsWith("h:judet-")) { assert.equal(claims.length, 1, id); continue; }
     assert.match(claims[0].parent, /^h:(comuna|oras)-/);
-    if (claims.length > 1) twice.push(id);
+    if (claims.length > 1 && !claims.every((c) => /^Part of it/.test(c.note))) twice.push(id);
+    if (claims.length > 1) assert.equal(claims.length, 2, id);
   }
-  assert.ok(twice.length < 6, twice.join());
+  assert.deepEqual(twice, ["h:sat-jupalnic-comuna-jupalnic-raion-orsova"], "the table lists this commune twice");
 });
 
 test("a place that is not found today keeps the name of the table, without a point on the map", () => {
@@ -112,4 +113,13 @@ test("Southern Bessarabia: the decree of 1945 decides which village is which", (
     ["Friedenstal", "Friedenstal", "Мирнопілля"], ["Plotzk", "Plotzk", "Плоцьк"], ["Tuzla", "Burnas", "Лебедівка"], ["Caramahmet", "Caramahmet", "Шевченкове"],
     ["Troița", "Lac", "Височанське"], ["Vozneșeni", "Tvardița-Nouă", "Володимирівка"]]) assert.ok(today(commune, village).includes(name), `${village}: ${today(commune, village)}`);
   assert.equal(table.find((l) => l[2] === "Brieni").at(-2), "", "joined the town of Arciz");
+});
+
+test("the rest of Romania: misprints, and villages renamed or merged after 1956", () => {
+  const today = (county, commune, village) => table.find((l) => l[0] === county && l[2] === commune && l[4] === village).slice(-2);
+  assert.deepEqual(today("Alba", "Zladna", "Zladna"), ["siruta:1945", "spelling"]);
+  assert.deepEqual(today("Hunedoara", "Vălcele-Rele", "Vălcele-Rele"), ["siruta:88751", "renamed"]);
+  assert.deepEqual(today("Bacău", "Borzești", "Cerchezești-Lahovari"), today("Bacău", "Borzești", "Borzești").with(1, "merged"));
+  const ids = new Set(read("census/1956.json").entities.map((e) => e.id));
+  assert.deepEqual(table.filter((l) => /^h:sat-.*-raion-/.test(l.at(-2)) && !ids.has(l.at(-2))).map((l) => l[4]), [], "every id of the census still exists");
 });

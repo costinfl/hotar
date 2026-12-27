@@ -77,7 +77,8 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] Caliacra and Durostor 1931: the villages renamed in 1942 ([docs/sources-1930.md](docs/sources-1930.md))
 - [x] Bessarabia 1931: the villages renamed or merged since 1945, in Moldova ([docs/sources-1930.md](docs/sources-1930.md))
 - [x] Southern Bessarabia 1931: the villages renamed in 1945, in Ukraine ([docs/sources-1930.md](docs/sources-1930.md))
-- [ ] The 1222 places of 1931 not found today (44 of them deserted): by hand, in `builders/tables/communes_1931.csv`
+- [x] 1931, the rest of Romania: misprints, and villages renamed or merged later ([docs/sources-1930.md](docs/sources-1930.md))
+- [ ] The 957 places of 1931 not found today (46 of them deserted, 69 merged, mostly into another commune): by hand, in `builders/tables/communes_1931.csv`
 - [x] The villages of 1956 renamed in 1964 or merged in 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [ ] The 192 places of 1956 not found today: by hand, in `builders/tables/census_1956.csv`
 - [x] The years around 1956, only where an article on ro.wikipedia states them (own file, CC BY-SA)

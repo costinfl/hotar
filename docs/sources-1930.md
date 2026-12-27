@@ -27,7 +27,7 @@ Result: `builders/tables/communes_1931.csv`, one row for each village; `builders
 2. The reading that most agree on was kept, helped by the known names of the county. About 4,400 of the 16,040 village names of the main
    table were compared by eye with the scan: all that have no match today, that matched only by a similar spelling, or that only one reading had.
    The supplement was read by eye. The other names were not looked at one by one, so a wrong letter here and there is possible.
-3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 15,130 of 16,352 are matched.
+3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 15,395 of 16,352 are matched.
 4. Caliacra and Durostor, where Bulgaria renamed most villages in 1942, were matched again from the lists of changes described below.
 
 Names are as printed, also where the print has a slip (*Rârzeiu* for Bârzeiu, *Domniu* for Domnin). One was corrected: commune 100 of Dolj, Măceșu-de-Sus,
@@ -85,6 +85,18 @@ another village; *Brieni*, *Hofnungstal*, *Aprodul Purice* and *Cuhuriui* have n
 
 56 places of Cetatea Albă and Ismail and 68 of Tighina stay open. About 20 of them are renamed in the decree (*Neufeld*, Нове Поле; *Frumușica-Nouă*, Краснянка; *Halle*, Алісівка) but
 no village of that name is there today; what became of them was not found, so they are not marked as deserted.
+
+### The rest of Romania: misprints, and villages merged later
+830 places of the other counties were open, and 292 stood only on a place of the census of 1956 that has no village today. Both were gone through (2026-12-27):
+- **Misprints and old spellings** (268 `spelling`): *Zladna* is Zlatna, *Urișov* Urișor, *Rolbav* Rotbav. The village of today is the most similar one that no other place
+  of the table has, near the other villages of the commune; for a commune of one village, in the county of 1930. Each was read by eye, and unclear ones were left.
+- **Renamed or merged after 1956**: carried over from the census of 1956 ([sources-1950-1968.md](sources-1950-1968.md)). A merged village has the id of the other one only if both
+  were in one commune in 1931. The others have none, so 54 places lost the temporary id they shared with the census.
+- **Merged before 1956**: nine from the histories of the communes in the Romanian Wikipedia (*Cerchezești-Lahovari*, Borzești; the five hamlets of Fundulea).
+- **Two communes, one village today** (`part`): Pojejena-de-Jos and -de-Sus, Berivoii-Mari and -Mici, Voivodenii-Mari and -Mici, Chendul-Mare and -Mic, Cenadul-Mare and -Vechiu.
+
+957 places have no match now. 115 of them are explained (69 merged, mostly into another commune, 46 deserted). Most of the others are suburbs that are now part of a town (*Gușterița*,
+*Aradul-Nou*, *Someșeni*), hamlets and estates. Suciu's *Dicționar istoric al localităților din Transilvania* (1967) should settle many in Transylvania; it could not be read yet.
 
 ### Checked against the printed totals
 For 60 of the 71 counties the communes and villages equal the "Recapitulație". For the others the rows were counted again on the scan, and they
