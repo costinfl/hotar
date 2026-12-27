@@ -71,7 +71,7 @@ test("every place has its commune and county; a place in two communes is one the
     if (claims[0].parent.startsWith("h:judet-")) { assert.equal(claims.length, 1, id); continue; }
     assert.match(claims[0].parent, /^h:(comuna|oras)-/);
     if (claims.length > 1 && !claims.every((c) => /^Part of it/.test(c.note))) twice.push(id);
-    if (claims.length > 1) assert.equal(claims.length, 2, id);
+    assert.ok(claims.length < 4, id);      // Trei Sate, "three villages", was three communes
   }
   assert.deepEqual(twice, ["h:sat-jupalnic-comuna-jupalnic-raion-orsova"], "the table lists this commune twice");
 });
@@ -122,4 +122,18 @@ test("the rest of Romania: misprints, and villages renamed or merged after 1956"
   assert.deepEqual(today("Bacău", "Borzești", "Cerchezești-Lahovari"), today("Bacău", "Borzești", "Borzești").with(1, "merged"));
   const ids = new Set(read("census/1956.json").entities.map((e) => e.id));
   assert.deepEqual(table.filter((l) => /^h:sat-.*-raion-/.test(l.at(-2)) && !ids.has(l.at(-2))).map((l) => l[4]), [], "every id of the census still exists");
+});
+
+test("a suburb that joined a town keeps its own place, and the note names the town and the source", () => {
+  const note = (village) => file.claims.find((c) => c.child.some((id) => id.startsWith(`h:sat-${village}-comuna-`)) && /^Later joined/.test(c.note ?? ""))?.note;
+  assert.equal(note("gusterita"), "Later joined to Sibiu (Suciu I, p. 276).");
+  assert.equal(note("burdujeni"), "Later joined to Suceava (Romanian Wikipedia, Suceava).");
+  assert.equal(file.claims.filter((c) => /^Later joined/.test(c.note ?? "")).length, 49);
+});
+
+test("places of one name in one county are told apart", () => {
+  const today = (county, commune) => table.find((l) => l[0] === county && l[2] === commune).at(-2);
+  assert.deepEqual([today("Târnava Mare", "Alma"), today("Târnava Mică", "Alma")], ["siruta:145122", "siruta:144018"]);
+  assert.deepEqual([today("Bihor", "Borș"), today("Bihor", "Borșia")], ["siruta:27640", "siruta:30899"]);
+  assert.deepEqual([today("Hunedoara", "Vălișoara"), today("Hunedoara", "Parcurea")], ["siruta:91946", "siruta:87978"]);
 });

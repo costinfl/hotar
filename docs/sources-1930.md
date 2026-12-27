@@ -27,7 +27,7 @@ Result: `builders/tables/communes_1931.csv`, one row for each village; `builders
 2. The reading that most agree on was kept, helped by the known names of the county. About 4,400 of the 16,040 village names of the main
    table were compared by eye with the scan: all that have no match today, that matched only by a similar spelling, or that only one reading had.
    The supplement was read by eye. The other names were not looked at one by one, so a wrong letter here and there is possible.
-3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 15,395 of 16,352 are matched.
+3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 15,481 of 16,352 are matched.
 4. Caliacra and Durostor, where Bulgaria renamed most villages in 1942, were matched again from the lists of changes described below.
 
 Names are as printed, also where the print has a slip (*Rârzeiu* for Bârzeiu, *Domniu* for Domnin). One was corrected: commune 100 of Dolj, Măceșu-de-Sus,
@@ -95,8 +95,20 @@ no village of that name is there today; what became of them was not found, so th
 - **Merged before 1956**: nine from the histories of the communes in the Romanian Wikipedia (*Cerchezești-Lahovari*, Borzești; the five hamlets of Fundulea).
 - **Two communes, one village today** (`part`): Pojejena-de-Jos and -de-Sus, Berivoii-Mari and -Mici, Voivodenii-Mari and -Mici, Chendul-Mare and -Mic, Cenadul-Mare and -Vechiu.
 
-957 places have no match now. 115 of them are explained (69 merged, mostly into another commune, 46 deserted). Most of the others are suburbs that are now part of a town (*Gușterița*,
-*Aradul-Nou*, *Someșeni*), hamlets and estates. Suciu's *Dicționar istoric al localităților din Transilvania* (1967) should settle many in Transylvania; it could not be read yet.
+### Transylvania and the suburbs
+Coriolan Suciu, *Dicționar istoric al localităților din Transilvania*, Editura Academiei, Bucharest, vol. I (A–N) and II (O–Z, 1966–1968; biblioteca-digitala.ro) gives for each village
+its older names and, where it was joined to a town, which one. The open places of the 23 counties it covers were looked up in it (2026-12-27); only these facts are used, and
+neither the scan nor its text is republished.
+- **Older names**: *Schöndorf* is Frumușeni, *Regele Carol* (Arad) Răpsig, *Regina Maria* (Bihor) Avram Iancu, *Unguraș* (Sălaj) Românași.
+- **Suburbs and joined villages**: 49 places are in `builders/tables/joined_1931.csv` with the place they joined and the source (Suciu with the page; for Suceava, Brăila, Craiova,
+  Baia Mare and Bocșa the town's article in the Romanian Wikipedia). They keep an id of their own, since they were communes of their own in 1931, and a note says "Later joined to Sibiu (Suciu I, p. 276)."
+- **Older matches corrected**: *Alma* (Târnava Mare) is Alma Vii, *Borș* (Bihor) Borș and not Borșa, *Câmpani* (Bihor) Câmpani de Pomezeu, *Gurbești* (Bihor) the one near Spinuș,
+  *Vălișoara* (Hunedoara) the one near Deva. In each case the table lists both places.
+- Outside Transylvania the histories of the communes gave a few more: *General-Averescu* is Urecheni, *Vornicu Mărgineanu* I. L. Caragiale, *Găgeanu* Cochirleanca.
+
+The spellings that stay unread were compared with the scan and are printed so (*Chiniș*, *Cuntău*, *Bișa*).
+
+871 places have no match now. 164 of them are explained (118 merged, mostly into another commune, 46 deserted). Most of the others are hamlets, estates and stations, many of them in Bessarabia.
 
 ### Checked against the printed totals
 For 60 of the 71 counties the communes and villages equal the "Recapitulație". For the others the rows were counted again on the scan, and they
