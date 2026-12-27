@@ -7,7 +7,9 @@ in docs/sources-1950-1968.md) into builders/tables/census_1956.csv, one row for 
 - today: the same place in the other files: a village today, or a settlement of 1904 that is no village today;
 - match: how it was found (name, other name, spelling, 1904, part, by hand). "part": several places of the census are one today.
   From the law of 1968 and the decree of 1964 on names: "renamed"; "merged", into another village, whose id it then has if both were in one
-  commune; "deserted" (abolished without joining another), so without `today`.
+  commune; "deserted" (abolished without joining another, or under the Iron Gates lake), so without `today`.
+  Places that joined one of another commune, or that were communes of their own in 1931, have no `today` either: joined_1956.csv says
+  which place, with the source; the claim's note and links.json repeat it.
 
 A place without `today` gets an id of its own and no point on the map. Nothing is said about any other day."""
 import csv, re
@@ -38,11 +40,14 @@ def modern_names(items):
 
 
 def build(out, items):
-    """Returns the links of its communes to today's, for links.json."""
+    """Returns the links of its communes to today's, and the places that joined another one, for links.json."""
     rows = list(csv.DictReader(open(ROOT / "builders/tables/census_1956.csv", encoding="utf-8")))
     today = {id_of(q, it): it for q, it in items.items()}
+    later = {(r["raion"], r["commune"], r["village"]): r for r in csv.DictReader(open(ROOT / "builders/tables/joined_1956.csv", encoding="utf-8"))}
+    lost = later.keys() - {(r["raion"], r["commune"], r["village"]) for r in rows if r["match"] == "merged" and not r["today"]} | {k for k, r in later.items() if r["today"] not in today}
+    if lost: raise SystemExit(f"joined_1956.csv: not a merged place without an id, or not into a place of today: {lost}")
     modern = modern_names(items)
-    entities, up, same = {}, defaultdict(set), {}
+    entities, up, same, gone = {}, defaultdict(set), {}, []
     def unit(id_, level, kind, name, **more):
         if entities.setdefault(id_, e := {"id": id_, "level": level, "type": kind, "names": name if isinstance(name, list) else [{"name": name, "lang": "ro"}], **more}) != e: raise SystemExit(f"two units of 1956 have one id: {id_}")
         return id_
@@ -80,9 +85,10 @@ def build(out, items):
         elif not place.startswith("rohgis:"): raise SystemExit(f"census 1956: {place} ({name}) is not in Wikidata's list")
         several = list(dict.fromkeys(halves.get(place, [])))
         note = f"Part of it: the census lists {', '.join(several[:-1])} and {several[-1]}." if len(several) > 1 else ""
+        if j := later.get((r["raion"], r["commune"], r["village"])): note = f"Later joined to {j['into']} ({j['source']})."; gone.append([place, j["today"], j["source"]])
         up[commune, note].add(place) if note else up[commune].add(place)
     claims = [{"child": sorted(kids), "parent": p if isinstance(p, str) else p[0], **DAY, **({} if isinstance(p, str) else {"note": p[1]})} for p, kids in up.items()]
     size = write(out / "census/1956.json", {"format": 1, "sources": {"census1956": SOURCE}}, entities=[entities[i] for i in sorted(entities)], claims=claims)
     count = Counter(e["type"] if e["level"] != "village" else "no place today" for e in entities.values() if e["level"] != "village" or e["id"].startswith("h:"))
     print(f"census 1956: {len(rows)} places, {dict(count)}, {len(same)} communes are communes today, {size/1e6:.1f} MB")
-    return [[a, b, "name and seat"] for a, b in sorted(same.items())]
+    return [[a, b, "name and seat"] for a, b in sorted(same.items())], sorted(gone)

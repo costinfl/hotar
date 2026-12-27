@@ -62,6 +62,7 @@ Done when: all five test cases pass on built data.
 - [x] Place page: chain on the date, full history, conflicting sources side by side
 - [x] Link state in the URL: `#place=…&date=…&lang=…`
 - [x] Romanian, Hungarian, German, English, Turkish, Crimean Tatar, Romani, Hebrew; right to left for Hebrew
+- [ ] The place panel as a timeline: for each period the name of the place then and the commune, plasă or raion, county or region it belonged to, with the source; years without a source stay visible gaps
 - [ ] The translations read by speakers
 
 ### 3. Meridian integration
@@ -82,7 +83,8 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] Large cities: Bucharest's municipality, towns shown as towns, their names on the map, old suburbs linked to their town
 - [ ] The 871 places of 1931 not found today (46 of them deserted, 119 merged, mostly into another commune): by hand, in `builders/tables/communes_1931.csv`
 - [x] The villages of 1956 renamed in 1964 or merged in 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
-- [ ] The 192 places of 1956 not found today: by hand, in `builders/tables/census_1956.csv`
+- [x] 1956: Transylvania, Banat, Crișana and Maramureș with Suciu's dictionary ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
+- [ ] The 119 places of 1956 without a match, 89 of them outside Suciu's area: by hand, in `builders/tables/census_1956.csv`
 - [x] The years around 1956, only where an article on ro.wikipedia states them (own file, CC BY-SA)
 
 Order: 1968–today, 1950–1968, 1918–1950, 1864–1918, then earlier. Each period is released by county when it is complete.

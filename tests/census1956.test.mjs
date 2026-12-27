@@ -59,16 +59,16 @@ test("every place has a chain to the state, in one commune unless it is several 
     if (claims.length > 1) { twice++; assert.ok(claims.every((c) => /^Part of it/.test(c.note)), id); }
     for (let at = claims[0].parent, n = 0; at !== "h:rpr"; at = up.get(at)[0].parent) assert.ok(++n < 5, id);
   }
-  assert.ok(places === 14156 && twice < 5, `${places} ${twice}`);
+  assert.ok(places === 14147 && twice < 5, `${places} ${twice}`);
 });
 
 test("a place that is not found today keeps the name of the census, and can be searched", () => {
   const gone = file.entities.filter((e) => e.level === "village" && e.id.startsWith("h:sat-"));
-  assert.ok(gone.length === 192, String(gone.length));
+  assert.ok(gone.length === 172, String(gone.length));
   const find = searcher(all.entities.filter((e) => e.level === "village"));
-  const one = gone.find((e) => e.names[0].name === "Bocșa-Romînă");
-  assert.ok(find("Bocșa-Romînă", 10).some((r) => r.entity.id === one.id));
-  assert.equal(on(one.id).district, "raion-resita");
+  const one = gone.find((e) => e.names[0].name === "Gogan-Varolea");
+  assert.ok(find("Gogan-Varolea", 10).some((r) => r.entity.id === one.id));
+  assert.equal(on(one.id).district, "raion-sighisoara");
 });
 
 test("the population figures of the census are not published", () => {
@@ -87,6 +87,23 @@ test("villages renamed in 1964 or merged in 1968 stand under today's place, with
     assert.ok(names(l.at(-2)).includes(today) && names(l.at(-2)).includes(village), `${village}: ${names(l.at(-2))}`);
   }
   const seat = new Map();
-  for (const l of table.slice(1)) if (l[6]) seat.set(l[6], (seat.get(l[6]) ?? new Set()).add(l.slice(0, 3).join()));
+  for (const l of table.slice(1)) if (l[6] && l[7] !== "part") seat.set(l[6], (seat.get(l[6]) ?? new Set()).add(l.slice(0, 3).join()));
   assert.ok([...seat.values()].every((c) => c.size === 1), "a village of today is in one commune");
+});
+
+test("places of 1956 found with Suciu's dictionary: under today's village, or linked to the place they joined", () => {
+  const table = readFileSync(new URL("../builders/tables/census_1956.csv", import.meta.url), "utf8").trim().split(/\r?\n/).map((l) => l.split(","));
+  const today = (commune, village) => table.find((l) => l[2] === commune && l[4] === village)[6];
+  const names = (id) => byId.get(id).names.map((n) => n.name);
+  for (const [commune, village, now] of [["Tășnad", "Moara-Banfi", "Valea Morii"], ["Arada", "Pîrciu", "Petreasa"], ["Mogoș", "Miclești", "Mogoș"], ["Cîmpeni", "Tomișești", "Tomușești"],
+    ["Ciugud", "Ciugud", "Ciugud"], ["Zam", "Cerbia", "Cerbia"], ["Sătmărel", "Sătmărel", "Sătmărel"], ["Lăzăreni", "Calca-Mare", "Calea Mare"], ["Ictar", "Ictar", "Ictar-Budinți"], ["Ictar", "Budinț", "Ictar-Budinți"]]) {
+    assert.ok(names(today(commune, village)).includes(now), `${village}: ${today(commune, village)}`);
+  }
+  assert.equal(today("Bocșa-Romînă", "Bocșa-Romînă"), today("Bocșa-Vasiovei", "Bocșa-Vasiovei"), "both are the town of Bocșa today");
+  const joined = new Map(JSON.parse(readFileSync(new URL("../site/data/links.json", import.meta.url), "utf8")).joined.map(([old, now, src]) => [old, [names(now)[0], src]]));
+  const rows = readFileSync(new URL("../builders/tables/joined_1956.csv", import.meta.url), "utf8").trim().split(/\r?\n/).length - 1;
+  const ids = file.entities.filter((e) => e.id.startsWith("h:sat-") && joined.has(e.id));
+  assert.equal(ids.length, rows, "every row of joined_1956.csv is a link");
+  assert.deepEqual(joined.get("h:sat-tufari-comuna-jupalnic-raion-orsova"), ["Orșova", "Romanian Wikipedia, Orșova"]);
+  assert.match(joined.get("h:sat-podgoria-comuna-osorheiu-raion-oradea")[1], /^Suciu II/);
 });

@@ -8,6 +8,9 @@ from common import STORE, plain, slug, sparql, write
 
 COMMUNE = {"Q659103", "Q16858213", "Q640364"}          # commune, town, municipality of Romania
 VILLAGE = {"Q532", "Q15921247", "Q34841063", "Q486972", "Q5084"}
+# Villages that the query or the filter below loses: Wikidata gives them another class, no Romanian name or no SIRUTA code.
+LOST = {"Q838463": "Sătmărel", "Q728846": "Valea Morii", "Q842962": "Cerbia", "Q747504": "Ictar-Budinți", "Q936124": "Ciugud", "Q137431016": "Venus", "Q669941": "Calea Mare"}
+NO_CODE = {"Q669941": "Q179588"}          # and its county
 TOWNS = {"Suceava", "Ocnele Mari", "Băile Govora", "Băile Olănești"}
 ROMANIA = {"ro": "România", "hu": "Románia", "de": "Rumänien", "en": "Romania", "tr": "Romanya", "crh": "Romaniya", "rmy": "Rumuniya", "he": "רומניה"}
 CAPITAL = "h:municipiul-bucuresti"
@@ -25,18 +28,19 @@ def counties():
 def load(quiet=False):
     """{qid: {level, name, siruta, coord, parents, county, names: {lang: [names]}}}"""
     items = {}
-    for county, title in sorted(counties().items()):
-        scope = f"?v wdt:P131+ wd:{county} ; wdt:P843 ?s ."
-        facts = sparql(f"wikidata/{county}-items.json", f"""SELECT ?v ?s ?c ?p ?k WHERE {{ {scope}
+    scopes = [(c, t, c, f"?v wdt:P131+ wd:{c} ; wdt:P843 ?s .") for c, t in sorted(counties().items())]
+    scopes += [(c, q, q, f"VALUES ?v {{ wd:{q} }} OPTIONAL {{ ?v wdt:P843 ?s }}") for q, c in NO_CODE.items()]
+    for county, title, file, scope in scopes:
+        facts = sparql(f"wikidata/{file}-items.json", f"""SELECT ?v ?s ?c ?p ?k WHERE {{ {scope}
           OPTIONAL {{ ?v wdt:P625 ?c }} OPTIONAL {{ ?v wdt:P131 ?p }} ?v wdt:P31 ?k . }}""")
         langs = ",".join(f'"{l}"' for l in LANGUAGES)
-        names = sparql(f"wikidata/{county}-names.json", f"""SELECT ?v ?n ?t WHERE {{ {scope}
+        names = sparql(f"wikidata/{file}-names.json", f"""SELECT ?v ?n ?t WHERE {{ {scope}
           {{ ?v rdfs:label ?n BIND("label" AS ?t) }} UNION {{ ?v skos:altLabel ?n BIND("alias" AS ?t) }} FILTER(lang(?n) IN ({langs})) }}""")
         for r in facts:
             q = r["v"].rsplit("/", 1)[-1]
             it = items.setdefault(q, {"classes": set(), "parents": set(), "coords": set(), "siruta": set(), "county": county, "label": None, "names": defaultdict(list)})
             it["classes"].add(r["k"].rsplit("/", 1)[-1])
-            it["siruta"].add(r["s"])
+            if "s" in r: it["siruta"].add(r["s"])
             if "p" in r: it["parents"].add(r["p"].rsplit("/", 1)[-1])
             if m := re.fullmatch(r"Point\(([-\d.]+) ([-\d.]+)\)", r.get("c", "")): it["coords"].add((round(float(m[2]), 5), round(float(m[1]), 5)))
         for r in sorted(names, key=lambda r: (r["t"] != "label", r["n"])):
@@ -46,6 +50,10 @@ def load(quiet=False):
             if r["n@"] == "ro" and r["t"] == "label": it["label"] = name
             if name not in it["names"][r["n@"]]: it["names"][r["n@"]].append(name)
         if not quiet: print(f"wikidata {title}: {len(facts)} rows, {len(names)} names", flush=True)
+    for q, name in LOST.items():
+        if q not in items: raise SystemExit(f"wikidata: {name} ({q}) is gone")
+        items[q]["classes"].add("Q532"); items[q]["label"] = name
+        if name not in items[q]["names"]["ro"]: items[q]["names"]["ro"].insert(0, name)
     for it in items.values(): it["level"] = "commune" if it["classes"] & COMMUNE else "village"
     items = {q: it for q, it in items.items() if it["label"] and it["classes"] & (COMMUNE | VILLAGE)}
     items["Q19660"] = capital()

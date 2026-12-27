@@ -29,7 +29,7 @@ Alba,27,Cicău,rural,Cicău,yes,3,siruta:5773,name
 Alba,28,Cioara,rural,Cioara,yes,3,siruta:7053,renamed
 Alba,29,Cisteiul-de-Mureș,rural,Cisteiul-de-Mureș,yes,3,siruta:1838,name
 Alba,30,Ciuciu,rural,Ciuciu,yes,3,siruta:6093,renamed
-Alba,31,Ciugud,rural,Ciugud,yes,3,h:sat-ciugud-comuna-ciugud-raion-alba,name
+Alba,31,Ciugud,rural,Ciugud,yes,3,siruta:1080,name
 Alba,32,Ciugudul-de-Jos,rural,Ciugudul-de-Jos,yes,3,siruta:8176,name
 Alba,33,Ciugudul-de-Sus,rural,Ciugudul-de-Sus,yes,3,siruta:8185,name
 Alba,34,Cib,rural,Cib,yes,3,siruta:2354,name
@@ -1931,7 +1931,7 @@ Bihor,61,Butani,rural,Butani,yes,49,siruta:30087,name
 Bihor,62,Cacuciul-Nou,rural,Cacuciul-Nou,yes,49,siruta:30096,name
 Bihor,63,Cacuciul-Vechi,rural,Cacuciul-Vechi,yes,49,siruta:27230,name
 Bihor,64,Cadea,rural,Cadea,yes,49,siruta:30933,name
-Bihor,65,Calea-Mare,rural,Calea-Mare,yes,49,h:sat-calca-mare-comuna-lazareni-raion-oradea,spelling
+Bihor,65,Calea-Mare,rural,Calea-Mare,yes,49,wikidata:Q669941,name
 Bihor,66,Canaceu,rural,Canaceu,yes,49,siruta:27454,spelling
 Bihor,67,Căbești,rural,Căbești,yes,49,siruta:28086,name
 Bihor,68,Călacea,rural,Călacea,yes,49,siruta:30247,name
@@ -3720,8 +3720,8 @@ Caraș,7,Berzeasca,rural,Berzeasca,yes,99,siruta:51458,spelling
 Caraș,8,Berzovia,rural,Berzovia,yes,99,siruta:51519,name
 Caraș,9,Bigăr,rural,Bigăr,yes,99,siruta:51467,name
 Caraș,10,Biniș,rural,Biniș,yes,99,siruta:52678,name
-Caraș,11,Bocșa Montană,rural,Bocșa Montană,yes,99,siruta:50978,other name
-Caraș,12,Bocșa Română,rural,Bocșa Română,yes,99,h:sat-bocsa-romina-comuna-bocsa-romana-raion-resita,name
+Caraș,11,Bocșa Montană,rural,Bocșa Montană,yes,99,siruta:50978,part
+Caraș,12,Bocșa Română,rural,Bocșa Română,yes,99,siruta:50978,part
 Caraș,13,Bogodinț,rural,Bogodinț,yes,99,siruta:53817,name
 Caraș,14,Borloveni Noi,rural,Borloveni Noi,yes,99,siruta:53595,name
 Caraș,15,Borloveni Vechi,rural,Borloveni Vechi,yes,99,siruta:53602,name
@@ -6076,14 +6076,14 @@ Făgăraș,66,Șinca Veche,rural,Șinca Veche,yes,172,siruta:41863,name
 Făgăraș,67,Soarș,rural,Soarș,yes,172,siruta:41952,name
 Făgăraș,68,Sona,rural,Sona,yes,172,siruta:41453,name
 Făgăraș,69,Somărtin,rural,Somărtin,yes,172,siruta:144447,name
-Făgăraș,70,Telechi Recea,rural,Telechi Recea,yes,172,siruta:41747,other name
+Făgăraș,70,Telechi Recea,rural,Telechi Recea,yes,172,siruta:41747,part
 Făgăraș,71,Ticușul Vechi,rural,Ticușul Vechi,yes,172,siruta:42085,name
 Făgăraș,72,Toarcla,rural,Toarcla,yes,172,siruta:40848,name
 Făgăraș,73,Toderița,rural,Toderița,yes,172,siruta:41462,name
 Făgăraș,74,Ucea-de-Jos,rural,Ucea-de-Jos,yes,172,siruta:42110,name
 Făgăraș,75,Ucea-de-Sus,rural,Ucea-de-Sus,yes,172,siruta:42147,name
 Făgăraș,76,Vad,rural,Vad,yes,172,siruta:41845,name
-Făgăraș,77,Vaida Recea,rural,Vaida Recea,yes,172,h:sat-vaida-recea-comuna-vaida-recea-raion-fagaras,name
+Făgăraș,77,Vaida Recea,rural,Vaida Recea,yes,172,siruta:41747,part
 Făgăraș,78,Văleni,rural,Văleni,yes,172,siruta:41337,name
 Făgăraș,79,Veneția-de-Jos,rural,Veneția-de-Jos,yes,173,siruta:41603,name
 Făgăraș,80,Veneția-de-Sus,rural,Veneția-de-Sus,yes,173,siruta:41612,name
@@ -7001,7 +7001,7 @@ Hunedoara,92,Câmpuri Surduc,rural,Câmpuri Surduc,yes,196,siruta:89749,name
 Hunedoara,93,Cârjiți,rural,Cârjiți,yes,196,siruta:86758,name
 Hunedoara,94,Cârnești,rural,Cârnești,yes,196,siruta:91642,name
 Hunedoara,95,Cerbăl,rural,Cerbăl,yes,196,siruta:89160,name
-Hunedoara,96,Cerbia,rural,Cerbia,yes,196,h:sat-cerbia-comuna-zam-raion-ilia,name
+Hunedoara,96,Cerbia,rural,Cerbia,yes,196,siruta:92220,name
 Hunedoara,97,Cerișor,rural,Cerișor,yes,196,siruta:90084,name
 Hunedoara,98,Cerna,rural,Cerna,yes,196,h:sat-cerna-comuna-teliuc-raion-hunedoara,name
 Hunedoara,99,Cerul Băcăinți,rural,Cerul Băcăinți,yes,196,siruta:3850,name
@@ -12240,7 +12240,7 @@ Sălaj,251,Șoimuș,rural,Șoimuș,yes,345,siruta:142765,name
 Sălaj,252,Șumal,rural,Șumal,yes,345,siruta:141991,name
 Sălaj,253,Tarcea,rural,Tarcea,yes,345,siruta:31574,name
 Sălaj,254,Tămășești,rural,Tămășești,yes,345,siruta:107074,name
-Sălaj,255,Tășnad,rural,Moara Bamfi,,345,h:sat-moara-banfi-comuna-tasnad-raion-tasnad,spelling
+Sălaj,255,Tășnad,rural,Moara Bamfi,,345,siruta:136704,renamed
 Sălaj,255,Tășnad,rural,Tășnad Blaju,,345,siruta:136651,other name
 Sălaj,255,Tășnad,rural,Tășnadul Nou,yes,345,h:sat-tasnadu-nou-comuna-tasnad-raion-tasnad,name
 Sălaj,256,Tihău,rural,Tihău,yes,345,siruta:142836,name
@@ -12448,7 +12448,7 @@ Satu Mare,165,Satulung,rural,Satulung,yes,353,siruta:108721,name
 Satu Mare,166,Satul-Nou-de-Jos,rural,Satul-Nou-de-Jos,yes,353,siruta:106390,name
 Satu Mare,167,Satul-Nou-de-Sus,rural,Satul-Nou-de-Sus,yes,353,siruta:106728,name
 Satu Mare,168,Sasar,rural,Sasar,yes,353,siruta:106452,name
-Satu Mare,169,Sătmărel,rural,Sătmărel,yes,353,h:sat-satmarel-comuna-satmarel-raion-satu-mare,name
+Satu Mare,169,Sătmărel,rural,Sătmărel,yes,353,siruta:136508,name
 Satu Mare,170,Săbișa,rural,Săbișa,yes,353,siruta:108981,name
 Satu Mare,171,Săcălășeni,rural,Săcălășeni,yes,353,siruta:108801,name
 Satu Mare,172,Sai,rural,Sai,,353,siruta:139321,name
@@ -14457,7 +14457,7 @@ Timiș-Torontal,25,Bodrogul-Nou,rural,Bodrogul-Nou,yes,421,siruta:10845,name
 Timiș-Torontal,26,Brestovăț,rural,Brestovăț,yes,421,siruta:156160,name
 Timiș-Torontal,27,Bucovăț,rural,Albina,,421,siruta:157852,name
 Timiș-Torontal,27,Bucovăț,rural,Bucovăț,yes,421,siruta:158421,name
-Timiș-Torontal,28,Budinț,rural,Budinț,yes,421,h:sat-budint-comuna-ictar-raion-lugoj,name
+Timiș-Torontal,28,Budinț,rural,Budinț,yes,421,siruta:158993,part
 Timiș-Torontal,29,Bulgăruș,rural,Bulgăruș,yes,421,siruta:157479,name
 Timiș-Torontal,30,Butin,rural,Butin,yes,421,siruta:157120,name
 Timiș-Torontal,31,Buzad,rural,Buzad,yes,421,siruta:156062,name
@@ -14548,7 +14548,7 @@ Timiș-Torontal,112,Iecia-Mică,rural,Iecia-Mică,yes,425,siruta:156240,spelling
 Timiș-Torontal,113,Igriș,rural,Igriș,yes,425,siruta:158751,name
 Timiș-Torontal,114,Iohanisfeld,rural,Iohanisfeld,yes,425,siruta:159160,name
 Timiș-Torontal,115,Iosifălău,rural,Iosifălău,yes,425,siruta:159008,name
-Timiș-Torontal,116,Iotar,rural,Iotar,yes,425,h:sat-ictar-comuna-ictar-raion-lugoj,spelling
+Timiș-Torontal,116,Iotar,rural,Iotar,yes,425,siruta:158993,part
 Timiș-Torontal,117,Ivanda,rural,Ivanda,yes,425,siruta:157344,name
 Timiș-Torontal,118,Izvin,rural,Izvin,yes,425,siruta:158350,name
 Timiș-Torontal,119,Jadani,rural,Jadani,yes,425,siruta:158047,other name
