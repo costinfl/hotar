@@ -18,6 +18,14 @@ export function keys(name) {
   return [...out].filter(Boolean);
 }
 
+/** Puts today's Romanian name of each place before its older ones: join() keeps the names in the order of the files, 1904 first. */
+export function todayFirst(data, today) {
+  const byId = new Map(data.entities.map((e) => [e.id, e]));
+  for (const { id, level, names } of today.entities) {
+    const now = level === "village" && names.find((n) => n.lang === "ro"), e = now && byId.get(data.alias.get(id) ?? id);
+    if (e) e.names.sort((a, b) => (b.lang === "ro" && b.name === now.name) - (a.lang === "ro" && a.name === now.name));
+  }
+}
 /** entities → a function (text, limit) → [{ entity, name }], best first: whole name, then beginning, then inside. */
 export function searcher(entities, weight = () => 0) {
   const rows = entities.flatMap((entity) => entity.names.flatMap((n) => keys(n.name).map((k) => ({ k, entity, name: n.name }))));

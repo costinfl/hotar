@@ -1,6 +1,6 @@
 import { LEVELS, changeRange, holds, unitsOn, nearestTo, join } from "./resolve.js";
 import { timeline } from "./timeline.js";
-import { fold, searcher } from "./search.js";
+import { fold, searcher, todayFirst } from "./search.js";
 import { I18N } from "./i18n.js";
 
 const $ = (id) => document.getElementById(id);
@@ -84,6 +84,7 @@ async function load() {
   const of = (what) => index.files.filter((f) => f.what === what);
   const [links, base, lines, zones, ...files] = await Promise.all([get(index.links), ...["base", "borders", "areas"].map((w) => Promise.all(of(w).map((f) => get(f.path)))), ...of("units").map((f) => get(f.path))]);
   data = join(files, links.same);
+  todayFirst(data, files[of("units").findIndex((f) => f.path === "wikidata/today.json")]);
   for (const f of [...base, ...lines, ...zones]) Object.assign(data.sources, f.sources);
   byId = new Map(data.entities.map((e) => [e.id, e]));
   below = new Map(); above = new Map();
