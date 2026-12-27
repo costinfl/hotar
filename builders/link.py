@@ -14,7 +14,8 @@ from wikidata import id_of
 
 def former():
     """Ids that were published once and are no longer in the data, for readers that kept them: tables/moved.csv. Its lines stay for good.
-    "moved": the same place under a new id. "absorbed": a village that is only a part of the place with the new id."""
+    "moved": the same place under a new id. "absorbed": a village that is only a part of the place with the new id
+    (merged into it, or one half of it: reason "part")."""
     rows = list(csv.DictReader(open(ROOT / "builders/tables/moved.csv", encoding="utf-8")))
     return {name: [[r["old"], r["new"], r["reason"]] for r in rows if r["kind"] == kind] for name, kind in (("moved", "same"), ("absorbed", "absorbed"))}
 

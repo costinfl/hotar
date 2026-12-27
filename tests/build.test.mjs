@@ -123,6 +123,9 @@ test("former ids lead to a place in the data", () => {
   for (const [old] of [...moved, ...absorbed]) { assert.ok(!present.has(old), `${old} is in the data`); for (const id of ends(old)) assert.ok(present.has(id), `${old} → ${id}`); }
   assert.equal(new Set([...moved, ...absorbed].map(([old]) => old)).size, 1771, "add to this number, never take away");
   assert.deepEqual(moved.filter(([old]) => absorbed.some(([o]) => o === old)), []);
+  // half a village of today is not that village: issue 2
+  assert.deepEqual(moved.filter((l) => l[2] === "part"), []);
+  assert.ok(absorbed.some(([old]) => old === "h:sat-isvoru-din-fata-comuna-creteni-judet-valcea"));
 });
 
 test("two communes never share an id, and two of today's never lead to one entry", () => {
