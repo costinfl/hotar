@@ -75,7 +75,8 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] 21 February 1956, all of Romania, from the census ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] 15 July 1931, all territories, from the ministry's table of communes ([docs/sources-1930.md](docs/sources-1930.md))
 - [x] Caliacra and Durostor 1931: the villages renamed in 1942 ([docs/sources-1930.md](docs/sources-1930.md))
-- [ ] The 1516 places of 1931 not found today (31 of them deserted): by hand, in `builders/tables/communes_1931.csv`
+- [x] Bessarabia 1931: the villages renamed or merged since 1945, in Moldova ([docs/sources-1930.md](docs/sources-1930.md))
+- [ ] The 1254 places of 1931 not found today (44 of them deserted): by hand, in `builders/tables/communes_1931.csv`
 - [ ] The 784 places of 1956 not found today: by hand, in `builders/tables/census_1956.csv`
 - [x] The years around 1956, only where an article on ro.wikipedia states them (own file, CC BY-SA)
 

@@ -27,7 +27,7 @@ Result: `builders/tables/communes_1931.csv`, one row for each village; `builders
 2. The reading that most agree on was kept, helped by the known names of the county. About 4,400 of the 16,040 village names of the main
    table were compared by eye with the scan: all that have no match today, that matched only by a similar spelling, or that only one reading had.
    The supplement was read by eye. The other names were not looked at one by one, so a wrong letter here and there is possible.
-3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 14,836 of 16,352 are matched.
+3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 15,098 of 16,352 are matched.
 4. Caliacra and Durostor, where Bulgaria renamed most villages in 1942, were matched again from the lists of changes described below.
 
 Names are as printed, also where the print has a slip (*Rârzeiu* for Bârzeiu, *Domniu* for Domnin). One was corrected: commune 100 of Dolj, Măceșu-de-Sus,
@@ -50,6 +50,26 @@ Thirteen matches made earlier from similar names were wrong and are corrected. 2
 1930s that the lists do not name (*Brâncoveanu*, *Cloșca*, *Prisăcani*), and a few whose name could be more than one village (*Orta-Mahle*).
 Articles, all "община", as of these revisions: [Балчик](https://bg.wikipedia.org/w/index.php?oldid=13014404), [Генерал Тошево](https://bg.wikipedia.org/w/index.php?oldid=13014407), [Добрич-селска](https://bg.wikipedia.org/w/index.php?oldid=13018361), [Каварна](https://bg.wikipedia.org/w/index.php?oldid=13000060), [Крушари](https://bg.wikipedia.org/w/index.php?oldid=12915301), [Тервел](https://bg.wikipedia.org/w/index.php?oldid=13000042), [Добрич](https://bg.wikipedia.org/w/index.php?oldid=13018332), [Шабла](https://bg.wikipedia.org/w/index.php?oldid=13018364), [Исперих](https://bg.wikipedia.org/w/index.php?oldid=13018389), [Кубрат](https://bg.wikipedia.org/w/index.php?oldid=13018390), [Алфатар](https://bg.wikipedia.org/w/index.php?oldid=13014394), [Главиница](https://bg.wikipedia.org/w/index.php?oldid=13014395), [Дулово](https://bg.wikipedia.org/w/index.php?oldid=13018354), [Кайнарджа](https://bg.wikipedia.org/w/index.php?oldid=13018346), [Силистра](https://bg.wikipedia.org/w/index.php?oldid=13014398), [Ситово](https://bg.wikipedia.org/w/index.php?oldid=12998253), [Тутракан](https://bg.wikipedia.org/w/index.php?oldid=12998252).
 To check against, not seen: N. Michev and P. Koledarov, *Речник на селищата и селищните имена в България 1878–1987*, Sofia 1989.
+
+### Bessarabia: the villages renamed or merged since 1945
+*Молдавская ССР: Административно-территориальное устройство*, the official handbook of the Presidium of the Supreme Soviet, state on
+1 April 1988, Chișinău 1988 ([scan](https://archive.org/details/moldavskaia_ssr_1988_god)), lists the settlements renamed from 1945 to 1988
+(pp. 140–144) and those merged or removed from September 1957 to 1988 (pp. 145–163). Both lists were read by eye.
+Only the facts are used; neither the scan nor its text is republished. It is silent on places removed before September 1957 and on Ukraine.
+
+| `match` | Places | Meaning |
+|---|---|---|
+| `renamed` | 28 | the same village under a new name, by the handbook; some have since taken another or the old name again |
+| `merged` | 74 | later merged into another village, by the handbook; it has that village's point, except 8 whose new village was in another commune in 1931 |
+| `deserted` | 13 | removed by the handbook without a successor; no point on the map |
+| `part` | 27 | two entries of 1931 (*-Sat* and *-Târg*, *-Noui* and *-Vechi*) are one village today |
+| `far` | 5 | the same name, but today's point is 11 to 32 km from the rest of the commune |
+| `by hand` | 139 | no list says so: a village within about 7 km (most within 4), or for single-village communes elsewhere in the county, has the same name in another form, often the Russian one (*Vladimirești*, Vladimireuca; *Cepcui*, Cupcui). The least certain group |
+
+The figures are for this step only. Of the 266 places linked or corrected, 261 lie in the county of 1931 on the map of 1930; the other 5 are near a border or
+have a doubtful point in today's data. Four older matches were wrong: *Izvoare* (Braniștea) and *Ștefănești* (Baimaz) have no match now, *Valea Perjei*
+(Ecaterineanca) and *Mărculești-Sat* have another. 332 places of the nine counties stay open: hamlets and estates (*Conac Mimi*, *Cuza-Vodă*), monasteries, and names
+that fit two villages (*Rediu*). The 77 of Cetatea Albă and Ismail lie mostly in Ukraine and were hardly looked at.
 
 ### Checked against the printed totals
 For 60 of the 71 counties the communes and villages equal the "Recapitulație". For the others the rows were counted again on the scan, and they

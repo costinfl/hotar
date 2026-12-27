@@ -90,3 +90,17 @@ test("Caliacra and Durostor: old names are kept with today's village, deserted v
   const at1930 = new Map(read("rohgis/1930.json").claims.flatMap((c) => c.child.map((k) => [k, c.parent])));
   for (const l of south) if (l[3] === "rural" && l.at(-2).startsWith("ekatte:")) assert.ok(at1930.get(l.at(-2))?.endsWith(`-${l[0].toLowerCase()}`), l.join());
 });
+
+test("Bessarabia: villages renamed or merged since 1945 are found, and no village of today is in two communes", () => {
+  const today = (commune, village) => table.find((l) => l[2] === commune && l[4] === village).at(-2);
+  assert.equal(today("Slobozia", "Chizil"), "cuatm:8501000", "Ștefan Vodă");
+  assert.equal(today("Drochia", "Ghica-Vodă"), "cuatm:3621000", "Miciurin");
+  assert.equal(today("Cărpineni", "Topor"), today("Cărpineni", "Cărpineni"), "merged");
+  assert.equal(today("Ecaterineanca", "Valea Perjei"), "cuatm:2931000", "not its namesake in Taraclia");
+  const counties = ["Bălți", "Cahul", "Cetatea Albă", "Hotin", "Ismail", "Lăpușna", "Orhei", "Soroca", "Tighina"];
+  const at = new Map();
+  for (const l of table) if (counties.includes(l[0]) && l.at(-2)) {
+    assert.equal(at.get(l.at(-2)) ?? l[0] + l[2], l[0] + l[2], l.join());
+    at.set(l.at(-2), l[0] + l[2]);
+  }
+});
