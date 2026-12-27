@@ -329,6 +329,7 @@ function chain(id) {
   let conflict = false;
   for (const level of UNITS.slice(UNITS.indexOf(e.level) + 1)) {
     if (level === "region" && !now.region) continue;
+    if (level === "commune" && !now.commune && day < "1864" && now.state?.some((u) => u.id === "h:tara-romaneasca")) continue;      // no communes in Wallachia before the law of 1864
     if (level === "district" && !now.district && day >= "1968-12-20" && now.state?.some((u) => ["h:rsr", "h:romania"].includes(u.id))) continue;      // Romania has none since law 2/1968
     const dd = el("dd"), through = !own.has(level) && now[level];
     if (through) { dd.append(...through.map((u) => el("div", {}, unitButton(u.id), cite(u.src), gloss(u.id))), el("div", { className: "note" }, t("throughPlaces"))); list.append(el("div", {}, el("dt", {}, t(level)), dd)); continue; }

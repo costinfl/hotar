@@ -77,6 +77,9 @@ depend on them.
 
 ### 4. Village-level depth
 Transcribed from published lists (laws, censuses, indexes of communes), one county and one year at a time.
+- [x] 1831, Wallachia: plasă and county from the census ([docs/sources-1831.md](docs/sources-1831.md))
+- [ ] The 798 villages of 1831 without a match: by hand, in `builders/tables/catagrafie_1831.csv`
+- [ ] The same for Moldavia: a census or list of villages by ținut and ocol before 1859
 - [x] 21 February 1956, all of Romania, from the census ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] 15 July 1931, all territories, from the ministry's table of communes ([docs/sources-1930.md](docs/sources-1930.md))
 - [x] Caliacra and Durostor 1931: the villages renamed in 1942 ([docs/sources-1930.md](docs/sources-1930.md))
