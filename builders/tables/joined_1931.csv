@@ -2,10 +2,12 @@ county,commune,village,into,today,source
 Arad,Aradul-Nou,Aradul-Nou,Arad,siruta:9271,"Suciu I, p. 42"
 Arad,Comlăuș,Comlăuș,Sântana,siruta:12108,"Suciu I, p. 163"
 Arad,Hodoș Bodrog,Hodoș Bodrog,Bodrogu Vechi,siruta:11600,"Suciu I, p. 292"
+Arad,Iosășel,Iosășel,Gurahonț,siruta:10952,Law 2/1968
 Arad,Murășel,Murășel,Arad,siruta:9271,"Romanian Wikipedia, Arad"
 Arad,Pădureni,Pădureni,Chișineu-Criș,siruta:9468,"Suciu II, p. 28"
 Arad,Păulișul-Nou,Păulișul-Nou,Păuliș,siruta:11548,"Suciu II, p. 32"
 Arad,Sânicolaul Mic,Sânicolaul Mic,Arad,siruta:9271,"Suciu II, p. 131"
+Arad,Vinești,Vinești,Săvârșin,siruta:11851,Law 2/1968
 Bihor,Cărbunari,Cărbunari,Budureasa,siruta:27855,"Suciu I, p. 127"
 Bihor,Episcopia Bihorului,Episcopia Bihorului,Oradea,siruta:26573,"Suciu I, p. 219"
 Bihor,Seleuș,Seleuș,Oradea,siruta:26573,"Suciu II, p. 115"
@@ -21,31 +23,56 @@ Ciuc,Cioboteni,Cioboteni,Miercurea Ciuc,siruta:83339,"Suciu I, p. 149"
 Ciuc,Sumuleu,Sumuleu,Miercurea Ciuc,siruta:83339,"Suciu II, p. 178"
 Ciuc,Toplița Ciuc,Toplița Ciuc,Miercurea Ciuc,siruta:83339,"Suciu II, p. 201"
 Cluj,Ghiriș,Ghiriș,Câmpia Turzii,siruta:55366,"Suciu I, p. 260"
+Cluj,Jucul de-Jos,Jucul de-Jos,Jucu de Sus,siruta:58268,Law 2/1968
 Cluj,Someșeni,Someșeni,Cluj,siruta:54984,"Suciu II, p. 140"
+Cluj,Zam,Zam,Sâncraiu,siruta:59443,Law 2/1968
 Dolj,Bariera-Vâlcii,Bariera-Vâlcii,Craiova,siruta:69919,"Romanian Wikipedia, Craiova"
 Făgăraș,Galați,Galați,Făgăraș,siruta:40287,"Suciu I, p. 250"
+Hunedoara,Barul-Mic,Barul-Mic,Baru,siruta:88001,Law 2/1968
 Hunedoara,Bărbătenii-de-Sus,Bărbătenii-de-Sus,Lupeni,siruta:87068,"Suciu I, p. 64"
+Hunedoara,Băuțarul Inferior,Băuțarul Inferior,Băuțar,siruta:51341,Law 2/1968
+Hunedoara,Gruelaci,Gruelaci,Dealu Mare,siruta:91955,Law 2/1968
 Hunedoara,Jiu Coroești,Jiu Coroești,Vulcan,siruta:87184,"Suciu I, p. 318"
 Hunedoara,Poiana-Valea-Iepi,Poiana-Valea-Iepi,Poiana,siruta:87923,"Suciu II, p. 52"
+Ilfov,Dudești-Cioplea,Titan,București,siruta:179132,"Wikidata, Q636973"
+Mureș,Sântana-Nirajului,Sântana-Nirajului,Miercurea Nirajului,siruta:118290,Law 2/1968
+Mureș,Sântandrei,Sântandrei,Miercurea Nirajului,siruta:118290,Law 2/1968
 Năsăud,Jidovița,Jidovița,Năsăud,siruta:32553,"Suciu I, p. 317"
 Odorhei,Beclean,Beclean,Odorheiu Secuiesc,siruta:83142,"Suciu I, p. 66"
 Odorhei,Cădișeni,Cădișeni,Odorheiu Secuiesc,siruta:83142,"Suciu I, p. 123"
-Sălaj,Ortelec,Ortelec,Zalău,siruta:139713,"Suciu II, p. 20"
-Sălaj,Petenia,Petenia,Horoatu Crasnei,siruta:141544,Law 2/1968
 Satu Mare,Ferneziu,Ferneziu,Baia Mare,siruta:106327,"Romanian Wikipedia, Baia Mare"
+Severin,Armadia,Armadia,Tapia,siruta:155387,Law 2/1968
 Severin,Caransebeșul-Nou,Caransebeșul-Nou,Caransebeș,siruta:51029,"Suciu I, p. 121"
+Severin,Sâlha,Sâlha,Coșteiu,siruta:156482,Law 2/1968
+Severin,Tufări-Comarnic,Tufări-Comarnic,Orșova,siruta:110072,"Romanian Wikipedia, Orșova"
 Sibiu,Gușterița,Gușterița,Sibiu,siruta:143469,"Suciu I, p. 276"
 Sibiu,Turnișor,Turnișor,Sibiu,siruta:143469,"Suciu II, p. 208"
+Someș,Cesari,Cesari,Sântioana,siruta:59871,Law 2/1968
+Someș,Ghiolț,Ghiolț,Țaga,siruta:59835,Law 2/1968
 Suceava,Burdujeni,Burdujeni,Suceava,siruta:146272,"Romanian Wikipedia, Suceava"
 Suceava,Ițcani-Gara,Ițcani-Gara,Suceava,siruta:146272,"Romanian Wikipedia, Suceava"
 Suceava,Ițcanii-Noui,Ițcanii-Noui,Suceava,siruta:146272,"Romanian Wikipedia, Suceava"
-Târnava Mică,Boziaș,Boziaș,Târnăveni,siruta:114934,"Suciu I, p. 99"
+Sălaj,Baianul Crasnei,Baianul Crasnei,Cizer,siruta:140556,Law 2/1968
+Sălaj,Doba Mică,Doba Mică,Doba,siruta:140985,Law 2/1968
+Sălaj,Ortelec,Ortelec,Zalău,siruta:139713,"Suciu II, p. 20"
+Sălaj,Petenia,Petenia,Horoatu Crasnei,siruta:141544,Law 2/1968
+Sălaj,Ponița,Ponița,Hurez,siruta:141553,Law 2/1968
 Teleorman,Păuleasca,Alexandrina,Frumoasa,siruta:153008,"Romanian Wikipedia, Comuna Frumoasa, Teleorman"
+Timiș-Torontal,Colonia Mică,Colonia Mică,Gelu,siruta:159231,Law 2/1968
 Timiș-Torontal,Fratelia,Fratelia,Timișoara,siruta:155252,"Suciu I, p. 246"
 Timiș-Torontal,Freidorf,Freidorf,Timișoara,siruta:155252,"Suciu I, p. 246"
 Timiș-Torontal,Ghiroda,Crișana,Timișoara,siruta:155252,"Suciu I, p. 176"
 Timiș-Torontal,Sânnicolaul-German,Sânnicolaul-German,Sânnicolau Mare,siruta:155537,"Suciu II, p. 131"
+Timiș-Torontal,Sânpetrul-Nou,Sânpetrul-Nou,Sânpetru Mare,siruta:158742,Law 2/1968
+Trei Scaune,Cernatul-de-Sus,Cernatul-de-Sus,Cernat,siruta:64201,Law 2/1968
+Trei Scaune,Comolău,Comolău,Reci,siruta:64782,Law 2/1968
+Trei Scaune,Eresteghiu,Eresteghiu,Moacșa,siruta:64577,Law 2/1968
+Trei Scaune,Pava,Pava,Zăbala,siruta:65057,Law 2/1968
 Trei Scaune,Ruseni,Ruseni,Târgu Secuiesc,siruta:63759,"Suciu II, p. 89"
+Trei Scaune,Săsăuși,Săsăuși,Lunga,siruta:63768,Law 2/1968
+Trei Scaune,Tinoasa,Tinoasa,Lunga,siruta:63768,Law 2/1968
 Turda,Oprișani,Oprișani,Turda,siruta:55268,"Suciu II, p. 17"
 Turda,Oprișani,Oprișani,Turda,siruta:55268,"Suciu II, p. 17"
-Ilfov,Dudești-Cioplea,Titan,București,siruta:179132,"Wikidata, Q636973"
+Târnava Mare,Calvasăr,Calvasăr,Șeica Mare,siruta:145676,Law 2/1968
+Târnava Mică,Boziaș,Boziaș,Târnăveni,siruta:114934,"Suciu I, p. 99"
+Târnava Mică,Domald,Domald,Viișoara,siruta:120227,Law 2/1968

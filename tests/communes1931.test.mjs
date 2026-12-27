@@ -128,7 +128,8 @@ test("a suburb that joined a town keeps its own place, and the note names the to
   const note = (village) => file.claims.find((c) => c.child.some((id) => id.startsWith(`h:sat-${village}-comuna-`)) && /^Later joined/.test(c.note ?? ""))?.note;
   assert.equal(note("gusterita"), "Later joined to Sibiu (Suciu I, p. 276).");
   assert.equal(note("burdujeni"), "Later joined to Suceava (Romanian Wikipedia, Suceava).");
-  assert.equal(file.claims.filter((c) => /^Later joined/.test(c.note ?? "")).length, 50);
+  assert.equal(file.claims.filter((c) => /^Later joined/.test(c.note ?? "")).length, 77);
+  assert.equal(note("comolau"), "Later joined to Reci (Law 2/1968).");
 });
 
 test("places of one name in one county are told apart", () => {
@@ -136,4 +137,7 @@ test("places of one name in one county are told apart", () => {
   assert.deepEqual([today("Târnava Mare", "Alma"), today("Târnava Mică", "Alma")], ["siruta:145122", "siruta:144018"]);
   assert.deepEqual([today("Bihor", "Borș"), today("Bihor", "Borșia")], ["siruta:27640", "siruta:30899"]);
   assert.deepEqual([today("Hunedoara", "Vălișoara"), today("Hunedoara", "Parcurea")], ["siruta:91946", "siruta:87978"]);
+  assert.deepEqual([today("Alba", "Ciunga"), today("Alba", "Oarda-de-Jos")], ["siruta:1810", "siruta:1053"]);
+  assert.deepEqual([today("Someș", "Popteleac"), today("Sălaj", "Poptelec")], ["siruta:141296", "siruta:142168"]);
+  assert.deepEqual([today("Bihor", "Tăut"), today("Bihor", "Tăuteu"), today("Bihor", "Brusturi"), today("Teleorman", "Lița")], ["siruta:27427", "siruta:31663", "siruta:27766", "siruta:151772"]);
 });

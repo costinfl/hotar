@@ -35,7 +35,7 @@ Alba,33,Ciugudul-de-Sus,rural,Ciugudul-de-Sus,yes,3,siruta:8185,name
 Alba,34,Cib,rural,Cib,yes,3,siruta:2354,name
 Alba,35,Ciuguzel,rural,Ciuguzel,yes,3,siruta:5274,name
 Alba,36,Ciumbrud,rural,Ciumbrud,yes,3,siruta:1277,name
-Alba,37,Ciunga,rural,Ciunga,yes,3,,
+Alba,37,Ciunga,rural,Ciunga,yes,3,siruta:1810,other name
 Alba,38,Copand,rural,Copand,yes,3,siruta:6075,name
 Alba,39,Colțești,rural,Colțești,yes,3,siruta:6618,name
 Alba,40,Corna,rural,Corna,yes,3,siruta:6832,name
@@ -93,7 +93,7 @@ Alba,91,Mirăslău,rural,Mirăslău,yes,5,siruta:5764,name
 Alba,92,Mogoș,rural,Mogoș,yes,5,siruta:5835,name
 Alba,93,Noșlac,rural,Noșlac,yes,5,siruta:6057,name
 Alba,94,Nădăstia,rural,Nădăstia,yes,5,siruta:2372,name
-Alba,95,Oarda-de-Jos,rural,Oarda-de-Jos,yes,5,siruta:1810,spelling
+Alba,95,Oarda-de-Jos,rural,Oarda-de-Jos,yes,5,siruta:1053,part
 Alba,96,Oarda-de-Sus,rural,Oarda-de-Sus,yes,5,siruta:1053,part
 Alba,97,Obreja,rural,Obreja,yes,5,siruta:5737,name
 Alba,98,Ocna-Mureșului,rural,Ocna-Mureșului,yes,5,siruta:1801,name
@@ -306,7 +306,8 @@ Arad,148,Radna,rural,Radna,yes,13,siruta:9592,name
 Arad,149,Ranușa,rural,Ranușa,yes,13,siruta:11496,name
 Arad,150,Rădești,rural,Rădești,yes,13,siruta:9789,name
 Arad,151,Regele Carol,rural,Regele Carol,yes,13,siruta:10220,renamed
-Arad,152,Revetiș Cociuba,rural,Revetiș Cociuba,,13,,
+Arad,152,Revetiș,rural,Cociuba,,13,siruta:10729,name
+Arad,152,Revetiș,rural,Revetiș,yes,13,siruta:10747,name
 Arad,153,Roșia,rural,Roșia,yes,13,siruta:10756,name
 Arad,154,Roșia Nouă,rural,Roșia Nouă,yes,13,siruta:11717,name
 Arad,155,Rostoci,rural,Rostoci,yes,13,siruta:11824,name
@@ -1889,7 +1890,7 @@ Bihor,19,Băița,rural,Băița,yes,47,siruta:26948,name
 Bihor,20,Bălaia,rural,Bălaia,yes,47,siruta:31734,name
 Bihor,21,Băleiu,rural,Băleiu,yes,47,siruta:29788,spelling
 Bihor,22,Bălnaca,rural,Bălnaca,yes,47,siruta:31538,name
-Bihor,23,Bănești,rural,Bănești,yes,47,,
+Bihor,23,Bănești,rural,Bănești,yes,47,siruta:9958,by hand
 Bihor,24,Bârzești,rural,Bârzești,yes,47,siruta:9850,name
 Bihor,25,Beiușele,rural,Beiușele,yes,48,siruta:28969,name
 Bihor,26,Belejeni,rural,Belejeni,yes,48,siruta:29261,name
@@ -3733,7 +3734,7 @@ Caraș,20,Calina,rural,Calina,yes,99,siruta:52712,name
 Caraș,21,Carasova,rural,Carasova,yes,99,siruta:51813,name
 Caraș,22,Călnic,rural,Călnic,yes,99,siruta:50816,other name
 Caraș,23,Cărbunari,rural,Cărbunari,yes,99,siruta:51859,name
-Caraș,24,Cătunul Boziaș,rural,Cătunul Boziaș,yes,99,,
+Caraș,24,Cătunul Boziaș,rural,Cătunul Boziaș,yes,99,siruta:54127,by hand
 Caraș,25,Cârnecea,rural,Cârnecea,yes,100,siruta:54323,name
 Caraș,26,Câmpia,rural,Câmpia,yes,100,siruta:54136,name
 Caraș,27,Ciclova Română,rural,Ciclova Română,yes,100,siruta:51957,name
@@ -9899,7 +9900,7 @@ Odorhei,46,Dârjiu,rural,Dârjiu,yes,280,siruta:84399,name
 Odorhei,47,Dealul,rural,Dealul,yes,280,siruta:84273,name
 Odorhei,48,Dejuțiu,rural,Dejuțiu,yes,280,siruta:85172,name
 Odorhei,49,Dobeni,rural,Dobeni,yes,280,siruta:85181,name
-Odorhei,50,Dobeni,rural,Dobeni,yes,280,,
+Odorhei,50,Dobeni,rural,Dobeni,yes,280,siruta:64069,by hand
 Odorhei,51,Dumitreni,rural,Dumitreni,yes,280,siruta:115673,name
 Odorhei,52,Eliseni,rural,Eliseni,yes,280,siruta:85617,name
 Odorhei,53,Fâncel,rural,Fâncel,,281,siruta:84282,name
@@ -12184,7 +12185,7 @@ Sălaj,195,Plopiș,rural,Plopiș,yes,343,siruta:142346,name
 Sălaj,196,Plesca,rural,Plesca,yes,343,siruta:140565,name
 Sălaj,197,Ponița,rural,Ponița,yes,343,,merged
 Sălaj,198,Portița,rural,Portița,yes,343,siruta:139125,name
-Sălaj,199,Poptelec,rural,Poptelec,yes,343,siruta:141296,spelling
+Sălaj,199,Poptelec,rural,Poptelec,yes,343,siruta:142168,other name
 Sălaj,200,Pria,rural,Pria,yes,343,siruta:140574,name
 Sălaj,201,Prodănești,rural,Prodănești,yes,343,siruta:140752,name
 Sălaj,202,Preuteasa,rural,Preuteasa,yes,343,siruta:142989,spelling
@@ -12725,7 +12726,7 @@ Severin,,Lugoj,town,Lugoj,yes,479,siruta:155369,name
 Severin,,Caransebeș,town,Caransebeș,yes,479,siruta:51029,name
 Severin,,Orșova,town,Orșova,yes,479,siruta:110072,name
 Severin,,Jupalnic,suburban,Jupalnic,yes,479,h:sat-jupalnic-comuna-jupalnic-raion-orsova,by hand
-Severin,,Tufări-Comarnic,suburban,Tufări-Comarnic,yes,479,,
+Severin,,Tufări-Comarnic,suburban,Tufări-Comarnic,yes,479,,merged
 Sibiu,1,Alămor,rural,Alămor,yes,364,siruta:144811,name
 Sibiu,2,Alțina,rural,Alțina,yes,364,siruta:143897,name
 Sibiu,3,Aciliu,rural,Aciliu,yes,364,siruta:145514,name
@@ -12996,7 +12997,7 @@ Someș,177,Poiana-Botizii,rural,Poiana-Botizii,yes,374,siruta:107172,name
 Someș,178,Poiana-Blenchii,rural,Poiana-Blenchii,yes,374,siruta:142382,name
 Someș,179,Poiana-Porcului,rural,Poiana-Porcului,yes,374,siruta:106899,other name
 Someș,180,Poenița,rural,Poenița,yes,374,siruta:140137,name
-Someș,181,Popteleac,rural,Popteleac,yes,374,,
+Someș,181,Popteleac,rural,Popteleac,yes,374,siruta:141296,name
 Someș,182,Preluci,rural,Preluci,yes,374,siruta:141919,name
 Someș,183,Pruneni,rural,Pruneni,yes,374,siruta:55669,name
 Someș,184,Pruni,rural,Pruni,yes,374,siruta:56176,name
@@ -13467,7 +13468,7 @@ Târnava Mare,8,Archita,rural,Archita,yes,390,siruta:120272,name
 Târnava Mare,9,Ațel,rural,Ațel,yes,390,siruta:144009,name
 Târnava Mare,10,Bârghiș,rural,Bârghiș,yes,390,siruta:144241,name
 Târnava Mare,11,Beia,rural,Beia,yes,390,siruta:40786,name
-Târnava Mare,12,Bișa,rural,Bișa,yes,390,,
+Târnava Mare,12,Bișa,rural,Bișa,yes,390,siruta:116536,other name
 Târnava Mare,13,Biertan,rural,Biertan,yes,390,siruta:144205,name
 Târnava Mare,14,Boiu,rural,Boiu,yes,390,siruta:114630,name
 Târnava Mare,15,Boarta,rural,Boarta,yes,390,siruta:145685,name
@@ -14489,7 +14490,7 @@ Timiș-Torontal,56,Ciacova,rural,Ciacova,yes,422,siruta:156366,name
 Timiș-Torontal,57,Ciavoș,rural,Ciavoș,yes,422,siruta:157291,other name
 Timiș-Torontal,58,Clopodia,rural,Clopodia,yes,422,siruta:157380,name
 Timiș-Torontal,59,Colonia Bulgară,rural,Colonia Bulgară,yes,422,siruta:156749,name
-Timiș-Torontal,60,Colonia Mică,rural,Colonia Mică,yes,422,,
+Timiș-Torontal,60,Colonia Mică,rural,Colonia Mică,yes,422,,merged
 Timiș-Torontal,61,Comloșul-Mare,rural,Comloșul-Mare,yes,422,siruta:156446,name
 Timiș-Torontal,62,Comloșul-Mic,rural,Comloșul-Mic,yes,422,siruta:156455,name
 Timiș-Torontal,63,Comeat,rural,Comeat,yes,422,siruta:156080,name
@@ -14623,7 +14624,7 @@ Timiș-Torontal,186,Sânmartinul-Maghiar,rural,Sânmartinul-Maghiar,yes,428,siru
 Timiș-Torontal,187,Sânpetrul-Mic,rural,Sânpetrul-Mic,yes,428,siruta:159240,name
 Timiș-Torontal,188,Sânpetrul-German,rural,Sânpetrul-German,yes,428,siruta:11986,name
 Timiș-Torontal,189,Sânpetrul-Mare,rural,Sânpetrul-Mare,yes,428,siruta:158742,name
-Timiș-Torontal,190,Sânpetrul-Nou,rural,Sânpetrul-Nou,yes,428,,
+Timiș-Torontal,190,Sânpetrul-Nou,rural,Sânpetrul-Nou,yes,428,,merged
 Timiș-Torontal,191,Sânnicolaul-German,rural,Sânnicolaul-German,yes,428,,merged
 Timiș-Torontal,192,Sânnicolaul-Mare,rural,Sânnicolaul-Mare,yes,428,siruta:155537,name
 Timiș-Torontal,193,Sârbova,rural,Sârbova,yes,428,siruta:158305,name
@@ -15018,7 +15019,7 @@ Turda,77,Oprișani,rural,Oprișani,yes,443,,merged
 Turda,78,Orosia,rural,Orosia,yes,443,siruta:116475,name
 Turda,79,Papiu Ilarian,rural,Papiu Ilarian,yes,443,siruta:118646,name
 Turda,80,Pădureni,rural,Pădureni,yes,443,siruta:57261,name
-Turda,81,Petribaca,rural,Petribaca,yes,443,,merged
+Turda,81,Petribaca,rural,Petribaca,yes,443,siruta:116484,spelling
 Turda,82,Petreștii-de-Jos,rural,Petreștii-de-Jos,yes,443,siruta:58927,name
 Turda,83,Petreștii-de-Mijloc,rural,Petreștii-de-Mijloc,yes,443,siruta:58963,name
 Turda,84,Pietreștii-de-Sus,rural,Pietreștii-de-Sus,yes,443,siruta:58972,spelling

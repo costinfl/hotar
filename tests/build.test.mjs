@@ -121,7 +121,7 @@ test("former ids lead to a place in the data", () => {
   for (const [old, now] of [...moved, ...absorbed]) next.set(old, [...(next.get(old) ?? []), now]);
   const ends = (id, seen = []) => { assert.ok(!seen.includes(id), `a circle: ${id}`); return next.has(id) ? next.get(id).flatMap((n) => ends(n, [...seen, id])) : [id]; };
   for (const [old] of [...moved, ...absorbed]) { assert.ok(!present.has(old), `${old} is in the data`); for (const id of ends(old)) assert.ok(present.has(id), `${old} → ${id}`); }
-  assert.equal(new Set([...moved, ...absorbed].map(([old]) => old)).size, 1562, "add to this number, never take away");
+  assert.equal(new Set([...moved, ...absorbed].map(([old]) => old)).size, 1571, "add to this number, never take away");
   assert.deepEqual(moved.filter(([old]) => absorbed.some(([o]) => o === old)), []);
 });
 
