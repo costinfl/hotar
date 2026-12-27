@@ -152,7 +152,7 @@ renamed or no longer exist; `match` says "deserted" where a source says so.
 | Caraș | 2 | 125 | 127 | 107 |  |  |  | 1 | 19 (15%) |
 | Câmpulung | 4 | 39 | 49 | 45 |  |  |  | 2 | 2 (4%) |
 | Cernăuți | 4 | 95 | 100 |  |  | 80 |  |  | 20 (20%) |
-| Cetatea Albă | 1 | 105 | 213 |  | 12 | 140 |  |  | 61 (29%) |
+| Cetatea Albă | 1 | 105 | 211 |  | 13 | 155 |  |  | 43 (20%) |
 | Ciuc | 2 | 57 | 59 | 54 |  |  |  |  | 5 (8%) |
 | Cluj | 2 | 224 | 235 | 226 |  |  |  | 3 | 6 (3%) |
 | Constanța | 7 | 92 | 222 | 185 |  |  | 1 | 23 | 13 (6%) |
@@ -169,7 +169,7 @@ renamed or no longer exist; `match` says "deserted" where a source says so.
 | Ialomița | 3 | 123 | 211 | 167 |  |  |  | 36 | 8 (4%) |
 | Iași | 2 | 25 | 265 | 220 |  |  |  | 34 | 11 (4%) |
 | Ilfov | 2 | 138 | 445 | 246 |  |  |  | 166 | 33 (7%) |
-| Ismail | 5 | 59 | 79 |  | 5 | 58 |  |  | 16 (20%) |
+| Ismail | 5 | 59 | 79 |  | 5 | 61 |  |  | 13 (16%) |
 | Lăpușna | 2 | 86 | 235 |  | 196 |  |  |  | 39 (17%) |
 | Maramureș | 1 | 58 | 59 | 57 |  |  |  | 1 | 1 (2%) |
 | Mehedinți | 3 | 157 | 413 | 360 |  |  |  | 40 | 13 (3%) |
@@ -198,7 +198,7 @@ renamed or no longer exist; `match` says "deserted" where a source says so.
 | Târnava Mică | 3 | 132 | 135 | 119 |  |  |  | 4 | 12 (9%) |
 | Tecuci | 1 | 46 | 266 | 185 |  |  |  | 63 | 18 (7%) |
 | Teleorman | 4 | 135 | 213 | 155 |  |  |  | 45 | 13 (6%) |
-| Tighina | 2 | 76 | 240 |  | 145 | 16 |  |  | 79 (33%) |
+| Tighina | 2 | 76 | 240 |  | 145 | 27 |  |  | 68 (28%) |
 | Timiș-Torontal | 2 | 236 | 244 | 224 |  |  |  | 4 | 16 (7%) |
 | Trei Scaune | 2 | 99 | 109 | 96 |  |  |  | 9 | 4 (4%) |
 | Tulcea | 5 | 63 | 157 | 126 |  |  |  | 19 | 12 (8%) |
@@ -207,7 +207,7 @@ renamed or no longer exist; `match` says "deserted" where a source says so.
 | Vaslui | 1 | 52 | 238 | 179 |  |  |  | 44 | 15 (6%) |
 | Vâlcea | 5 | 115 | 537 | 394 |  |  |  | 73 | 70 (13%) |
 | Vlașca | 1 | 122 | 246 | 181 |  |  |  | 54 | 11 (4%) |
-| **All** | 171 | 8027 | 16226 | 10893 | 1278 | 512 | 311 | 1978 | 1254 (8%) |
+| **All** | 171 | 8027 | 16224 | 10893 | 1279 | 541 | 311 | 1978 | 1222 (8%) |
 
 ## Habsburg lands, 1775–1918
 

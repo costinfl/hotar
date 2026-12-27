@@ -8,7 +8,7 @@ method is in docs/sources-1930.md) into builders/tables/communes_1931.csv, one r
 - commune, village: as printed; seat: "yes" for the village of the seat, when it is one of those listed;
 - today: the same place in the other files: a village today, a settlement of 1904, or a place of the census of 1956;
 - match: how it was found (name, other name, hint, spelling, longer name, far, part, by hand). "part": several are one today.
-  In Caliacra and Durostor (from the lists of changes in the Bulgarian Wikipedia) and Bessarabia (handbook of 1988): "renamed"; "merged", into another
+  In Caliacra and Durostor (from the lists of changes in the Bulgarian Wikipedia) and Bessarabia (handbook of 1988, decree of 1945): "renamed"; "merged", into another
   village later, whose id it then has if both were in one commune; "deserted", so without `today`.
 
 The table names no plasă, so none is given. A place without `today` gets an id of its own and no point on the map."""

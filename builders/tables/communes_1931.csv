@@ -3989,20 +3989,20 @@ Cernăuți,,Șerbăuții-de-Jos,suburban,Șerbăuții-de-Jos,yes,476,,
 Cetatea Albă,1,Achmanghit,rural,Achmanghit,yes,110,katottg:UA51040250030076972,name
 Cetatea Albă,2,Amara,rural,Amara,yes,110,,
 Cetatea Albă,2,Amara,rural,Cașpalat,,110,,
-Cetatea Albă,2,Amara,rural,Cuza-Vodă,,110,,
+Cetatea Albă,2,Amara,rural,Cuza-Vodă,,110,katottg:UA51060150070061601,renamed
 Cetatea Albă,2,Amara,rural,Gighir,,110,,
 Cetatea Albă,2,Amara,rural,Zoreni,,110,,
 Cetatea Albă,3,Arciz,rural,Arciz,yes,110,katottg:UA51060010010032913,name
-Cetatea Albă,4,Arcizul-Nou,rural,Arcizul-Nou,yes,110,,
-Cetatea Albă,5,Bairamcea,rural,Bairamcea,yes,110,katottg:UA51060190020067816,other name
+Cetatea Albă,4,Arcizul-Nou,rural,Arcizul-Nou,yes,110,katottg:UA51060150030057274,renamed
+Cetatea Albă,5,Bairamcea,rural,Bairamcea,yes,110,katottg:UA51040290060020389,name
 Cetatea Albă,5,Bairamcea,rural,Simche,,110,,
 Cetatea Albă,6,Berezina,rural,Berezina,yes,110,katottg:UA51060170020075321,name
 Cetatea Albă,7,Borodino,rural,Borodino,yes,110,katottg:UA51060050010081046,name
 Cetatea Albă,8,Burgugi,rural,Burgugi,yes,110,katottg:UA51060010020099401,name
-Cetatea Albă,8,Burgugi,rural,Hofnunsfeld,,110,,
-Cetatea Albă,9,Brieni,rural,Brieni,yes,110,katottg:UA51060010100056815,other name
+Cetatea Albă,8,Burgugi,rural,Hofnunsfeld,,110,katottg:UA51060010070094865,renamed
+Cetatea Albă,9,Brieni,rural,Brieni,yes,110,,merged
 Cetatea Albă,10,Budachi,rural,Budachi,yes,110,katottg:UA51040210070036282,name
-Cetatea Albă,10,Budachi,rural,Catarga,,110,,
+Cetatea Albă,10,Budachi,rural,Catarga,,110,katottg:UA51040210020019956,renamed
 Cetatea Albă,10,Budachi,rural,Ciobana,,110,katottg:UA51040210080034025,name
 Cetatea Albă,10,Budachi,rural,Codăești,,110,katottg:UA51040210030012381,name
 Cetatea Albă,10,Budachi,rural,Nicolae Bâlcescu,,110,katottg:UA51040210060097450,spelling
@@ -4020,11 +4020,11 @@ Cetatea Albă,18,Chebacea,rural,Bazarianca-Veche,,111,,
 Cetatea Albă,18,Chebacea,rural,Chebacea,yes,111,katottg:UA51040110090034171,other name
 Cetatea Albă,19,Cișia,rural,Cișia,yes,111,katottg:UA51060090010098049,spelling
 Cetatea Albă,20,Ciuleni,rural,Ciuleni,yes,111,katottg:UA51060170040060489,name
-Cetatea Albă,21,Cleastitz,rural,Aprodul Purice,,111,katottg:UA51060150020042937,other name
-Cetatea Albă,21,Cleastitz,rural,Cleastitz,yes,111,,
-Cetatea Albă,21,Cleastitz,rural,Cogălniceanu,,111,,
+Cetatea Albă,21,Cleastitz,rural,Aprodul Purice,,111,,
+Cetatea Albă,21,Cleastitz,rural,Cleastitz,yes,111,katottg:UA51060050050065153,renamed
+Cetatea Albă,21,Cleastitz,rural,Cogălniceanu,,111,katottg:UA51060050120011410,renamed
 Cetatea Albă,21,Cleastitz,rural,Luxemburg,,111,katottg:UA51060050260085571,other name
-Cetatea Albă,21,Cleastitz,rural,Vasile Stroescu,,111,,
+Cetatea Albă,21,Cleastitz,rural,Vasile Stroescu,,111,katottg:UA51060150020042937,renamed
 Cetatea Albă,22,Corcmaz,rural,Corcmaz,yes,111,cuatm:8517000,other name
 Cetatea Albă,23,Cornești,rural,Alexandreni,,111,,
 Cetatea Albă,23,Cornești,rural,Celmeccia,,111,katottg:UA51040230040028304,name
@@ -4048,9 +4048,9 @@ Cetatea Albă,36,Eighenheim,rural,Eighenheim,yes,112,katottg:UA51040230060084266
 Cetatea Albă,36,Eighenheim,rural,Pietroasa,,112,katottg:UA51040230120041646,name
 Cetatea Albă,37,Fărăoani,rural,Fărăoani,yes,112,katottg:UA51040150070017487,name
 Cetatea Albă,37,Fărăoani,rural,Moruzeni,,112,katottg:UA51040150040062792,name
-Cetatea Albă,38,Ferșampenanzul-Mare,rural,Ferșampenanzul-Mare,yes,112,,
-Cetatea Albă,39,Ferșampenanzul-Mic,rural,Ferșampenanzul-Mic,yes,112,,
-Cetatea Albă,40,Friedenstal,rural,Friedenstal,yes,112,katottg:UA51060150080069188,other name
+Cetatea Albă,38,Ferșampenanzul-Mare,rural,Ferșampenanzul-Mare,yes,112,katottg:UA51060190050011966,renamed
+Cetatea Albă,39,Ferșampenanzul-Mic,rural,Ferșampenanzul-Mic,yes,112,katottg:UA51060010090012391,renamed
+Cetatea Albă,40,Friedenstal,rural,Friedenstal,yes,112,katottg:UA51060190030088083,renamed
 Cetatea Albă,41,Friedensfeld,rural,Friedensfeld,yes,112,katottg:UA51040190060064190,name
 Cetatea Albă,41,Friedensfeld,rural,Ivănceni,,112,katottg:UA51040190080027055,name
 Cetatea Albă,41,Friedensfeld,rural,Neagra,,112,katottg:UA51040170060032496,name
@@ -4069,7 +4069,7 @@ Cetatea Albă,49,Halle,rural,Halle,yes,113,,
 Cetatea Albă,49,Halle,rural,Manași,,113,katottg:UA51040110050097207,name
 Cetatea Albă,49,Halle,rural,Românești,,113,katottg:UA51040110080098924,name
 Cetatea Albă,50,Hasan Batâr,rural,Hasan Batâr,yes,113,katottg:UA51060130020096095,name
-Cetatea Albă,51,Hofnungstal,rural,Hofnungstal,yes,113,katottg:UA51060010070094865,spelling
+Cetatea Albă,51,Hofnungstal,rural,Hofnungstal,yes,113,,
 Cetatea Albă,52,Iaroslava,rural,Bălacelul-Mare,,113,katottg:UA51040170030071069,part
 Cetatea Albă,52,Iaroslava,rural,Bălacelul-Mic,,113,katottg:UA51040170030071069,part
 Cetatea Albă,52,Iaroslava,rural,Iaroslava,yes,113,katottg:UA51040170070021382,name
@@ -4087,8 +4087,8 @@ Cetatea Albă,59,Malul-Mic,rural,Malul-Mic,yes,113,katottg:UA51060170090026954,n
 Cetatea Albă,60,Mansburg,rural,Alcalia,,113,katottg:UA51040110070088210,name
 Cetatea Albă,60,Mansburg,rural,Mansburb,yes,113,katottg:UA51040110060084140,other name
 Cetatea Albă,60,Mansburg,rural,Marazlăveni,,113,katottg:UA51040110010096405,name
-Cetatea Albă,60,Mansburg,rural,Marianca-Mică,,113,,
-Cetatea Albă,60,Mansburg,rural,Strasburg,,113,katottg:UA51040110040089259,name
+Cetatea Albă,60,Mansburg,rural,Marianca-Mică,,113,katottg:UA51040110070088210,merged
+Cetatea Albă,60,Mansburg,rural,Strasburg,,113,katottg:UA51040110070088210,merged
 Cetatea Albă,61,Martaza,rural,Balabanca,,113,katottg:UA51040030020014178,name
 Cetatea Albă,61,Martaza,rural,Buduri,,113,katottg:UA51040030050085502,name
 Cetatea Albă,61,Martaza,rural,Camciatca,,113,,
@@ -4108,18 +4108,18 @@ Cetatea Albă,67,Olănești,rural,Antonești,,114,cuatm:8511000,name
 Cetatea Albă,67,Olănești,rural,Olănești,yes,114,cuatm:8521000,name
 Cetatea Albă,68,Palanca,rural,Palanca,yes,114,cuatm:8522000,name
 Cetatea Albă,69,Pandaclia,rural,Pandaclia,yes,114,katottg:UA51060130030070920,name
-Cetatea Albă,70,Pavlovca,rural,Demir Hagi,,114,,
+Cetatea Albă,70,Pavlovca,rural,Demir Hagi,,114,katottg:UA51060150060076152,renamed
 Cetatea Albă,70,Pavlovca,rural,Pavlovca,yes,114,katottg:UA51060150010018466,other name
-Cetatea Albă,71,Paris,rural,Paris,yes,114,,
-Cetatea Albă,71,Paris,rural,Parisul-Nou,,114,,
+Cetatea Albă,71,Paris,rural,Paris,yes,114,katottg:UA51060190020067816,renamed
+Cetatea Albă,71,Paris,rural,Parisul-Nou,,114,katottg:UA51060190040061775,name
 Cetatea Albă,72,Păpușoiu,rural,Păpușoiu,yes,114,katottg:UA51040310070039705,name
 Cetatea Albă,73,Păuleni,rural,Aninoasa,,114,,
 Cetatea Albă,73,Păuleni,rural,Manja,,114,katottg:UA51040150020036270,name
 Cetatea Albă,73,Păuleni,rural,Păuleni,yes,114,katottg:UA51040150010078698,name
 Cetatea Albă,74,Plahteevca,rural,Plahteevca,yes,114,katottg:UA51040170010098605,name
-Cetatea Albă,75,Plotzk,rural,Plotzk,yes,114,,
+Cetatea Albă,75,Plotzk,rural,Plotzk,yes,114,katottg:UA51060010100056815,name
 Cetatea Albă,76,Poștal,rural,Benkendorf,,114,,
-Cetatea Albă,76,Poștal,rural,Caiabei-Mari,,114,,
+Cetatea Albă,76,Poștal,rural,Caiabei-Mari,,114,katottg:UA51040310060083339,renamed
 Cetatea Albă,76,Poștal,rural,Caiabei-Mici,,114,,
 Cetatea Albă,76,Poștal,rural,Davideni,,114,,
 Cetatea Albă,76,Poștal,rural,Marianca-Mare,,114,katottg:UA51040110020023291,name
@@ -4132,20 +4132,20 @@ Cetatea Albă,79,Răscăeți,rural,Răscăeți,yes,115,cuatm:8525000,name
 Cetatea Albă,80,Satalâc-Hagi,rural,Satalâc-Hagi,yes,115,katottg:UA51060090040099377,name
 Cetatea Albă,81,Satul-Nou,rural,Satul-Nou,yes,115,katottg:UA51040190100078800,name
 Cetatea Albă,82,Sărăria,rural,Catlabug,,115,,
-Cetatea Albă,82,Sărăria,rural,Hagi,,115,,
+Cetatea Albă,82,Sărăria,rural,Hagi,,115,katottg:UA51040030060010575,by hand
 Cetatea Albă,82,Sărăria,rural,Marazli,,115,katottg:UA51040030070084299,name
 Cetatea Albă,82,Sărăria,rural,Principele-Carol,,115,,
 Cetatea Albă,82,Sărăria,rural,Răileni,,115,katottg:UA51040030100050377,name
-Cetatea Albă,82,Sărăria,rural,Regele Ferdinand,,115,,
+Cetatea Albă,82,Sărăria,rural,Regele Ferdinand,,115,katottg:UA51040030080085477,renamed
 Cetatea Albă,82,Sărăria,rural,Regina Maria,,115,,
 Cetatea Albă,82,Sărăria,rural,Sărăria,yes,115,katottg:UA51040030040018102,name
 Cetatea Albă,82,Sărăria,rural,Tăriceni,,115,katottg:UA51040030110083045,name
-Cetatea Albă,83,Sărata,rural,Sărata,yes,115,katottg:UA51040290060020389,other name
+Cetatea Albă,83,Sărata,rural,Sărata,yes,115,katottg:UA51040190010067512,name
 Cetatea Albă,83,Sărata,rural,Stangopea,,115,,
 Cetatea Albă,84,Selioglu,rural,Selioglu,yes,115,katottg:UA51060010120050172,other name
 Cetatea Albă,85,Serghevca,rural,Serghevca,yes,115,katottg:UA51040210010089194,other name
 Cetatea Albă,86,Slobozia,rural,Chizil,,115,cuatm:8501000,renamed
-Cetatea Albă,86,Slobozia,rural,Slobozia,yes,115,katottg:UA51040310060083339,other name
+Cetatea Albă,86,Slobozia,rural,Slobozia,yes,115,cuatm:8527000,name
 Cetatea Albă,87,Sofiental,rural,Adămești,,115,katottg:UA51040310040039233,name
 Cetatea Albă,87,Sofiental,rural,Beni,,115,katottg:UA51040310090016360,name
 Cetatea Albă,87,Sofiental,rural,Cerchez,,115,katottg:UA51040310130019605,name
@@ -4156,7 +4156,7 @@ Cetatea Albă,88,Seimeni,rural,Daniesfeld,,115,,
 Cetatea Albă,88,Seimeni,rural,Săria,,115,katottg:UA51040230130077843,name
 Cetatea Albă,88,Seimeni,rural,Seimeni,yes,115,katottg:UA51040230160043226,name
 Cetatea Albă,88,Seimeni,rural,Seimeni-Noui,,115,katottg:UA51040130070066685,name
-Cetatea Albă,89,Șaba-Colonie,rural,Șaba-Colonie,yes,115,,
+Cetatea Albă,89,Șaba-Colonie,rural,Șaba-Colonie,yes,115,,merged
 Cetatea Albă,89,Șaba-Colonie,rural,Șabolat,,115,,
 Cetatea Albă,89,Șaba-Colonie,rural,Sergheavca-Băi,,115,,
 Cetatea Albă,90,Șaba-Târg,rural,Achembet,,115,katottg:UA51040310050080596,name
@@ -4165,7 +4165,7 @@ Cetatea Albă,90,Șaba-Târg,rural,Șaba-Târg,yes,115,katottg:UA510403100100356
 Cetatea Albă,91,Șagani,rural,Șagani,yes,115,katottg:UA51040090040014883,name
 Cetatea Albă,91,Șagani,rural,Trihatchi,,115,katottg:UA51040090060089547,other name
 Cetatea Albă,92,Tarutino,rural,Tarutino,yes,116,katottg:UA51060170010058387,name
-Cetatea Albă,93,Tatar-Bunar,rural,Noua-Seliță,,116,,
+Cetatea Albă,93,Tatar-Bunar,rural,Noua-Seliță,,116,katottg:UA51040090030060604,name
 Cetatea Albă,93,Tatar-Bunar,rural,Sărata-Mică,,116,katottg:UA51040090020046551,name
 Cetatea Albă,93,Tatar-Bunar,rural,Tatar-Bunar,yes,116,katottg:UA51040250010015619,name
 Cetatea Albă,94,Taslâc,rural,Taslâc,yes,116,katottg:UA51060010060070745,name
@@ -4179,9 +4179,9 @@ Cetatea Albă,98,Turlachi,rural,Turlachi,yes,116,katottg:UA51040130040010371,oth
 Cetatea Albă,99,Tuzla,rural,Adâncata,,116,,
 Cetatea Albă,99,Tuzla,rural,Bazarianca,,116,katottg:UA51040270020079449,name
 Cetatea Albă,99,Tuzla,rural,Bâlca,,116,,
-Cetatea Albă,99,Tuzla,rural,Bezimcea-Mare,,116,,
+Cetatea Albă,99,Tuzla,rural,Bezimcea-Mare,,116,katottg:UA51040270030069411,by hand
 Cetatea Albă,99,Tuzla,rural,Bezimcea-Mică,,116,,
-Cetatea Albă,99,Tuzla,rural,Burnas,,116,,
+Cetatea Albă,99,Tuzla,rural,Burnas,,116,katottg:UA51040270060044689,renamed
 Cetatea Albă,99,Tuzla,rural,Luxemburgul-Nou,,116,,
 Cetatea Albă,99,Tuzla,rural,Principele Mihai,,116,,
 Cetatea Albă,99,Tuzla,rural,Sadova,,116,katottg:UA51040270080070289,name
@@ -4190,7 +4190,7 @@ Cetatea Albă,99,Tuzla,rural,Veselia,,116,katottg:UA51040270040095859,other name
 Cetatea Albă,99,Tuzla,rural,Zangherovca,,116,katottg:UA51040270070068360,name
 Cetatea Albă,100,Țariceanca-Nouă,rural,Țariceanca-Nouă,yes,116,katottg:UA51040230110062465,name
 Cetatea Albă,101,Țariceanca-Veche,rural,Țariceanca-Veche,yes,116,katottg:UA51040230170052401,name
-Cetatea Albă,102,Uspenca,rural,Cemcelul-Mare,,116,,
+Cetatea Albă,102,Uspenca,rural,Cemcelul-Mare,,116,katottg:UA51040290030077743,by hand
 Cetatea Albă,102,Uspenca,rural,Cemcelul-Mic,,116,,
 Cetatea Albă,102,Uspenca,rural,Uspenca,yes,116,katottg:UA51040290010096997,other name
 Cetatea Albă,103,Vădeni,rural,Vădeni,yes,116,katottg:UA51040190020061976,name
@@ -8251,18 +8251,18 @@ Ismail,3,Barta,rural,Barta,yes,230,katottg:UA51080070080080669,name
 Ismail,4,Baccialia,rural,Baccialia,yes,230,katottg:UA51040250020029899,name
 Ismail,5,Băneasa,rural,Băneasa,yes,230,katottg:UA51060070020018589,name
 Ismail,6,Bolboca,rural,Bolboca,yes,230,katottg:UA51080070030036279,name
-Ismail,7,Borisauca,rural,Borisauca,yes,230,,
+Ismail,7,Borisauca,rural,Borisauca,yes,230,katottg:UA51040250040087589,name
 Ismail,7,Borisauca,rural,Galanovca,,230,,
 Ismail,8,Broasca,rural,Broasca,yes,230,katottg:UA51080090030049381,name
-Ismail,8,Broasca,rural,Cuhuriui,,230,katottg:UA51080090110065091,other name
-Ismail,8,Broasca,rural,Matrosca,,230,,
+Ismail,8,Broasca,rural,Cuhuriui,,230,,
+Ismail,8,Broasca,rural,Matrosca,,230,katottg:UA51080090110065091,name
 Ismail,9,Cairaclia,rural,Cairaclia,yes,230,katottg:UA51080090100069577,name
 Ismail,9,Cairaclia,rural,Satu-Nou,,230,,
 Ismail,10,Calceva,rural,Calceva,yes,230,katottg:UA51060070040048888,name
 Ismail,11,Caracurt,rural,Caracurt,yes,230,katottg:UA51060070050065222,name
 Ismail,11,Caracurt,rural,Caramanea,,230,,
 Ismail,12,Cariacica,rural,Cariacica,yes,230,katottg:UA51080010030083935,other name
-Ismail,13,Caramahmet,rural,Caramahmet,yes,230,,
+Ismail,13,Caramahmet,rural,Caramahmet,yes,230,katottg:UA51080050110076291,renamed
 Ismail,13,Caramahmet,rural,Parapora,,230,,
 Ismail,13,Caramahmet,rural,Pomazan,,230,katottg:UA51080050070088451,name
 Ismail,14,Caragacii-Vechi,rural,Caragacii-Vechi,yes,230,katottg:UA51080070050016624,name
@@ -8300,7 +8300,7 @@ Ismail,43,Muravleanca,rural,Muravleanca,yes,231,katottg:UA51080090120085873,name
 Ismail,44,Necrasovca-Nouă,rural,Lărgeanca,,231,katottg:UA51080090090088629,name
 Ismail,44,Necrasovca-Nouă,rural,Necrasovca-Nouă,yes,231,katottg:UA51080090130061500,name
 Ismail,45,Nerușai,rural,Nerușai,yes,231,katottg:UA51040250070068322,name
-Ismail,46,Procova-Nouă,rural,Procova-Nouă,yes,231,,
+Ismail,46,Procova-Nouă,rural,Procova-Nouă,yes,231,katottg:UA51080110030054751,name
 Ismail,47,Regele Carol al II-lea,rural,Regele Carol al II-lea,yes,232,,
 Ismail,47,Regele Carol al II-lea,rural,Sichirlichitai,,232,katottg:UA51080110010083652,name
 Ismail,48,Regele Ferdinand,rural,Niculești,,232,katottg:UA51080050050028466,name
@@ -14239,7 +14239,7 @@ Tighina,16,Ceadar-Lunga,rural,Ceadar-Lunga,yes,415,cuatm:9602000,other name
 Tighina,17,Ceaga,rural,Ceaga,yes,415,katottg:UA51060050270025628,name
 Tighina,17,Ceaga,rural,Lunga,,415,,
 Tighina,17,Ceaga,rural,Sărățica,,415,katottg:UA51060050180096027,name
-Tighina,17,Ceaga,rural,Sărățica-Nouă,,415,,
+Tighina,17,Ceaga,rural,Sărățica-Nouă,,415,katottg:UA51060050230039207,renamed
 Tighina,18,Cecur Menjir,rural,Bogdăneasca Veche,,415,cuatm:2901002,by hand
 Tighina,18,Cecur Menjir,rural,Cecur Menjir,yes,415,cuatm:2913000,by hand
 Tighina,19,Cenac,rural,Cenac,yes,415,cuatm:2912000,name
@@ -14251,7 +14251,7 @@ Tighina,23,Cimișlia,rural,Cimișlia,yes,415,cuatm:2901000,name
 Tighina,23,Cimișlia,rural,Di mitrovea,,415,cuatm:2901003,name
 Tighina,24,Cioburciu,rural,Cioburciu,yes,415,cuatm:8515000,name
 Tighina,25,Cioc-Meidan,rural,Cioc-Meidan,yes,415,cuatm:9619000,spelling
-Tighina,26,Cioara-Murzei,rural,Bulățeni,,415,,
+Tighina,26,Cioara-Murzei,rural,Bulățeni,,415,katottg:UA51060050040083587,by hand
 Tighina,26,Cioara-Murzei,rural,Cioara-Murzei,yes,415,katottg:UA51060050200096079,name
 Tighina,26,Cioara-Murzei,rural,Ivanceanca,,415,katottg:UA51060050140068905,spelling
 Tighina,26,Cioara-Murzei,rural,Minciuna,,415,katottg:UA51060170140094558,other name
@@ -14265,7 +14265,7 @@ Tighina,27,Cobusca,rural,Salcea,,415,cuatm:1010001,by hand
 Tighina,27,Cobusca,rural,Soprona,,415,,
 Tighina,28,Copanca,rural,Copanca,yes,415,cuatm:2718000,name
 Tighina,29,Curudjica,rural,Colăceni,,415,katottg:UA51060170060032051,name
-Tighina,29,Curudjica,rural,Curudjica,yes,415,,
+Tighina,29,Curudjica,rural,Curudjica,yes,415,katottg:UA51060170150037275,renamed
 Tighina,29,Curudjica,rural,Petrești,,415,katottg:UA51060170110073936,name
 Tighina,30,Delacheu,rural,Delacheu,yes,416,cuatm:1018000,spelling
 Tighina,30,Delacheu,rural,Nazareni,,416,,
@@ -14354,11 +14354,11 @@ Tighina,51,Nicolaeni,rural,Ocnița,,417,,
 Tighina,52,Opaci,rural,Opaci,yes,417,cuatm:2726000,name
 Tighina,53,Plăcinta,rural,Andreeni,,417,,
 Tighina,53,Plăcinta,rural,Cantemir-Nou,,417,,
-Tighina,53,Plăcinta,rural,Cantemir-Vechi,,417,,
+Tighina,53,Plăcinta,rural,Cantemir-Vechi,,417,katottg:UA51060050280080425,renamed
 Tighina,53,Plăcinta,rural,Fântânele,,417,,
 Tighina,53,Plăcinta,rural,Ilânești,,417,,
 Tighina,53,Plăcinta,rural,Plăcinta,yes,417,katottg:UA51060050290096341,name
-Tighina,53,Plăcinta,rural,Tarutino-Nou,,417,,
+Tighina,53,Plăcinta,rural,Tarutino-Nou,,417,katottg:UA51060050210047604,renamed
 Tighina,54,Românești,rural,Basarabeanca,,417,,
 Tighina,54,Românești,rural,Bojoga,,417,,
 Tighina,54,Românești,rural,Românești,yes,417,cuatm:1201000,other name
@@ -14380,7 +14380,7 @@ Tighina,62,Simionești,rural,Alava,,418,cuatm:8510000,name
 Tighina,62,Simionești,rural,Copceac,,418,cuatm:8516000,name
 Tighina,62,Simionești,rural,Iacobstal,,418,cuatm:8510001,other name
 Tighina,62,Simionești,rural,Simionești,yes,418,cuatm:8526000,by hand
-Tighina,63,Sturzeni,rural,Bogdana Hajdău,,418,,
+Tighina,63,Sturzeni,rural,Bogdana Hajdău,,418,katottg:UA51060050030033924,by hand
 Tighina,63,Sturzeni,rural,Chițcanii-Noui,,418,,
 Tighina,63,Sturzeni,rural,Gura Văilor,,418,,
 Tighina,63,Sturzeni,rural,Lambrovca,,418,katottg:UA51060050160024960,other name
@@ -14406,8 +14406,8 @@ Tighina,69,Tocuz,rural,Ileanca,,418,,
 Tighina,69,Tocuz,rural,Tocuz,yes,418,cuatm:2734000,name
 Tighina,70,Tomai,rural,Feraputianca,,418,cuatm:9628000,by hand
 Tighina,70,Tomai,rural,Tomai,yes,418,cuatm:9632000,name
-Tighina,71,Troița,rural,Colbărâș,,418,,
-Tighina,71,Troița,rural,Lac,,418,,
+Tighina,71,Troița,rural,Colbărâș,,418,katottg:UA51060050240025176,renamed
+Tighina,71,Troița,rural,Lac,,418,katottg:UA51060050060051973,renamed
 Tighina,71,Troița,rural,Troița,yes,418,cuatm:2930000,spelling
 Tighina,72,Tvardița,rural,Tvardița,yes,419,cuatm:8702000,name
 Tighina,73,Valea-Perjei,rural,Valea Perjei-Nouă,yes,419,cuatm:8722000,merged
@@ -14416,15 +14416,15 @@ Tighina,74,Varnița,rural,Calfa,,419,cuatm:1012000,name
 Tighina,74,Varnița,rural,Varnița,yes,419,cuatm:1033000,name
 Tighina,75,Vozneșeni,rural,Arsa Bulgară,,419,,
 Tighina,75,Vozneșeni,rural,Arsa Germană,,419,,
-Tighina,75,Vozneșeni,rural,Capriori,,419,,
+Tighina,75,Vozneșeni,rural,Capriori,,419,katottg:UA51060050020084966,renamed
 Tighina,75,Vozneșeni,rural,Evghenița,,419,katottg:UA51060050110089162,name
 Tighina,75,Vozneșeni,rural,Gheorghenii-Vechi,,419,,
 Tighina,75,Vozneșeni,rural,Gheorghenii-Noui,,419,,
 Tighina,75,Vozneșeni,rural,Persianca,,419,,
-Tighina,75,Vozneșeni,rural,Tvardița-Nouă,,419,,
+Tighina,75,Vozneșeni,rural,Tvardița-Nouă,,419,katottg:UA51060050080097464,renamed
 Tighina,75,Vozneșeni,rural,Tomai-Nouă,,419,,
-Tighina,75,Vozneșeni,rural,Voevod Mihai,,419,,
-Tighina,75,Vozneșeni,rural,Vozneșeni,yes,419,katottg:UA51060050080097464,other name
+Tighina,75,Vozneșeni,rural,Voevod Mihai,,419,katottg:UA51060050330083624,renamed
+Tighina,75,Vozneșeni,rural,Vozneșeni,yes,419,katottg:UA51060050070050582,name
 Tighina,76,Zaim,rural,Zaim,yes,419,cuatm:2737002,name
 Tighina,,Tighina,town,Tighina,yes,479,cuatm:0501000,other name
 Tighina,,Comrat,town,Comrat,yes,479,cuatm:9601000,name

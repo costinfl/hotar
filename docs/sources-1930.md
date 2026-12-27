@@ -27,7 +27,7 @@ Result: `builders/tables/communes_1931.csv`, one row for each village; `builders
 2. The reading that most agree on was kept, helped by the known names of the county. About 4,400 of the 16,040 village names of the main
    table were compared by eye with the scan: all that have no match today, that matched only by a similar spelling, or that only one reading had.
    The supplement was read by eye. The other names were not looked at one by one, so a wrong letter here and there is possible.
-3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 15,098 of 16,352 are matched.
+3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 15,130 of 16,352 are matched.
 4. Caliacra and Durostor, where Bulgaria renamed most villages in 1942, were matched again from the lists of changes described below.
 
 Names are as printed, also where the print has a slip (*Rârzeiu* for Bârzeiu, *Domniu* for Domnin). One was corrected: commune 100 of Dolj, Măceșu-de-Sus,
@@ -69,7 +69,22 @@ Only the facts are used; neither the scan nor its text is republished. It is sil
 The figures are for this step only. Of the 266 places linked or corrected, 261 lie in the county of 1931 on the map of 1930; the other 5 are near a border or
 have a doubtful point in today's data. Four older matches were wrong: *Izvoare* (Braniștea) and *Ștefănești* (Baimaz) have no match now, *Valea Perjei*
 (Ecaterineanca) and *Mărculești-Sat* have another. 332 places of the nine counties stay open: hamlets and estates (*Conac Mimi*, *Cuza-Vodă*), monasteries, and names
-that fit two villages (*Rediu*). The 77 of Cetatea Albă and Ismail lie mostly in Ukraine and were hardly looked at.
+that fit two villages (*Rediu*). Those now in Ukraine are the next step:
+
+### Southern Bessarabia: the villages renamed in 1945
+Two official sources, used for facts only:
+- the decree of the Presidium of the Supreme Soviet of the Ukrainian SSR of 14 November 1945 on names in the Izmail region (Відомості Верховної Ради УРСР 1947, no. 3–4,
+  pp. 11–18; [text](https://uk.wikisource.org/wiki/Категорія:Ізмаїльська_область), public domain): old and new name of 169 villages, by district and village council;
+- *Українська РСР. Адміністративно-територіальний поділ*, state on 1 September 1946, Kyiv 1947 ([scan](https://archive.org/details/ukrajinska-rsr-administraryvno--terytorialnyj-podil_1947)):
+  every village and hamlet that existed then.
+
+Doubtful cases were checked in the Ukrainian Wikipedia's articles on the villages. In Cetatea Albă, Ismail and the Ukrainian part of Tighina 36 places got a match:
+24 renamed, 6 under their old name, 5 by hand (*Bogdana Hajdău*, Богданівка) and 1 merged. The matches made earlier in Cetatea Albă and Ismail were compared with the decree,
+and ten were wrong: *Bairamcea* stood on Paris, *Sărata* on Bairamcea, *Friedenstal* on New Friedenstal, *Slobozia* on Caiabei, *Vozneșeni* on Tvardița-Nouă and *Strasburg* on
+another village; *Brieni*, *Hofnungstal*, *Aprodul Purice* and *Cuhuriui* have no match now. All 42 places linked or moved lie in the county of 1931 on the map of 1930.
+
+56 places of Cetatea Albă and Ismail and 68 of Tighina stay open. About 20 of them are renamed in the decree (*Neufeld*, Нове Поле; *Frumușica-Nouă*, Краснянка; *Halle*, Алісівка) but
+no village of that name is there today; what became of them was not found, so they are not marked as deserted.
 
 ### Checked against the printed totals
 For 60 of the 71 counties the communes and villages equal the "Recapitulație". For the others the rows were counted again on the scan, and they

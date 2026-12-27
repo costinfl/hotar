@@ -104,3 +104,12 @@ test("Bessarabia: villages renamed or merged since 1945 are found, and no villag
     at.set(l.at(-2), l[0] + l[2]);
   }
 });
+
+test("Southern Bessarabia: the decree of 1945 decides which village is which", () => {
+  const abroad = new Map(read("wikidata/abroad.json").entities.map((e) => [e.id, e.names.filter((n) => n.lang === "uk").map((n) => n.name)]));
+  const today = (commune, village) => abroad.get(table.find((l) => ["Cetatea Albă", "Ismail", "Tighina"].includes(l[0]) && l[2] === commune && l[4] === village).at(-2)) ?? [];
+  for (const [commune, village, name] of [["Paris", "Paris", "Веселий Кут"], ["Bairamcea", "Bairamcea", "Байрамча"], ["Sărata", "Sărata", "Сарата"],
+    ["Friedenstal", "Friedenstal", "Мирнопілля"], ["Plotzk", "Plotzk", "Плоцьк"], ["Tuzla", "Burnas", "Лебедівка"], ["Caramahmet", "Caramahmet", "Шевченкове"],
+    ["Troița", "Lac", "Височанське"], ["Vozneșeni", "Tvardița-Nouă", "Володимирівка"]]) assert.ok(today(commune, village).includes(name), `${village}: ${today(commune, village)}`);
+  assert.equal(table.find((l) => l[2] === "Brieni").at(-2), "", "joined the town of Arciz");
+});
