@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T15:23:48Z",
+ "generated_at": "2026-12-27T15:55:46Z",
  "links": "links.json",
  "periods": [
   {
@@ -295,7 +295,7 @@
   {
    "path": "law/1968.json",
    "what": "units",
-   "bytes": 1474144,
+   "bytes": 1486069,
    "sources": [
     "law1968"
    ]
@@ -306,6 +306,22 @@
    "bytes": 1450373,
    "sources": [
     "law1981"
+   ]
+  },
+  {
+   "path": "law/decree-194-1974.json",
+   "what": "units",
+   "bytes": 1520,
+   "sources": [
+    "decree194_1974"
+   ]
+  },
+  {
+   "path": "law/decree-15-1981.json",
+   "what": "units",
+   "bytes": 113502,
+   "sources": [
+    "decree15_1981"
    ]
   },
   {

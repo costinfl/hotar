@@ -9,12 +9,16 @@ docs/sources-1940-today.md), one row for each village or part of a town:
 - today: the same place in the other files; match: how it was found (name, other name, spelling, renamed, by hand, 1904, 1956).
 
 A list speaks about its day. Where the next list (for 1981: today's register) has the place in the same commune, or the commune in the same
-county, the claim ends at an unknown moment before that list, so the site says "possible" in between. Where they differ, nothing is said."""
+county, the claim ends at an unknown moment before that list, so the site says "possible" in between. Where they differ, nothing is said,
+unless a decree gives the day: builders/tables/decrees.csv → law/decree-<number>-<year>.json has one row for each commune or town that a decree of the
+Council of State renamed or gave to another county (its unit in the list of 1968, the unit in the list of 1981, and `called`, when its name
+on the day of the decree was still another one). The old unit is then "possible" until that day and the new one certain on it."""
 import csv, re
 from collections import Counter, defaultdict
 from articles import key
 from census_1956 import modern_names
 from common import ROOT, slug, write
+from datetime import date, timedelta
 from wikidata import id_of, today as register
 
 LICENCE = {"licence": "CC0 1.0", "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -22,6 +26,10 @@ LICENCE = {"licence": "CC0 1.0", "licence_url": "https://creativecommons.org/pub
 EDITIONS = {  # year: (first day, day after, title, address)
     "1968": ("1968-12-20", "1968-12-21", "Legea nr. 2/1968, Buletinul Oficial nr. 163-165 din 20 decembrie 1968", "https://www.ilegis.ro/oficiale/index/act/46045"),
     "1981": ("1981-07-27", "1981-07-28", "Legea nr. 2/1968, Buletinul Oficial nr. 54-55 din 27 iulie 1981", "https://lege5.ro/gratuit/g43tmnjv/legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romania"),
+}
+DECREES = {  # number: (title, address)
+    "194/1974": ("Decretul Consiliului de Stat nr. 194/1974, Buletinul Oficial nr. 125 din 18 octombrie 1974", "https://lege5.ro/Gratuit/he2dmmjt/decretul-nr-194-1974-privind-atribuirea-denumirii-cluj-napoca-municipiului-cluj"),
+    "15/1981": ("Decretul Consiliului de Stat nr. 15/1981, Buletinul Oficial nr. 3 din 23 ianuarie 1981", "https://lege5.ro/Gratuit/g44dmojz/decretul-nr-15-1981-privind-unele-masuri-pentru-imbunatatirea-organizarii-administrative-a-teritoriului-republicii-socialiste-romania"),
 }
 CAPITAL, SECTOR = "Municipiul București", "Sectorul agricol Ilfov"
 COUNTIES = {CAPITAL: ("h:municipiul-bucuresti-suburban", "municipiu", "București"), SECTOR: ("h:sectorul-agricol-ilfov", "sector", "Ilfov")}
@@ -35,7 +43,7 @@ def read(year, items):
     rows = list(csv.DictReader(open(ROOT / f"builders/tables/law_{year}.csv", encoding="utf-8")))
     today = {id_of(q, it): it for q, it in items.items()}
     modern = modern_names(items)
-    entities, up, same = {}, {}, {}
+    entities, up, same, units = {}, {}, {}, {}
     def unit(id_, level, kind, name, **more):
         if entities.setdefault(id_, e := {"id": id_, "level": level, "type": kind, "names": [{"name": name, "lang": "ro", "src": ["law" + year]}], **more}) != e: raise SystemExit(f"{year}: two units have one id: {id_}")
         return id_
@@ -53,6 +61,7 @@ def read(year, items):
             up[commune, county] = f"Suburban commune of {modern(r['of'])}." if r["of"] else ""
         else:
             commune = unit("h:municipiul-bucuresti", "commune", "municipiu", "București", skips=["district", "county"]); up[commune, STATE] = ""
+        units[r["county"], r["commune"]] = commune
         if not place: place = unit(f"h:sat-{slug(name)}-{commune[2:]}", "village", "sat", name)
         elif place in today:
             it = today[place]
@@ -62,7 +71,7 @@ def read(year, items):
                     if p in items and items[p]["level"] == "commune" and key(items[p]["label"]) == key(name) and kind == ("comună" if "Q659103" in items[p]["classes"] else "municipiu" if "Q640364" in items[p]["classes"] else "oraș"): same[commune] = id_of(p, items[p])
         elif place.startswith("h:"): unit(place, "village", "sat", name)
         up[place, commune] = "The list has it in two communes." if twice[place] > several[place, r["county"], r["commune"]] else ""
-    return entities, up, same
+    return entities, up, same, units
 
 
 def now(items):
@@ -76,19 +85,53 @@ def now(items):
     return pairs | {("siruta:179132", "h:municipiul-bucuresti")}
 
 
+def decrees(out, lists):
+    """Writes one file for each decree; returns {(child, parent): (day, decree)} for the claims of 1968 that a decree ended."""
+    (_, up, _, units), (entities, later, _, new_units) = lists["1968"], lists["1981"]
+    files, ended = defaultdict(lambda: ({}, [])), {}
+    kids = lambda who, unit: {k for k, p in who if p == unit}
+    for r in csv.DictReader(open(ROOT / "builders/tables/decrees.csv", encoding="utf-8")):
+        day, number, src = r["date"], r["decree"], "decree" + r["decree"].replace("/", "_")
+        new, claims = files[number]
+        unit, listed = new_units[r["new_county"], r["new_commune"]], None
+        old = units[r["county"], r["commune"]] if r["commune"] else None
+        villages = kids(later, unit) & (kids(up, old) if old else kids(later, unit))
+        if not villages: raise SystemExit(f"decree {number}: no village of {r['commune']} is in {r['new_commune']}")
+        county = next(p for k, p in later if k == unit and p != STATE)
+        if r["called"]: listed, unit = unit, f"{unit}-{slug(r['called'])}"
+        name = {"names": [{"name": r["called"], "lang": "ro", "src": [src]}]} if r["called"] else {"names": [{**n, "src": [src]} for n in entities[unit]["names"]]}
+        for id_, e in ((unit, {**entities[listed or unit], "id": unit, **name}), (county, {**entities[county], "names": [{**n, "src": [src]} for n in entities[county]["names"]]}), (STATE, None)):
+            if e: new[id_] = e
+        after = (date.fromisoformat(day) + timedelta(1)).isoformat()
+        end = {"to": after, "toAttested": True} if listed else {"to": f"{after}..{EDITIONS['1981'][0]}", "note": NEXT["1968"]}
+        start = {"from": day} if old else {"from": day, "fromAttested": True}          # without its unit before, only that it was so on the day
+        lasting = {"to": f"{after}..{EDITIONS['1981'][0]}", "note": NEXT["1968"]}
+        claims += [{"child": sorted(villages), "parent": unit, **start, **end, "src": [src]}, {"child": [unit], "parent": county, **start, **end, "src": [src]}]
+        if not any(c["child"] == [county] for c in claims): claims.append({"child": [county], "parent": STATE, "from": day, **({} if (county, STATE) not in up else {"fromAttested": True}), **lasting, "src": [src]})
+        if old:
+            above = next(p for k, p in up if k == old and p != STATE)
+            for pair in {(v, old) for v in villages} | {(old, above)}: ended[pair] = (day, number)
+            if (above, STATE) not in later: ended[above, STATE] = (day, number)
+    for number, (new, claims) in files.items():
+        source = {"decree" + number.replace("/", "_"): {"title": DECREES[number][0], "url": DECREES[number][1], **LICENCE}}
+        write(out / f"law/decree-{number.replace('/', '-')}.json", {"format": 1, "sources": source}, entities=[new[i] for i in sorted(new)], claims=claims)
+        print(f"decree {number}: {sum(e['level'] == 'commune' for e in new.values())} communes and towns")
+    return ended
+
+
 def build(out, items):
     """Returns the links of its communes to today's, for links.json."""
     lists = {y: read(y, items) for y in EDITIONS}
     after = {"1968": (lists["1981"][1].keys(), EDITIONS["1981"][0]), "1981": (now(items), register()["from"])}
-    links = set()
-    for year, (entities, up, same) in lists.items():
+    links, ended = set(), decrees(out, lists)
+    for year, (entities, up, same, _) in lists.items():
         day, end, title, url = EDITIONS[year]
         later, until = after[year]
         as_later = lambda u: same.get(u, u) if year == "1981" else u
         groups = defaultdict(list)
-        for (child, parent), note in up.items(): groups[parent, note, (as_later(child), as_later(parent)) in later].append(child)
-        claims = [{"child": sorted(kids), "parent": p, "from": day, "to": f"{end}..{until}" if lasts else end, "fromAttested": True, **({} if lasts else {"toAttested": True}), "src": ["law" + year],
-                   **({"note": n} if (n := " ".join(x for x in (note, NEXT[year] if lasts else "") if x)) else {})} for (p, note, lasts), kids in sorted(groups.items())]
+        for (child, parent), note in up.items(): groups[parent, note, (as_later(child), as_later(parent)) in later or (year == "1968" and ended.get((child, parent)))].append(child)
+        claims = [{"child": sorted(kids), "parent": p, "from": day, "to": f"{end}..{until if lasts is True else date.fromisoformat(lasts[0]) - timedelta(1)}" if lasts else end, "fromAttested": True, **({} if lasts else {"toAttested": True}), "src": ["law" + year],
+                   **({"note": n} if (n := " ".join(x for x in (note, NEXT[year] if lasts is True else f"Changed by decree {lasts[1]}; changes before it are not known." if lasts else "") if x)) else {})} for (p, note, lasts), kids in sorted(groups.items(), key=str)]
         size = write(out / f"law/{year}.json", {"format": 1, "sources": {"law" + year: {"title": title, "url": url, **LICENCE}}}, entities=[entities[i] for i in sorted(entities)], claims=claims)
         links |= {(t, u) for u, t in same.items()}
         kinds = Counter(e["type"] for e in entities.values() if e["level"] == "commune")

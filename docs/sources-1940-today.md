@@ -66,8 +66,25 @@ The numbers of units are those that the law states. What is open:
 - Viișoara (Cosîmbești) has no point: the settlement of 1904 that the census of 1956 had been matched with is in another county, 34 km away. Undone in both.
 - Two points of Wikidata look wrong, not the matches: Pielești (Cotmeana, Argeș) stands in Dolj, and Izvoarele (Cernești, Maramureș) 25 km from its commune.
 - Matched by elimination, to be checked: Ponoarele = Călugări (Cărpinet), Pădureni = Brăteni (Dobârceni), Izvoarele = Copăceanca (Călinești).
-- Changes between the two lists were made by other decrees (the counties Călărași and Giurgiu in 1981, for example), which are not read
-  yet. Until then a place is "possible" in between only where both lists agree.
+
+### Decrees between the two lists
+
+`builders/tables/decrees.csv` has one row for each commune or town that a decree renamed or gave to another county; the result is
+one file for each decree, `site/data/law/decree-<number>-<year>.json`. The old unit is "possible" until the day before, the new one is certain on the day.
+
+| Decree | What it did | State |
+|---|---|---|
+| 194/1974, in force 18 October 1974 | Cluj is called Cluj-Napoca | imported (title and dates; the online text is empty) |
+| 15/1981, in force 23 January 1981 | the counties Ilfov and Ialomița became Giurgiu, Ialomița and Călărași; Sectorul agricol Ilfov under Bucharest; seven communes to Dîmbovița | imported, 167 communes and towns; its annex was compared with the list of July 1981 village by village |
+| 249/1970, 11 May 1970 | Rudăria is called Eftimie Murgu | known from the commune's website only |
+| 281/1979 | county seats become municipalities (Alexandria, Bistrița, Miercurea-Ciuc, Sfîntu Gheorghe, Slatina, Slobozia, Vaslui, Zalău) | text not read yet; the day is missing |
+| not known | Turnu Severin (1972), Constantin Daicoviciu (1973), Emil Bodnaraș (1976), Gura Caliței, Dimitrie Cantemir, Basarabi, Dubova, Făgăraș (1979), about 30 villages abolished | number or day open, or known only from Wikipedia and newspapers |
+
+What the annex of 1981 shows besides: the commune Alexandru Odobescu was still called Nicolae Bălcescu in January 1981. Toporu was in Teleorman
+in 1968 and is in the annex under Giurgiu, but the decree divides only Ilfov and Ialomița, so it had moved earlier: a gap until then.
+
+The index to look in is the list of acts that changed law 2/1968, on legislatie.just.ro (documents 189 and 190) and cdep.ro (act 15549). Both sites were
+down on 27 December 2026, from here and from GitHub alike; `.github/workflows/decrees.yml` fetches them. After July 1981: decrees 263, 320 and 366/1981, 368/1985, 209/1986.
 
 ## Not found
 - The first edition, of 17 February 1968 (Buletinul Oficial 17). Its list of abolished villages is in use already ([sources-1950-1968.md](sources-1950-1968.md)).

@@ -12,7 +12,7 @@ from common import ROOT, STORE
 FILES = [  # path, what it holds
     ("rohgis/1904.json", "units"), ("dictionary/c1900.json", "units"), ("wikidata/today.json", "units"), ("wikidata/abroad.json", "units"), ("curated/salciile.json", "units"),
     ("ohm/states.json", "units"), ("rohgis/1930.json", "units"), ("rohgis/1930-areas.json", "areas"),
-    ("ohm/provinces.json", "units"), ("ohm/states-1913.json", "units"), ("ohm/areas.json", "areas"), ("histogis/1815-1918.json", "units"), ("histogis/areas.json", "areas"), ("census/1956.json", "units"), ("tablou/1931.json", "units"), ("rowiki/1950.json", "units"), ("law/1968.json", "units"), ("law/1981.json", "units"), ("ohm/borders.json", "borders"), ("ohm/borders-1913.json", "borders"), ("base/water.json", "base"),
+    ("ohm/provinces.json", "units"), ("ohm/states-1913.json", "units"), ("ohm/areas.json", "areas"), ("histogis/1815-1918.json", "units"), ("histogis/areas.json", "areas"), ("census/1956.json", "units"), ("tablou/1931.json", "units"), ("rowiki/1950.json", "units"), ("law/1968.json", "units"), ("law/1981.json", "units"), ("law/decree-194-1974.json", "units"), ("law/decree-15-1981.json", "units"), ("ohm/borders.json", "borders"), ("ohm/borders-1913.json", "borders"), ("base/water.json", "base"),
 ]
 # What the slider offers: where, first and last year, the day to show for a single year, the levels known.
 PERIODS = [

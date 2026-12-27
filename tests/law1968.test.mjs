@@ -27,7 +27,6 @@ test("Rudăria became Eftimie Murgu between the lists: nothing is said in betwee
   const id = files[1968].entities.find((e) => e.level === "village" && e.names[0].name === "Rudăria").id;
   assert.deepEqual(row(id, "commune").slice(0, 3), ["comună Rudăria", "", "comună Eftimie Murgu"]);
 });
-test("Cluj became Cluj-Napoca", () => assert.deepEqual(row("siruta:54984", "commune").slice(0, 3), ["municipiu Cluj", "", "municipiu Cluj-Napoca"]));
 test("Voluntari: under Bucharest in 1968, in Sectorul agricol Ilfov in 1981", () => {
   const id = files[1968].claims.find((c) => c.parent.startsWith("h:comuna-voluntari-")).child[0];
   assert.deepEqual([at(id, DAYS[0], "county"), at(id, DAYS[2], "county")], ["municipiu București", "sector Ilfov"]);
@@ -40,4 +39,16 @@ test("a place is in two communes only where the list says so", () => {
     for (const n of up.values()) if (n > 1) twice++;
     assert.equal(twice, wanted, year);
   }
+});
+test("decree 194/1974: Cluj became Cluj-Napoca on 18 October 1974", () => {
+  assert.deepEqual(["1974-10-17", "1974-10-18", "1974-10-19"].map((d) => at("siruta:54984", d, "commune")), ["municipiu Cluj?", "municipiu Cluj-Napoca", "municipiu Cluj-Napoca?"]);
+});
+test("decree 15/1981: Ilfov and Ialomița were divided on 23 January 1981", () => {
+  const days = ["1981-01-22", "1981-01-23", "1981-01-24", "1981-07-27"], county = (id) => days.map((d) => at(id, d, "county"));
+  assert.deepEqual(county("siruta:179560"), ["municipiu București?", "sector Ilfov", "sector Ilfov?", "sector Ilfov"], "Voluntari");
+  assert.deepEqual(county("siruta:101573"), ["județ Ilfov?", "județ Dâmbovița", "județ Dâmbovița?", "județ Dâmbovița"], "Butimanu");
+  assert.deepEqual(county("siruta:154718"), ["", "județ Giurgiu", "județ Giurgiu?", "județ Giurgiu"], "Toporu, in Teleorman in 1968: no source says when it left");
+});
+test("Gălățui: its commune was still called Nicolae Bălcescu in January 1981", () => {
+  assert.deepEqual(["1975-01-01", "1981-01-23", "1981-03-01", "1981-07-27"].map((d) => at("siruta:94152", d, "commune")), ["comună Nicolae Bălcescu?", "comună Nicolae Bălcescu", "", "comună Alexandru Odobescu"]);
 });

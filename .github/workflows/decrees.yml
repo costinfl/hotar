@@ -18,11 +18,9 @@ jobs:
       - run: |
           mkdir out
           get() { curl -sSL -m 60 --retry 1 -o "out/$1" -w "$1 %{http_code} %{size_download}\n" "$2" || true; sleep 2; }
-          L="https://www.cdep.ro/pls/legis/legis_pck.lista_interval?dat1=19680101&dat2=19891231&rep=0"
-          get decrees.html "$L&emi=8&tip=3"
-          get laws.html "$L&emi=&tip=1"
-          get d43001.html https://legislatie.just.ro/Public/DetaliiDocumentAfis/43001
-          get d28216.html https://legislatie.just.ro/Public/DetaliiDocumentAfis/28216
+          get law189.html https://legislatie.just.ro/Public/DetaliiDocument/189
+          get act15549.html "https://www.cdep.ro/pls/legis/legis_pck.htp_act?ida=15549"
+          get decrees.html "https://www.cdep.ro/pls/legis/legis_pck.lista_interval?dat1=19680101&dat2=19811231&emi=8&tip=3&rep=0"
           ls -l out
       - uses: actions/upload-artifact@v4
         with:

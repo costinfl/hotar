@@ -90,8 +90,8 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] The villages of 1956 renamed in 1964 or merged in 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] 1956: Transylvania, Banat, Crișana and Maramureș with Suciu's dictionary ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] Communes, towns and counties of 20 December 1968 and 27 July 1981 ([docs/sources-1940-today.md](docs/sources-1940-today.md))
-- [ ] The decrees that changed communes, towns and counties between 1968 and 1981 ([docs/sources-1940-today.md](docs/sources-1940-today.md))
-- [ ] The 119 places of 1956 without a match, 89 of them outside Suciu's area: by hand, in `builders/tables/census_1956.csv`
+- [ ] The decrees that changed communes, towns and counties between 1968 and 1981: 194/1974 and 15/1981 are in, the others wait for the state sites ([docs/sources-1940-today.md](docs/sources-1940-today.md))
+- [ ] The 120 places of 1956 without a match, 89 of them outside Suciu's area: by hand, in `builders/tables/census_1956.csv`
 - [x] The years around 1956, only where an article on ro.wikipedia states them (own file, CC BY-SA)
 
 Order: 1968–today, 1950–1968, 1918–1950, 1864–1918, then earlier. Each period is released by county when it is complete.

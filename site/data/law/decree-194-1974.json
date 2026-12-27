@@ -1,0 +1,11 @@
+{"format":1,
+"sources":{"decree194_1974":{"title":"Decretul Consiliului de Stat nr. 194/1974, Buletinul Oficial nr. 125 din 18 octombrie 1974","url":"https://lege5.ro/Gratuit/he2dmmjt/decretul-nr-194-1974-privind-atribuirea-denumirii-cluj-napoca-municipiului-cluj","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Only which village was in which commune, town and county was transcribed; misread letters corrected; places matched to today's by name and position."}},
+"entities":[
+{"id":"h:judet-cluj","level":"county","type":"județ","names":[{"name":"Cluj","lang":"ro","src":["decree194_1974"]}]},
+{"id":"h:municipiu-cluj-napoca-judet-cluj","level":"commune","type":"municipiu","names":[{"name":"Cluj-Napoca","lang":"ro","src":["decree194_1974"]}],"skips":["district"]}
+],
+"claims":[
+{"child":["siruta:54984"],"parent":"h:municipiu-cluj-napoca-judet-cluj","from":"1974-10-18","to":"1974-10-19..1981-07-27","note":"The list of 27 July 1981 has the same; changes in between are not known.","src":["decree194_1974"]},
+{"child":["h:municipiu-cluj-napoca-judet-cluj"],"parent":"h:judet-cluj","from":"1974-10-18","to":"1974-10-19..1981-07-27","note":"The list of 27 July 1981 has the same; changes in between are not known.","src":["decree194_1974"]},
+{"child":["h:judet-cluj"],"parent":"h:rsr","from":"1974-10-18","fromAttested":true,"to":"1974-10-19..1981-07-27","note":"The list of 27 July 1981 has the same; changes in between are not known.","src":["decree194_1974"]}
+]}
