@@ -11,7 +11,8 @@ Version 1. `tests/fixtures/salciile.json` is a complete example; `site/resolve.j
 - `level`: `village`, `commune`, `district`, `county`, `region`, `state`. The level is what is compared across countries.
 - `type`: the local word: `plasă`, `raion`, `járás`, `uezd`, `kaza`…
 - `names`: `{ "name", "lang", "from"?, "to"?, "src"? }`, in the original script. It is empty only for a unit that its
-  source gives as a number, which is then in `code`.
+  source gives as a number, which is then in `code`. The files of 1931 and 1956 name a village only where its name is
+  not today's, or where several of their villages are one today (then all of them).
 - `skips`: levels that do not exist above this unit. A town of 1930 has `["district"]`: it was outside the plăși, so the
   missing plasă is a fact and not a gap. Bucharest today (`h:municipiul-bucuresti`) also skips `county`.
 - `full`: the first name is the unit's whole name in its own time (`Kolozs vármegye`, `Bezirk Kotzmann`); no type is put before

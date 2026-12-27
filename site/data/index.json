@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T11:36:51Z",
+ "generated_at": "2026-12-27T11:45:47Z",
  "links": "links.json",
  "periods": [
   {
@@ -241,7 +241,7 @@
   {
    "path": "census/1956.json",
    "what": "units",
-   "bytes": 1843687,
+   "bytes": 1922634,
    "sources": [
     "census1956"
    ]
@@ -249,7 +249,7 @@
   {
    "path": "tablou/1931.json",
    "what": "units",
-   "bytes": 3523338,
+   "bytes": 3584980,
    "sources": [
     "tablou1931"
    ]

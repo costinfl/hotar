@@ -1,4 +1,5 @@
 import { LEVELS, changeRange, holds, unitsOn, nearestTo, join } from "./resolve.js";
+import { timeline } from "./timeline.js";
 import { fold, searcher } from "./search.js";
 import { I18N } from "./i18n.js";
 
@@ -330,6 +331,37 @@ function history(id) {
   return el("details", {}, el("summary", {}, t("history")), el("ul", { className: "history" }, ...rows.map(([c, via]) =>
     el("li", {}, unitButton(c.parent), " ", when(c), cite(c.src), via ? el("span", { className: "note" }, t("via", { name: withType(byId.get(via)) })) : null, c.note ? el("span", { className: "note", lang: "en", dir: "ltr" }, c.note) : null))));
 }
+/** The years or the day of a part of the timeline. */
+function span(s) {
+  const a = s.from.slice(0, 4), b = s.to.slice(0, 4);
+  if (s.sometime) return t("between", { a, b });
+  if (s.now) return t(s.attested ? "todayShort" : "since", { a });
+  if (s.from === s.to) return longDate(s.from);
+  return s.open ? t("until", { b }) : a === b ? a : t("span", { a, b });
+}
+const middle = (s) => (s.now ? TODAY : new Date((Date.parse(s.from) + Date.parse(s.to)) / 2).toISOString().slice(0, 10));
+let eras = [], erasOf = null, picked = null;
+function timelinePart(e) {
+  if (erasOf !== e.id) { eras = timeline(data, e.id, `${FIRST}-01-01`, TODAY); erasOf = e.id; }
+  const own = fold(nameOf(e, true)), here = eras.flatMap((era) => era.steps).filter((s) => s.from <= day && day <= s.to).at(-1);
+  const units = (list) => list.flatMap((u, i) => [i ? " / " : "", unitButton(u.id), u.certain ? null : el("span", { className: "tag", title: t("possibleHint") }, t("possible"))]);
+  const row = (s, bare) => {
+    const go = el("button", { type: "button", className: "when", title: t("showDate"), onclick: () => { picked = s.from; setDay(middle(s)); } }, span(s));
+    go.dataset.from = s.from;
+    const li = el("li", { className: s.units ? "" : "gap" }, go);
+    if (s === here) { li.classList.add("here"); go.setAttribute("aria-current", "date"); }
+    if (!s.units) { li.append(el("div", { className: "muted" }, t(bare ? "gapSpan" : "onlyState"))); return li; }
+    if (s.names.some((n) => fold(n.name) !== own)) li.append(el("div", { className: "then", lang: "ro" }, el("bdi", {}, [...new Set(s.names.map((n) => n.name))].join(" / "))));
+    li.append(el("div", {}, ...UNITS.filter((l) => s.units[l]).flatMap((l, i) => [i ? " · " : "", ...units(s.units[l].map((u) => (s.sometime ? { ...u, certain: true } : u)))]), cite(s.src)));
+    li.append(...s.notes.map((n) => el("span", { className: "note", lang: "en", dir: "ltr" }, n)));
+    return li;
+  };
+  return [el("h3", {}, t("timeline")), el("ol", { className: "timeline" }, ...eras.map((era) => {
+    const bare = !era.state.length;
+    return el("li", { className: bare ? "bare" : "" }, bare && !era.steps.some((s) => s.units) ? null : el("div", { className: "era" }, ...(bare ? [`${t("state")}: ${t("gapSpan")}`] : [...units(era.state.map((u) => ({ ...u, certain: true }))), cite([...new Set(era.state.flatMap((u) => u.src))])]), " ", el("span", { className: "muted" }, span(era))),
+      el("ol", {}, ...era.steps.map((s) => row(s, bare))));
+  }))];
+}
 function todayPart(e) {
   const part = [el("h3", {}, t("today"))], units = unitsOn(data, e.id, TODAY);
   const link = (x) => (x.xref?.wikidata ? el("a", { href: `https://www.wikidata.org/wiki/${x.xref.wikidata}`, target: "_blank", rel: "noopener" }, "Wikidata") : null);
@@ -357,18 +389,24 @@ function drawCard() {
   card.hidden = !e;
   if (!e) return;
   cited = [];
+  const stepAt = () => picked && card.querySelector(`.when[data-from="${picked}"]`), before = stepAt()?.getBoundingClientRect().top;
   const others = e.names.filter((n) => n.name !== unitName(e));
   const body = [
     el("div", { className: "head" }, el("h2", { lang: e.level === "state" ? lang : "ro" }, unitName(e)), el("button", { type: "button", className: "icon", ariaLabel: t("close"), title: t("close"), onclick: () => choose(null) }, "×")),
     el("div", { className: "muted" }, typeOf(e), e.coord || e.level !== "village" ? "" : ` · ${t("noCoord")}`),
     ...(e.level === "state" ? [] : [el("h3", {}, t("onDate", { date: longDate(day) })), ...chain(e.id)]),
-    ...(e.level === "village" ? todayPart(e) : membersPart(e)),
+    ...(e.level === "village" ? [...timelinePart(e), ...todayPart(e)] : membersPart(e)),
     others.length ? el("h3", {}, t("otherNames")) : null,
     others.length ? el("div", { className: "names" }, ...others.map((n) => el("span", { lang: n.lang === "rmy" ? "rom" : n.lang, dir: "auto", title: n.lang }, n.name))) : null,
     history(e.id),
   ];
   const report = "https://github.com/costinfl/hotar/issues/new?" + new URLSearchParams({ title: `${unitName(e)} (${e.id})`, body: `${location.href}\n\n` });
   card.replaceChildren(...body.filter(Boolean), el("h3", {}, t("sources")), el("ol", { className: "sources" }, ...cited.map((s) => sourceLine(s))), el("p", {}, el("a", { href: report, target: "_blank", rel: "noopener" }, t("report"))));
+  const step = stepAt(); picked = null;
+  if (step) {                                               // the step that was clicked stays under the pointer
+    const box = document.querySelector("main"), scroller = getComputedStyle(box).overflowY === "auto" ? box : document.scrollingElement;
+    step.focus({ preventScroll: true }); scroller.scrollTop += step.getBoundingClientRect().top - before;
+  }
 }
 function sourceLine(id) {
   const s = data.sources[id] ?? { title: id };

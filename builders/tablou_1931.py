@@ -47,6 +47,8 @@ def build(out, items):
     halves, renamed = defaultdict(list), {(r["today"], r["village"]) for r in rows if r["match"] in ("renamed", "merged")}
     for r in rows:
         if r["today"]: halves[r["today"]].append(r["village"])
+    # the names of 1931 are given where one is not today's (its other names there have no date); then all of them, if several villages are one today
+    called = {r["today"] for r in rows if r["today"] in today and (len(halves[r["today"]]) < 2 or (r["today"], r["village"]) in renamed) and key(r["village"]) != key(today[r["today"]]["label"])}
     for r in rows:
         county = unit("h:judet-" + slug(r["county"]), "county", "județ", r["county"])
         up["h:regatul-romaniei", ""].add(county)
@@ -61,9 +63,8 @@ def build(out, items):
         if not place:
             place = base = f"h:sat-{slug(name)}-{commune[2:]}"; n = 1
             while place in entities: n += 1; place = f"{base}-{n}"
-        known = {key(n) for n in [today[place]["label"], *today[place]["names"].get("ro", [])]} if place in today else set()
         several = list(dict.fromkeys(halves.get(place, [])))
-        if (len(halves.get(place, [])) < 2 or (place, name) in renamed) and key(name) not in known or place.startswith("h:"):
+        if place in called or place not in today and (len(halves.get(place, [])) < 2 or (place, name) in renamed) or place.startswith("h:"):
             names = entities[unit(place, "village", "oraș" if town else "sat", name)]["names"]
             if name not in [n["name"] for n in names]: names.append({"name": name, "lang": "ro"})      # several old villages are one today
         if not town and place in today and key(name) == key(today[place]["label"]) == key(r["commune"]):

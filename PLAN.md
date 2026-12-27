@@ -62,7 +62,7 @@ Done when: all five test cases pass on built data.
 - [x] Place page: chain on the date, full history, conflicting sources side by side
 - [x] Link state in the URL: `#place=…&date=…&lang=…`
 - [x] Romanian, Hungarian, German, English, Turkish, Crimean Tatar, Romani, Hebrew; right to left for Hebrew
-- [ ] The place panel as a timeline: for each period the name of the place then and the commune, plasă or raion, county or region it belonged to, with the source; years without a source stay visible gaps
+- [x] The place panel as a timeline (`site/timeline.js`): for each period the name of the place then and the commune, plasă or raion, county or region it belonged to, with the source; years without a source stay visible gaps
 - [ ] The translations read by speakers
 
 ### 3. Meridian integration

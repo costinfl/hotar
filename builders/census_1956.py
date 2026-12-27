@@ -56,6 +56,8 @@ def build(out, items):
     halves, joined = defaultdict(list), {r["today"] for r in rows if r["match"] in ("part", "merged")}
     for r in rows:
         if r["today"] in joined and r["village"]: halves[r["today"]].append(r["village"])
+    # the names of 1956 are given where one is not today's (its other names there have no date); then all of them, if several villages are one today
+    called = {r["today"] for r in rows if r["today"] in today and r["match"] != "part" and key(r["village"] or r["commune"]) != key(today[r["today"]]["label"])}
     for r in rows:
         if r["region"] == CAPITAL: region = unit("h:oras-bucuresti-republican", "region", "oraș", "București")
         elif r["region"] in FULL:
@@ -75,8 +77,7 @@ def build(out, items):
             unit(place, "village", "oraș" if town else "sat", name)
         elif place in today:
             it = today[place]
-            known = {key(n) for n in [it["label"], *it["names"].get("ro", [])]}
-            if key(name) not in known and r["match"] != "part":
+            if place in called:
                 names = entities.setdefault(place, {"id": place, "level": "village", "type": "sat", "names": []})["names"]    # several old villages can be one today
                 if name not in [n["name"] for n in names]: names.append({"name": name, "lang": "ro"})
             if not town and key(name) == key(it["label"]) == key(r["commune"]):
