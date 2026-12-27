@@ -64,6 +64,10 @@ Done when: all five test cases pass on built data.
 - [x] Link state in the URL: `#place=…&date=…&lang=…`
 - [x] Romanian, Hungarian, German, English, Turkish, Crimean Tatar, Romani, Hebrew; right to left for Hebrew
 - [x] The place panel as a timeline (`site/timeline.js`): for each period the name of the place then and the commune, plasă or raion, county or region it belonged to, with the source; years without a source stay visible gaps
+- [ ] Today's borders of Romania and its neighbours always visible, on every date, so that the app honours them and gives no cause for
+  nationalistic conflict: that is not its purpose. A plain solid line and the names of today's states; borders of the past in another style and
+  marked as history; a sentence in the legend and on the about page, in all languages. To settle first: a public-domain or open source for the
+  borders that follows international recognition (Natural Earth's default file draws who holds Crimea, not who it belongs to)
 - [ ] The translations read by speakers
 
 ### 3. Meridian integration
@@ -86,6 +90,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] The villages of 1956 renamed in 1964 or merged in 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] 1956: Transylvania, Banat, Crișana and Maramureș with Suciu's dictionary ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] Communes, towns and counties of 20 December 1968 and 27 July 1981 ([docs/sources-1940-today.md](docs/sources-1940-today.md))
+- [ ] The decrees that changed communes, towns and counties between 1968 and 1981 ([docs/sources-1940-today.md](docs/sources-1940-today.md))
 - [ ] The 119 places of 1956 without a match, 89 of them outside Suciu's area: by hand, in `builders/tables/census_1956.csv`
 - [x] The years around 1956, only where an article on ro.wikipedia states them (own file, CC BY-SA)
 

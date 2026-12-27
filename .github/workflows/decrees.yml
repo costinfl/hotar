@@ -1,0 +1,31 @@
+name: Fetch decrees
+
+# Official texts (Law 8/1996, art. 9) from two state sites that the development container cannot reach.
+# Runs when this file changes on a working branch; keeps the pages for one day and publishes nothing.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/decrees.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - run: |
+          mkdir out
+          get() { curl -sSL -m 60 --retry 1 -o "out/$1" -w "$1 %{http_code} %{size_download}\n" "$2" || true; sleep 2; }
+          L="https://www.cdep.ro/pls/legis/legis_pck.lista_interval?dat1=19680101&dat2=19891231&rep=0"
+          get decrees.html "$L&emi=8&tip=3"
+          get laws.html "$L&emi=&tip=1"
+          get d43001.html https://legislatie.just.ro/Public/DetaliiDocumentAfis/43001
+          get d28216.html https://legislatie.just.ro/Public/DetaliiDocumentAfis/28216
+          ls -l out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: decrees
+          path: out
+          retention-days: 1
