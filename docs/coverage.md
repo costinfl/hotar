@@ -50,7 +50,7 @@ Made by `node tools/coverage.mjs` from the published data. The rest is a gap, an
 
 Every place gets its county and plasă from the area its point is in. A town was outside the plăși, so its places have none.
 **Near an edge**: the point is less than 500 m from the next unit, so the neighbour is possible; the site says so.
-**No match today**: settlements of 1904 without a village of the same name today. Communes of 1930 are not known yet.
+**No match today**: settlements of 1904 without a village of the same name today. The communes are known for 1931, below.
 
 | County | Plăși | Towns | Places | In a town | Near an edge | Romania | Moldova | Ukraine | Bulgaria | No match today |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -126,6 +126,88 @@ Every place gets its county and plasă from the area its point is in. A town was
 | Vâlcea | 5 | 5 | 612 | 52 | 53 (9%) | 481 |  |  |  | 131 |
 | Vlașca | 5 | 1 | 306 | 8 | 23 (8%) | 205 |  |  |  | 101 |
 | **All** | 322 | 172 | 19619 | 678 | 1190 (6%) | 13746 | 1524 | 701 | 332 | 3316 |
+
+## 15 July 1931, all territories
+
+Every commune and town of the ministry's table, with its villages. It says nothing about any other day, and names no plasă.
+**Before**: found only among the settlements of 1904 or the places of the census of 1956. **Not found**: shown without a point on the
+map; the rows without `today` in `builders/tables/communes_1931.csv`. Most are hamlets of the Bugeac, the Dobrogea and the plains that were
+renamed or no longer exist.
+
+| County | Towns | Communes | Places | Romania | Moldova | Ukraine | Bulgaria | Before | Not found |
+|---|---|---|---|---|---|---|---|---|---|
+| Alba | 4 | 152 | 156 | 145 |  |  |  | 4 | 7 (4%) |
+| Arad | 1 | 224 | 225 | 188 |  |  |  | 5 | 32 (14%) |
+| Argeș | 2 | 79 | 514 | 371 |  |  |  | 115 | 28 (5%) |
+| Bacău | 3 | 72 | 446 | 265 |  |  |  | 158 | 23 (5%) |
+| Baia | 2 | 39 | 179 | 138 |  |  |  | 28 | 13 (7%) |
+| Bălți | 1 | 63 | 341 |  | 244 |  |  | 1 | 96 (28%) |
+| Bihor | 3 | 419 | 423 | 393 |  |  |  | 3 | 27 (6%) |
+| Botoșani | 3 | 44 | 229 | 169 |  |  |  | 50 | 10 (4%) |
+| Brașov | 1 | 45 | 49 | 41 |  |  |  | 1 | 7 (14%) |
+| Brăila | 1 | 85 | 132 | 101 |  |  |  | 20 | 11 (8%) |
+| Buzău | 2 | 121 | 569 | 375 |  |  |  | 154 | 40 (7%) |
+| Cahul | 2 | 58 | 207 |  | 130 | 2 |  |  | 75 (36%) |
+| Caliacra | 3 | 44 | 230 |  |  |  | 62 |  | 168 (73%) |
+| Caraș | 2 | 125 | 127 | 107 |  |  |  | 1 | 19 (15%) |
+| Câmpulung | 4 | 39 | 49 | 45 |  |  |  | 2 | 2 (4%) |
+| Cernăuți | 4 | 95 | 100 |  |  | 80 |  |  | 20 (20%) |
+| Cetatea Albă | 1 | 105 | 213 |  | 11 | 140 |  |  | 62 (29%) |
+| Ciuc | 2 | 57 | 59 | 54 |  |  |  |  | 5 (8%) |
+| Cluj | 2 | 224 | 235 | 226 |  |  |  | 3 | 6 (3%) |
+| Constanța | 7 | 92 | 222 | 185 |  |  | 1 | 23 | 13 (6%) |
+| Covurlui | 1 | 48 | 103 | 82 |  |  |  | 15 | 6 (6%) |
+| Dâmbovița | 3 | 136 | 380 | 301 |  |  |  | 60 | 19 (5%) |
+| Dolj | 4 | 187 | 406 | 323 |  |  |  | 67 | 16 (4%) |
+| Dorohoi | 5 | 41 | 206 | 128 |  | 16 |  | 52 | 10 (5%) |
+| Durostor | 3 | 75 | 196 | 14 |  |  | 47 | 1 | 134 (68%) |
+| Făgăraș | 1 | 85 | 86 | 76 |  |  |  | 3 | 7 (8%) |
+| Fălciu | 1 | 32 | 148 | 118 |  |  |  | 22 | 8 (5%) |
+| Gorj | 1 | 124 | 452 | 303 |  |  |  | 140 | 9 (2%) |
+| Hotin | 1 | 57 | 213 |  | 55 | 120 |  |  | 38 (18%) |
+| Hunedoara | 5 | 413 | 418 | 382 |  |  |  | 12 | 24 (6%) |
+| Ialomița | 3 | 123 | 211 | 167 |  |  |  | 36 | 8 (4%) |
+| Iași | 2 | 25 | 265 | 220 |  |  |  | 34 | 11 (4%) |
+| Ilfov | 2 | 138 | 445 | 246 |  |  |  | 166 | 33 (7%) |
+| Ismail | 5 | 59 | 79 |  | 5 | 58 |  |  | 16 (20%) |
+| Lăpușna | 2 | 86 | 244 |  | 175 |  |  |  | 69 (28%) |
+| Maramureș | 1 | 58 | 59 | 57 |  |  |  | 1 | 1 (2%) |
+| Mehedinți | 3 | 157 | 413 | 360 |  |  |  | 40 | 13 (3%) |
+| Mureș | 2 | 248 | 250 | 238 |  |  |  | 6 | 6 (2%) |
+| Muscel | 1 | 80 | 209 | 145 |  |  |  | 48 | 16 (8%) |
+| Năsăud | 2 | 109 | 111 | 109 |  |  |  |  | 2 (2%) |
+| Neamț | 3 | 61 | 240 | 182 |  |  |  | 44 | 14 (6%) |
+| Odorhei | 1 | 140 | 141 | 126 |  |  |  |  | 15 (11%) |
+| Olt | 1 | 104 | 312 | 216 |  |  |  | 83 | 13 (4%) |
+| Orhei | 1 | 68 | 228 |  | 184 |  |  |  | 44 (19%) |
+| Prahova | 7 | 161 | 399 | 359 |  |  |  | 32 | 8 (2%) |
+| Putna | 5 | 83 | 259 | 186 |  |  |  | 55 | 18 (7%) |
+| Rădăuți | 2 | 70 | 85 | 47 |  | 23 |  | 1 | 14 (16%) |
+| Râmnicu Sărat | 1 | 80 | 241 | 199 |  |  |  | 33 | 9 (4%) |
+| Roman | 1 | 43 | 213 | 172 |  |  |  | 38 | 3 (1%) |
+| Romanați | 3 | 127 | 253 | 209 |  |  |  | 37 | 7 (3%) |
+| Satu Mare | 3 | 209 | 216 | 188 |  |  |  | 1 | 27 (13%) |
+| Sălaj | 3 | 286 | 292 | 253 |  |  |  | 10 | 29 (10%) |
+| Severin | 3 | 228 | 232 | 207 |  |  |  | 8 | 17 (7%) |
+| Sibiu | 1 | 89 | 90 | 84 |  |  |  | 2 | 4 (4%) |
+| Someș | 2 | 261 | 263 | 252 |  |  |  | 4 | 7 (3%) |
+| Soroca | 1 | 56 | 242 |  | 169 |  |  |  | 73 (30%) |
+| Storojineț | 3 | 64 | 69 |  |  | 57 |  |  | 12 (17%) |
+| Suceava | 2 | 63 | 65 | 53 |  |  |  | 2 | 10 (15%) |
+| Târnava Mare | 2 | 109 | 111 | 99 |  |  |  | 3 | 9 (8%) |
+| Târnava Mică | 3 | 132 | 135 | 119 |  |  |  | 4 | 12 (9%) |
+| Tecuci | 1 | 46 | 266 | 185 |  |  |  | 63 | 18 (7%) |
+| Teleorman | 4 | 135 | 213 | 155 |  |  |  | 45 | 13 (6%) |
+| Tighina | 2 | 76 | 247 |  | 110 | 16 |  |  | 121 (49%) |
+| Timiș-Torontal | 2 | 236 | 244 | 224 |  |  |  | 4 | 16 (7%) |
+| Trei Scaune | 2 | 99 | 109 | 96 |  |  |  | 9 | 4 (4%) |
+| Tulcea | 5 | 63 | 157 | 126 |  |  |  | 19 | 12 (8%) |
+| Turda | 1 | 125 | 126 | 119 |  |  |  | 2 | 5 (4%) |
+| Tutova | 1 | 61 | 266 | 211 |  |  |  | 37 | 18 (7%) |
+| Vaslui | 1 | 52 | 238 | 179 |  |  |  | 44 | 15 (6%) |
+| Vâlcea | 5 | 115 | 537 | 394 |  |  |  | 73 | 70 (13%) |
+| Vlașca | 1 | 122 | 246 | 181 |  |  |  | 54 | 11 (4%) |
+| **All** | 171 | 8027 | 16334 | 10893 | 1083 | 512 | 110 | 1978 | 1758 (11%) |
 
 ## Habsburg lands, 1775–1918
 

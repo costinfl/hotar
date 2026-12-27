@@ -50,6 +50,14 @@ for (const e of file56.entities) if (e.level === "district" || e.level === "comm
 for (const k of up56.keys()) if (!k.startsWith("h:") || k.startsWith("h:sat-")) for (const r of [rows56.get(regionOf(k)), sum56]) { r.places++; r[k.startsWith("h:") ? "gone" : k.startsWith("rohgis:") ? "old" : "now"]++; }
 const line56 = (n, r) => `| ${n} | ${r.raions} | ${r.towns} | ${r.communes} | ${r.places} | ${pc(r.now, r.places)} | ${r.old || ""} | ${pc(r.gone, r.places)} |`;
 
+// 1931: every county of the table
+const file31 = read("tablou/1931.json"), up31 = new Map(), rows31 = new Map(), row31 = () => ({ towns: 0, communes: 0, places: 0, ro: 0, md: 0, ua: 0, bg: 0, old: 0, gone: 0 }), sum31 = row31();
+for (const c of file31.claims) for (const k of c.child) up31.set(k, c.parent);
+for (const e of file31.entities) if (e.level === "county") rows31.set(e.id, { name: e.names[0].name, ...row31() });
+for (const e of file31.entities) if (e.level === "commune") for (const r of [rows31.get(up31.get(e.id)), sum31]) r[e.type === "oraș" ? "towns" : "communes"]++;
+for (const [k, p] of up31) if (/^h:(comuna|oras)-/.test(p)) for (const r of [rows31.get(up31.get(p)), sum31]) { r.places++; r[{ ...today, rohgis: "old", h: /-raion-/.test(k) ? "old" : "gone" }[k.split(":")[0]]]++; }
+const line31 = (n, r) => `| ${n} | ${r.towns} | ${r.communes} | ${r.places} | ${r.ro || ""} | ${r.md || ""} | ${r.ua || ""} | ${r.bg || ""} | ${r.old || ""} | ${r.gone ? pc(r.gone, r.places) : ""} |`;
+
 writeFileSync(new URL("../docs/coverage.md", import.meta.url), `# Coverage
 
 ## Old Kingdom, 1898–1904
@@ -71,12 +79,24 @@ ${line("**All**", total)}
 
 Every place gets its county and plasă from the area its point is in. A town was outside the plăși, so its places have none.
 **Near an edge**: the point is less than 500 m from the next unit, so the neighbour is possible; the site says so.
-**No match today**: settlements of 1904 without a village of the same name today. Communes of 1930 are not known yet.
+**No match today**: settlements of 1904 without a village of the same name today. The communes are known for 1931, below.
 
 | County | Plăși | Towns | Places | In a town | Near an edge | Romania | Moldova | Ukraine | Bulgaria | No match today |
 |---|---|---|---|---|---|---|---|---|---|---|
 ${[...rows30.values()].sort((a, b) => a.name.localeCompare(b.name, "ro")).map((r) => line30(r.name, r)).join("\n")}
 ${line30("**All**", sum30)}
+
+## 15 July 1931, all territories
+
+Every commune and town of the ministry's table, with its villages. It says nothing about any other day, and names no plasă.
+**Before**: found only among the settlements of 1904 or the places of the census of 1956. **Not found**: shown without a point on the
+map; the rows without \`today\` in \`builders/tables/communes_1931.csv\`. Most are hamlets of the Bugeac, the Dobrogea and the plains that were
+renamed or no longer exist.
+
+| County | Towns | Communes | Places | Romania | Moldova | Ukraine | Bulgaria | Before | Not found |
+|---|---|---|---|---|---|---|---|---|---|
+${[...rows31.values()].sort((a, b) => a.name.localeCompare(b.name, "ro")).map((r) => line31(r.name, r)).join("\n")}
+${line31("**All**", sum31)}
 
 ## Habsburg lands, 1775–1918
 

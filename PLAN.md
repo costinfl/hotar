@@ -73,6 +73,8 @@ depend on them.
 ### 4. Village-level depth
 Transcribed from published lists (laws, censuses, indexes of communes), one county and one year at a time.
 - [x] 21 February 1956, all of Romania, from the census ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
+- [x] 15 July 1931, all territories, from the ministry's table of communes ([docs/sources-1930.md](docs/sources-1930.md))
+- [ ] The 1758 places of 1931 not found today: by hand, in `builders/tables/communes_1931.csv`
 - [ ] The 784 places of 1956 not found today: by hand, in `builders/tables/census_1956.csv`
 - [x] The years around 1956, only where an article on ro.wikipedia states them (own file, CC BY-SA)
 

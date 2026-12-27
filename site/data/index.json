@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T22:37:49Z",
+ "generated_at": "2026-12-27T00:11:06Z",
  "links": "links.json",
  "periods": [
   {
@@ -89,6 +89,17 @@
     "district",
     "county",
     "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaAll",
+   "from": 1931,
+   "last": 1931,
+   "day": "1931-07-15",
+   "levels": [
+    "commune",
+    "county",
     "state"
    ]
   },
@@ -233,6 +244,14 @@
    "bytes": 1810965,
    "sources": [
     "census1956"
+   ]
+  },
+  {
+   "path": "tablou/1931.json",
+   "what": "units",
+   "bytes": 3569524,
+   "sources": [
+    "tablou1931"
    ]
   },
   {

@@ -1,0 +1,69 @@
+"""Communes and counties of 15 July 1931 → site/data/tablou/1931.json.
+
+The ministry's table lists every rural commune of the 71 counties with its villages and its seat, as regrouped by the law
+published on 15 July 1931; a supplement lists the towns and the suburban communes. It was transcribed from the scan (the
+method is in docs/sources-1930.md) into builders/tables/communes_1931.csv, one row for each village or town:
+
+- no: the commune's number within its county, as printed; empty for the supplement, which has none;
+- commune, village: as printed; seat: "yes" for the village of the seat, when it is one of those listed;
+- today: the same place in the other files: a village today, a settlement of 1904, or a place of the census of 1956;
+- match: how it was found (name, other name, hint, spelling, longer name, far, part, by hand). "part": several are one today.
+
+The table names no plasă, so none is given. A place without `today` gets an id of its own and no point on the map."""
+import csv, re
+from collections import Counter, defaultdict
+from articles import key
+from common import ROOT, slug, write
+from wikidata import id_of
+
+DAY = {"from": "1931-07-15", "to": "1931-07-16", "fromAttested": True, "toAttested": True, "src": ["tablou1931"]}
+SOURCE = {
+    "title": "Tablou de regruparea comunelor rurale, Ministerul de Interne, Direcțiunea Administrațiunii Locale, București, 1931",
+    "url": "https://commons.wikimedia.org/wiki/File:1931_-_Tablou_de_regruparea_comunelor_rurale.pdf", "credit": "scan: dacoromanica.ro",
+    "licence": "CC0 1.0", "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Only which village was in which commune and county was transcribed; places matched to today's by name and position.",
+}
+# Towns that RoHGIS writes otherwise: they are the same units, so they keep its ids.
+TOWNS = {"Băile Govora": "govora", "Călărași Tg": "calarasi", "Carmen-Silva": "carmen-sylva", "Cerna-Vodă": "cernavoda", "Filipești-Târg": "filipestii-de-targ", "Gheorgheni": "gheorghieni", "Mercurea-Ciuc": "miercurea-ciuc",
+         "Petroșeni": "petrosani", "R.-Sărat": "ramnicu-sarat", "R.-Vâlcea": "ramnicu-valcea", "Recița": "resita", "Roșiorii de Vede": "rosiori-de-vede", "Sft. Gheorghe": "sfantu-gheorghe", "Simleul-Silvaniei": "simleu-silvaniei",
+         "Tg.-Jiu": "targu-jiu", "Tg.-Mureș": "targu-mures", "Tg.-Ocna": "targu-ocna", "Tg. Săcuesc": "targu-sacuesc", "Tighina": "bender", "Vâlcov": "vilcov", "Vălenii-de-Munte": "valeni"}
+
+
+def build(out, items):
+    """Returns the links of its communes to today's, for links.json."""
+    rows = list(csv.DictReader(open(ROOT / "builders/tables/communes_1931.csv", encoding="utf-8")))
+    today = {id_of(q, it): it for q, it in items.items()}
+    entities, up, same, units = {}, defaultdict(set), {}, {}
+    def unit(id_, level, kind, name, **more):
+        entities.setdefault(id_, {"id": id_, "level": level, "type": kind, "names": [{"name": name, "lang": "ro"}], **more}); return id_
+
+    unit("h:regatul-romaniei", "state", "stat", "Regatul României")
+    halves = defaultdict(list)
+    for r in rows:
+        if r["today"]: halves[r["today"]].append(r["village"])
+    for r in rows:
+        county = unit("h:judet-" + slug(r["county"]), "county", "județ", r["county"])
+        up["h:regatul-romaniei", ""].add(county)
+        town = r["kind"] == "town"
+        which = (r["county"], r["no"], r["commune"], r["kind"])
+        if which not in units:
+            base = id_ = f"h:oras-{TOWNS.get(r['commune']) or slug(r['commune'])}-{slug(r['county'])}" if town else f"h:comuna-{slug(r['commune'])}-judet-{slug(r['county'])}"; n = 1
+            while id_ in entities: n += 1; id_ = f"{base}-{n}"      # two communes of one name in a county: Banila in Storojineț
+            units[which] = unit(id_, "commune", "oraș" if town else "comună", r["commune"], **({"skips": ["district"]} if town else {}))
+            up[county, "A suburban commune." if r["kind"] == "suburban" else ""].add(id_)
+        commune, name, place = units[which], r["village"], r["today"]
+        if not place:
+            place = base = f"h:sat-{slug(name)}-{commune[2:]}"; n = 1
+            while place in entities: n += 1; place = f"{base}-{n}"
+        known = {key(n) for n in [today[place]["label"], *today[place]["names"].get("ro", [])]} if place in today else set()
+        several = list(dict.fromkeys(halves.get(place, [])))
+        if len(halves.get(place, [])) < 2 and key(name) not in known or place.startswith("h:"): unit(place, "village", "oraș" if town else "sat", name)
+        if not town and place in today and key(name) == key(today[place]["label"]) == key(r["commune"]):
+            for p in today[place]["parents"]:
+                if p in items and "Q659103" in items[p]["classes"] and key(items[p]["label"]) == key(name): same.setdefault(id_of(p, items[p]), commune)
+        up[commune, f"Part of it: the table lists {', '.join(several[:-1])} and {several[-1]}." if len(several) > 1 else ""].add(place)
+    claims = [{"child": sorted(kids), "parent": p, **DAY, **({"note": note} if note else {})} for (p, note), kids in up.items()]
+    size = write(out / "tablou/1931.json", {"format": 1, "sources": {"tablou1931": SOURCE}}, entities=[entities[i] for i in sorted(entities)], claims=claims)
+    kinds = Counter(k for *_, k in units)
+    print(f"communes 1931: {len(rows)} places, {dict(kinds)}, {sum(not r['today'] for r in rows)} places not found, {len(same)} communes are communes today, {size/1e6:.1f} MB")
+    return [[a, b, "name and seat"] for a, b in sorted(same.items())]

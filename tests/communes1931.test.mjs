@@ -1,0 +1,80 @@
+// 15 July 1931 on the published data: a case from every part of the country, and the totals of the table.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { unitsOn, nearestTo, join } from "../site/resolve.js";
+
+const read = (path) => JSON.parse(readFileSync(new URL(`../site/data/${path}`, import.meta.url), "utf8"));
+const index = read("index.json"), file = read("tablou/1931.json"), DAY = "1931-07-15";
+const all = join(index.files.filter((f) => f.what === "units").map((f) => read(f.path)), read("links.json").same);
+const byId = new Map(all.entities.map((e) => [e.id, e]));
+const root = (id) => all.alias.get(id) ?? id;
+const on = (id, day = DAY) => unitsOn(all, root(id), day);
+const table = readFileSync(new URL("../builders/tables/communes_1931.csv", import.meta.url), "utf8").trimEnd().split("\n").map((l) => l.split(","));
+
+const cases = [        // place, commune, county
+  ["Gilău, Transylvania", "siruta:57911", "Gilău", "h:judet-cluj"],
+  ["Abaclia, Bessarabia", "cuatm:1210000", "Abaclia", "h:judet-tighina"],
+  ["Letea, Dobrogea", "siruta:159918", "C. A. Rosetti", "h:judet-tulcea"],
+  ["Fundeni, in a suburban commune of Bucharest", "siruta:179338", "Colentina-Fundeni", "h:judet-ilfov"],
+  ["Cluj, a town", "siruta:54984", "Cluj", "h:judet-cluj"],
+];
+for (const [title, id, commune, county] of cases) test(title, () => {
+  const u = on(id);
+  assert.equal(u.commune?.length, 1); assert.ok(u.commune[0].certain && u.commune[0].src.includes("tablou1931"));
+  if (commune) assert.ok(byId.get(u.commune[0].id).names.some((n) => n.name === commune), JSON.stringify(byId.get(u.commune[0].id).names));
+  assert.deepEqual(u.county.map((x) => x.id), [county]);
+  assert.deepEqual(u.state.map((x) => x.id), ["h:regatul-romaniei"]);
+});
+
+test("Sălciile: the table confirms the commune of its own that the other source gives from 1931", () => {
+  const own = on("siruta:135155").commune.filter((x) => x.certain);
+  assert.deepEqual(own.map((x) => x.id), ["siruta:135146"]);
+  assert.deepEqual([...own[0].src].sort(), ["acor", "tablou1931"]);
+});
+
+test("one day only: on other days the commune is offered as the nearest, and the plasă of 1930 likewise", () => {
+  const id = "cuatm:1210000";
+  assert.equal(on(id, "1931-07-16").commune, undefined);
+  assert.equal(nearestTo(all, id, "1935-01-01").commune[0].day.slice(0, 4), "1931");
+  assert.equal(on(id).district, undefined, "the table names no plasă");
+  assert.ok(nearestTo(all, id, DAY).district[0].id.startsWith("h:plasa-"));
+  assert.equal(index.periods.find((p) => p.from === 1931).day, DAY);
+});
+
+test("the totals of the table: 71 counties, 171 towns, 85 suburban and 7942 rural communes, numbered without a gap", () => {
+  const count = (f) => file.entities.filter(f).length;
+  assert.equal(count((e) => e.level === "county"), 71);
+  assert.equal(count((e) => e.type === "oraș" && e.level === "commune"), 171);
+  assert.equal(count((e) => e.type === "comună"), 7942 + 85);
+  const numbers = new Map();
+  for (const l of table.slice(1)) if (l[3] === "rural") numbers.set(l[0], (numbers.get(l[0]) ?? new Set()).add(+l[1]));
+  assert.equal(numbers.size, 71);
+  for (const [county, n] of numbers) assert.equal(Math.max(...n), n.size, county);
+});
+
+test("the towns are those of RoHGIS, under the same ids", () => {
+  const towns = new Set(read("rohgis/1930.json").entities.filter((e) => e.type === "oraș").map((e) => e.id));
+  assert.deepEqual(file.entities.filter((e) => e.level === "commune" && e.type === "oraș" && !towns.has(e.id)).map((e) => e.id), []);
+});
+
+test("every place has its commune and county; a place in two communes is one the table lists twice or in parts", () => {
+  const up = new Map();
+  for (const c of file.claims) for (const k of c.child) up.set(k, [...(up.get(k) ?? []), c]);
+  const twice = [];
+  for (const [id, claims] of up) {
+    if (id === "h:regatul-romaniei") continue;
+    assert.ok(byId.has(root(id)), id);
+    if (id.startsWith("h:judet-")) { assert.deepEqual(claims.map((c) => c.parent), ["h:regatul-romaniei"]); continue; }
+    if (claims[0].parent.startsWith("h:judet-")) { assert.equal(claims.length, 1, id); continue; }
+    assert.match(claims[0].parent, /^h:(comuna|oras)-/);
+    if (claims.length > 1) twice.push(id);
+  }
+  assert.ok(twice.length < 6, twice.join());
+});
+
+test("a place that is not found today keeps the name of the table, without a point on the map", () => {
+  const gone = file.entities.filter((e) => e.level === "village" && /^h:sat-.*-(judet|cernauti)/.test(e.id));
+  assert.equal(gone.length, table.filter((l) => !l.at(-2)).length);
+  assert.ok(gone.length < 1800 && gone.every((e) => !e.coord && e.names[0].name));
+});
