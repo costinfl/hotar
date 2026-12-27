@@ -8,6 +8,8 @@ method is in docs/sources-1930.md) into builders/tables/communes_1931.csv, one r
 - commune, village: as printed; seat: "yes" for the village of the seat, when it is one of those listed;
 - today: the same place in the other files: a village today, a settlement of 1904, or a place of the census of 1956;
 - match: how it was found (name, other name, hint, spelling, longer name, far, part, by hand). "part": several are one today.
+  In Caliacra and Durostor also, from the lists of changes in the Bulgarian Wikipedia: "renamed"; "merged", into another
+  village later, whose id it then has if both were in one commune; "deserted", so without `today`.
 
 The table names no plasă, so none is given. A place without `today` gets an id of its own and no point on the map."""
 import csv, re
@@ -38,7 +40,7 @@ def build(out, items):
         entities.setdefault(id_, {"id": id_, "level": level, "type": kind, "names": [{"name": name, "lang": "ro"}], **more}); return id_
 
     unit("h:regatul-romaniei", "state", "stat", "Regatul României")
-    halves = defaultdict(list)
+    halves, renamed = defaultdict(list), {(r["today"], r["village"]) for r in rows if r["match"] in ("renamed", "merged")}
     for r in rows:
         if r["today"]: halves[r["today"]].append(r["village"])
     for r in rows:
@@ -57,7 +59,9 @@ def build(out, items):
             while place in entities: n += 1; place = f"{base}-{n}"
         known = {key(n) for n in [today[place]["label"], *today[place]["names"].get("ro", [])]} if place in today else set()
         several = list(dict.fromkeys(halves.get(place, [])))
-        if len(halves.get(place, [])) < 2 and key(name) not in known or place.startswith("h:"): unit(place, "village", "oraș" if town else "sat", name)
+        if (len(halves.get(place, [])) < 2 or (place, name) in renamed) and key(name) not in known or place.startswith("h:"):
+            names = entities[unit(place, "village", "oraș" if town else "sat", name)]["names"]
+            if name not in [n["name"] for n in names]: names.append({"name": name, "lang": "ro"})      # several old villages are one today
         if not town and place in today and key(name) == key(today[place]["label"]) == key(r["commune"]):
             for p in today[place]["parents"]:
                 if p in items and "Q659103" in items[p]["classes"] and key(items[p]["label"]) == key(name): same.setdefault(id_of(p, items[p]), commune)

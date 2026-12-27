@@ -78,7 +78,7 @@ Every place gets its county and plasă from the area its point is in. A town was
 | Dâmbovița | 6 | 3 | 446 | 28 | 24 (5%) | 343 |  |  |  | 103 |
 | Dolj | 6 | 4 | 512 | 15 | 19 (4%) | 365 |  |  |  | 147 |
 | Dorohoi | 3 | 5 | 288 | 24 | 38 (13%) | 186 |  | 24 |  | 78 |
-| Durostor | 4 | 3 | 154 | 4 | 3 (2%) | 14 |  |  | 139 | 1 |
+| Durostor | 4 | 3 | 158 | 4 | 3 (2%) | 14 |  |  | 143 | 1 |
 | Făgăraș | 3 | 1 | 88 | 1 | 1 (1%) | 88 |  |  |  |  |
 | Fălciu | 2 | 1 | 200 | 2 | 22 (11%) | 136 | 1 |  |  | 63 |
 | Gorj | 4 | 1 | 499 | 12 | 18 (4%) | 336 |  |  |  | 163 |
@@ -125,14 +125,14 @@ Every place gets its county and plasă from the area its point is in. A town was
 | Vaslui | 2 | 1 | 329 | 9 | 12 (4%) | 220 |  |  |  | 109 |
 | Vâlcea | 5 | 5 | 612 | 52 | 53 (9%) | 481 |  |  |  | 131 |
 | Vlașca | 5 | 1 | 306 | 8 | 23 (8%) | 205 |  |  |  | 101 |
-| **All** | 322 | 172 | 19619 | 678 | 1190 (6%) | 13746 | 1524 | 701 | 332 | 3316 |
+| **All** | 322 | 172 | 19623 | 678 | 1190 (6%) | 13746 | 1524 | 701 | 336 | 3316 |
 
 ## 15 July 1931, all territories
 
 Every commune and town of the ministry's table, with its villages. It says nothing about any other day, and names no plasă.
 **Before**: found only among the settlements of 1904 or the places of the census of 1956. **Not found**: shown without a point on the
 map; the rows without `today` in `builders/tables/communes_1931.csv`. Most are hamlets of the Bugeac, the Dobrogea and the plains that were
-renamed or no longer exist.
+renamed or no longer exist; `match` says "deserted" where a source says so.
 
 | County | Towns | Communes | Places | Romania | Moldova | Ukraine | Bulgaria | Before | Not found |
 |---|---|---|---|---|---|---|---|---|---|
@@ -148,7 +148,7 @@ renamed or no longer exist.
 | Brăila | 1 | 85 | 132 | 101 |  |  |  | 20 | 11 (8%) |
 | Buzău | 2 | 121 | 569 | 375 |  |  |  | 154 | 40 (7%) |
 | Cahul | 2 | 58 | 207 |  | 130 | 2 |  |  | 75 (36%) |
-| Caliacra | 3 | 44 | 230 |  |  |  | 62 |  | 168 (73%) |
+| Caliacra | 3 | 44 | 210 |  |  |  | 168 |  | 42 (20%) |
 | Caraș | 2 | 125 | 127 | 107 |  |  |  | 1 | 19 (15%) |
 | Câmpulung | 4 | 39 | 49 | 45 |  |  |  | 2 | 2 (4%) |
 | Cernăuți | 4 | 95 | 100 |  |  | 80 |  |  | 20 (20%) |
@@ -160,7 +160,7 @@ renamed or no longer exist.
 | Dâmbovița | 3 | 136 | 380 | 301 |  |  |  | 60 | 19 (5%) |
 | Dolj | 4 | 187 | 406 | 323 |  |  |  | 67 | 16 (4%) |
 | Dorohoi | 5 | 41 | 206 | 128 |  | 16 |  | 52 | 10 (5%) |
-| Durostor | 3 | 75 | 196 | 14 |  |  | 47 | 1 | 134 (68%) |
+| Durostor | 3 | 75 | 175 | 14 |  |  | 142 | 1 | 18 (10%) |
 | Făgăraș | 1 | 85 | 86 | 76 |  |  |  | 3 | 7 (8%) |
 | Fălciu | 1 | 32 | 148 | 118 |  |  |  | 22 | 8 (5%) |
 | Gorj | 1 | 124 | 452 | 303 |  |  |  | 140 | 9 (2%) |
@@ -207,7 +207,7 @@ renamed or no longer exist.
 | Vaslui | 1 | 52 | 238 | 179 |  |  |  | 44 | 15 (6%) |
 | Vâlcea | 5 | 115 | 537 | 394 |  |  |  | 73 | 70 (13%) |
 | Vlașca | 1 | 122 | 246 | 181 |  |  |  | 54 | 11 (4%) |
-| **All** | 171 | 8027 | 16334 | 10893 | 1083 | 512 | 110 | 1978 | 1758 (11%) |
+| **All** | 171 | 8027 | 16293 | 10893 | 1083 | 512 | 311 | 1978 | 1516 (9%) |
 
 ## Habsburg lands, 1775–1918
 

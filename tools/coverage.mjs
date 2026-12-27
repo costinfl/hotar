@@ -91,7 +91,7 @@ ${line30("**All**", sum30)}
 Every commune and town of the ministry's table, with its villages. It says nothing about any other day, and names no plasă.
 **Before**: found only among the settlements of 1904 or the places of the census of 1956. **Not found**: shown without a point on the
 map; the rows without \`today\` in \`builders/tables/communes_1931.csv\`. Most are hamlets of the Bugeac, the Dobrogea and the plains that were
-renamed or no longer exist.
+renamed or no longer exist; \`match\` says "deserted" where a source says so.
 
 | County | Towns | Communes | Places | Romania | Moldova | Ukraine | Bulgaria | Before | Not found |
 |---|---|---|---|---|---|---|---|---|---|

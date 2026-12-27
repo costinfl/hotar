@@ -9,6 +9,8 @@ from collections import Counter, defaultdict
 from common import sparql
 
 BULGARIA = {"Q2012423": "Силистра", "Q907395": "Добрич", "Q183487": "Варна"}
+# The county of Durostor also held four villages that are in the province of Razgrad now, by EKATTE.
+RAZGRAD, RAZGRAD_VILLAGES = {"Q2790675": "Разград"}, ("38296", "49518", "61875", "72337")
 OBLASTS = {"73": ("h:oblast-cernauti", "Чернівецька область", "Regiunea Cernăuți"), "51": ("h:oblast-odesa", "Одеська область", "Regiunea Odesa")}
 # Moldova: the first two digits that are not a raion
 SPECIAL = {"01": ("district", "municipiu", "Chișinău"), "03": ("district", "municipiu", "Bălți"), "05": ("district", "municipiu", "Bender"),
@@ -103,8 +105,10 @@ def load(languages):
     scope = "VALUES ?o { %s } ?v wdt:P131+ ?o ; wdt:P3990 ?s ." % " ".join("wd:" + q for q in BULGARIA)
     found = items_of(*query("bg", scope, languages), "bg")
     towns = sparql("wikidata/abroad-bg-units.json", "SELECT ?v ?o ?n WHERE { VALUES ?o { %s } ?v wdt:P131 ?o ; wdt:P31 wd:Q1906268 ; rdfs:label ?n FILTER(lang(?n)=\"bg\") }" % " ".join("wd:" + q for q in BULGARIA))
+    found.update(items_of(*query("bg-razgrad", "VALUES ?s { %s } ?v wdt:P3990 ?s ." % " ".join(f'"{c}"' for c in RAZGRAD_VILLAGES), languages), "bg"))
+    towns += sparql("wikidata/abroad-bg-razgrad-units.json", "SELECT ?v ?o ?n WHERE { VALUES ?o { wd:%s } ?v wdt:P131 ?o ; wdt:P31 wd:Q1906268 ; rdfs:label ?n FILTER(lang(?n)=\"bg\") }" % next(iter(RAZGRAD)))
     municipality = {last(r["v"]): (last(r["o"]), r["n"]) for r in towns}
-    for q, name in BULGARIA.items(): units[f"wikidata:{q}"] = entity(f"wikidata:{q}", "county", "област", name, "bg"); above[f"wikidata:{q}"] = "h:bulgaria"
+    for q, name in {**BULGARIA, **RAZGRAD}.items(): units[f"wikidata:{q}"] = entity(f"wikidata:{q}", "county", "област", name, "bg"); above[f"wikidata:{q}"] = "h:bulgaria"
     for c, it in sorted(found.items()):
         if not re.fullmatch(r"\d{5}", c): continue
         up = sorted(p for p in it["parents"] if p in municipality)

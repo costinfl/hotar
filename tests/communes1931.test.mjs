@@ -17,6 +17,8 @@ const cases = [        // place, commune, county
   ["Abaclia, Bessarabia", "cuatm:1210000", "Abaclia", "h:judet-tighina"],
   ["Letea, Dobrogea", "siruta:159918", "C. A. Rosetti", "h:judet-tulcea"],
   ["Fundeni, in a suburban commune of Bucharest", "siruta:179338", "Colentina-Fundeni", "h:judet-ilfov"],
+  ["Orleak, Dobruja: Trupciular until 1942", "ekatte:53953", "Trupciular", "h:judet-caliacra"],
+  ["Terter, Dobruja: Covangilar, now in the province of Razgrad", "ekatte:72337", "Covangilar", "h:judet-durostor"],
   ["Cluj, a town", "siruta:54984", "Cluj", "h:judet-cluj"],
 ];
 for (const [title, id, commune, county] of cases) test(title, () => {
@@ -77,4 +79,14 @@ test("a place that is not found today keeps the name of the table, without a poi
   const gone = file.entities.filter((e) => e.level === "village" && /^h:sat-.*-(judet|cernauti)/.test(e.id));
   assert.equal(gone.length, table.filter((l) => !l.at(-2)).length);
   assert.ok(gone.length < 1800 && gone.every((e) => !e.coord && e.names[0].name));
+});
+
+test("Caliacra and Durostor: old names are kept with today's village, deserted villages have no point", () => {
+  const names = (id) => file.entities.find((e) => e.id === id).names.map((n) => n.name);
+  assert.deepEqual(names("ekatte:14711").sort(), ["Cioban-Cuius", "Mamucichioi"], "both are part of General Toșevo now");
+  const south = table.filter((l) => ["Caliacra", "Durostor"].includes(l[0]));
+  assert.ok(south.filter((l) => l.at(-1) === "deserted").every((l) => !l.at(-2)));
+  assert.ok(south.filter((l) => !l.at(-2)).length <= 60);
+  const at1930 = new Map(read("rohgis/1930.json").claims.flatMap((c) => c.child.map((k) => [k, c.parent])));
+  for (const l of south) if (l[3] === "rural" && l.at(-2).startsWith("ekatte:")) assert.ok(at1930.get(l.at(-2))?.endsWith(`-${l[0].toLowerCase()}`), l.join());
 });

@@ -27,11 +27,29 @@ Result: `builders/tables/communes_1931.csv`, one row for each village; `builders
 2. The reading that most agree on was kept, helped by the known names of the county. About 4,400 of the 16,040 village names of the main
    table were compared by eye with the scan: all that have no match today, that matched only by a similar spelling, or that only one reading had.
    The supplement was read by eye. The other names were not looked at one by one, so a wrong letter here and there is possible.
-3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 14,594 of 16,352 are matched.
+3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 14,836 of 16,352 are matched.
+4. Caliacra and Durostor, where Bulgaria renamed most villages in 1942, were matched again from the lists of changes described below.
 
 Names are as printed, also where the print has a slip (*Rârzeiu* for Bârzeiu, *Domniu* for Domnin). One was corrected: commune 100 of Dolj, Măceșu-de-Sus,
 lists the village *Măceșu-de-Jos*, though its seat is Măceșu-de-Sus. "Yes" in the column `seat` is missing for 97 communes, whose seat is blank or not
 one of the villages listed. Jupalnic (Severin) and Oprișani (Turda) are printed both as rural and as suburban communes; both are kept.
+
+### Caliacra and Durostor: the villages renamed in 1942
+An order of the Bulgarian ministry of the interior (no. 2191, published on 27 June 1942) gave most villages new names. The articles of the
+Bulgarian Wikipedia on the municipalities list it village by village, with every later renaming, merger and removal and the act behind it.
+Old names were followed through those lists to today's village and checked against the other villages of the commune and the border of 1930.
+Only the facts are used (which village of today had which name); no text is copied. The lists cite the acts, but the acts themselves were not looked up.
+
+| `match` | Places | Meaning |
+|---|---|---|
+| `renamed` | 198 | the same village under a new name |
+| `merged` | 48 | later merged into another village; it has that village's point, except 4 whose new village was in another commune, or abroad, in 1931 |
+| `deserted` | 31 | removed as deserted; no point on the map |
+
+Thirteen matches made earlier from similar names were wrong and are corrected. 25 places stay open: mostly settlers' villages of the 1920s and
+1930s that the lists do not name (*Brâncoveanu*, *Cloșca*, *Prisăcani*), and a few whose name could be more than one village (*Orta-Mahle*).
+Articles, all "община", as of these revisions: [Балчик](https://bg.wikipedia.org/w/index.php?oldid=13014404), [Генерал Тошево](https://bg.wikipedia.org/w/index.php?oldid=13014407), [Добрич-селска](https://bg.wikipedia.org/w/index.php?oldid=13018361), [Каварна](https://bg.wikipedia.org/w/index.php?oldid=13000060), [Крушари](https://bg.wikipedia.org/w/index.php?oldid=12915301), [Тервел](https://bg.wikipedia.org/w/index.php?oldid=13000042), [Добрич](https://bg.wikipedia.org/w/index.php?oldid=13018332), [Шабла](https://bg.wikipedia.org/w/index.php?oldid=13018364), [Исперих](https://bg.wikipedia.org/w/index.php?oldid=13018389), [Кубрат](https://bg.wikipedia.org/w/index.php?oldid=13018390), [Алфатар](https://bg.wikipedia.org/w/index.php?oldid=13014394), [Главиница](https://bg.wikipedia.org/w/index.php?oldid=13014395), [Дулово](https://bg.wikipedia.org/w/index.php?oldid=13018354), [Кайнарджа](https://bg.wikipedia.org/w/index.php?oldid=13018346), [Силистра](https://bg.wikipedia.org/w/index.php?oldid=13014398), [Ситово](https://bg.wikipedia.org/w/index.php?oldid=12998253), [Тутракан](https://bg.wikipedia.org/w/index.php?oldid=12998252).
+To check against, not seen: N. Michev and P. Koledarov, *Речник на селищата и селищните имена в България 1878–1987*, Sofia 1989.
 
 ### Checked against the printed totals
 For 60 of the 71 counties the communes and villages equal the "Recapitulație". For the others the rows were counted again on the scan, and they
