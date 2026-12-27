@@ -1,5 +1,5 @@
 import { LEVELS, changeRange, holds, unitsOn, nearestTo, join } from "./resolve.js";
-import { searcher } from "./search.js";
+import { fold, searcher } from "./search.js";
 import { I18N } from "./i18n.js";
 
 const $ = (id) => document.getElementById(id);
@@ -10,8 +10,31 @@ const UNITS = LEVELS.slice(1), COLOURS = ["county", "district", "commune", "regi
 const el = (tag, props = {}, ...children) => { const e = Object.assign(document.createElement(tag), props); e.append(...children.filter((c) => c != null)); return e; };
 
 let lang = SiteLang.pick(), day = START, by = "county", chosen = null;
-let areas = [], arcs = [], shapes = [], data, byId, below, above, near = new Map(), nearOld = new Map(), similar = new Set(), find, borders = [], places = [], periods = [];
+let areas = [], arcs = [], shapes = [], data, byId, below, above, near = new Map(), nearOld = new Map(), joined = new Map(), joinedHere = new Map(), similar = new Set(), find, borders = [], places = [], periods = [];
 const t = (key, values = {}) => I18N[lang][key].replace(/\{(\w+)\}/g, (_, k) => values[k]);
+
+// ---- towns
+
+const TOWN = new Set(["oraș", "municipiu"]);
+/** The largest cities, in the order in which their names get a place on the map; the other towns follow when it is closer. */
+const LARGE = ["siruta:179132", "cuatm:0101000", "katottg:UA73060610010033137", "siruta:95079", "siruta:54984", "siruta:155252", "siruta:75105", "siruta:60428", "siruta:69919", "siruta:40205", "siruta:26573", "siruta:42691", "siruta:130543", "siruta:9271", "siruta:143469",
+  "siruta:20304", "siruta:114328", "siruta:136492", "siruta:13178", "siruta:44827", "siruta:35740", "siruta:159623", "siruta:109782", "siruta:106327", "siruta:146272", "cuatm:0301000"];
+const seats = new Map(), townsOf1930 = new Map();          // place → its town of 1930, for the days without a source about towns
+/** Is this village the town itself, and not another village of it? */
+function isSeat(p, unit) {
+  const key = `${p.id} ${unit.id}`;
+  if (!seats.has(key)) { const own = new Set(p.names.map((n) => fold(n.name))); seats.set(key, unit.names.some((n) => own.has(fold(n.name))) || (below.get(unit.id) ?? []).every((c) => c.child === p.id)); }
+  return seats.get(key);
+}
+/** The town that a village is, on a day when its units are `communes` (ids): the unit, true when only the fact is known, or null. */
+function townOf(p, communes) {
+  const units = (communes ?? []).map((id) => byId.get(id)), town = units.find((u) => TOWN.has(u.type));
+  if (town) return isSeat(p, town) ? town : null;
+  if (units.some((u) => u.names.length && !u.id.startsWith("rohgis:"))) return null;
+  return townsOf1930.get(p.id) ?? (TOWN.has(p.type) || null);
+}
+/** The local word for a place or unit: a village that was a town on that day is one. */
+const typeOf = (e) => { const town = e.level === "village" && townOf(e, unitsOn(data, e.id, day).commune?.map((u) => u.id)); return town ? town.type ?? "oraș" : e.level === "village" && TOWN.has(e.type) ? "sat" : e.type; };
 
 // ---- names and dates
 
@@ -66,6 +89,7 @@ async function load() {
   for (const c of data.claims) { if (!below.has(c.parent)) below.set(c.parent, []); below.get(c.parent).push(c); if (!above.has(c.child)) above.set(c.child, []); above.get(c.child).push(c); }
   const id = (x) => data.alias.get(x) ?? x;
   for (const [old, now, km] of links.near) { near.set(id(old), [now, km]); nearOld.set(now, [...(nearOld.get(now) ?? []), [id(old), km]]); }
+  for (const [old, now, src] of links.joined ?? []) { joined.set(id(old), [id(now), src]); joinedHere.set(id(now), [...(joinedHere.get(id(now)) ?? []), id(old)]); }
   for (const [a, b, how] of links.same) if (how === "spelling") similar.add(id(b));
   for (const f of zones) {
     const first = arcs.length;
@@ -78,12 +102,16 @@ async function load() {
     }
   }
   places = data.entities.filter((e) => e.level === "village" && e.coord);
+  for (const c of data.claims) { const unit = byId.get(c.parent), p = byId.get(c.child); if (/^193[01]/.test(c.from ?? "") && unit.type === "oraș" && p.level === "village" && isSeat(p, unit)) townsOf1930.set(p.id, unit); }
+  places.sort((a, b) => ever(b) - ever(a));                 // the larger circles of the towns are drawn first, so that they cover no village
   borders = lines.flatMap((f) => f.lines);
   const size = new Map(); for (const [k, v] of below) size.set(k, v.length);
-  find = searcher(data.entities, (e) => (e.level === "village" && e.coord ? 2 : 0) + ((size.get(e.id) ?? 0) > 5 ? 1 : 0) + (e.type === "oraș" || e.type === "municipiu" ? 1 : 0));
+  find = searcher(data.entities, (e) => (e.level === "village" && e.coord ? 2 : 0) + ((size.get(e.id) ?? 0) > 5 ? 1 : 0) + (e.level === "village" && ever(e) ? 2 : TOWN.has(e.type) ? 1 : 0));
   periods = index.periods;
   return base.flatMap((f) => f.lines);
 }
+
+const ever = (p) => TOWN.has(p.type) || (above.get(p.id) ?? []).some((c) => { const unit = byId.get(c.parent); return TOWN.has(unit.type) && isSeat(p, unit); });
 
 const cache = new Map();
 /** place id → { level: [unit id, …] } for the map. Results change only on the dates of claims, so one is kept per span. */
@@ -118,8 +146,8 @@ const map = L.map("map", { preferCanvas: true, zoomControl: false, minZoom: 5, m
 L.control.zoom({ position: "topright" }).addTo(map);
 map.attributionControl.setPrefix(false);
 for (const [name, z] of [["areas", 290], ["water", 300], ["borders", 350], ["points", 450]]) map.createPane(name).style.zIndex = z;
-const canvas = Object.fromEntries(["areas", "water", "borders", "points"].map((pane) => [pane, L.canvas({ pane, tolerance: pane === "points" ? 5 : 0 })]));
-const water = L.layerGroup().addTo(map), areaLayer = L.layerGroup().addTo(map), borderLayer = L.layerGroup().addTo(map), labels = L.layerGroup().addTo(map), dots = new Map();
+const canvas = Object.fromEntries(["areas", "water", "borders", "points"].map((pane) => [pane, L.canvas({ pane })]));
+const water = L.layerGroup().addTo(map), areaLayer = L.layerGroup().addTo(map), borderLayer = L.layerGroup().addTo(map), labels = L.layerGroup().addTo(map), cityNames = L.layerGroup().addTo(map), dots = new Map();
 const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' });
 const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 let waterLines = [];
@@ -184,14 +212,46 @@ function drawPoints() {
     const here = units[by]?.[0] ?? (units.commune && byId.get(units.commune[0]).skips?.includes(by) ? units.commune[0] : by === "county" && !units.county ? units.district?.[0] : undefined);
     const dot = dots.get(p.id), shown = here || Object.keys(units).length || (old && day < "1950") || p.id === chosen;
     const isOne = p.id === chosen, isGroup = group?.has(p.id);
-    dot.setStyle(!shown ? { opacity: 0, fillOpacity: 0, interactive: false } : {
+    dot.setStyle(!shown ? { opacity: 0, fillOpacity: 0 } : {
       opacity: dim && !isGroup ? 0.35 : 1, weight: isOne ? 3 : isGroup ? 1.6 : here ? 0 : 1, color: isOne || isGroup ? pick : none,
       fillOpacity: here ? (dim && !isGroup ? 0.25 : 0.9) : 0, fillColor: here ? colour(here) : none,
     });
     dot.shown = !!shown;
-    dot.setRadius(isOne ? r + 4 : isGroup ? r + 1.4 : r);
+    const size = shown && townOf(p, units.commune) ? r * 1.4 + 1 : r;
+    dot.setRadius(isOne ? size + 4 : isGroup ? size + 1.4 : size);
   }
   if (chosen && dots.has(chosen)) dots.get(chosen).bringToFront();
+  drawCityNames();
+}
+/** The names of the towns on that day: the large cities first, and only where there is room. */
+function drawCityNames() {
+  cityNames.clearLayers();
+  const all = unitsOfAll(), zoom = map.getZoom(), view = map.getBounds().pad(0.05), taken = [];
+  const rank = (p) => { const i = LARGE.indexOf(p.id); return i < 0 ? LARGE.length : i; };
+  for (const p of places.filter((p) => dots.get(p.id).shown && view.contains(p.coord) && (zoom >= 9 || LARGE.includes(p.id))).sort((a, b) => rank(a) - rank(b))) {
+    const town = townOf(p, all.get(p.id).commune);
+    if (!town) continue;
+    const name = nameOf(town.names?.length ? town : p, true), at = map.latLngToContainerPoint(p.coord), half = name.length * 3.6 + 5;
+    const box = [at.x - half, at.y - 24, at.x + half, at.y - 4];
+    if (taken.some((t) => box[0] < t[2] && t[0] < box[2] && box[1] < t[3] && t[1] < box[3])) continue;
+    taken.push(box);
+    L.tooltip({ permanent: true, direction: "top", offset: [0, -3], className: "city", interactive: false }).setLatLng(p.coord).setContent(el("span", { lang: "ro" }, name)).addTo(cityNames);
+  }
+}
+/** The places whose circles are under a point of the map: the nearest one, and any others drawn on the same spot. */
+function placesAt(point) {
+  const reach = map.getZoom() < 6 ? 5 : matchMedia("(pointer: coarse)").matches ? 16 : 6, most = radius() * 1.4 + 5 + reach;
+  const a = map.containerPointToLatLng([point.x - most, point.y + most]), b = map.containerPointToLatLng([point.x + most, point.y - most]), found = [];
+  for (const p of places) {
+    const [lat, lng] = p.coord;
+    if (lat < a.lat || lat > b.lat || lng < a.lng || lng > b.lng) continue;
+    const dot = dots.get(p.id);
+    if (!dot.shown) continue;
+    const at = map.latLngToContainerPoint(p.coord), away = at.distanceTo(point);
+    if (away <= dot.getRadius() + reach) found.push({ p, at, away });
+  }
+  found.sort((x, y) => x.away - y.away);
+  return found.filter((x) => x.at.distanceTo(found[0].at) < 2).map((x) => x.p);
 }
 /** The places to highlight: the members of a chosen unit, or the other villages of a chosen village's commune. */
 function groupOf(id, all) {
@@ -202,18 +262,15 @@ function groupOf(id, all) {
 }
 function addDots() {
   for (const p of places) {
-    const dot = L.circleMarker(p.coord, { renderer: canvas.points, radius: 2, weight: 0, bubblingMouseEvents: false });
-    dot.on("click", () => { if (dot.shown) choose(p.id); });
-    dot.on("mouseover", () => {
-      if (!dot.shown) return;
-      dots.hovered = true;
-      const u = unitsOfAll().get(p.id);
-      const lines = [nameOf(p, true), ...["commune", "district", "county"].map((l) => u[l]?.map((x) => withType(byId.get(x))).join(" / "))].filter(Boolean);
-      dot.bindTooltip(el("span", {}, el("b", {}, lines[0]), ...lines.slice(1).flatMap((x) => [el("br"), x])), { direction: "top" }).openTooltip();
-    });
-    dot.on("mouseout", () => { dots.hovered = false; dot.unbindTooltip(); });
+    const dot = L.circleMarker(p.coord, { renderer: canvas.points, radius: 2, weight: 0, interactive: false });      // placesAt finds the circle
     dot.addTo(map); dots.set(p.id, dot);
   }
+}
+
+/** What the pointer shows for the places on one spot: each name, and the units of the first. */
+function placeHint(found) {
+  const u = unitsOfAll().get(found[0].id), names = found.slice(0, 6).map((p) => nameOf(p, true)).join(" · ") + (found.length > 6 ? " …" : "");
+  return el("span", {}, el("b", {}, names), ...["commune", "district", "county"].map((l) => u[l]?.map((x) => withType(byId.get(x))).join(" / ")).filter(Boolean).flatMap((x) => [el("br"), x]));
 }
 
 // ---- the card of a place or a unit
@@ -251,7 +308,7 @@ function chain(id) {
     // two units of one source, both only possible, are a change on an unknown day and not a disagreement
     if (now[level]?.length > 1 && (now[level].some((u) => u.preferred) || new Set(now[level].map((u) => u.src.join())).size > 1)) conflict = true;
     const outside = !now[level] && [...(now.commune ?? []).map((u) => u.id), e.id].some((u) => byId.get(u).skips?.includes(level));
-    if (outside) dd.append(el("div", { className: "muted" }, t("townOutside")));
+    if (outside) dd.append(el("div", { className: "muted" }, t(level === "county" ? "cityOutside" : "townOutside")));
     else if (!now[level]) {
       dd.append(el("div", { className: "muted" }, t("gap")));
       for (const u of close[level] ?? []) dd.append(el("div", { className: "near" }, t("nearest", { date: u.span[0].slice(0, 4) === u.span[1].slice(0, 4) ? longDate(u.day) : `${u.span[0].slice(0, 4)}–${u.span[1].slice(0, 4)}` }) + " ", unitButton(u.id), cite(u.src), gloss(u.id)));
@@ -280,8 +337,13 @@ function todayPart(e) {
   if (Object.keys(units).length) {
     part.push(el("div", {}, ...line(e, units)));
     if (similar.has(e.id)) part.push(el("span", { className: "note" }, t("spelling")));
+  } else if (joined.has(e.id)) {
+    const [id, src] = joined.get(e.id), town = byId.get(id);
+    part.push(el("div", {}, `${t("todayJoined")}: `, el("button", { type: "button", className: "unit", onclick: () => choose(id) }, nameOf(town, true)), ...line(town, unitsOn(data, id, TODAY)).slice(1)), el("span", { className: "note", lang: "en", dir: "ltr" }, src));
   } else if (near.has(e.id)) { const [id, km] = near.get(e.id); part.push(el("div", { className: "near" }, `${t("todayNear")} (${km} km): `, ...line(byId.get(id), unitsOn(data, id, TODAY)))); }
   else part.push(el("div", { className: "muted" }, t("noMatch")));
+  const parts = joinedHere.get(e.id) ?? [];
+  if (parts.length) part.push(el("div", { className: "near" }, `${t("joinedHere")}: `, ...parts.map((id) => byId.get(id)).sort((a, b) => nameOf(a, true).localeCompare(nameOf(b, true), "ro")).flatMap((x, i) => [i ? ", " : "", el("button", { type: "button", className: "unit", onclick: () => choose(x.id) }, nameOf(x, true))])));
   for (const [id, km] of (nearOld.get(e.id) ?? []).slice(0, 5)) part.push(el("div", { className: "near" }, `${t("oldNear")} (${km} km): `, el("button", { type: "button", className: "unit", onclick: () => choose(id) }, nameOf(byId.get(id), true))));
   return part;
 }
@@ -298,7 +360,7 @@ function drawCard() {
   const others = e.names.filter((n) => n.name !== unitName(e));
   const body = [
     el("div", { className: "head" }, el("h2", { lang: e.level === "state" ? lang : "ro" }, unitName(e)), el("button", { type: "button", className: "icon", ariaLabel: t("close"), title: t("close"), onclick: () => choose(null) }, "×")),
-    el("div", { className: "muted" }, e.type, e.coord || e.level !== "village" ? "" : ` · ${t("noCoord")}`),
+    el("div", { className: "muted" }, typeOf(e), e.coord || e.level !== "village" ? "" : ` · ${t("noCoord")}`),
     ...(e.level === "state" ? [] : [el("h3", {}, t("onDate", { date: longDate(day) })), ...chain(e.id)]),
     ...(e.level === "village" ? todayPart(e) : membersPart(e)),
     others.length ? el("h3", {}, t("otherNames")) : null,
@@ -383,7 +445,7 @@ function setUpSearch() {
       if (!Object.keys(u).some((l) => l !== "state")) u = Object.assign(Object.fromEntries(Object.entries(nearestTo(data, e.id, day, 300))), u);
       const where = ["commune", "district", "county", "state"].filter((l) => LEVELS.indexOf(l) > LEVELS.indexOf(e.level) && u[l] && !(l === "state" && u.county)).map((l) => withType(byId.get(u[l][0].id)));
       const main = nameOf(e, true);
-      return el("li", { id: `r${i}`, role: "option", onmousedown: (ev) => { ev.preventDefault(); pick(i); } }, el("b", { dir: "auto" }, name), name === main ? "" : ` → ${main}`, " ", el("span", { className: "muted" }, e.type), el("small", {}, where.join(" · ")));
+      return el("li", { id: `r${i}`, role: "option", onmousedown: (ev) => { ev.preventDefault(); pick(i); } }, el("b", { dir: "auto" }, name), name === main ? "" : ` → ${main}`, " ", el("span", { className: "muted" }, typeOf(e)), el("small", {}, where.join(" · ")));
     }) : [el("li", { className: "muted" }, t("noResult"))]));
     box.hidden = false; q.setAttribute("aria-expanded", "true");
   };
@@ -431,19 +493,27 @@ async function main() {
   $("by").addEventListener("change", (e) => { by = e.target.value; drawAreas(); drawPoints(); remember(); });
   $("osm").addEventListener("change", (e) => { if (e.target.checked) osm.addTo(map); else osm.remove(); });
   map.on("zoomend", () => { drawAreas(); drawPoints(); });
+  map.on("moveend", drawCityNames);
+  new ResizeObserver(() => map.invalidateSize({ animate: false })).observe($("map"));      // the controls below it change their height with the date
   const hint = L.tooltip({ direction: "top", offset: [0, -6] });
   let over = null, moving = 0;
   map.on("mousemove", (e) => {
     cancelAnimationFrame(moving);
     moving = requestAnimationFrame(() => {
-      const a = e.originalEvent.pointerType === "touch" || dots.hovered ? null : areaAt(e.latlng);
+      const found = placesAt(e.containerPoint), a = found[0] ?? areaAt(e.latlng);
+      $("map").classList.toggle("pick", !!a);
       if (!a) { over = null; hint.remove(); return; }
+      if (found.length) { if (a !== over) hint.setContent(placeHint(found)); over = a; hint.setLatLng(a.coord).addTo(map); return; }
       if (a !== over) hint.setContent([...new Set([a.unit, a.county])].filter(Boolean).map((u) => withType(byId.get(u))).join(" · "));
       over = a; hint.setLatLng(e.latlng).addTo(map);
     });
   });
   map.on("mouseout", () => { cancelAnimationFrame(moving); over = null; hint.remove(); });
-  map.on("click", (e) => { const a = areaAt(e.latlng); if (a) choose(by === "county" ? a.county ?? a.unit : a.unit); });
+  map.on("click", (e) => {
+    const found = placesAt(e.containerPoint), a = !found.length && areaAt(e.latlng);
+    if (found.length) choose(found[(found.findIndex((p) => p.id === chosen) + 1) % found.length].id);      // a second click takes the next place on the same spot
+    else if (a) choose(by === "county" ? a.county ?? a.unit : a.unit);
+  });
   window.addEventListener("hashchange", () => { const d = readHash(); translate(); setDay(d); if (chosen) choose(chosen, true); });
   new MutationObserver(drawAll).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", drawAll);

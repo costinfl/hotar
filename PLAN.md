@@ -79,7 +79,8 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] Southern Bessarabia 1931: the villages renamed in 1945, in Ukraine ([docs/sources-1930.md](docs/sources-1930.md))
 - [x] 1931, the rest of Romania: misprints, and villages renamed or merged later ([docs/sources-1930.md](docs/sources-1930.md))
 - [x] 1931: suburbs that joined a town, and Transylvania with Suciu's dictionary ([docs/sources-1930.md](docs/sources-1930.md))
-- [ ] The 871 places of 1931 not found today (46 of them deserted, 118 merged, mostly into another commune): by hand, in `builders/tables/communes_1931.csv`
+- [x] Large cities: Bucharest's municipality, towns shown as towns, their names on the map, old suburbs linked to their town
+- [ ] The 871 places of 1931 not found today (46 of them deserted, 119 merged, mostly into another commune): by hand, in `builders/tables/communes_1931.csv`
 - [x] The villages of 1956 renamed in 1964 or merged in 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [ ] The 192 places of 1956 not found today: by hand, in `builders/tables/census_1956.csv`
 - [x] The years around 1956, only where an article on ro.wikipedia states them (own file, CC BY-SA)

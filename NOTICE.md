@@ -47,3 +47,5 @@ They do not reach the repository, the workflow artifacts or the site until this 
 
 This project is independent and not affiliated with any of these sources. If a source's owner asks us to correct or remove
 data, we will. [Open an issue](https://github.com/costinfl/hotar/issues/new).
+
+`links.json` holds links between places. For the suburbs that are quarters of a town today it uses facts from Wikidata (CC0 1.0), the towns' articles in the Romanian Wikipedia and Suciu's dictionary (facts only, no text); each link names its source.

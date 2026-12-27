@@ -100,15 +100,19 @@ Coriolan Suciu, *Dicționar istoric al localităților din Transilvania*, Editur
 its older names and, where it was joined to a town, which one. The open places of the 23 counties it covers were looked up in it (2026-12-27); only these facts are used, and
 neither the scan nor its text is republished.
 - **Older names**: *Schöndorf* is Frumușeni, *Regele Carol* (Arad) Răpsig, *Regina Maria* (Bihor) Avram Iancu, *Unguraș* (Sălaj) Românași.
-- **Suburbs and joined villages**: 49 places are in `builders/tables/joined_1931.csv` with the place they joined and the source (Suciu with the page; for Suceava, Brăila, Craiova,
+- **Suburbs and joined villages**: 50 places are in `builders/tables/joined_1931.csv` with the place they joined and the source (Suciu with the page; for Suceava, Brăila, Craiova,
   Baia Mare and Bocșa the town's article in the Romanian Wikipedia). They keep an id of their own, since they were communes of their own in 1931, and a note says "Later joined to Sibiu (Suciu I, p. 276)."
 - **Older matches corrected**: *Alma* (Târnava Mare) is Alma Vii, *Borș* (Bihor) Borș and not Borșa, *Câmpani* (Bihor) Câmpani de Pomezeu, *Gurbești* (Bihor) the one near Spinuș,
   *Vălișoara* (Hunedoara) the one near Deva. In each case the table lists both places.
 - Outside Transylvania the histories of the communes gave a few more: *General-Averescu* is Urecheni, *Vornicu Mărgineanu* I. L. Caragiale, *Găgeanu* Cochirleanca.
 
+- **Old suburbs on the map** (2026-12-27): `builders/tables/quarters.csv` has 53 settlements of 1904 that are quarters of a town of today: *Militari*, *Băneasa*, *Colentina* and 11 more of Bucharest,
+  *Copou*, *Galata* and *Socola* of Iași, *Găvana* of Pitești. The source is Wikidata, where the quarter has an item (and a position close by, if it gives one), or the town's article in the Romanian Wikipedia.
+  *Herăstrău*, *Pipera*, *Plumbuita*, *Craiovița* and *Romanești* are not in it: neither source says it clearly.
+
 The spellings that stay unread were compared with the scan and are printed so (*Chiniș*, *Cuntău*, *Bișa*).
 
-871 places have no match now. 164 of them are explained (118 merged, mostly into another commune, 46 deserted). Most of the others are hamlets, estates and stations, many of them in Bessarabia.
+871 places have no match now. 165 of them are explained (119 merged, mostly into another commune, 46 deserted). Most of the others are hamlets, estates and stations, many of them in Bessarabia.
 
 ### Checked against the printed totals
 For 60 of the 71 counties the communes and villages equal the "Recapitulație". For the others the rows were counted again on the scan, and they

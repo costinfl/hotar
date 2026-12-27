@@ -13,7 +13,7 @@ Version 1. `tests/fixtures/salciile.json` is a complete example; `site/resolve.j
 - `names`: `{ "name", "lang", "from"?, "to"?, "src"? }`, in the original script. It is empty only for a unit that its
   source gives as a number, which is then in `code`.
 - `skips`: levels that do not exist above this unit. A town of 1930 has `["district"]`: it was outside the plăși, so the
-  missing plasă is a fact and not a gap.
+  missing plasă is a fact and not a gap. Bucharest today (`h:municipiul-bucuresti`) also skips `county`.
 - `full`: the first name is the unit's whole name in its own time (`Kolozs vármegye`, `Bezirk Kotzmann`); no type is put before
   it, and names in other languages are shown beside it.
 - `exonyms`: a province, shown like a state by its name in the language of the page.
@@ -86,7 +86,7 @@ removed by deleting its folder and its line in `builders/build.py`.
 | File | Content |
 |---|---|
 | `index.json` | manifest: `format`, `generated_at`, `periods` (what the slider offers: area, years, levels known; written by hand in `build.py`), and each file with `what` it holds, its size and its sources |
-| `links.json` | `same`: `[id, id, reason]`, one place or unit in two sources; `near`: `[id, id, km]`, today's closest village when the name does not match (not a claim) |
+| `links.json` | `same`: `[id, id, reason]`, one place or unit in two sources; `near`: `[id, id, km]`, today's closest village when the name does not match (not a claim); `joined`: `[id, id, source]`, a place that is part of another one today, a suburb and its town, with the source that says so (not a claim) |
 | `<source>/*.json`, `what: units` | `sources`, `entities`, `claims` |
 | `rohgis/1930-areas.json`, `ohm/areas.json`, `histogis/areas.json`, `what: areas` | `arcs`: lines `[[lat, lon], …]`, each shared by the units on both sides; `areas`: `{ unit, county, from, to, rings }`, a ring is a list of arc numbers, `~n` (−n−1) is arc n backwards. Even-odd rule: a ring inside another one is a hole. `county` is absent for a district without one. `rim: "state"`: the areas fill the state, so their outer edge is its border |
 | `ohm/borders.json`, `what: borders` | `lines`: `{ from, to, line: [[lat, lon], …] }`; dates as in claims |

@@ -1,7 +1,10 @@
 """Which settlement of 1904 is which village today → site/data/links.json.
 
 "same" needs the name: a village next to it with another name may be the old one renamed, the one that absorbed it, or
-only a neighbour, so it is listed under "near" and shown as not confirmed. builders/tables/links.csv overrides both."""
+only a neighbour, so it is listed under "near" and shown as not confirmed. builders/tables/links.csv overrides both.
+
+"joined": a place that is part of another one today, with the source that says so. builders/tables/quarters.csv has the old villages that
+are quarters of a town, tablou_1931.py adds those of 1931."""
 import csv
 from collections import Counter, defaultdict
 from articles import close, key
@@ -9,7 +12,7 @@ from common import ROOT, km, write
 from wikidata import id_of
 
 
-def build(out, settlements, items, more):
+def build(out, settlements, items, more, joined):
     grid = defaultdict(list)
     cell = lambda p, dy=0, dx=0: (int(p[0] * 10) + dy, int(p[1] * 10) + dx)
     today = {}
@@ -33,8 +36,12 @@ def build(out, settlements, items, more):
         for r, (d, q) in best.items():
             if q not in closest or d < closest[q][0]: closest[q] = (d, r)
         same.update({r: (q, how) for q, (d, r) in closest.items()})
-    near = {r: found[0] for r, found in around.items() if r not in same and r not in fixed and found and found[0][0] <= 1.5}
+    quarters = list(csv.DictReader(open(ROOT / "builders/tables/quarters.csv", encoding="utf-8")))
+    wrong = [q["rohgis"] for q in quarters if q["rohgis"] in same or q["rohgis"] not in keys or q["today"] not in ids or key(q["name"]) not in keys[q["rohgis"]]]
+    if wrong: raise SystemExit(f"quarters.csv: not an old place without a match, or not into a place of today: {wrong}")
+    joined = [[q["rohgis"], q["today"], q["source"]] for q in quarters] + joined; apart = {j[0] for j in joined}
+    near = {r: found[0] for r, found in around.items() if r not in same and r not in fixed and r not in apart and found and found[0][0] <= 1.5}
     pairs = [[id_of(q, items[q]), r, how] for r, (q, how) in sorted(same.items())] + [[f["today"], f["rohgis"], f["reason"]] for f in fixed.values() if f["rohgis"] not in around] + more
-    size = write(out / "links.json", {"format": 1}, same=pairs, near=[[r, id_of(q, items[q]), round(d, 1)] for r, (d, q) in sorted(near.items())])
+    size = write(out / "links.json", {"format": 1}, same=pairs, near=[[r, id_of(q, items[q]), round(d, 1)] for r, (d, q) in sorted(near.items())], joined=joined)
     print(f"links: {len(settlements)} settlements: {dict(Counter(how for _, how in same.values()))}, near another village {len(near)}, none {len(settlements) - len(same) - len(near)}, {size/1e6:.1f} MB")
     return same

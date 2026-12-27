@@ -48,7 +48,8 @@ def main():
     area = {q: finder.at(sorted(it["coords"])[0]) for q, it in others.items() if it["coords"]}
     others = {q: it for q, it in others.items() if area.get(q) is not None}      # only what was in Romania in 1930
     old_kingdom = {q: it for q, it in others.items() if units[area[q]]["county"] == "Dorohoi"}       # the Herța area, now in Ukraine
-    same = link.build(out, settlements, items | old_kingdom, from_dictionary + census_1956.build(out, items) + tablou_1931.build(out, items))
+    linked_1931, joined = tablou_1931.build(out, items)
+    same = link.build(out, settlements, items | old_kingdom, from_dictionary + census_1956.build(out, items) + linked_1931, joined)
     rowiki_1950.build(out, items)
     wikidata.build(out, items, {q for q, it in items.items() if it["level"] == "village"})
     wikidata.build_abroad(out, others, units_abroad, above)

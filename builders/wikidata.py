@@ -10,6 +10,7 @@ COMMUNE = {"Q659103", "Q16858213", "Q640364"}          # commune, town, municipa
 VILLAGE = {"Q532", "Q15921247", "Q34841063", "Q486972", "Q5084"}
 TOWNS = {"Suceava", "Ocnele Mari", "Băile Govora", "Băile Olănești"}
 ROMANIA = {"ro": "România", "hu": "Románia", "de": "Rumänien", "en": "Romania", "tr": "Romanya", "crh": "Romaniya", "rmy": "Rumuniya", "he": "רומניה"}
+CAPITAL = "h:municipiul-bucuresti"
 SOURCE = {"title": "Wikidata", "url": "https://www.wikidata.org", "licence": "CC0 1.0", "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/", "changes": "Names that only repeat the Romanian one are left out."}
 LANGUAGES = ["ro", "hu", "de", "tr", "crh", "rmy", "he", "yi", "uk", "ru", "bg", "sr", "pl", "el", "hy", "gag", "tt", "la", "en", "fr"]
 
@@ -112,7 +113,9 @@ def build(out, items, wanted):
         entities[me] = {"id": me, "level": "village", "type": "municipiu" if q == "Q19660" else "sat", "names": other_names(it, seat_of), "xref": {"wikidata": q.split("-")[0]}}
         if it["coords"]: entities[me]["coord"] = list(sorted(it["coords"])[0])
         communes = [p for p in it["parents"] if p in items and items[p]["level"] == "commune"]
-        if q == "Q19660": up["h:romania"].add(me)
+        if q == "Q19660":        # its municipality is outside the counties; the code 179132 is the place's
+            up[CAPITAL].add(me); up["h:romania"].add(CAPITAL)
+            entities[CAPITAL] = {"id": CAPITAL, "level": "commune", "type": "municipiu", "names": [{"name": it["label"], "lang": "ro"}], "skips": ["district", "county"], "xref": {"wikidata": q}}
         elif communes:
             for p in communes:
                 c = items[p]; pid = id_of(p, c)

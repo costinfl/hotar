@@ -89,3 +89,28 @@ test("each state has its own Wikidata item: the Kingdom of Romania is not today'
   }
   assert.equal(items.get("Q203493"), "h:regatul-romaniei"); assert.equal(items.get("Q218"), "h:romania");
 });
+
+test("a place that joined another one names a place of today and its source", () => {
+  const id = (x) => all.alias.get(x) ?? x, near = new Set(links.near.map(([a]) => id(a))), day = "2100-01-01", seen = new Set();
+  for (const [old, now, src] of links.joined) {
+    assert.ok(byId.has(id(old)) && !seen.has(old), old); seen.add(old);
+    assert.deepEqual(unitsOn(all, id(old), day), {}, `${old} is still a place of its own`);
+    assert.ok(unitsOn(all, id(now), day).commune, now);
+    assert.ok(src && !near.has(id(old)), old);
+  }
+  const into = (name) => links.joined.find(([old]) => byId.get(id(old)).names[0].name === name).slice(1);
+  assert.deepEqual(into("Militari"), ["siruta:179132", "Wikidata, Q2033425"]);
+  assert.deepEqual(into("Gușterița"), ["siruta:143469", "Suciu I, p. 276"]);
+});
+
+test("the large cities have a town above them on every day with a source for towns", () => {
+  const city = (id, day) => unitsOn(all, id, day).commune?.map((u) => byId.get(u.id).type);
+  for (const id of ["siruta:179132", "siruta:54984", "siruta:95079", "siruta:155252", "siruta:109782", "siruta:120735"]) {
+    for (const day of ["1930-07-01", "1931-07-15", "1956-02-21"]) assert.deepEqual(city(id, day), ["oraș"], `${id} ${day}`);
+    assert.deepEqual(city(id, "2100-01-01"), ["municipiu"], id);
+  }
+  const bucharest = unitsOn(all, "siruta:179132", "2100-01-01");
+  assert.equal(bucharest.county, undefined);
+  assert.deepEqual(byId.get(bucharest.commune[0].id).skips, ["district", "county"]);
+  assert.equal(all.alias.get("rohgis:005839"), "siruta:109782");     // Turnul Severin and Drobeta-Turnu Severin are one place
+});
