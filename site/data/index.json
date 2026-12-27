@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T09:57:45Z",
+ "generated_at": "2026-12-27T10:17:34Z",
  "links": "links.json",
  "periods": [
   {
@@ -241,7 +241,7 @@
   {
    "path": "census/1956.json",
    "what": "units",
-   "bytes": 1810965,
+   "bytes": 1838223,
    "sources": [
     "census1956"
    ]
@@ -257,7 +257,7 @@
   {
    "path": "rowiki/1950.json",
    "what": "units",
-   "bytes": 772652,
+   "bytes": 773070,
    "sources": [
     "rowiki1950"
    ]

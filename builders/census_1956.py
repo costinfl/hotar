@@ -6,6 +6,8 @@ in docs/sources-1950-1968.md) into builders/tables/census_1956.csv, one row for 
 - commune, village: as printed, in the spelling of 1956 (î, hyphens);
 - today: the same place in the other files: a village today, or a settlement of 1904 that is no village today;
 - match: how it was found (name, other name, spelling, 1904, part, by hand). "part": several places of the census are one today.
+  From the law of 1968 and the decree of 1964 on names: "renamed"; "merged", into another village, whose id it then has if both were in one
+  commune; "deserted" (abolished without joining another), so without `today`.
 
 A place without `today` gets an id of its own and no point on the map. Nothing is said about any other day."""
 import csv, re
@@ -46,9 +48,9 @@ def build(out, items):
         return id_
 
     unit("h:rpr", "state", "republică", "Republica Populară Română")
-    halves = defaultdict(list)
+    halves, joined = defaultdict(list), {r["today"] for r in rows if r["match"] in ("part", "merged")}
     for r in rows:
-        if r["match"] == "part" and r["village"]: halves[r["today"]].append(r["village"])
+        if r["today"] in joined and r["village"]: halves[r["today"]].append(r["village"])
     for r in rows:
         if r["region"] == CAPITAL: region = unit("h:oras-bucuresti-republican", "region", "oraș", "București")
         elif r["region"] in FULL:
@@ -69,12 +71,15 @@ def build(out, items):
         elif place in today:
             it = today[place]
             known = {key(n) for n in [it["label"], *it["names"].get("ro", [])]}
-            if key(name) not in known and r["match"] != "part": entities[place] = {"id": place, "level": "village", "type": "sat", "names": [{"name": name, "lang": "ro"}]}
+            if key(name) not in known and r["match"] != "part":
+                names = entities.setdefault(place, {"id": place, "level": "village", "type": "sat", "names": []})["names"]    # several old villages can be one today
+                if name not in [n["name"] for n in names]: names.append({"name": name, "lang": "ro"})
             if not town and key(name) == key(it["label"]) == key(r["commune"]):
                 for p in it["parents"]:
                     if p in items and "Q659103" in items[p]["classes"] and key(items[p]["label"]) == key(name): same[id_of(p, items[p])] = commune
         elif not place.startswith("rohgis:"): raise SystemExit(f"census 1956: {place} ({name}) is not in Wikidata's list")
-        note = f"Part of it: the census lists {' and '.join(dict.fromkeys(halves[place]))}." if halves.get(place) else ""
+        several = list(dict.fromkeys(halves.get(place, [])))
+        note = f"Part of it: the census lists {', '.join(several[:-1])} and {several[-1]}." if len(several) > 1 else ""
         up[commune, note].add(place) if note else up[commune].add(place)
     claims = [{"child": sorted(kids), "parent": p if isinstance(p, str) else p[0], **DAY, **({} if isinstance(p, str) else {"note": p[1]})} for p, kids in up.items()]
     size = write(out / "census/1956.json", {"format": 1, "sources": {"census1956": SOURCE}}, entities=[entities[i] for i in sorted(entities)], claims=claims)

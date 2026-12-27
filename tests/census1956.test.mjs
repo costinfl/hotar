@@ -59,12 +59,12 @@ test("every place has a chain to the state, in one commune unless it is several 
     if (claims.length > 1) { twice++; assert.ok(claims.every((c) => /^Part of it/.test(c.note)), id); }
     for (let at = claims[0].parent, n = 0; at !== "h:rpr"; at = up.get(at)[0].parent) assert.ok(++n < 5, id);
   }
-  assert.ok(places > 14600 && twice < 5, `${places} ${twice}`);
+  assert.ok(places === 14156 && twice < 5, `${places} ${twice}`);
 });
 
 test("a place that is not found today keeps the name of the census, and can be searched", () => {
   const gone = file.entities.filter((e) => e.level === "village" && e.id.startsWith("h:sat-"));
-  assert.ok(gone.length > 700 && gone.length < 800, String(gone.length));
+  assert.ok(gone.length === 192, String(gone.length));
   const find = searcher(all.entities.filter((e) => e.level === "village"));
   const one = gone.find((e) => e.names[0].name === "Bocșa-Romînă");
   assert.ok(find("Bocșa-Romînă", 10).some((r) => r.entity.id === one.id));
@@ -74,4 +74,19 @@ test("a place that is not found today keeps the name of the census, and can be s
 test("the population figures of the census are not published", () => {
   const table = readFileSync(new URL("../builders/tables/census_1956.csv", import.meta.url), "utf8");
   assert.equal(table.split("\n")[0], "region,raion,commune,kind,village,page,today,match");
+});
+
+test("villages renamed in 1964 or merged in 1968 stand under today's place, with their name of 1956", () => {
+  const table = readFileSync(new URL("../builders/tables/census_1956.csv", import.meta.url), "utf8").trim().split(/\r?\n/).map((l) => l.split(","));
+  const row = (commune, village) => table.find((l) => l[2] === commune && l[4] === village);
+  const names = (id) => byId.get(id).names.map((n) => n.name);
+  for (const [commune, village, today, match] of [["Cacova", "Cacova", "Livezile", "renamed"], ["Săcătura", "Săcătura", "Vadu Moților", "renamed"],
+    ["Bistra", "Gălești", "Gârde", "merged"], ["Olpret", "Olpret", "Bobâlna", "renamed"]]) {
+    const l = row(commune, village);
+    assert.equal(l.at(-1), match, village);
+    assert.ok(names(l.at(-2)).includes(today) && names(l.at(-2)).includes(village), `${village}: ${names(l.at(-2))}`);
+  }
+  const seat = new Map();
+  for (const l of table.slice(1)) if (l[6]) seat.set(l[6], (seat.get(l[6]) ?? new Set()).add(l.slice(0, 3).join()));
+  assert.ok([...seat.values()].every((c) => c.size === 1), "a village of today is in one commune");
 });
