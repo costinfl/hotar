@@ -56,7 +56,7 @@ must be transcribed.
 Done when: all five test cases pass on built data.
 
 ### 2. Site
-- [x] Map without modern borders or labels (rivers and coast only); OpenStreetMap as an option
+- [x] Map with rivers and coast only, no modern towns or roads; OpenStreetMap as an option
 - [x] Year slider and exact date; the Julian date is shown for Romania before 1 April 1919
 - [ ] The calendar of the other states
 - [x] Search by any name, in any script; spelling-variant key shared with IDX Finder, with its fixtures
@@ -64,10 +64,9 @@ Done when: all five test cases pass on built data.
 - [x] Link state in the URL: `#place=…&date=…&lang=…`
 - [x] Romanian, Hungarian, German, English, Turkish, Crimean Tatar, Romani, Hebrew; right to left for Hebrew
 - [x] The place panel as a timeline (`site/timeline.js`): for each period the name of the place then and the commune, plasă or raion, county or region it belonged to, with the source; years without a source stay visible gaps
-- [ ] Today's borders of Romania and its neighbours always visible, on every date, so that the app honours them and gives no cause for
-  nationalistic conflict: that is not its purpose. A plain solid line and the names of today's states; borders of the past in another style and
-  marked as history; a sentence in the legend and on the about page, in all languages. To settle first: a public-domain or open source for the
-  borders that follows international recognition (Natural Earth's default file draws who holds Crimea, not who it belongs to)
+- [x] Today's borders of Romania and its neighbours on the map on every date, with the names of the states, so that the app honours them and gives
+  no cause for nationalistic conflict: that is not its purpose. Solid lines; borders of the chosen date are dashed. Crimea is in Ukraine and
+  Transnistria in Moldova; the line between Serbia and Kosovo is dotted (`builders/today_borders.py`)
 - [ ] The translations read by speakers
 
 ### 3. Meridian integration

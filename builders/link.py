@@ -12,6 +12,13 @@ from common import ROOT, km, write
 from wikidata import id_of
 
 
+def former():
+    """Ids that were published once and are no longer in the data, for readers that kept them: tables/moved.csv. Its lines stay for good.
+    "moved": the same place under a new id. "absorbed": a village that is only a part of the place with the new id."""
+    rows = list(csv.DictReader(open(ROOT / "builders/tables/moved.csv", encoding="utf-8")))
+    return {name: [[r["old"], r["new"], r["reason"]] for r in rows if r["kind"] == kind] for name, kind in (("moved", "same"), ("absorbed", "absorbed"))}
+
+
 def build(out, settlements, items, more, joined):
     grid = defaultdict(list)
     cell = lambda p, dy=0, dx=0: (int(p[0] * 10) + dy, int(p[1] * 10) + dx)
@@ -42,6 +49,6 @@ def build(out, settlements, items, more, joined):
     joined = [[q["rohgis"], q["today"], q["source"]] for q in quarters] + joined; apart = {j[0] for j in joined}
     near = {r: found[0] for r, found in around.items() if r not in same and r not in fixed and r not in apart and found and found[0][0] <= 1.5}
     pairs = [[id_of(q, items[q]), r, how] for r, (q, how) in sorted(same.items())] + [[f["today"], f["rohgis"], f["reason"]] for f in fixed.values() if f["rohgis"] not in around] + more
-    size = write(out / "links.json", {"format": 1}, same=pairs, near=[[r, id_of(q, items[q]), round(d, 1)] for r, (d, q) in sorted(near.items())], joined=joined)
+    size = write(out / "links.json", {"format": 1}, same=pairs, near=[[r, id_of(q, items[q]), round(d, 1)] for r, (d, q) in sorted(near.items())], joined=joined, **former())
     print(f"links: {len(settlements)} settlements: {dict(Counter(how for _, how in same.values()))}, near another village {len(near)}, none {len(settlements) - len(same) - len(near)}, {size/1e6:.1f} MB")
     return same

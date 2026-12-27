@@ -11,7 +11,7 @@ const UNITS = LEVELS.slice(1), COLOURS = ["county", "district", "commune", "regi
 const el = (tag, props = {}, ...children) => { const e = Object.assign(document.createElement(tag), props); e.append(...children.filter((c) => c != null)); return e; };
 
 let lang = SiteLang.pick(), day = START, by = "county", chosen = null;
-let areas = [], arcs = [], shapes = [], data, byId, below, above, near = new Map(), nearOld = new Map(), joined = new Map(), joinedHere = new Map(), similar = new Set(), find, borders = [], stateLabels = [], places = [], periods = [];
+let areas = [], arcs = [], shapes = [], data, byId, below, above, near = new Map(), nearOld = new Map(), joined = new Map(), joinedHere = new Map(), similar = new Set(), find, borders = [], stateLabels = [], todayLines = [], todayLabels = [], places = [], periods = [];
 const t = (key, values = {}) => I18N[lang][key].replace(/\{(\w+)\}/g, (_, k) => values[k]);
 
 // ---- towns
@@ -82,10 +82,10 @@ async function load() {
   const get = async (path) => { const r = await fetch(`data/${path}`); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.json(); };
   const index = await get("index.json");
   const of = (what) => index.files.filter((f) => f.what === what);
-  const [links, base, lines, zones, ...files] = await Promise.all([get(index.links), ...["base", "borders", "areas"].map((w) => Promise.all(of(w).map((f) => get(f.path)))), ...of("units").map((f) => get(f.path))]);
+  const [links, base, lines, zones, present, ...files] = await Promise.all([get(index.links), ...["base", "borders", "areas", "today"].map((w) => Promise.all(of(w).map((f) => get(f.path)))), ...of("units").map((f) => get(f.path))]);
   data = join(files, links.same);
   todayFirst(data, files[of("units").findIndex((f) => f.path === "wikidata/today.json")]);
-  for (const f of [...base, ...lines, ...zones]) Object.assign(data.sources, f.sources);
+  for (const f of [...base, ...lines, ...zones, ...present]) Object.assign(data.sources, f.sources);
   byId = new Map(data.entities.map((e) => [e.id, e]));
   below = new Map(); above = new Map();
   for (const c of data.claims) { if (!below.has(c.parent)) below.set(c.parent, []); below.get(c.parent).push(c); if (!above.has(c.child)) above.set(c.child, []); above.get(c.child).push(c); }
@@ -108,6 +108,7 @@ async function load() {
   for (const p of places) p.last = (above.get(p.id) ?? []).reduce((last, c) => { const to = ["region", "state"].includes(byId.get(c.parent).level) ? "" : c.to ? changeRange(c.to)[1] : "9999"; return to > last ? to : last; }, "");
   for (const c of data.claims) { const unit = byId.get(c.parent), p = byId.get(c.child); if (/^193[01]/.test(c.from ?? "") && unit.type === "oraș" && p.level === "village" && isSeat(p, unit)) townsOf1930.set(p.id, unit); }
   places.sort((a, b) => ever(b) - ever(a));                 // the larger circles of the towns are drawn first, so that they cover no village
+  todayLines = present.flatMap((f) => f.lines); todayLabels = present.flatMap((f) => f.labels ?? []);
   borders = lines.flatMap((f) => f.lines); stateLabels = lines.flatMap((f) => f.labels ?? []);
   const size = new Map(); for (const [k, v] of below) size.set(k, v.length);
   find = searcher(data.entities, (e) => (e.level === "village" && e.coord ? 2 : 0) + ((size.get(e.id) ?? 0) > 5 ? 1 : 0) + (e.level === "village" && ever(e) ? 2 : TOWN.has(e.type) ? 1 : 0));
@@ -149,12 +150,16 @@ function unitsOfAll() {
 const map = L.map("map", { preferCanvas: true, zoomControl: false, minZoom: 5, maxZoom: 15, zoomSnap: 0.5 }).fitBounds([[43.5, 20.4], [48.5, 30.2]]);
 L.control.zoom({ position: "topright" }).addTo(map);
 map.attributionControl.setPrefix(false);
-for (const [name, z] of [["areas", 290], ["water", 300], ["borders", 350], ["points", 450]]) map.createPane(name).style.zIndex = z;
+for (const [name, z] of [["areas", 290], ["water", 300], ["points", 450], ["borders", 455]]) map.createPane(name).style.zIndex = z;
+map.getPane("borders").style.pointerEvents = "none";       // the borders lie over the circles, and a click goes through to the circles
 const canvas = Object.fromEntries(["areas", "water", "borders", "points"].map((pane) => [pane, L.canvas({ pane })]));
 const water = L.layerGroup().addTo(map), areaLayer = L.layerGroup().addTo(map), borderLayer = L.layerGroup().addTo(map), labels = L.layerGroup().addTo(map), cityNames = L.layerGroup().addTo(map), dots = new Map();
 const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' });
 const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 let waterLines = [];
+let stateBoxes = [];                                       // where the names of the states are, in pixels of the layer
+const meet = (a, b) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
+const UNCHANGED = "1991-12-26";                            // since then the borders on the map are those of today
 
 const hues = new Map();
 function colour(id) {                                      // units next to each other in the list get distant hues
@@ -168,13 +173,28 @@ function drawWater() {
   water.clearLayers();
   for (const w of waterLines) L.polyline(w.line, { renderer: canvas.water, interactive: false, color: css("--water"), weight: w.kind === "river" ? 1 : 1.6 }).addTo(water);
 }
+/** Today's borders on every date (solid), under those of the date (dashed), so that a border of the past is seen as past. */
 function drawBorders() {
   borderLayer.clearLayers(); labels.clearLayers();
-  for (const b of borders) if (holds(b, day)) L.polyline(b.line, { renderer: canvas.borders, interactive: false, color: css("--border"), weight: 1.8, dashArray: "7 4" }).addTo(borderLayer);
+  const solid = (kind, more) => L.polyline(todayLines.filter((l) => l.kind === kind).map((l) => l.line), { renderer: canvas.borders, interactive: false, color: css("--today"), weight: 2.4, ...more }).addTo(borderLayer);
+  solid("coast", { color: css("--water"), weight: 1.6 }); solid("border", { color: css("--map"), weight: 5, opacity: 0.75 }); solid("border"); solid("disputed", { weight: 2, dashArray: "1 5" });
+  const unchanged = day >= UNCHANGED;
+  for (const b of borders) if (!(unchanged && !b.to) && holds(b, day)) L.polyline(b.line, { renderer: canvas.borders, interactive: false, color: css("--border"), weight: 1.8, dashArray: "7 4" }).addTo(borderLayer);
   for (const s of data.entities) {
     if (s.level !== "state" || !s.coord || !s.spans?.some(([from, to]) => holds({ from, to }, day))) continue;
     const text = el("span", {}, nameOf(s), s.note === "bulgaria-1878-1908" ? el("small", {}, t("bulgaria")) : null);
     L.tooltip({ permanent: true, direction: "center", className: "state", interactive: false }).setLatLng(s.coord).setContent(text).addTo(labels);
+  }
+  stateBoxes = [];
+  const shown = new Set([...data.entities.filter((s) => s.level === "state" && s.coord && s.spans?.some(([from, to]) => holds({ from, to }, day))), ...stateLabels.filter((s) => holds(s, day) === "certain").map((s) => byId.get(s.unit))].map((s) => nameOf(s)));
+  const box = (at, name) => { const p = map.latLngToLayerPoint(at), half = Math.min(75, name.length * 4.2 + 4), lines = name.length > 17 ? 2 : 1; return [p.x - half, p.y - 11 * lines, p.x + half, p.y + 11 * lines]; };
+  for (const s of stateLabels) if (holds(s, day) === "certain") stateBoxes.push(box(s.at, nameOf(byId.get(s.unit))));
+  for (const s of data.entities) if (s.level === "state" && s.coord && s.spans?.some(([from, to]) => holds({ from, to }, day))) stateBoxes.push(box(s.coord, nameOf(s)));
+  for (const s of todayLabels) {
+    const own = box(s.at, nameOf(s));
+    if (shown.has(nameOf(s)) || stateBoxes.some((b) => meet(b, own))) continue;      // the name of the time has the place
+    stateBoxes.push(own);
+    L.tooltip({ permanent: true, direction: "center", className: "state present", interactive: false }).setLatLng(s.at).setContent(el("span", {}, nameOf(s), unchanged ? null : el("small", {}, t("nowName")))).addTo(labels);
   }
   for (const s of stateLabels) if (holds(s, day) === "certain") L.tooltip({ permanent: true, direction: "center", className: "state", interactive: false }).setLatLng(s.at).setContent(el("span", {}, nameOf(byId.get(s.unit)))).addTo(labels);
 }
@@ -231,14 +251,14 @@ function drawPoints() {
 /** The names of the towns on that day: the large cities first, and only where there is room. */
 function drawCityNames() {
   cityNames.clearLayers();
-  const all = unitsOfAll(), zoom = map.getZoom(), view = map.getBounds().pad(0.05), taken = [];
+  const all = unitsOfAll(), zoom = map.getZoom(), view = map.getBounds().pad(0.05), taken = [...stateBoxes];
   const rank = (p) => { const i = LARGE.indexOf(p.id); return i < 0 ? LARGE.length : i; };
   for (const p of places.filter((p) => dots.get(p.id).shown && view.contains(p.coord) && (zoom >= 9 || LARGE.includes(p.id))).sort((a, b) => rank(a) - rank(b))) {
     const town = townOf(p, all.get(p.id).commune);
     if (!town) continue;
-    const name = nameOf(town.names?.length ? town : p, true), at = map.latLngToContainerPoint(p.coord), half = name.length * 3.6 + 5;
+    const name = nameOf(town.names?.length ? town : p, true), at = map.latLngToLayerPoint(p.coord), half = name.length * 3.6 + 5;
     const box = [at.x - half, at.y - 24, at.x + half, at.y - 4];
-    if (taken.some((t) => box[0] < t[2] && t[0] < box[2] && box[1] < t[3] && t[1] < box[3])) continue;
+    if (taken.some((t) => meet(t, box))) continue;
     taken.push(box);
     L.tooltip({ permanent: true, direction: "top", offset: [0, -3], className: "city", interactive: false }).setLatLng(p.coord).setContent(el("span", { lang: "ro" }, name)).addTo(cityNames);
   }
@@ -514,7 +534,7 @@ function translate() {
   $("by").replaceChildren(...COLOURS.map((l) => el("option", { value: l, selected: l === by }, t(l))));
   if (!data) return;
   const credits = Object.values(data.sources).filter((s) => s.licence).map((s) => `<a href="${s.url}" rel="noopener">${s.credit ? s.credit + ", " : ""}${s.title}</a> (${s.licence_url ? `<a href="${s.licence_url}" rel="noopener">${s.licence}</a>` : s.licence})`).join("; ");
-  $("footer").innerHTML = t("footer", { sources: credits }) + ` <a href="https://github.com/costinfl/hotar/blob/main/NOTICE.md">GitHub</a>`;
+  $("footer").innerHTML = t("purpose") + " " + t("footer", { sources: credits }) + ` <a href="https://github.com/costinfl/hotar/blob/main/NOTICE.md">GitHub</a>`;
   drawPeriods(); drawTime();
 }
 function drawAll() { hues.clear(); drawAreas(); drawWater(); drawBorders(); drawPoints(); drawCard(); }
@@ -538,7 +558,7 @@ async function main() {
   $("date").addEventListener("change", (e) => setDay(e.target.value));
   $("by").addEventListener("change", (e) => { by = e.target.value; drawAreas(); drawPoints(); remember(); });
   $("osm").addEventListener("change", (e) => { if (e.target.checked) osm.addTo(map); else osm.remove(); });
-  map.on("zoomend", () => { drawAreas(); drawPoints(); });
+  map.on("zoomend", () => { drawAreas(); drawBorders(); drawPoints(); });
   map.on("moveend", drawCityNames);
   new ResizeObserver(() => map.invalidateSize({ animate: false })).observe($("map"));      // the controls below it change their height with the date
   const hint = L.tooltip({ direction: "top", offset: [0, -6] });

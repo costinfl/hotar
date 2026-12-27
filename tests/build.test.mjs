@@ -114,3 +114,13 @@ test("the large cities have a town above them on every day with a source for tow
   assert.deepEqual(byId.get(bucharest.commune[0].id).skips, ["district", "county"]);
   assert.equal(all.alias.get("rohgis:005839"), "siruta:109782");     // Turnul Severin and Drobeta-Turnu Severin are one place
 });
+
+test("former ids lead to a place in the data", () => {
+  const { moved, absorbed } = read("links.json"), next = new Map();
+  const present = new Set(index.files.filter((f) => f.what === "units").flatMap((f) => read(f.path).entities.map((e) => e.id)));
+  for (const [old, now] of [...moved, ...absorbed]) next.set(old, [...(next.get(old) ?? []), now]);
+  const ends = (id, seen = []) => { assert.ok(!seen.includes(id), `a circle: ${id}`); return next.has(id) ? next.get(id).flatMap((n) => ends(n, [...seen, id])) : [id]; };
+  for (const [old] of [...moved, ...absorbed]) { assert.ok(!present.has(old), `${old} is in the data`); for (const id of ends(old)) assert.ok(present.has(id), `${old} → ${id}`); }
+  assert.equal(new Set([...moved, ...absorbed].map(([old]) => old)).size, 1561, "add to this number, never take away");
+  assert.deepEqual(moved.filter(([old]) => absorbed.some(([o]) => o === old)), []);
+});
