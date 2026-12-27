@@ -162,3 +162,11 @@ test("Bessarabia and Bukovina, second reading", () => {
   assert.equal(today("Soroca", "33", "Moara-Nouă"), "cuatm:3620000");
   assert.ok(file.claims.some((c) => c.child.includes("h:sat-sadagura-oras-sadagura-cernauti") && /^Later joined to Cernăuți/.test(c.note ?? "")));
 });
+
+test("Caliacra, second reading: names that the Romanian administration gave", () => {
+  const today = (no, village) => table.find((l) => l[0] === "Caliacra" && l[1] === no && l[4] === village)?.at(-2);
+  assert.equal(today("15", "Cloșca"), "ekatte:66281");
+  assert.equal(today("34", "Prisăcani"), "ekatte:58832");
+  assert.equal(today("35", "Idris-Cuiusu"), "ekatte:48982");         // not deserted
+  assert.deepEqual([today("37", "Simionova"), today("37", "Serenino")], ["ekatte:00360", "ekatte:70634"]);
+});

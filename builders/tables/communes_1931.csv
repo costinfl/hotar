@@ -3538,7 +3538,7 @@ Caliacra,10,Casim,rural,Casim,yes,94,ekatte:14711,other name
 Caliacra,10,Casim,rural,Cioban-Cuius,,94,ekatte:14711,merged
 Caliacra,10,Casim,rural,Haslageachioi,,94,ekatte:58414,spelling
 Caliacra,10,Casim,rural,Harmanlâc,,94,ekatte:24339,spelling
-Caliacra,10,Casim,rural,Lihacova,,94,,
+Caliacra,10,Casim,rural,Lihacova,,94,ekatte:44714,spelling
 Caliacra,10,Casim,rural,Mangilar,,94,,deserted
 Caliacra,10,Casim,rural,Mamucichioi,,94,ekatte:14711,merged
 Caliacra,10,Casim,rural,Perifacă,,94,ekatte:61159,renamed
@@ -3568,7 +3568,7 @@ Caliacra,14,Caramanlă,rural,Chiramet,,94,ekatte:04927,other name
 Caliacra,14,Caramanlă,rural,Ismail,,94,ekatte:81181,renamed
 Caliacra,14,Caramanlă,rural,Sarâ Musa,,94,ekatte:67550,renamed
 Caliacra,15,Duranlar,rural,Calfakioi,,94,,deserted
-Caliacra,15,Duranlar,rural,Cloșca,,94,,
+Caliacra,15,Duranlar,rural,Cloșca,,94,ekatte:66281,other name
 Caliacra,15,Duranlar,rural,Crușova,,94,ekatte:66620,merged
 Caliacra,15,Duranlar,rural,Duranlar,yes,94,ekatte:03318,other name
 Caliacra,15,Duranlar,rural,Iaplagea,,94,ekatte:72936,renamed
@@ -3577,7 +3577,7 @@ Caliacra,16,Echischea,rural,Echischea,yes,94,ekatte:03860,renamed
 Caliacra,16,Echischea,rural,Sever Rădulescu,,94,ekatte:47679,renamed
 Caliacra,17,Ecrene,rural,Ecrene,yes,94,ekatte:39459,other name
 Caliacra,17,Ecrene,rural,Gheiciler,,94,ekatte:62788,renamed
-Caliacra,17,Ecrene,rural,Vânători,,94,,
+Caliacra,17,Ecrene,rural,Vânători,,94,ekatte:14653,other name
 Caliacra,18,Enigea,rural,Covanlâc,,95,ekatte:58935,renamed
 Caliacra,18,Enigea,rural,Enigea,yes,95,ekatte:80769,other name
 Caliacra,18,Enigea,rural,Mursalkioj,,95,ekatte:65913,renamed
@@ -3606,7 +3606,7 @@ Caliacra,22,Ghiaur-Suiuciuc,rural,Surtuchioi,,95,,deserted
 Caliacra,22,Ghiaur-Suiuciuc,rural,Sf. Nicolae,,95,ekatte:65543,spelling
 Caliacra,23,Ghelengic,rural,Aliciu-Mare,,95,ekatte:56695,renamed
 Caliacra,23,Ghelengic,rural,Bașbunar,,95,ekatte:57279,renamed
-Caliacra,23,Ghelengic,rural,Bucureni,,95,,
+Caliacra,23,Ghelengic,rural,Bucureni,,95,ekatte:39061,by hand
 Caliacra,23,Ghelengic,rural,Caracurt,,95,ekatte:58360,renamed
 Caliacra,23,Ghelengic,rural,Cabasacal,,95,ekatte:59402,renamed
 Caliacra,23,Ghelengic,rural,Ghelengic,yes,95,ekatte:21083,renamed
@@ -3620,13 +3620,13 @@ Caliacra,24,Ghiore,rural,Nusuf-Pașa,,95,,deserted
 Caliacra,25,Hardali,rural,Alexandria,,95,ekatte:00268,other name
 Caliacra,25,Hardali,rural,Aptaat,,95,ekatte:00031,other name
 Caliacra,25,Hardali,rural,Hardali,yes,95,ekatte:38618,other name
-Caliacra,25,Hardali,rural,Pârâul-Caprei,,95,,
+Caliacra,25,Hardali,rural,Pârâul-Caprei,,95,ekatte:57858,renamed
 Caliacra,25,Hardali,rural,Terscondu,,95,ekatte:65906,renamed
 Caliacra,26,Hasi-Kioseler,rural,Baraclar,,95,ekatte:27656,other name
 Caliacra,26,Hasi-Kioseler,rural,Ghiurghenli,,95,ekatte:14043,renamed
 Caliacra,26,Hasi-Kioseler,rural,Hasi-Kisoler,,96,ekatte:72196,renamed
 Caliacra,26,Hasi-Kioseler,rural,Nădejdea,,96,ekatte:53357,renamed
-Caliacra,26,Hasi-Kioseler,rural,Stâna Cadânei,,96,,
+Caliacra,26,Hasi-Kioseler,rural,Stâna Cadânei,,96,ekatte:30884,by hand
 Caliacra,27,Ilanlâc,rural,Curu Mahle,,96,ekatte:31245,merged
 Caliacra,27,Ilanlâc,rural,Dropia,,96,ekatte:23769,other name
 Caliacra,27,Ilanlâc,rural,Embie Mahle,,96,ekatte:31245,other name
@@ -3642,7 +3642,7 @@ Caliacra,29,Mansârova,rural,Iurghuiciler,,96,ekatte:70812,renamed
 Caliacra,29,Mansârova,rural,Mansârova,yes,96,ekatte:65824,renamed
 Caliacra,30,Mihăileni,rural,Iuzghiubenlâc,,96,ekatte:48828,renamed
 Caliacra,30,Mihăileni,rural,Malcoci,,96,ekatte:66113,renamed
-Caliacra,30,Mihăileni,rural,Mihăileni,yes,96,,
+Caliacra,30,Mihăileni,rural,Mihăileni,yes,96,ekatte:05009,renamed
 Caliacra,30,Mihăileni,rural,Suiuciucul-Turcesc,,96,ekatte:72693,renamed
 Caliacra,31,Musubei,rural,Bogdali-Ceamurli,,96,ekatte:29444,other name
 Caliacra,31,Musubei,rural,Ciflic,,96,ekatte:32467,other name
@@ -3670,23 +3670,24 @@ Caliacra,33,Preselenți,rural,Velicova,,96,ekatte:10422,spelling
 Caliacra,34,Prisăcani,rural,Aidân-Bei,,97,ekatte:40885,merged
 Caliacra,34,Prisăcani,rural,Caspali,,97,ekatte:31303,renamed
 Caliacra,34,Prisăcani,rural,Melecler,,97,ekatte:40885,other name
-Caliacra,34,Prisăcani,rural,Prisăcani,yes,97,,
+Caliacra,34,Prisăcani,rural,Prisăcani,yes,97,ekatte:58832,other name
 Caliacra,34,Prisăcani,rural,Uzlari,,97,ekatte:75068,other name
 Caliacra,35,Rasoviceni,rural,Aiorman,,97,ekatte:18160,merged
 Caliacra,35,Rasoviceni,rural,Arnautlar,,97,ekatte:18160,merged
 Caliacra,35,Rasoviceni,rural,Caracașchioi,,97,,merged
-Caliacra,35,Rasoviceni,rural,Idris-Cuiusu,,97,,deserted
-Caliacra,35,Rasoviceni,rural,Rasoviceni,yes,97,,
+Caliacra,35,Rasoviceni,rural,Idris-Cuiusu,,97,ekatte:48982,renamed
+Caliacra,35,Rasoviceni,rural,Rasoviceni,yes,97,ekatte:18160,by hand
 Caliacra,35,Rasoviceni,rural,Tartamuș,,97,ekatte:06793,renamed
-Caliacra,36,Sarâ-Meșe,rural,Crișan,,97,,
+Caliacra,36,Sarâ-Meșe,rural,Crișan,,97,ekatte:62092,by hand
 Caliacra,36,Sarâ-Meșe,rural,Hagi-Dumitru,,97,ekatte:77044,spelling
 Caliacra,36,Sarâ-Meșe,rural,Iazagilar,,97,ekatte:57861,renamed
 Caliacra,36,Sarâ-Meșe,rural,Pădureni,,97,ekatte:16095,other name
 Caliacra,36,Sarâ-Meșe,rural,Sarâ-Meșe,yes,97,ekatte:17275,renamed
-Caliacra,37,Spasova,rural,Bejenari,,97,,
+Caliacra,37,Spasova,rural,Bejenari,,97,ekatte:03157,other name
 Caliacra,37,Spasova,rural,Predel,,97,,deserted
-Caliacra,37,Spasova,rural,Rogojuia,,97,,
-Caliacra,37,Spasova,rural,Simionova Serenino,,97,,
+Caliacra,37,Spasova,rural,Rogojuia,,97,ekatte:62829,spelling
+Caliacra,37,Spasova,rural,Simionova,,97,ekatte:00360,spelling
+Caliacra,37,Spasova,rural,Serenino,,97,ekatte:70634,spelling
 Caliacra,37,Spasova,rural,Spasova,yes,97,ekatte:68196,other name
 Caliacra,37,Spasova,rural,Viceva,,97,ekatte:11329,spelling
 Caliacra,38,Suiuciuc,rural,Arabagi,,97,,deserted
@@ -3699,7 +3700,7 @@ Caliacra,40,Ștejarul,rural,Conac,,97,ekatte:14862,renamed
 Caliacra,40,Ștejarul,rural,Conac Cuiciuc,,97,ekatte:57087,renamed
 Caliacra,40,Ștejarul,rural,Esârgea,,97,ekatte:27468,renamed
 Caliacra,40,Ștejarul,rural,Samson,,97,,deserted
-Caliacra,40,Ștejarul,rural,Ștejarul,yes,97,,
+Caliacra,40,Ștejarul,rural,Ștejarul,yes,97,ekatte:36419,by hand
 Caliacra,41,Teche,rural,Alaclise,,97,ekatte:78639,renamed
 Caliacra,41,Teche,rural,Ceatalar,,97,ekatte:02871,other name
 Caliacra,41,Teche,rural,Evecler,,97,ekatte:44882,renamed
@@ -3711,7 +3712,7 @@ Caliacra,42,Trupciular,rural,Trupciular,yes,97,ekatte:53953,renamed
 Caliacra,43,Vladimirești,rural,Serdiment,,97,ekatte:53881,spelling
 Caliacra,43,Vladimirești,rural,Vladimirești,yes,97,ekatte:11421,hint
 Caliacra,44,Vulturești,rural,Cuiuchioi,,98,ekatte:36453,renamed
-Caliacra,44,Vulturești,rural,Muncil,,98,,
+Caliacra,44,Vulturești,rural,Muncil,,98,,deserted
 Caliacra,44,Vulturești,rural,Regina Maria,,98,,merged
 Caliacra,44,Vulturești,rural,Suliman-Facâ,,98,ekatte:69643,renamed
 Caliacra,44,Vulturești,rural,Veischioi,,98,ekatte:04515,renamed
