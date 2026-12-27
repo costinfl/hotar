@@ -11,6 +11,7 @@ method is in docs/sources-1930.md) into builders/tables/communes_1931.csv, one r
   In Caliacra and Durostor (from the lists of changes in the Bulgarian Wikipedia) and Bessarabia (handbook of 1988, decree of 1945): "renamed"; "merged", into another
   village later, whose id it then has if both were in one commune; "deserted", so without `today`.
   Suburbs and villages that joined a place of another commune have no `today` either: joined_1931.csv says which place, with the source; the claim's note and links.json repeat it.
+  A settlement of 1904 that joined another later keeps the id of 1904 and may be in that file too.
 
 The table names no plasă, so none is given. A place without `today` gets an id of its own and no point on the map."""
 import csv, re
@@ -37,8 +38,8 @@ def build(out, items):
     rows = list(csv.DictReader(open(ROOT / "builders/tables/communes_1931.csv", encoding="utf-8")))
     today = {id_of(q, it): it for q, it in items.items()}
     joined = {(r["county"], r["commune"], r["village"]): r for r in csv.DictReader(open(ROOT / "builders/tables/joined_1931.csv", encoding="utf-8"))}
-    lost = joined.keys() - {(r["county"], r["commune"], r["village"]) for r in rows if r["match"] == "merged" and not r["today"]}
-    if lost: raise SystemExit(f"joined_1931.csv: not a merged place without an id: {lost}")
+    lost = joined.keys() - {(r["county"], r["commune"], r["village"]) for r in rows if r["match"] == "merged" and not r["today"] or r["today"].startswith("rohgis:")}
+    if lost: raise SystemExit(f"joined_1931.csv: neither a merged place without an id nor a settlement of 1904: {lost}")
     entities, up, same, units, gone = {}, defaultdict(set), {}, {}, {}
     def unit(id_, level, kind, name, **more):
         entities.setdefault(id_, {"id": id_, "level": level, "type": kind, "names": [{"name": name, "lang": "ro"}], **more}); return id_

@@ -27,7 +27,7 @@ Result: `builders/tables/communes_1931.csv`, one row for each village; `builders
 2. The reading that most agree on was kept, helped by the known names of the county. About 4,400 of the 16,040 village names of the main
    table were compared by eye with the scan: all that have no match today, that matched only by a similar spelling, or that only one reading had.
    The supplement was read by eye. The other names were not looked at one by one, so a wrong letter here and there is possible.
-3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 15,491 of 16,353 are matched.
+3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 15,660 of 16,385 are matched.
 4. Caliacra and Durostor, where Bulgaria renamed most villages in 1942, were matched again from the lists of changes described below.
 
 Names are as printed, also where the print has a slip (*Rârzeiu* for Bârzeiu, *Domniu* for Domnin). One was corrected: commune 100 of Dolj, Măceșu-de-Sus,
@@ -112,6 +112,16 @@ neither the scan nor its text is republished.
     (Sânpetru Mare), and *Tufări-Comarnic* (Orșova).
   - 11 stay open. Suciu gives *Regele Ferdinand* (Bihor) as the name of Cauaceu in 1930, but the table lists *Canaceu* too; *Cădaciu* (Odorhei) is two villages, -Mare and -Mic; *Vulcez* and
     *Goizești* are in Suciu without their fate; *Oladova*, *Principele Mihai*, *Chiniș*, *Cuntău* and the hamlets *Tufeni*, *Săpoaia* and *Sever Bocu* are not in it.
+- **The Old Kingdom counties, second reading** (2026-12-27), with the settlements of 1904, the dictionary of 1898–1902 and the annex of the law of 1968:
+  - Most open names were misprints or misreadings of a settlement of 1904 that no other row had, near the other villages of the commune: *Olbești* is Oblești, *Gârcica* Gîrcea. They are `spelling`;
+    a name with a word more or less is `longer name` (*Piteșteanca*: Piteșteanca-Polcești).
+  - **Two villages on one line.** The table often prints two villages as one (*Rătești Tigveni*, *Higiu-Ursoaia*, seat *Pârlita-Cănești*). Where both are known places nearby and neither was in another row,
+    each has its own row now: 32 lines, 14 of which had been matched to one of the two. The seat is given to the half with the commune's name. *Umbrăreștii-Tămășeni* stays one: Tămășeni is not found.
+  - Corrected: *Reghinești* (Buzău) is Răghinești; the place it had is *Beșhi*, printed so for Beșlii. *Bărăști* in the two communes of Olt is Bărăștii de Cepturi and Bărăștii de Vede, not the Bărăști near Colonești.
+  - 25 villages were merged into another by the law of 1968, nearly all into one of another commune (`joined_1931.csv`). Those that are settlements of 1904 keep that id, and so their place on the map.
+  - By hand: *Mierlești* (Argeș; Miulești), *Valea-din-Dărăt-Mică* (Valea Îndărăt), *Biserica Zătreni* (Zătreni), *Popești Conduratu (Sârbi)* (Popeștii-Pavlicheni), *Slobozia-Sărata* (Slobozia Hănești).
+  - Left open: hamlets and quarters no source has (*Ciupa-de-Jos*, *Bela*), stations, estates and colonies (*Gara Suzana*, *Ion Lahovari*), villages of colonists named after the royal family, and names with
+    several candidates (*Vida*, *Poenari Spiridon*, *Grebănuț*).
 - Outside Transylvania the histories of the communes gave a few more: *General-Averescu* is Urecheni, *Vornicu Mărgineanu* I. L. Caragiale, *Găgeanu* Cochirleanca.
 
 - **Old suburbs on the map** (2026-12-27): `builders/tables/quarters.csv` has 53 settlements of 1904 that are quarters of a town of today: *Militari*, *Băneasa*, *Colentina* and 11 more of Bucharest,
@@ -124,7 +134,7 @@ Five more were corrected after [issue 1](https://github.com/costinfl/hotar/issue
 of Lisa, *Brusturi* (Bihor) that of a hamlet of Finiș first listed in 1956 (Suciu), and *Văcărești* (Gostinari, Ilfov) that of the one at Bucharest; it and
 *Gostinari Belu*, open until then, are the two villages of that commune in the dictionary of 1898-1902.
 
-862 places have no match now. 167 of them are explained (121 merged, mostly into another commune, 46 deserted). Most of the others are hamlets, estates and stations, many of them in Bessarabia.
+725 places have no match now. 158 of them are explained (112 merged, mostly into another commune, 46 deserted). Most of the others are hamlets, estates and stations, many of them in Bessarabia.
 
 ### Checked against the printed totals
 For 60 of the 71 counties the communes and villages equal the "Recapitulație". For the others the rows were counted again on the scan, and they
