@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T17:34:50Z",
+ "generated_at": "2026-12-27T18:04:13Z",
  "links": "links.json",
  "periods": [
   {
@@ -279,7 +279,7 @@
   {
    "path": "tablou/1931.json",
    "what": "units",
-   "bytes": 3581305,
+   "bytes": 3577811,
    "sources": [
     "tablou1931"
    ]

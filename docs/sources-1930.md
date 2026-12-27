@@ -27,7 +27,7 @@ Result: `builders/tables/communes_1931.csv`, one row for each village; `builders
 2. The reading that most agree on was kept, helped by the known names of the county. About 4,400 of the 16,040 village names of the main
    table were compared by eye with the scan: all that have no match today, that matched only by a similar spelling, or that only one reading had.
    The supplement was read by eye. The other names were not looked at one by one, so a wrong letter here and there is possible.
-3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 15,660 of 16,385 are matched.
+3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 15,723 of 16,386 are matched.
 4. Caliacra and Durostor, where Bulgaria renamed most villages in 1942, were matched again from the lists of changes described below.
 
 Names are as printed, also where the print has a slip (*Rârzeiu* for Bârzeiu, *Domniu* for Domnin). One was corrected: commune 100 of Dolj, Măceșu-de-Sus,
@@ -68,7 +68,7 @@ Only the facts are used; neither the scan nor its text is republished. It is sil
 
 The figures are for this step only. Of the 266 places linked or corrected, 261 lie in the county of 1931 on the map of 1930; the other 5 are near a border or
 have a doubtful point in today's data. Four older matches were wrong: *Izvoare* (Braniștea) and *Ștefănești* (Baimaz) have no match now, *Valea Perjei*
-(Ecaterineanca) and *Mărculești-Sat* have another. 332 places of the nine counties stay open: hamlets and estates (*Conac Mimi*, *Cuza-Vodă*), monasteries, and names
+(Ecaterineanca) and *Mărculești-Sat* have another. 261 places of the nine counties stay open: hamlets and estates (*Conac Mimi*, *Cuza-Vodă*), monasteries, and names
 that fit two villages (*Rediu*). Those now in Ukraine are the next step:
 
 ### Southern Bessarabia: the villages renamed in 1945
@@ -83,7 +83,7 @@ Doubtful cases were checked in the Ukrainian Wikipedia's articles on the village
 and ten were wrong: *Bairamcea* stood on Paris, *Sărata* on Bairamcea, *Friedenstal* on New Friedenstal, *Slobozia* on Caiabei, *Vozneșeni* on Tvardița-Nouă and *Strasburg* on
 another village; *Brieni*, *Hofnungstal*, *Aprodul Purice* and *Cuhuriui* have no match now. All 42 places linked or moved lie in the county of 1931 on the map of 1930.
 
-56 places of Cetatea Albă and Ismail and 68 of Tighina stay open. About 20 of them are renamed in the decree (*Neufeld*, Нове Поле; *Frumușica-Nouă*, Краснянка; *Halle*, Алісівка) but
+54 places of Cetatea Albă and Ismail and 67 of Tighina stay open. About 20 of them are renamed in the decree (*Neufeld*, Нове Поле; *Frumușica-Nouă*, Краснянка; *Halle*, Алісівка) but
 no village of that name is there today; what became of them was not found, so they are not marked as deserted.
 
 ### The rest of Romania: misprints, and villages merged later
@@ -122,6 +122,17 @@ neither the scan nor its text is republished.
   - By hand: *Mierlești* (Argeș; Miulești), *Valea-din-Dărăt-Mică* (Valea Îndărăt), *Biserica Zătreni* (Zătreni), *Popești Conduratu (Sârbi)* (Popeștii-Pavlicheni), *Slobozia-Sărata* (Slobozia Hănești).
   - Left open: hamlets and quarters no source has (*Ciupa-de-Jos*, *Bela*), stations, estates and colonies (*Gara Suzana*, *Ion Lahovari*), villages of colonists named after the royal family, and names with
     several candidates (*Vida*, *Poenari Spiridon*, *Grebănuț*).
+- **Bessarabia and Bukovina, second reading** (2026-12-27), against the villages of Moldova and Ukraine that no row of the table had:
+  - Misprints and spellings (*Pidecăuți* is Piedicăuți, *Căetu* Cîietu, *Bolbocii* Bulboci); halves of one village of today, which are `part` (*Mămăești-Noui* and *-Vechi*, *Lucavățul-de-Jos* and *-Sus*,
+    *Secureni-Sat*); and two villages on one line (*Botușanița cu Gropeni*).
+  - Wikidata puts several villages of raionul Fălești and Borogani at a wrong point, 20–30 km away. *Musteața*, *Cozmenii-Vechi*, *Congazul-Mic* and *Dediulești* were matched by their name and by their neighbours in the
+    handbook of 1988, not by distance.
+  - Joined to a town or village since: *Sadagura*, *Rohozna*, both *Jucica*, both *Lențești* and *Șerbăuții-de-Jos* to Cernăuți, *Crasna Putnei* to Crasna (both from the Ukrainian Wikipedia), *Buninți* to Mihoveni (Romanian Wikipedia).
+    *Moara-Nouă* is the old name of Maramonovca (English Wikipedia), *Trestiana* of Dimca (Romanian Wikipedia).
+  - Corrected: *Zelena* (Hotin) was given to Teiul Verde, 55 km from Medveja, its neighbour; *Albineț* is Albinețul Vechi, and *Albineștii-Noui* Albinețul Nou; Berhomet on the Prut is *Berhamutele p. Prut*, so *Seliștea* (Cernăuți) is
+    open again; *Darabani* and *Anadoli* (Hotin) are one village today.
+  - By hand, less sure: *Cartineni* (Coritnoe), *Hiliuța pe Prut* (Hlinița), *Vintileanca* (Viteluvca), *Zadobreni* (Zadobruvca), *Bording* (Burdiug), *Glina-Mare* (Hlinaia), *Brezent* (Bezeni), *Chiselar* (Cîzlar), *Peceșteni* (Peciște), *Nicolăești* (Nicolaevca), *Alexieni* (Alexeevca).
+  - Left open: estates (*Conac …*), monasteries, stations, colonies named after the royal family, and names with two candidates (*Rediu*: de Jos or de Sus; *Cornești-Gara*; *Medveja-Mică*).
 - Outside Transylvania the histories of the communes gave a few more: *General-Averescu* is Urecheni, *Vornicu Mărgineanu* I. L. Caragiale, *Găgeanu* Cochirleanca.
 
 - **Old suburbs on the map** (2026-12-27): `builders/tables/quarters.csv` has 53 settlements of 1904 that are quarters of a town of today: *Militari*, *Băneasa*, *Colentina* and 11 more of Bucharest,
@@ -134,7 +145,7 @@ Five more were corrected after [issue 1](https://github.com/costinfl/hotar/issue
 of Lisa, *Brusturi* (Bihor) that of a hamlet of Finiș first listed in 1956 (Suciu), and *Văcărești* (Gostinari, Ilfov) that of the one at Bucharest; it and
 *Gostinari Belu*, open until then, are the two villages of that commune in the dictionary of 1898-1902.
 
-725 places have no match now. 158 of them are explained (112 merged, mostly into another commune, 46 deserted). Most of the others are hamlets, estates and stations, many of them in Bessarabia.
+663 places have no match now. 167 of them are explained (121 merged, mostly into another commune, 46 deserted). Most of the others are hamlets, estates and stations, many of them in Bessarabia.
 
 ### Checked against the printed totals
 For 60 of the 71 counties the communes and villages equal the "Recapitulație". For the others the rows were counted again on the scan, and they

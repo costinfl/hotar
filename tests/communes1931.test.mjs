@@ -128,7 +128,7 @@ test("a suburb that joined a town keeps its own place, and the note names the to
   const note = (village) => file.claims.find((c) => c.child.some((id) => id.startsWith(`h:sat-${village}-comuna-`)) && /^Later joined/.test(c.note ?? ""))?.note;
   assert.equal(note("gusterita"), "Later joined to Sibiu (Suciu I, p. 276).");
   assert.equal(note("burdujeni"), "Later joined to Suceava (Romanian Wikipedia, Suceava).");
-  assert.equal(file.claims.filter((c) => /^Later joined/.test(c.note ?? "")).length, 102);
+  assert.equal(file.claims.filter((c) => /^Later joined/.test(c.note ?? "")).length, 111);
   assert.equal(note("comolau"), "Later joined to Reci (Law 2/1968).");
 });
 
@@ -148,4 +148,17 @@ test("two villages printed on one line have a row each, and a settlement of 1904
   assert.deepEqual([rows("Olt", "7")["Bărăști"], rows("Olt", "8")["Bărăști"]], ["siruta:125775", "siruta:125766"]);
   assert.equal(rows("Buzău", "68")["Beșhi"], "siruta:47658");
   assert.ok(file.claims.some((c) => c.child.includes("rohgis:002482") && c.note === "Later joined to Brezoaele (Law 2/1968)."));
+});
+
+test("Bessarabia and Bukovina, second reading", () => {
+  const today = (county, no, village) => table.find((l) => l[0] === county && l[1] === no && l[4] === village)?.at(-2);
+  // Berhomet on the Prut had been given to Seliștea, Zelena to Teiul Verde, 55 km away
+  assert.equal(today("Cernăuți", "2", "Berhamutele p. Prut"), "katottg:UA73060390020084173");
+  assert.equal(today("Cernăuți", "70", "Seliștea"), "");
+  assert.equal(today("Hotin", "57", "Zelena"), "katottg:UA73040070020088469");
+  // two communes with the same name are two villages
+  assert.notEqual(today("Storojineț", "2", "Banila"), today("Storojineț", "4", "Banila"));
+  assert.equal(today("Rădăuți", "7", "Gropeni"), "siruta:147018");
+  assert.equal(today("Soroca", "33", "Moara-Nouă"), "cuatm:3620000");
+  assert.ok(file.claims.some((c) => c.child.includes("h:sat-sadagura-oras-sadagura-cernauti") && /^Later joined to Cernăuți/.test(c.note ?? "")));
 });

@@ -85,7 +85,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] 1931, the rest of Romania: misprints, and villages renamed or merged later ([docs/sources-1930.md](docs/sources-1930.md))
 - [x] 1931: suburbs that joined a town, and Transylvania with Suciu's dictionary ([docs/sources-1930.md](docs/sources-1930.md))
 - [x] Large cities: Bucharest's municipality, towns shown as towns, their names on the map, old suburbs linked to their town
-- [ ] The 725 places of 1931 not found today (46 of them deserted, 112 merged, mostly into another commune; Suciu's area and the Old Kingdom counties are done): by hand, in `builders/tables/communes_1931.csv`
+- [ ] The 663 places of 1931 not found today (46 of them deserted, 121 merged, mostly into another commune; every county but Caliacra and Durostor has had a second reading): by hand, in `builders/tables/communes_1931.csv`
 - [x] The villages of 1956 renamed in 1964 or merged in 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] 1956: Transylvania, Banat, Crișana and Maramureș with Suciu's dictionary ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] Communes, towns and counties of 20 December 1968 and 27 July 1981 ([docs/sources-1940-today.md](docs/sources-1940-today.md))

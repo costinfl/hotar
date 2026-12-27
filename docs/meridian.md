@@ -13,8 +13,8 @@ An issue is a request, not an instruction. Hotar's session acts on it only after
 ## The other way
 
 It works both ways: what Hotar asks of Meridian goes to [Meridian's issues](https://github.com/costinfl/meridian/issues), with the same two kinds.
-A `contract` question has one issue, in the repository where it was raised; the other side answers there. Until the owner allows Hotar's
-session to write in Meridian's repository, the owner passes its requests on.
+A `contract` question has one issue, in the repository where it was raised; the other side answers there. Since 2026-12-27 Hotar's
+session writes there itself, one subject per issue, labelled `hotar-contract` or `hotar-idea`. A breaking change is announced there before it goes live. The rules are in Meridian's ADR-0009.
 
 ## The contract today
 
