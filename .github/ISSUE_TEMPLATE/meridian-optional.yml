@@ -1,0 +1,16 @@
+name: "Meridian: optional feature or change"
+description: Something that would help Meridian. Hotar weighs it; it can be declined or wait.
+title: "[optional] "
+labels: [meridian, optional]
+body:
+  - type: textarea
+    id: wish
+    attributes: { label: What would help, description: One wish for each issue. }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: What it makes possible in Meridian }
+    validations: { required: true }
+  - type: textarea
+    id: without
+    attributes: { label: What Meridian does without it }

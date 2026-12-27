@@ -1,0 +1,20 @@
+name: "Meridian: integration or contract"
+description: The file format, ids, links.json, resolve.js or the meaning of a claim. Both sides agree before anything is built.
+title: "[contract] "
+labels: [meridian, contract]
+body:
+  - type: textarea
+    id: today
+    attributes: { label: How it is today, description: "File and field, with an example." }
+    validations: { required: true }
+  - type: textarea
+    id: proposal
+    attributes: { label: Exact proposal, description: "Field names, types, an example, what happens when it is absent, and whether the format number changes." }
+    validations: { required: true }
+  - type: textarea
+    id: effect
+    attributes: { label: "What breaks or changes on each side, and in which order the two sides publish" }
+    validations: { required: true }
+  - type: textarea
+    id: check
+    attributes: { label: How both sides can test it }
