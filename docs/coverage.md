@@ -221,6 +221,34 @@ and year, the province for nearly all. Transylvania is taken with its borders of
 | Banat | 683 | 28% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
 | Bukovina | 486 | – | 100% | 100% | 100% | – | 100% | 100% | 99% | 99% | 99% | 99% | 99% |
 
+## 1831, Wallachia
+
+The villages of the census, with their plasă or plai and county. The year is known, not the day. Several villages of 1831 that are one
+place today count once. **Today**: found among today's villages. **1904 only**: a settlement of 1904 that is no village today. **Not found**:
+shown without a point on the map; the rows without `today` in `builders/tables/catagrafie_1831.csv`.
+
+| County | Plăși and plaiuri | Places | Today | 1904 only | Not found |
+|---|---|---|---|---|---|
+| Argeș | 11 | 218 | 144 (66%) | 17 | 57 (26%) |
+| Brăila | 1 | 21 | 10 (48%) |  | 11 (52%) |
+| Buzău | 5 | 148 | 98 (66%) | 11 | 39 (26%) |
+| Dâmbovița | 12 | 223 | 156 (70%) | 26 | 41 (18%) |
+| Dolj | 10 | 242 | 157 (65%) | 42 | 43 (18%) |
+| Gorj | 10 | 249 | 170 (68%) | 47 | 32 (13%) |
+| Ialomița | 8 | 140 | 72 (51%) | 19 | 49 (35%) |
+| Ilfov | 12 | 348 | 148 (43%) | 60 | 140 (40%) |
+| Mehedinți | 13 | 340 | 257 (76%) | 34 | 49 (14%) |
+| Muscel | 8 | 130 | 90 (69%) | 33 | 7 (5%) |
+| Olt | 8 | 165 | 110 (67%) | 23 | 32 (19%) |
+| Prahova | 6 | 144 | 104 (72%) | 11 | 29 (20%) |
+| Râmnicu Sărat | 11 | 195 | 99 (51%) | 18 | 78 (40%) |
+| Romanați | 9 | 164 | 108 (66%) | 15 | 41 (25%) |
+| Săcuieni | 7 | 239 | 166 (69%) | 20 | 53 (22%) |
+| Teleorman | 10 | 185 | 133 (72%) | 13 | 39 (21%) |
+| Vâlcea | 11 | 195 | 162 (83%) | 18 | 15 (8%) |
+| Vlașca | 8 | 181 | 111 (61%) | 27 | 43 (24%) |
+| **All** | 160 | 3527 | 2295 (65%) | 434 | 798 (23%) |
+
 ## 21 February 1956
 
 Every town and village of the census, with its commune, raion and region. It says nothing about any other day.

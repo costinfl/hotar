@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T18:04:13Z",
+ "generated_at": "2026-12-27T19:21:25Z",
  "links": "links.json",
  "periods": [
   {
@@ -19,6 +19,17 @@
    "levels": [
     "county",
     "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaWallachia",
+   "from": 1831,
+   "last": 1831,
+   "day": "1831-07-01",
+   "levels": [
+    "district",
+    "county",
     "state"
    ]
   },
@@ -266,6 +277,14 @@
    "bytes": 92767,
    "sources": [
     "histogis"
+   ]
+  },
+  {
+   "path": "catagrafie/1831.json",
+   "what": "units",
+   "bytes": 369554,
+   "sources": [
+    "catagrafie1831"
    ]
   },
   {

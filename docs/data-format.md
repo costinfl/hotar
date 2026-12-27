@@ -23,6 +23,7 @@ Version 1. `tests/fixtures/salciile.json` is a complete example; `site/resolve.j
   and has no `coord`; the communes and towns of 1956 are `h:comuna-<name>-raion-<raion>` and `h:oras-<name>-raion-<raion>` (or `-regiune-<region>`).
   In the table of 1931 they are `h:comuna-<name>-judet-<county>` and `h:sat-<name>-<commune>-judet-<county>`; the lists of 1968 and 1981 use the same form, with
   `h:oras-<name>-judet-<county>` and `h:municipiu-<name>-judet-<county>` for towns. In 1931 the towns have the ids of 1930, `h:oras-<name>-<county>`.
+  A village that is only in the census of 1831 is `h:sat-<name>-plasa-<plasă>-<county>` (or `-plai-`).
 
 A unit that keeps its name but is abolished and founded again is one entity with two claims. Two units with one name in
 different counties are two entities (plasa Câmpu in Ialomița, plasa Câmpu in Prahova).
@@ -63,7 +64,7 @@ Two common cases:
 
 | The source | Written as | Shown as |
 |---|---|---|
-| describes one year (communes of 1904) | `from: 1904-01-01`, `to: 1905-01-01`, both attested | certain in 1904, nothing before or after |
+| describes one year (communes of 1904; the census of 1831) | `from: 1904-01-01`, `to: 1905-01-01`, both attested | certain in 1904, nothing before or after |
 | describes one day (the census of 1956; the communes of 15 July 1931) | `from: 1956-02-21`, `to: 1956-02-22`, both attested | certain on that day; for other days it is the nearest known |
 | two lists agree (the law 2/1968 as published in 1968 and in 1981, and today's register) | `from: 1968-12-20`, attested, `to: 1968-12-21..1981-07-27`, with a note; the next list has its own claim | certain on the day of each list, possible in between; where the lists differ, nothing in between |
 | is undated, but published over some years (the dictionary) | `from` and `to`: `1898..1902` | possible from 1898 to 1902 |

@@ -1,5 +1,7 @@
 # Trial: the 1831 census of Wallachia, Prahova county
 
+**All 18 counties have been read since; the result is in [docs/sources-1831.md](../../docs/sources-1831.md).**
+
 Run on 2026-12-27. Question: can the village tables of 1831 (village, plasă, estate, owner, families, labourers) be
 extracted from the scan and matched to Hotar's places?
 

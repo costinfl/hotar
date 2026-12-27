@@ -6,18 +6,19 @@
 Each source has its own folder and licence. To drop one, delete its line below and its folder, and build again."""
 import json, shutil, sys, time
 from datetime import datetime, timezone
-import abroad, base_map, census_1956, dictionary, habsburg, histogis, law_1968, link, ohm_states, rohgis_1904, rohgis_1930, rowiki_1950, states_1940, tablou_1931, today_borders, wikidata
+import abroad, base_map, catagrafie_1831, census_1956, dictionary, habsburg, histogis, law_1968, link, ohm_states, rohgis_1904, rohgis_1930, rowiki_1950, states_1940, tablou_1931, today_borders, wikidata
 from common import ROOT, STORE
 
 FILES = [  # path, what it holds
     ("rohgis/1904.json", "units"), ("dictionary/c1900.json", "units"), ("wikidata/today.json", "units"), ("wikidata/abroad.json", "units"), ("curated/salciile.json", "units"),
     ("ohm/states.json", "units"), ("rohgis/1930.json", "units"), ("rohgis/1930-areas.json", "areas"),
-    ("ohm/provinces.json", "units"), ("ohm/states-1913.json", "units"), ("ohm/areas.json", "areas"), ("histogis/1815-1918.json", "units"), ("histogis/areas.json", "areas"), ("census/1956.json", "units"), ("tablou/1931.json", "units"), ("rowiki/1950.json", "units"), ("law/1968.json", "units"), ("law/1981.json", "units"), ("law/decree-194-1974.json", "units"), ("law/decree-15-1981.json", "units"), ("ohm/borders.json", "borders"), ("ohm/borders-1913.json", "borders"), ("base/water.json", "base"), ("ohm/borders-today.json", "today"), ("base/today.json", "today"),
+    ("ohm/provinces.json", "units"), ("ohm/states-1913.json", "units"), ("ohm/areas.json", "areas"), ("histogis/1815-1918.json", "units"), ("histogis/areas.json", "areas"), ("catagrafie/1831.json", "units"), ("census/1956.json", "units"), ("tablou/1931.json", "units"), ("rowiki/1950.json", "units"), ("law/1968.json", "units"), ("law/1981.json", "units"), ("law/decree-194-1974.json", "units"), ("law/decree-15-1981.json", "units"), ("ohm/borders.json", "borders"), ("ohm/borders-1913.json", "borders"), ("base/water.json", "base"), ("ohm/borders-today.json", "today"), ("base/today.json", "today"),
 ]
 # What the slider offers: where, first and last year, the day to show for a single year, the levels known.
 PERIODS = [
     {"area": "areaHabsburg", "from": 1775, "last": 1814, "levels": ["region", "state"]},
     {"area": "areaHabsburg", "from": 1815, "last": 1849, "levels": ["county", "region", "state"]},
+    {"area": "areaWallachia", "from": 1831, "last": 1831, "day": "1831-07-01", "levels": ["district", "county", "state"]},
     {"area": "areaHabsburg", "from": 1850, "last": 1875, "levels": ["region", "state"]},        # counties only in part
     {"area": "areaHabsburg", "from": 1876, "last": 1918, "levels": ["county", "region", "state"]},
     {"area": "areaKingdom", "from": 1881, "last": 1913, "levels": ["state"]},
@@ -55,6 +56,7 @@ def main():
     same = link.build(out, settlements, items | old_kingdom, from_dictionary + linked_1956 + linked_1931 + law_1968.build(out, items), joined + joined_1956)
     rowiki_1950.build(out, items)
     wikidata.build(out, items, {q for q, it in items.items() if it["level"] == "village"})
+    catagrafie_1831.build(out)
     wikidata.build_abroad(out, others, units_abroad, above)
     places = {wikidata.id_of(q, it): sorted(it["coords"])[0] for q, it in (items | others).items() if it["level"] == "village" and it["coords"]}
     places |= {r["id"]: r["coord"] for r in settlements if r["coord"] and r["id"] not in same}
