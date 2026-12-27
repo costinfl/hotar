@@ -58,6 +58,14 @@ for (const e of file31.entities) if (e.level === "commune") for (const r of [row
 for (const [k, p] of up31) if (/^h:(comuna|oras)-/.test(p)) for (const r of [rows31.get(up31.get(p)), sum31]) { r.places++; r[{ ...today, rohgis: "old", h: /-raion-/.test(k) ? "old" : "gone" }[k.split(":")[0]]]++; }
 const line31 = (n, r) => `| ${n} | ${r.towns} | ${r.communes} | ${r.places} | ${r.ro || ""} | ${r.md || ""} | ${r.ua || ""} | ${r.bg || ""} | ${r.old || ""} | ${r.gone ? pc(r.gone, r.places) : ""} |`;
 
+// 1831: every county of the census of Wallachia
+const file1831 = read("catagrafie/1831.json"), up1831 = new Map(), rows1831 = new Map(), row1831 = () => ({ units: 0, places: 0, now: 0, old: 0, gone: 0 }), sum1831 = row1831();
+for (const c of file1831.claims) for (const k of c.child) up1831.set(k, c.parent);
+for (const e of file1831.entities) if (e.level === "county") rows1831.set(e.id, { name: e.names[0].name, ...row1831() });
+for (const e of file1831.entities) if (e.level === "district") for (const r of [rows1831.get(up1831.get(e.id)), sum1831]) r.units++;
+for (const [k, p] of up1831) if (/^h:pla/.test(p)) for (const r of [rows1831.get(up1831.get(p)), sum1831]) { r.places++; r[k.startsWith("h:") ? "gone" : k.startsWith("rohgis:") ? "old" : "now"]++; }
+const line1831 = (n, r) => `| ${n} | ${r.units} | ${r.places} | ${pc(r.now, r.places)} | ${r.old || ""} | ${pc(r.gone, r.places)} |`;
+
 writeFileSync(new URL("../docs/coverage.md", import.meta.url), `# Coverage
 
 ## Old Kingdom, 1898–1904
@@ -106,6 +114,17 @@ and year, the province for nearly all. Transylvania is taken with its borders of
 | Land | Places | ${years.join(" | ")} |
 |---|---|${years.map(() => "---").join("|")}|
 ${[...lands].map(([n, list]) => `| ${n} | ${list.length} | ${years.map((y) => share(list, y)).join(" | ")} |`).join("\n")}
+
+## 1831, Wallachia
+
+The villages of the census, with their plasă or plai and county. The year is known, not the day. Several villages of 1831 that are one
+place today count once. **Today**: found among today's villages. **1904 only**: a settlement of 1904 that is no village today. **Not found**:
+shown without a point on the map; the rows without \`today\` in \`builders/tables/catagrafie_1831.csv\`.
+
+| County | Plăși and plaiuri | Places | Today | 1904 only | Not found |
+|---|---|---|---|---|---|
+${[...rows1831.values()].sort((a, b) => a.name.localeCompare(b.name, "ro")).map((r) => line1831(r.name, r)).join("\n")}
+${line1831("**All**", sum1831)}
 
 ## 21 February 1956
 
