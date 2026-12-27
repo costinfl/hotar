@@ -34,13 +34,19 @@ export function timeline(data, id, first, today) {
   const at = [...cuts].filter((d) => d >= first && d <= today).sort();
   let slices = at.map((from, i) => ({ from, to: at[i + 1] ? move(at[i + 1], -1) : today, units: unitsOn(data, id, from) }));
   const all = [...BELOW, "state"], merge = (list, same) => list.reduce((out, s) => { const last = out.at(-1); if (last && same(last, s)) { last.to = s.to; last.parts.push(s); } else out.push({ ...s, parts: [s] }); return out; }, []);
-  slices = merge(slices, (a, b) => key(a.units, all) === key(b.units, all)).map(({ parts, ...s }) => s);
+  /** The units of a step: certain when they are so in a part of it. */
+  const unitsOf = (parts, level) => {
+    const out = new Map();
+    for (const u of parts.flatMap((p) => best(p.units[level]))) { const old = out.get(u.id); out.set(u.id, old ? { ...old, certain: old.certain || u.certain, preferred: old.preferred || u.preferred, src: [...new Set([...old.src, ...u.src])] } : u); }
+    return [...out.values()];
+  };
+  slices = merge(slices, (a, b) => key(a.units, all) === key(b.units, all)).map(({ parts, ...s }) => ({ ...s, units: Object.fromEntries(all.filter((l) => s.units[l]).map((l) => [l, unitsOf(parts, l)])) }));
   // the year in which one unit followed another, on a day that the source does not give, belongs to both of them
   slices = slices.filter((s, i) => {
     const before = slices[i - 1], after = slices[i + 1];
     if (!before || !after || days(s) > YEAR || !all.some((l) => s.units[l]?.some((u) => !u.certain))) return true;
     const around = new Set([before, after].flatMap((x) => all.flatMap((l) => (x.units[l] ?? []).map((u) => u.id))));
-    if (!all.every((l) => (s.units[l] ?? []).every((u) => around.has(u.id)))) return true;
+    if (!all.every((l) => (s.units[l] ?? []).every((u) => around.has(u.id) && (!u.certain || [before, after].every((x) => x.units[l]?.some((o) => o.id === u.id)))))) return true;
     before.to = s.to; after.from = s.from;
     return false;
   });
@@ -52,12 +58,6 @@ export function timeline(data, id, first, today) {
     const src = new Set(claims.flatMap((c) => c.src));
     const old = named.filter((n) => n.lang === "ro" && n.src?.some((x) => x !== "wikidata" && src.has(x)));
     return old.length || !src.has("wikidata") ? old : named.filter((n) => n.lang === "ro" && n.src?.includes("wikidata")).slice(0, 1);      // its other names there have no date
-  };
-  /** The units of a step: certain when they are so in a part of it. */
-  const unitsOf = (parts, level) => {
-    const out = new Map();
-    for (const u of parts.flatMap((p) => best(p.units[level]))) { const old = out.get(u.id); out.set(u.id, old ? { ...old, certain: old.certain || u.certain, preferred: old.preferred || u.preferred, src: [...new Set([...old.src, ...u.src])] } : u); }
-    return [...out.values()];
   };
   const ends = (s) => ({ from: s.from, to: s.to, open: s.from === first, now: s.to === today, attested: !changes.has(s.from) });
   const eras = merge(slices, (a, b) => key(a.units, ["state"]) === key(b.units, ["state"]));

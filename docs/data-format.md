@@ -90,7 +90,7 @@ removed by deleting its folder and its line in `builders/build.py`.
 | `links.json` | `same`: `[id, id, reason]`, one place or unit in two sources; `near`: `[id, id, km]`, today's closest village when the name does not match (not a claim); `joined`: `[id, id, source]`, a place that is part of another one today, a suburb and its town or a village merged into another, with the source that says so (not a claim) |
 | `<source>/*.json`, `what: units` | `sources`, `entities`, `claims` |
 | `rohgis/1930-areas.json`, `ohm/areas.json`, `histogis/areas.json`, `what: areas` | `arcs`: lines `[[lat, lon], …]`, each shared by the units on both sides; `areas`: `{ unit, county, from, to, rings }`, a ring is a list of arc numbers, `~n` (−n−1) is arc n backwards. Even-odd rule: a ring inside another one is a hole. `county` is absent for a district without one. `rim: "state"`: the areas fill the state, so their outer edge is its border |
-| `ohm/borders.json`, `what: borders` | `lines`: `{ from, to, line: [[lat, lon], …] }`; dates as in claims |
+| `ohm/borders.json`, `ohm/borders-1913.json`, `what: borders` | `lines`: `{ from, to, line: [[lat, lon], …] }`; `labels`: `{ unit, from, to, at: [lat, lon] }`, where the map writes a state's name; dates as in claims |
 | `base/water.json`, `what: base` | `lines`: `{ kind, line }` |
 
 `join(files, links.same)` in `resolve.js` makes one data set of the `units` files: linked ids become one, an official code

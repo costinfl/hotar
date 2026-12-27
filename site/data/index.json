@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T11:45:47Z",
+ "generated_at": "2026-12-27T15:04:39Z",
  "links": "links.json",
  "periods": [
   {
@@ -75,7 +75,7 @@
   {
    "area": "areaAll",
    "from": 1919,
-   "last": 1940,
+   "last": 2026,
    "levels": [
     "state"
    ]
@@ -209,7 +209,15 @@
   {
    "path": "ohm/provinces.json",
    "what": "units",
-   "bytes": 1074062,
+   "bytes": 757952,
+   "sources": [
+    "ohm"
+   ]
+  },
+  {
+   "path": "ohm/states-1913.json",
+   "what": "units",
+   "bytes": 1623049,
    "sources": [
     "ohm"
    ]
@@ -266,6 +274,14 @@
    "path": "ohm/borders.json",
    "what": "borders",
    "bytes": 63623,
+   "sources": [
+    "ohm"
+   ]
+  },
+  {
+   "path": "ohm/borders-1913.json",
+   "what": "borders",
+   "bytes": 177043,
    "sources": [
     "ohm"
    ]

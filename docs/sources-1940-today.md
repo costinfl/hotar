@@ -12,11 +12,18 @@ It has a chain of state borders from 1940 to today. Checked with 19 towns on bot
 | 1940-09-07 to today | Bulgaria 2855603 and the next ones | Bazargic, 1940-1946 |
 | 1945-03-09 to today | Romania 2877966, 2877964, 2877965, 2877968, 2877967, 2692837 | all towns |
 
-To settle when it is built:
-- Nothing for Romania between 1944-04-01 and 1945-03-09. Hungary ends in "1944", without a day.
+**Imported** by `builders/states_1940.py`, with Romania since 1913. What the source leaves open or shows twice:
+- No border of Romania between 1944-04-01 and 1945-03-09. A place inside before and after is only *possible* in between.
+- Hungary ends in "1944", without a day, so northern Transylvania is *possible* in Hungary all that year, and has no state until 9 March 1945.
 - Hungary and Bulgaria begin on the day of the award or treaty, not on the day their administration arrived.
-- Romania gets Bessarabia back on 1941-08-19 and the Soviet Union loses it on 1941-07-17: a month without a state.
-- The relations are large. A box cuts them, so a point must be tested towards the west for the Soviet Union, Ukraine and Transnistria.
+- From 1941-08-19 to 1944-04-01 Bessarabia and northern Bukovina are in Romania and in the Soviet Union at once. Both are shown, with the
+  sentence that Romania administered the place and the Soviet Union claimed it. Between 1941-07-17 and 1941-08-19 it has only the Soviet Union.
+- The Moldavian SSR begins in "1944": nothing is said about 1940-1941. The Ukrainian SSR is imported from 30 January 1946.
+- The box cuts large states, so a point is tested towards the side that is whole: west, and east for Hungary.
+- Four villages of Moldova have rounded points that fall across a border river (Brînza, Horești, Hănăsenii Noi, Cairaclia); they take the
+  state of the nearest place in their country.
+
+After the import every place of today's registers is in its own country.
 
 ## Communes and counties: Law 2/1968
 An official text, not protected by copyright (Law 8/1996, art. 9). Only facts would be transcribed.

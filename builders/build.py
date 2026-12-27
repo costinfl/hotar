@@ -6,13 +6,13 @@
 Each source has its own folder and licence. To drop one, delete its line below and its folder, and build again."""
 import json, shutil, sys, time
 from datetime import datetime, timezone
-import abroad, base_map, census_1956, dictionary, habsburg, histogis, link, ohm_states, rohgis_1904, rohgis_1930, rowiki_1950, tablou_1931, wikidata
+import abroad, base_map, census_1956, dictionary, habsburg, histogis, link, ohm_states, rohgis_1904, rohgis_1930, rowiki_1950, states_1940, tablou_1931, wikidata
 from common import ROOT, STORE
 
 FILES = [  # path, what it holds
     ("rohgis/1904.json", "units"), ("dictionary/c1900.json", "units"), ("wikidata/today.json", "units"), ("wikidata/abroad.json", "units"), ("curated/salciile.json", "units"),
     ("ohm/states.json", "units"), ("rohgis/1930.json", "units"), ("rohgis/1930-areas.json", "areas"),
-    ("ohm/provinces.json", "units"), ("ohm/areas.json", "areas"), ("histogis/1815-1918.json", "units"), ("histogis/areas.json", "areas"), ("census/1956.json", "units"), ("tablou/1931.json", "units"), ("rowiki/1950.json", "units"), ("ohm/borders.json", "borders"), ("base/water.json", "base"),
+    ("ohm/provinces.json", "units"), ("ohm/states-1913.json", "units"), ("ohm/areas.json", "areas"), ("histogis/1815-1918.json", "units"), ("histogis/areas.json", "areas"), ("census/1956.json", "units"), ("tablou/1931.json", "units"), ("rowiki/1950.json", "units"), ("ohm/borders.json", "borders"), ("ohm/borders-1913.json", "borders"), ("base/water.json", "base"),
 ]
 # What the slider offers: where, first and last year, the day to show for a single year, the levels known.
 PERIODS = [
@@ -23,7 +23,7 @@ PERIODS = [
     {"area": "areaKingdom", "from": 1881, "last": 1913, "levels": ["state"]},
     {"area": "areaKingdom", "from": 1898, "last": 1902, "day": "1900-07-01", "levels": ["commune", "district", "county", "state"]},
     {"area": "areaKingdom", "from": 1904, "last": 1904, "day": "1904-07-01", "levels": ["commune", "county", "state"]},
-    {"area": "areaAll", "from": 1919, "last": 1940, "levels": ["state"]},
+    {"area": "areaAll", "from": 1919, "last": int(time.strftime("%Y")), "levels": ["state"]},
     {"area": "areaAll", "from": 1930, "last": 1930, "day": "1930-07-01", "levels": ["district", "county", "region", "state"]},
     {"area": "areaAll", "from": 1931, "last": 1931, "day": "1931-07-15", "levels": ["commune", "county", "state"]},
     {"area": "areaKingdomPart", "from": 1950, "last": 1967, "day": "1951-07-01", "levels": ["district", "region"]},          # only where an article states it
@@ -60,6 +60,7 @@ def main():
     then = {r["id"]: r["coord"] for r in settlements}
     places |= {wikidata.id_of(same[r][0], (items | others)[same[r][0]]): then[r] for r in same if then.get(r)}      # nearer to the time than today's point
     _, drawn = habsburg.build(out, places)
+    states_1940.build(out, places)
     histogis.build(out, places, drawn)
     (out / "curated").mkdir(exist_ok=True)
     shutil.copyfile(ROOT / "tests/fixtures/salciile.json", out / "curated/salciile.json")

@@ -1,4 +1,4 @@
-"""The Habsburg lands 1774-1918 and Romania 1913-1940 on OpenHistoricalMap (CC0) → site/data/ohm/provinces.json and areas.json.
+"""The Habsburg lands 1774-1918 on OpenHistoricalMap (CC0) → site/data/ohm/provinces.json and areas.json.
 
 Provinces, counties and districts are dated relations; a unit has a new relation whenever its border changed. A place is in a
 unit from the first to the last relation that contains it, if they follow each other without a gap. Units are named as in their
@@ -33,7 +33,6 @@ NAMES = {  # where the relation's own names are missing or about one version onl
 }
 AUSTRIA = [2831267, 2831261, 2806826, 2916013, 2961012, 2961013, 2692025, 2916014, 2806951, 2747007, 2852314, 2746346, 2694155, 2746345]
 AUSTRIA_HUNGARY = [2692702, 2746402, 2692361]
-ROMANIA = [2693260, 2693464, 2693259]
 COUNTIES = [  # Hungary, Transylvania, the Banat and Bukovina: one line for each unit
     2829225, 2829740, 2829223, 2829224, 2829534, 2829450, 2746744, 2746745, 2829205, 2829208, 2829206, 2747453, 2747438, 2747452, 2747440, 2747451, 2747439,
     2928927, 2928938, 2928931, 2928934, 2928928, 2928925, 2928932, 2928929, 2928936, 2928937, 2928930, 2928926, 2928939, 2928935, 2928933,
@@ -60,7 +59,7 @@ def unit_of(name):
 
 
 def load():
-    wanted = sorted({r for _, rs in PROVINCES.values() for r in rs} | set(AUSTRIA + AUSTRIA_HUNGARY + ROMANIA + COUNTIES + DISTRICTS + CITY))
+    wanted = sorted({r for _, rs in PROVINCES.values() for r in rs} | set(AUSTRIA + AUSTRIA_HUNGARY + COUNTIES + DISTRICTS + CITY))
     found = {}
     for k in range(0, len(wanted), 25):
         ids = wanted[k:k + 25]
@@ -109,7 +108,7 @@ def build(out, places):
             entity(unit, level, kind, [r], "hu" if kind in ("vármegye", "vidék") else "de", full=True, **({"skips": ["district"]} if group is CITY else {}))
             short = unit.removeprefix("h:bezirk-")
             if short in ROMANIAN and not any(n["lang"] == "ro" for n in entities[unit]["names"]): entities[unit]["names"].append({"name": "Districtul " + ROMANIAN[short], "lang": "ro"})
-    entity("h:imperiul-austriac", "state", "stat", AUSTRIA); entity("h:austro-ungaria", "state", "stat", AUSTRIA_HUNGARY); entity("h:regatul-romaniei", "state", "stat", ROMANIA)
+    entity("h:imperiul-austriac", "state", "stat", AUSTRIA); entity("h:austro-ungaria", "state", "stat", AUSTRIA_HUNGARY)
 
     grouped = defaultdict(list)            # (unit, from, to) → places
     for unit, relations in versions.items():
@@ -134,7 +133,6 @@ def build(out, places):
     for (unit, a, b), kids in sorted(grouped.items()):
         claim = {"child": sorted(kids), "parent": unit, "from": a, "to": b, "src": ["ohm"], "note": INSIDE}
         if unit == "h:imperiul-austriac" and a == "1805-12-26": claim |= {"from": "1804-08-11", "note": INSIDE + " The Empire was proclaimed on 11 August 1804; the source has its borders from 1805."}
-        if unit == "h:regatul-romaniei" and b == span[2693259][1]: claim["toAttested"] = True
         if unit.startswith("h:varmegye") and b >= "1920": claim["note"] += TRIANON
         claims.append(claim)
     entities["h:imperiul-austriac"]["names"] = [{"name": n, "lang": l} for l, n in NAMES["h:imperiul-austriac"].items()]

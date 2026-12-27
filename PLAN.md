@@ -39,7 +39,8 @@ must be transcribed.
 - [ ] Transnistria and the rest of Ukraine's and Bulgaria's border areas, if a period needs them
 - [x] States around the Old Kingdom, 1881–1913 (OHM)
 - [x] States of the Habsburg lands 1775–1918, and Romania 1913–1940 (OHM)
-- [ ] States of Moldavia, Wallachia, Dobrogea and Bessarabia before 1881, and of all territories after 1940 (OHM, with the
+- [x] States of all territories from 1940 to today ([docs/sources-1940-today.md](docs/sources-1940-today.md))
+- [ ] States of Moldavia, Wallachia, Dobrogea and Bessarabia before 1881 (OHM, with the
       corrections in the report)
 - [x] Slice 2: RoHGIS 1930: 71 counties, 322 plăși, 172 towns, with their areas
 - [x] Slice 3: Habsburg lands 1775–1918: provinces, Hungarian counties and Bukovina's districts 1854–1867 (OHM); counties and
@@ -84,7 +85,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [ ] The 871 places of 1931 not found today (46 of them deserted, 119 merged, mostly into another commune): by hand, in `builders/tables/communes_1931.csv`
 - [x] The villages of 1956 renamed in 1964 or merged in 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] 1956: Transylvania, Banat, Crișana and Maramureș with Suciu's dictionary ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
-- [ ] States from 1940 to today, and communes and counties of 20 December 1968 and 27 July 1981: sources found ([docs/sources-1940-today.md](docs/sources-1940-today.md))
+- [ ] Communes and counties of 20 December 1968 and 27 July 1981: sources found ([docs/sources-1940-today.md](docs/sources-1940-today.md))
 - [ ] The 119 places of 1956 without a match, 89 of them outside Suciu's area: by hand, in `builders/tables/census_1956.csv`
 - [x] The years around 1956, only where an article on ro.wikipedia states them (own file, CC BY-SA)
 

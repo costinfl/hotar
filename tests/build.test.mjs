@@ -94,7 +94,7 @@ test("a place that joined another one names a place of today and its source", ()
   const id = (x) => all.alias.get(x) ?? x, near = new Set(links.near.map(([a]) => id(a))), day = "2100-01-01", seen = new Set();
   for (const [old, now, src] of links.joined) {
     assert.ok(byId.has(id(old)) && !seen.has(old), old); seen.add(old);
-    assert.deepEqual(unitsOn(all, id(old), day), {}, `${old} is still a place of its own`);
+    assert.deepEqual(Object.keys(unitsOn(all, id(old), day)).filter((l) => l !== "state"), [], `${old} is still a place of its own`);
     assert.ok(unitsOn(all, id(now), day).commune, now);
     assert.ok(src && !near.has(id(old)), old);
   }

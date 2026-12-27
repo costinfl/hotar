@@ -11,7 +11,7 @@ const UNITS = LEVELS.slice(1), COLOURS = ["county", "district", "commune", "regi
 const el = (tag, props = {}, ...children) => { const e = Object.assign(document.createElement(tag), props); e.append(...children.filter((c) => c != null)); return e; };
 
 let lang = SiteLang.pick(), day = START, by = "county", chosen = null;
-let areas = [], arcs = [], shapes = [], data, byId, below, above, near = new Map(), nearOld = new Map(), joined = new Map(), joinedHere = new Map(), similar = new Set(), find, borders = [], places = [], periods = [];
+let areas = [], arcs = [], shapes = [], data, byId, below, above, near = new Map(), nearOld = new Map(), joined = new Map(), joinedHere = new Map(), similar = new Set(), find, borders = [], stateLabels = [], places = [], periods = [];
 const t = (key, values = {}) => I18N[lang][key].replace(/\{(\w+)\}/g, (_, k) => values[k]);
 
 // ---- towns
@@ -103,9 +103,11 @@ async function load() {
     }
   }
   places = data.entities.filter((e) => e.level === "village" && e.coord);
+  // the last day on which a source names a place in a unit; its land has a state also after that
+  for (const p of places) p.last = (above.get(p.id) ?? []).reduce((last, c) => { const to = ["region", "state"].includes(byId.get(c.parent).level) ? "" : c.to ? changeRange(c.to)[1] : "9999"; return to > last ? to : last; }, "");
   for (const c of data.claims) { const unit = byId.get(c.parent), p = byId.get(c.child); if (/^193[01]/.test(c.from ?? "") && unit.type === "oraș" && p.level === "village" && isSeat(p, unit)) townsOf1930.set(p.id, unit); }
   places.sort((a, b) => ever(b) - ever(a));                 // the larger circles of the towns are drawn first, so that they cover no village
-  borders = lines.flatMap((f) => f.lines);
+  borders = lines.flatMap((f) => f.lines); stateLabels = lines.flatMap((f) => f.labels ?? []);
   const size = new Map(); for (const [k, v] of below) size.set(k, v.length);
   find = searcher(data.entities, (e) => (e.level === "village" && e.coord ? 2 : 0) + ((size.get(e.id) ?? 0) > 5 ? 1 : 0) + (e.level === "village" && ever(e) ? 2 : TOWN.has(e.type) ? 1 : 0));
   periods = index.periods;
@@ -173,6 +175,7 @@ function drawBorders() {
     const text = el("span", {}, nameOf(s), s.note === "bulgaria-1878-1908" ? el("small", {}, t("bulgaria")) : null);
     L.tooltip({ permanent: true, direction: "center", className: "state", interactive: false }).setLatLng(s.coord).setContent(text).addTo(labels);
   }
+  for (const s of stateLabels) if (holds(s, day) === "certain") L.tooltip({ permanent: true, direction: "center", className: "state", interactive: false }).setLatLng(s.at).setContent(el("span", {}, nameOf(byId.get(s.unit)))).addTo(labels);
 }
 const unitOf = (a) => (by === "county" ? a.county ?? a.unit : by === "state" || by === "region" ? null : a.unit);
 const isChosen = (a) => chosen && (a.unit === chosen || a.county === chosen);
@@ -211,7 +214,7 @@ function drawPoints() {
   for (const p of places) {
     const units = all.get(p.id), old = p.id.startsWith("rohgis:") || p.old;
     const here = units[by]?.[0] ?? (units.commune && byId.get(units.commune[0]).skips?.includes(by) ? units.commune[0] : by === "county" && !units.county ? units.district?.[0] : undefined);
-    const dot = dots.get(p.id), shown = here || Object.keys(units).length || (old && day < "1950") || p.id === chosen;
+    const dot = dots.get(p.id), shown = Object.keys(units).some((l) => l !== "state") || (units.state && day <= p.last) || (old && day < "1950") || p.id === chosen;
     const isOne = p.id === chosen, isGroup = group?.has(p.id);
     dot.setStyle(!shown ? { opacity: 0, fillOpacity: 0 } : {
       opacity: dim && !isGroup ? 0.35 : 1, weight: isOne ? 3 : isGroup ? 1.6 : here ? 0 : 1, color: isOne || isGroup ? pick : none,
@@ -296,6 +299,8 @@ function throughPlaces(e) {
   }
   return out;
 }
+/** One source that has a place in two states at once: one administered it, the other claimed it. */
+const contested = (states) => states?.some((a, i) => states.some((b, k) => k > i && a.certain && b.certain && a.src.some((s) => b.src.includes(s))));
 function chain(id) {
   const now = unitsOn(data, id, day), close = nearestTo(data, id, day), list = el("dl"), e = byId.get(id);
   const own = new Set(Object.keys(now)), above = e.level === "village" ? {} : throughPlaces(e);
@@ -308,6 +313,7 @@ function chain(id) {
     for (const u of now[level] ?? []) dd.append(el("div", {}, unitButton(u.id), cite(u.src), gloss(u.id), u.certain ? null : el("span", { className: "tag", title: t("possibleHint") }, t("possible")), u.preferred && now[level].length > 1 ? " " : null, u.preferred && now[level].length > 1 ? el("span", { className: "tag" }, t("preferred")) : null));
     // two units of one source, both only possible, are a change on an unknown day and not a disagreement
     if (now[level]?.length > 1 && (now[level].some((u) => u.preferred) || new Set(now[level].map((u) => u.src.join())).size > 1)) conflict = true;
+    if (level === "state" && contested(now.state)) dd.append(el("div", { className: "note" }, t("contested")));
     const outside = !now[level] && [...(now.commune ?? []).map((u) => u.id), e.id].some((u) => byId.get(u).skips?.includes(level));
     if (outside) dd.append(el("div", { className: "muted" }, t(level === "county" ? "cityOutside" : "townOutside")));
     else if (!now[level]) {
@@ -358,7 +364,7 @@ function timelinePart(e) {
   };
   return [el("h3", {}, t("timeline")), el("ol", { className: "timeline" }, ...eras.map((era) => {
     const bare = !era.state.length;
-    return el("li", { className: bare ? "bare" : "" }, bare && !era.steps.some((s) => s.units) ? null : el("div", { className: "era" }, ...(bare ? [`${t("state")}: ${t("gapSpan")}`] : [...units(era.state.map((u) => ({ ...u, certain: true }))), cite([...new Set(era.state.flatMap((u) => u.src))])]), " ", el("span", { className: "muted" }, span(era))),
+    return el("li", { className: bare ? "bare" : "" }, bare && !era.steps.some((s) => s.units) ? null : el("div", { className: "era" }, ...(bare ? [`${t("state")}: ${t("gapSpan")}`] : [...units(era.state.map((u) => ({ ...u, certain: true }))), cite([...new Set(era.state.flatMap((u) => u.src))])]), " ", el("span", { className: "muted" }, span(era)), contested(era.state) ? el("span", { className: "note" }, t("contested")) : null),
       el("ol", {}, ...era.steps.map((s) => row(s, bare))));
   }))];
 }
@@ -366,7 +372,7 @@ function todayPart(e) {
   const part = [el("h3", {}, t("today"))], units = unitsOn(data, e.id, TODAY);
   const link = (x) => (x.xref?.wikidata ? el("a", { href: `https://www.wikidata.org/wiki/${x.xref.wikidata}`, target: "_blank", rel: "noopener" }, "Wikidata") : null);
   const line = (x, u) => [el("bdi", {}, nameOf(x, true)), ...["commune", "district", "county", "region", "state"].flatMap((l) => (u[l] ?? []).slice(0, 1).flatMap((k) => [" · ", unitButton(k.id)])), " · ", link(x)];
-  if (Object.keys(units).length) {
+  if (Object.keys(units).some((l) => l !== "state")) {        // a place that is no more has only the state of its land
     part.push(el("div", {}, ...line(e, units)));
     if (similar.has(e.id)) part.push(el("span", { className: "note" }, t("spelling")));
   } else if (joined.has(e.id)) {
