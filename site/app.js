@@ -47,7 +47,7 @@ function nameOf(e, own = false) {
 }
 // a state or province (exonyms) is named in the language of the page; a unit with its full name, as in its own time
 const unitName = (e) => (e.level === "state" || e.exonyms ? nameOf(e) : e.full ? e.names[0].name : nameOf(e, true));
-const ARTICLED = { comună: "comuna", plasă: "plasa", plai: "plaiul", județ: "județul", raion: "raionul", regiune: "regiunea", oraș: "orașul", municipiu: "municipiul" };
+const ARTICLED = { comună: "comuna", plasă: "plasa", plai: "plaiul", județ: "județul", raion: "raionul", regiune: "regiunea", oraș: "orașul", municipiu: "municipiul", sector: "sectorul agricol" };
 const withType = (e) => (e.level === "state" || e.exonyms || e.full || e.type === "oblast" || !e.names.length ? unitName(e) : `${ARTICLED[e.type] ?? e.type} ${unitName(e)}`);
 function longDate(iso) {
   const [y, m, d] = iso.split("-").map(Number);
@@ -308,6 +308,7 @@ function chain(id) {
   let conflict = false;
   for (const level of UNITS.slice(UNITS.indexOf(e.level) + 1)) {
     if (level === "region" && !now.region) continue;
+    if (level === "district" && !now.district && day >= "1968-12-20" && now.state?.some((u) => ["h:rsr", "h:romania"].includes(u.id))) continue;      // Romania has none since law 2/1968
     const dd = el("dd"), through = !own.has(level) && now[level];
     if (through) { dd.append(...through.map((u) => el("div", {}, unitButton(u.id), cite(u.src), gloss(u.id))), el("div", { className: "note" }, t("throughPlaces"))); list.append(el("div", {}, el("dt", {}, t(level)), dd)); continue; }
     for (const u of now[level] ?? []) dd.append(el("div", {}, unitButton(u.id), cite(u.src), gloss(u.id), u.certain ? null : el("span", { className: "tag", title: t("possibleHint") }, t("possible")), u.preferred && now[level].length > 1 ? " " : null, u.preferred && now[level].length > 1 ? el("span", { className: "tag" }, t("preferred")) : null));
@@ -350,7 +351,7 @@ let eras = [], erasOf = null, picked = null;
 function timelinePart(e) {
   if (erasOf !== e.id) { eras = timeline(data, e.id, `${FIRST}-01-01`, TODAY); erasOf = e.id; }
   const own = fold(nameOf(e, true)), here = eras.flatMap((era) => era.steps).filter((s) => s.from <= day && day <= s.to).at(-1);
-  const units = (list) => list.flatMap((u, i) => [i ? " / " : "", unitButton(u.id), u.certain ? null : el("span", { className: "tag", title: t("possibleHint") }, t("possible"))]);
+  const units = (list) => list.flatMap((u, i) => [i ? " / " : "", unitButton(u.id), u.certain && !u.partly ? null : el("span", { className: "tag", title: t("possibleHint") }, t(u.certain ? "partly" : "possible"))]);
   const row = (s, bare) => {
     const go = el("button", { type: "button", className: "when", title: t("showDate"), onclick: () => { picked = s.from; setDay(middle(s)); } }, span(s));
     go.dataset.from = s.from;
@@ -358,13 +359,13 @@ function timelinePart(e) {
     if (s === here) { li.classList.add("here"); go.setAttribute("aria-current", "date"); }
     if (!s.units) { li.append(el("div", { className: "muted" }, t(bare ? "gapSpan" : "onlyState"))); return li; }
     if (s.names.some((n) => fold(n.name) !== own)) li.append(el("div", { className: "then", lang: "ro" }, el("bdi", {}, [...new Set(s.names.map((n) => n.name))].join(" / "))));
-    li.append(el("div", {}, ...UNITS.filter((l) => s.units[l]).flatMap((l, i) => [i ? " · " : "", ...units(s.units[l].map((u) => (s.sometime ? { ...u, certain: true } : u)))]), cite(s.src)));
+    li.append(el("div", {}, ...UNITS.filter((l) => s.units[l]).flatMap((l, i) => [i ? " · " : "", ...units(s.units[l].map((u) => (s.sometime ? { ...u, certain: true, partly: false } : u)))]), cite(s.src)));
     li.append(...s.notes.map((n) => el("span", { className: "note", lang: "en", dir: "ltr" }, n)));
     return li;
   };
   return [el("h3", {}, t("timeline")), el("ol", { className: "timeline" }, ...eras.map((era) => {
     const bare = !era.state.length;
-    return el("li", { className: bare ? "bare" : "" }, bare && !era.steps.some((s) => s.units) ? null : el("div", { className: "era" }, ...(bare ? [`${t("state")}: ${t("gapSpan")}`] : [...units(era.state.map((u) => ({ ...u, certain: true }))), cite([...new Set(era.state.flatMap((u) => u.src))])]), " ", el("span", { className: "muted" }, span(era)), contested(era.state) ? el("span", { className: "note" }, t("contested")) : null),
+    return el("li", { className: bare ? "bare" : "" }, bare && !era.steps.some((s) => s.units) ? null : el("div", { className: "era" }, ...(bare ? [`${t("state")}: ${t("gapSpan")}`] : [...units(era.state.map((u) => ({ ...u, certain: true, partly: false }))), cite([...new Set(era.state.flatMap((u) => u.src))])]), " ", el("span", { className: "muted" }, span(era)), contested(era.state) ? el("span", { className: "note" }, t("contested")) : null),
       el("ol", {}, ...era.steps.map((s) => row(s, bare))));
   }))];
 }

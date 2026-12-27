@@ -30,24 +30,44 @@ An official text, not protected by copyright (Law 8/1996, art. 9). Only facts wo
 
 | Edition | Gives | Where | State |
 |---|---|---|---|
-| Republished 20 December 1968 (Buletinul Oficial 163-165) | every commune and town with its villages, in the 39 counties of 1968 | [iLegis](https://www.ilegis.ro/oficiale/index/act/46045) | complete text, some letters misread |
-| Republished 27 July 1981 (Buletinul Oficial 54-55) | the same, in the 40 counties of 1981 and Sectorul agricol Ilfov | [Lege5](https://lege5.ro/gratuit/g43tmnjv/legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romania), also [UBB Cluj](https://geografie.ubbcluj.ro/ccau/legislatie/L_2_1968.pdf) | complete text |
+| Republished 20 December 1968 (Buletinul Oficial 163-165) | every commune and town with its villages, in the 39 counties of 1968 | [iLegis](https://www.ilegis.ro/oficiale/index/act/46045) | imported |
+| Republished 27 July 1981 (Buletinul Oficial 54-55) | the same, in the 40 counties of 1981 and Sectorul agricol Ilfov | [Lege5](https://lege5.ro/gratuit/g43tmnjv/legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romania), also [UBB Cluj](https://geografie.ubbcluj.ro/ccau/legislatie/L_2_1968.pdf) | imported |
 | Updated to 22 December 2022 | the same, with the changing laws | [ADR Vest](https://adrvest.ro/wp-content/uploads/2023/03/Lege_2_1968_privind_organizarea_teritoriului.pdf) | not measured |
 
 [Lege5](https://lege5.ro/Gratuit/he2daojt/legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romania) says that the
 edition of 1968 applied from 20 December 1968 to 26 July 1981. Changes between the two were made by other decrees, which are not read yet.
 
-A first, rough reading, compared with today's communes by name only:
+**Imported** by `builders/law_1968.py` from two tables, `builders/tables/law_1968.csv` and `law_1981.csv`, one row for each village or part of a town.
+
+How they were made:
+1. The tables of both pages were read by column, county by county, and the communes, towns and villages counted against the summary that the
+   law prints before each county.
+2. Each place was matched to today's register by county, commune, name and position. 99.4 % matched by themselves.
+3. Every difference between the two editions was looked at. A letter misread in one of them was corrected from the other and from today's name.
+   Villages printed under the wrong town on the page of 1981 (Noapteș, Uscăci, Ștefănești, Carpitus, Voroneț) were put back.
+4. Places that no longer exist got the id that they have in the files of 1904 or 1956. As a check, 7,320 places were found in the
+   census of 1956 under the same commune and name: all have the same id, except 17, which are other places with that name or were open in 1956.
 
 | | 1968 | 1981 |
 |---|---|---|
-| communes stated in the county summaries | 2694 | 2695 |
-| communes read | 2561 | 2408 |
-| villages of a commune with the same name today | 11668 | 10847 |
-| other villages with a name in the same county | 642 | 1473 |
+| counties | 39 | 40 |
+| municipalities | 47 | 56 |
+| towns | 189 | 180 |
+| communes (suburban) | 2706 (145) | 2705 (135) |
+| rows: villages and parts of towns | 13749 | 13724 |
+| in the same commune on the next date | 13121 | 12121 |
 
-The rest are the suburban communes and the towns, which stand in other tables, and errors of the reading. The number of 1968 villages
-not found (671) is mostly a later table of the law read by mistake.
+The numbers of units are those that the law states. What is open:
+- A town's own row is added where the law lists no parts for it.
+- Five villages of 1968 are not found and have no point: Brebu (Movila Banului), Poienița (Deleni), Lunca (Vlădeni), Săruleștii de Jos, and
+  Deleni (Ion Creangă), which may be a misprint for Averești.
+- Five villages stand in two communes in 1968 (Giungi, Sîniacob, Bughea de Sus, Oarba de Mureș, Mintia). Both are shown.
+- A few rows are missing on the page of 1968, such as Surcea (Zăbala) and three villages of Sibiu county. Nothing is added for them.
+- Viișoara (Cosîmbești) has no point: the settlement of 1904 that the census of 1956 had been matched with is in another county, 34 km away. Undone in both.
+- Two points of Wikidata look wrong, not the matches: Pielești (Cotmeana, Argeș) stands in Dolj, and Izvoarele (Cernești, Maramureș) 25 km from its commune.
+- Matched by elimination, to be checked: Ponoarele = Călugări (Cărpinet), Pădureni = Brăteni (Dobârceni), Izvoarele = Copăceanca (Călinești).
+- Changes between the two lists were made by other decrees (the counties Călărași and Giurgiu in 1981, for example), which are not read
+  yet. Until then a place is "possible" in between only where both lists agree.
 
 ## Not found
 - The first edition, of 17 February 1968 (Buletinul Oficial 17). Its list of abolished villages is in use already ([sources-1950-1968.md](sources-1950-1968.md)).

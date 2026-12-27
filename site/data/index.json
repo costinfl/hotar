@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T15:04:39Z",
+ "generated_at": "2026-12-27T15:23:48Z",
  "links": "links.json",
  "periods": [
   {
@@ -122,6 +122,28 @@
     "commune",
     "district",
     "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaRomania",
+   "from": 1968,
+   "last": 1968,
+   "day": "1968-12-20",
+   "levels": [
+    "commune",
+    "county",
+    "state"
+   ]
+  },
+  {
+   "area": "areaRomania",
+   "from": 1981,
+   "last": 1981,
+   "day": "1981-07-27",
+   "levels": [
+    "commune",
+    "county",
     "state"
    ]
   },
@@ -249,7 +271,7 @@
   {
    "path": "census/1956.json",
    "what": "units",
-   "bytes": 1922634,
+   "bytes": 1922796,
    "sources": [
     "census1956"
    ]
@@ -268,6 +290,22 @@
    "bytes": 773070,
    "sources": [
     "rowiki1950"
+   ]
+  },
+  {
+   "path": "law/1968.json",
+   "what": "units",
+   "bytes": 1474144,
+   "sources": [
+    "law1968"
+   ]
+  },
+  {
+   "path": "law/1981.json",
+   "what": "units",
+   "bytes": 1450373,
+   "sources": [
+    "law1981"
    ]
   },
   {

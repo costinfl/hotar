@@ -34,10 +34,10 @@ export function timeline(data, id, first, today) {
   const at = [...cuts].filter((d) => d >= first && d <= today).sort();
   let slices = at.map((from, i) => ({ from, to: at[i + 1] ? move(at[i + 1], -1) : today, units: unitsOn(data, id, from) }));
   const all = [...BELOW, "state"], merge = (list, same) => list.reduce((out, s) => { const last = out.at(-1); if (last && same(last, s)) { last.to = s.to; last.parts.push(s); } else out.push({ ...s, parts: [s] }); return out; }, []);
-  /** The units of a step: certain when they are so in a part of it. */
+  /** The units of a step: certain when they are so in a part of it; `partly` when it is only possible for more than a year of it. */
   const unitsOf = (parts, level) => {
     const out = new Map();
-    for (const u of parts.flatMap((p) => best(p.units[level]))) { const old = out.get(u.id); out.set(u.id, old ? { ...old, certain: old.certain || u.certain, preferred: old.preferred || u.preferred, src: [...new Set([...old.src, ...u.src])] } : u); }
+    for (const u of parts.flatMap((p) => best(p.units[level]).map((u) => ({ ...u, partly: !!u.partly || (!u.certain && days(p) > YEAR) })))) { const old = out.get(u.id); out.set(u.id, old ? { ...old, certain: old.certain || u.certain, partly: old.partly || u.partly, preferred: old.preferred || u.preferred, src: [...new Set([...old.src, ...u.src])] } : u); }
     return [...out.values()];
   };
   slices = merge(slices, (a, b) => key(a.units, all) === key(b.units, all)).map(({ parts, ...s }) => ({ ...s, units: Object.fromEntries(all.filter((l) => s.units[l]).map((l) => [l, unitsOf(parts, l)])) }));

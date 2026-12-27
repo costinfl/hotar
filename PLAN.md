@@ -85,7 +85,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [ ] The 871 places of 1931 not found today (46 of them deserted, 119 merged, mostly into another commune): by hand, in `builders/tables/communes_1931.csv`
 - [x] The villages of 1956 renamed in 1964 or merged in 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] 1956: Transylvania, Banat, Crișana and Maramureș with Suciu's dictionary ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
-- [ ] Communes and counties of 20 December 1968 and 27 July 1981: sources found ([docs/sources-1940-today.md](docs/sources-1940-today.md))
+- [x] Communes, towns and counties of 20 December 1968 and 27 July 1981 ([docs/sources-1940-today.md](docs/sources-1940-today.md))
 - [ ] The 119 places of 1956 without a match, 89 of them outside Suciu's area: by hand, in `builders/tables/census_1956.csv`
 - [x] The years around 1956, only where an article on ro.wikipedia states them (own file, CC BY-SA)
 

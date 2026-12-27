@@ -23,9 +23,11 @@ test("Sălciile: from Ialomița to Prahova, through the plăși and the raion", 
 test("Petreasa: Habsburg units, then single years between gaps", () => {
   assert.deepEqual(ids(at("siruta:4874", "1900-01-01").units.county), ["h:varmegye-torda-aranyos"]);
   assert.equal(at("siruta:4874", "1925-01-01").units, undefined);
-  assert.equal(at("siruta:4874", "1980-01-01").units, undefined);
+  assert.equal(at("siruta:4874", "1960-01-01").units, undefined);
+  const later = at("siruta:4874", "1975-01-01").units.commune[0];
+  assert.ok(later.certain && later.partly, "known on two days of 1968 and 1981, only possible in between");
   assert.deepEqual(ids(at("siruta:4874", "1956-02-21").units.commune), ["h:comuna-arada-raion-campeni"]);
-  assert.equal(steps("siruta:4874").at(-1).attested, true, "today is known, the day it began is not");
+  assert.equal(steps("siruta:179560").at(-1).attested, true, "Voluntari, a town since a day that no source gives: only today is known");
 });
 test("Ghiocelu: the dictionary speaks about one time in 1898-1902", () => {
   const s = at("siruta:134461", "1900-01-01");
