@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T16:13:48Z",
+ "generated_at": "2026-12-27T16:46:04Z",
  "links": "links.json",
  "periods": [
   {
@@ -279,7 +279,7 @@
   {
    "path": "tablou/1931.json",
    "what": "units",
-   "bytes": 3584980,
+   "bytes": 3584814,
    "sources": [
     "tablou1931"
    ]
@@ -295,7 +295,7 @@
   {
    "path": "law/1968.json",
    "what": "units",
-   "bytes": 1486069,
+   "bytes": 1486249,
    "sources": [
     "law1968"
    ]
@@ -303,7 +303,7 @@
   {
    "path": "law/1981.json",
    "what": "units",
-   "bytes": 1450373,
+   "bytes": 1450523,
    "sources": [
     "law1981"
    ]
@@ -319,7 +319,7 @@
   {
    "path": "law/decree-15-1981.json",
    "what": "units",
-   "bytes": 113502,
+   "bytes": 113517,
    "sources": [
     "decree15_1981"
    ]

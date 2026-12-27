@@ -121,6 +121,26 @@ test("former ids lead to a place in the data", () => {
   for (const [old, now] of [...moved, ...absorbed]) next.set(old, [...(next.get(old) ?? []), now]);
   const ends = (id, seen = []) => { assert.ok(!seen.includes(id), `a circle: ${id}`); return next.has(id) ? next.get(id).flatMap((n) => ends(n, [...seen, id])) : [id]; };
   for (const [old] of [...moved, ...absorbed]) { assert.ok(!present.has(old), `${old} is in the data`); for (const id of ends(old)) assert.ok(present.has(id), `${old} → ${id}`); }
-  assert.equal(new Set([...moved, ...absorbed].map(([old]) => old)).size, 1561, "add to this number, never take away");
+  assert.equal(new Set([...moved, ...absorbed].map(([old]) => old)).size, 1562, "add to this number, never take away");
   assert.deepEqual(moved.filter(([old]) => absorbed.some(([o]) => o === old)), []);
+});
+
+test("two communes never share an id, and two of today's never lead to one entry", () => {
+  const today = read("wikidata/today.json").entities.filter((e) => e.level !== "village").map((e) => e.id), root = new Map(), top = (x) => { while (root.has(x)) x = root.get(x); return x; };
+  for (const [a, b] of read("links.json").same) if (top(a) !== top(b)) root.set(top(a), top(b));
+  const led = new Map();
+  for (const id of today) { assert.ok(!led.has(top(id)), `${id} and ${led.get(top(id))} are joined`); led.set(top(id), id); }
+  // the villages of one commune in two lists are the same or close; those of a commune of the same name elsewhere in the county were 23 km away or more
+  const at = new Map(), level = new Map(), kids = new Map();
+  for (const f of index.files.filter((f) => f.what === "units")) {
+    const { entities, claims } = read(f.path);
+    for (const e of entities) { level.set(e.id, e.level); if (e.coord && !at.has(e.id)) at.set(e.id, e.coord); }
+    if (/^(tablou|census|law)/.test(f.path)) for (const c of claims) for (const k of [c.child].flat()) { const by = kids.get(c.parent) ?? new Map(); kids.set(c.parent, by); by.set(f.path, [...(by.get(f.path) ?? []), k]); }
+  }
+  const km = (a, b) => Math.hypot(a[0] - b[0], (a[1] - b[1]) * Math.cos(a[0] * Math.PI / 180)) * 111.2;
+  for (const [id, by] of kids) {
+    if (level.get(id) !== "commune") continue;
+    const lists = [...by].map(([path, ids]) => [path, ids.filter((k) => at.has(k)).map((k) => at.get(k))]).filter(([, p]) => p.length);
+    for (const [i, [one, a]] of lists.entries()) for (const [other, b] of lists.slice(i + 1)) assert.ok(a.some((p) => b.some((q) => km(p, q) < 12)), `${id} is another commune in ${other} than in ${one}`);
+  }
 });

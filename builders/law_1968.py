@@ -35,6 +35,10 @@ CAPITAL, SECTOR = "Municipiul București", "Sectorul agricol Ilfov"
 COUNTIES = {CAPITAL: ("h:municipiul-bucuresti-suburban", "municipiu", "București"), SECTOR: ("h:sectorul-agricol-ilfov", "sector", "Ilfov")}
 TYPES = {"commune": "comună", "suburban": "comună", "town": "oraș", "municipality": "municipiu"}
 STATE = "h:rsr"
+# Another commune of the same name and county had this id first (in 1931; Grădiștea in the list of 1968): this one's id ends in the year of its first list.
+REUSED = {f"h:comuna-{c}": "1968" for c in ("baneasa-judet-ilfov", "campani-judet-bihor", "cornesti-judet-cluj", "daesti-judet-valcea", "galgau-judet-salaj",
+          "grecesti-judet-dolj", "gruiu-judet-ilfov", "liteni-judet-suceava", "racovita-judet-valcea", "sanmartin-judet-cluj", "stoenesti-judet-ilfov", "titesti-judet-arges")}
+REUSED["h:comuna-gradistea-judet-ialomita"] = "1981"
 NEXT = {"1968": "The list of 27 July 1981 has the same; changes in between are not known.", "1981": "It is the same today; changes in between are not known."}
 
 
@@ -57,12 +61,13 @@ def read(year, items):
             id_, type_, label = COUNTIES.get(r["county"]) or ("h:judet-" + slug(r["county"]), "județ", r["county"])
             county = unit(id_, "county", type_, label); where = "judet-" + slug(r["county"]) if id_.startswith("h:judet-") else id_[2:]
             up[county, STATE] = ""
-            commune = unit(f"h:{slug(kind)}-{slug(modern(r['commune']))}-{where}", "commune", kind, modern(r["commune"]), **more)
+            base = f"h:{slug(kind)}-{slug(modern(r['commune']))}-{where}"
+            commune = unit(f"{base}-{REUSED[base]}" if REUSED.get(base, "9999") <= year else base, "commune", kind, modern(r["commune"]), **more)
             up[commune, county] = f"Suburban commune of {modern(r['of'])}." if r["of"] else ""
         else:
-            commune = unit("h:municipiul-bucuresti", "commune", "municipiu", "București", skips=["district", "county"]); up[commune, STATE] = ""
+            commune = base = unit("h:municipiul-bucuresti", "commune", "municipiu", "București", skips=["district", "county"]); up[commune, STATE] = ""
         units[r["county"], r["commune"]] = commune
-        if not place: place = unit(f"h:sat-{slug(name)}-{commune[2:]}", "village", "sat", name)
+        if not place: place = unit(f"h:sat-{slug(name)}-{base[2:]}", "village", "sat", name)
         elif place in today:
             it = today[place]
             if key(name) != key(re.sub(r", .*", "", it["label"])): unit(place, "village", "sat", name)

@@ -27,7 +27,7 @@ Result: `builders/tables/communes_1931.csv`, one row for each village; `builders
 2. The reading that most agree on was kept, helped by the known names of the county. About 4,400 of the 16,040 village names of the main
    table were compared by eye with the scan: all that have no match today, that matched only by a similar spelling, or that only one reading had.
    The supplement was read by eye. The other names were not looked at one by one, so a wrong letter here and there is possible.
-3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 15,481 of 16,352 are matched.
+3. A place is matched to today's by name, former name or spelling, near the other villages of its commune. 15,482 of 16,352 are matched.
 4. Caliacra and Durostor, where Bulgaria renamed most villages in 1942, were matched again from the lists of changes described below.
 
 Names are as printed, also where the print has a slip (*Rârzeiu* for Bârzeiu, *Domniu* for Domnin). One was corrected: commune 100 of Dolj, Măceșu-de-Sus,
@@ -112,7 +112,11 @@ neither the scan nor its text is republished.
 
 The spellings that stay unread were compared with the scan and are printed so (*Chiniș*, *Cuntău*, *Bișa*).
 
-871 places have no match now. 165 of them are explained (119 merged, mostly into another commune, 46 deserted). Most of the others are hamlets, estates and stations, many of them in Bessarabia.
+Five more were corrected after [issue 1](https://github.com/costinfl/hotar/issues/1): *Tăut* and *Tăuteu* (Bihor) were swapped, *Lița* (Teleorman) had the place
+of Lisa, *Brusturi* (Bihor) that of a hamlet of Finiș first listed in 1956 (Suciu), and *Văcărești* (Gostinari, Ilfov) that of the one at Bucharest; it and
+*Gostinari Belu*, open until then, are the two villages of that commune in the dictionary of 1898-1902.
+
+870 places have no match now. 165 of them are explained (119 merged, mostly into another commune, 46 deserted). Most of the others are hamlets, estates and stations, many of them in Bessarabia.
 
 ### Checked against the printed totals
 For 60 of the 71 counties the communes and villages equal the "Recapitulație". For the others the rows were counted again on the scan, and they

@@ -1917,7 +1917,7 @@ Bihor,47,Brădet,rural,Brădet,yes,48,siruta:27999,name
 Bihor,48,Briheni,rural,Briheni,yes,48,siruta:29966,name
 Bihor,49,Broaștea,rural,Broaștea,yes,48,siruta:28068,renamed
 Bihor,50,Bratca,rural,Bratca,yes,48,siruta:27695,name
-Bihor,51,Brusturi,rural,Brusturi,yes,48,siruta:29421,name
+Bihor,51,Brusturi,rural,Brusturi,yes,48,siruta:27766,name
 Bihor,52,Bucium,rural,Bucium,yes,49,siruta:28353,name
 Bihor,53,Bucuroaia,rural,Bucuroaia,yes,49,siruta:28834,name
 Bihor,54,Budoiu,rural,Budoiu,yes,49,siruta:30595,name
@@ -2241,8 +2241,8 @@ Bihor,370,Tărcăița,rural,Tărcăița,yes,60,siruta:31636,name
 Bihor,371,Tărian,rural,Tărian,yes,60,siruta:29494,name
 Bihor,372,Tășad,rural,Tășad,yes,60,siruta:29387,name
 Bihor,373,Tăutelec,rural,Tăutelec,yes,60,siruta:28479,name
-Bihor,374,Tăut,rural,Tăut,yes,60,siruta:31663,name
-Bihor,375,Tăuteu,rural,Tăuteu,yes,60,siruta:27427,name
+Bihor,374,Tăut,rural,Tăut,yes,60,siruta:27427,name
+Bihor,375,Tăuteu,rural,Tăuteu,yes,60,siruta:31663,name
 Bihor,376,Târgușor,rural,Târgușor,yes,61,siruta:28521,name
 Bihor,377,Telechiu,rural,Telechiu,yes,61,siruta:31912,name
 Bihor,378,Tileac,rural,Tileac,yes,61,siruta:27891,spelling
@@ -7985,8 +7985,8 @@ Ilfov,55,Fundulea,rural,Fundulea Mihăilescu,,224,siruta:103041,merged
 Ilfov,55,Fundulea,rural,Fundulea Gh. Razorea,,224,siruta:103041,merged
 Ilfov,55,Fundulea,rural,Fundulea Stația Fundulea,,224,,
 Ilfov,55,Fundulea,rural,Principele Nicolae,,224,siruta:103050,hint
-Ilfov,56,Gostinari,rural,Gostinari Belu,yes,224,,
-Ilfov,56,Gostinari,rural,Văcărești,,224,rohgis:001792,name
+Ilfov,56,Gostinari,rural,Gostinari Belu,yes,224,siruta:103381,other name
+Ilfov,56,Gostinari,rural,Văcărești,,224,rohgis:002005,other name
 Ilfov,57,Grădinari-Fălcoianca,rural,Bolovani,,224,rohgis:002051,name
 Ilfov,57,Grădinari-Fălcoianca,rural,Ciocanu,,224,rohgis:002041,name
 Ilfov,57,Grădinari-Fălcoianca,rural,Fălcoiana,,224,siruta:103434,other name
@@ -14065,7 +14065,7 @@ Teleorman,50,Ghimpețeni,rural,Ghimpețeni,yes,409,siruta:127732,name
 Teleorman,51,Lăceni,rural,Lăceni,yes,409,siruta:153525,name
 Teleorman,52,Licuriciu,rural,Licuriciu,yes,409,siruta:152396,name
 Teleorman,53,Lissa,rural,Lissa,yes,409,rohgis:002857,name
-Teleorman,54,Lița,rural,Lița,yes,409,siruta:153133,name
+Teleorman,54,Lița,rural,Lița,yes,409,siruta:151772,name
 Teleorman,55,Malu,rural,Afrimești,,409,siruta:14478,name
 Teleorman,55,Malu,rural,Brabeți,,409,siruta:14496,name
 Teleorman,55,Malu,rural,Malu,yes,409,siruta:14511,name

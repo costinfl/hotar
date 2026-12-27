@@ -23,7 +23,8 @@ A change to any of these is a `contract` issue, from either side:
 - `site/data/index.json`: `format: 1`, and the files with `what: "units"`. Files with another `what` can be ignored; new kinds may appear.
 - `sources`, `entities` and `claims` in those files, and how dates are read ([data-format.md](data-format.md)).
 - The ids of places and units. A published id that is replaced goes into `links.json`: `moved` (the same place) or `absorbed` (now a part of the
-  place with the new id). Entries stay for good and may form chains. `tools/ids.mjs` checks it before each merge into `main`.
+  place with the new id). Entries stay for good and may form chains.
+  An id belongs to the first commune that had it; another one of the same name and county has the year of its first list at the end (`-1968`). `tools/ids.mjs` checks it before each merge into `main`.
 - `links.json`: `same`, `near`, `joined`; `moved` and `absorbed` are optional.
 - `site/resolve.js`, which Meridian copies word for word: it has no imports, and each change is announced.
 - The states' own Wikidata items (`STATES` in `builders/common.py`).
