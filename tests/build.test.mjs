@@ -61,6 +61,12 @@ test("a gap stays a gap, and the closest known date is given apart", () => {
   assert.equal(nearestTo(all, id, "1904-06-01").commune, undefined);
 });
 
+test("no name has a space at its ends, or two in a row", () => {
+  const wrong = units.flatMap((f) => read(f.path).entities.flatMap((e) => e.names.filter((n) => n.name !== n.name.trim().replace(/\s+/g, " ")).map((n) => `${e.id} "${n.name}"`)));
+  assert.deepEqual(wrong, []);
+  assert.ok(byId.get(all.alias.get("dict:15005") ?? "dict:15005").names.some((n) => n.name === "Băleni-Motrogani"), "the dictionary has an article of that name");
+});
+
 test("any source can be left out", () => {
   for (const f of units) {
     const rest = join(units.filter((u) => u !== f).map((u) => read(u.path)), links.same);

@@ -43,10 +43,11 @@ def titles(name):
     """The index writes "Cătiașului (Gura-)" for Gura-Cătiașului and "Dolna (Mahalaua)" for a second name."""
     name = re.split(r"[.,;:] ?(?:V|\(V)", name)[0].strip(" .,")
     for old, new in (("ş", "ș"), ("ţ", "ț"), ("Ş", "Ș"), ("Ţ", "Ț"), ("ĭ", "i"), ("ŭ", "u")): name = name.replace(old, new)
+    name = name.replace("Băleni-Mo-trogani", "Băleni-Motrogani")      # broken at the end of a line; vol. 1, p. 295 has it whole
     name = re.sub(r"î(?=$|[- )])", "i", name)                # the old short ĭ, as the scan reads it
     m = re.fullmatch(r"(.+?) ?\((.+?)(-?)\)", name)
     if not m: return [name]
-    return [f"{m[2]}-{m[1]}"] if m[3] else [m[1], m[2]]
+    return [f"{m[2]}-{m[1]}"] if m[3] else [m[1].strip(), m[2].strip()]
 
 
 @cache

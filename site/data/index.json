@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T17:34:56Z",
+ "generated_at": "2026-12-28T20:55:16Z",
  "links": "links.json",
  "periods": [
   {
@@ -180,7 +180,7 @@
   {
    "path": "dictionary/c1900.json",
    "what": "units",
-   "bytes": 2454286,
+   "bytes": 2454276,
    "sources": [
     "dictionary"
    ]
@@ -196,7 +196,7 @@
   {
    "path": "wikidata/abroad.json",
    "what": "units",
-   "bytes": 1154683,
+   "bytes": 1154682,
    "sources": [
     "wikidata"
    ]

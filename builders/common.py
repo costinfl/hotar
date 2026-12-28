@@ -102,6 +102,7 @@ def km(a, b):
 def write(path, head, **lists):
     """One JSON file: the head's keys, then each list with one record per line, so that a change can be reviewed."""
     for e in lists.get("entities", []):
+        for n in e.get("names", []): n["name"] = " ".join(n["name"].split())      # no spaces at the ends, no two in a row
         if e["id"] in STATES: e["xref"] = {**e.get("xref", {}), "wikidata": STATES[e["id"]]}
     dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
     parts = [f"{dump(k)}:{dump(v)}" for k, v in head.items()]
