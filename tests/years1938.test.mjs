@@ -1,0 +1,51 @@
+// 1931-1950 and the censuses of 1941 and 1966 on the published data.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { unitsOn, join } from "../site/resolve.js";
+
+const read = (path) => JSON.parse(readFileSync(new URL(`../site/data/${path}`, import.meta.url), "utf8"));
+const varga = read("varga/1941-1966.json"), counties = read("rowiki/counties.json");
+const all = join(read("index.json").files.filter((f) => f.what === "units").map((f) => read(f.path)), read("links.json").same);
+const name = new Map(all.entities.map((e) => [e.id, e.names[0]?.name]));
+const at = (id, day) => Object.fromEntries(Object.entries(unitsOn(all, id, day)).map(([l, us]) => [l, us.map((u) => name.get(u.id) + (u.certain ? "" : "?")).join(" + ")]));
+const county = (id, days) => days.map((d) => at(id, d).county);
+
+test("Cluj: Hungarian county in the war, then Cluj again until 1950", () => {
+  assert.deepEqual(county("siruta:54984", ["1935-01-01", "1941-01-31", "1943-01-01", "1948-01-01", "1950-09-06"]), ["Cluj?", "Kolozs vármegye", "Kolozs vármegye?", "Cluj?", undefined]);
+  assert.equal(at("siruta:54984", "1941-01-31").commune, "Kolozsvár");
+});
+test("Turda: Cluj-Turda from 1940 to 1946", () => {
+  assert.deepEqual(county("siruta:55268", ["1935-01-01", "1941-04-06", "1948-01-01"]), ["Turda?", "Cluj-Turda", "Turda?"]);
+});
+test("a ținut has its counties from August 1938 to September 1940", () => {
+  const region = (id, d) => at(id, d).region;
+  assert.equal(region("siruta:95079", "1938-08-13"), undefined); assert.equal(region("siruta:95079", "1939-07-01"), "Prut?"); assert.equal(region("siruta:95079", "1940-09-22"), undefined);
+  const had = (d) => new Set(counties.claims.filter((c) => c.parent.startsWith("h:tinut-") && c.from <= d && d < c.to).flatMap((c) => c.child));
+  assert.equal(had("1939-07-01").size, 71);
+  for (const c of had("1939-07-01")) assert.equal(counties.claims.filter((x) => x.parent.startsWith("h:tinut-") && x.child.includes(c) && x.from <= "1939-07-01" && x.to > "1939-07-01").length, 1, c);
+});
+test("the lands ceded in 1940 leave their county on that day; Bessarabia has it again until 1944", () => {
+  assert.deepEqual(county("cuatm:5701000", ["1940-06-27", "1941-01-01", "1943-01-01", "1945-01-01"]), ["Cahul?", undefined, "Cahul?", undefined]);
+  assert.deepEqual(county("ekatte:24030", ["1940-09-06", "1941-01-01"]), ["Durostor?", undefined]);
+});
+test("the units of Varga's directory are certain only on the days of the three censuses", () => {
+  for (const c of varga.claims) assert.match(`${c.from} ${c.to}`, /\.\.(1941-01-31 1941-02-01|1941-04-06 1941-04-07|1966-03-15 1966-03-16)\.\./);
+});
+test("its regions of 1966 are those of the law of 1960", () => {
+  assert.deepEqual(varga.entities.filter((e) => e.level === "region").map((e) => e.names[0].name).sort((a, b) => a.localeCompare(b, "ro")),
+    ["Bacău", "Banat", "Brașov", "Cluj", "Crișana", "Hunedoara", "Maramureș", "Regiunea Mureș-Autonomă Maghiară", "Suceava"]);
+});
+test("each raion of 1966 is in one region, each commune in one raion", () => {
+  const level = new Map(varga.entities.map((e) => [e.id, e.level])), up = new Map();
+  for (const c of varga.claims) for (const k of c.child) if (["commune", "district"].includes(level.get(k)) && c.from.startsWith("1960")) up.set(k, [...(up.get(k) ?? []), c.parent]);
+  for (const [k, ps] of up) assert.equal(ps.length, 1, `${k}: ${ps}`);
+});
+test("a village moved to another raion is not in both on the day of the census of 1966", () => {
+  let n = 0;
+  for (const e of all.entities) if (e.id.startsWith("siruta:") && e.level === "village") {
+    const d = (unitsOn(all, e.id, "1966-03-15").district ?? []).filter((u) => u.src.includes("varga") || u.src.includes("rowikiregions"));
+    if (d.length > 1) n++;
+  }
+  assert.ok(n <= 4, String(n));      // around Ceica, the directory itself gives the commune's villages to Beiuș and to Oradea
+});

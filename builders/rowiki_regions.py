@@ -6,10 +6,12 @@ Two articles can give a raion to two regions in the same years (Vaslui 1952-1956
 
 The articles do not say which villages a raion had. That is known only for 21 February 1956, from the census. A raion that is in the lists of
 other years under the same name is taken to have had the same villages, but only as "possible": before and after that day its limits may have changed.
+Where Varga's directory has a village in another raion in the census of 1966, that ends before the day of that census.
 The regional towns, which were in no raion, go with the raion of their name or with the region whose seat they were."""
 import csv, json
 from collections import defaultdict
 from common import ROOT, slug, write
+from varga import rows as varga_rows
 
 SOURCE = {
     "title": "Wikipedia în limba română, articolele regiunilor", "url": "https://ro.wikipedia.org/wiki/Regiunile_Republicii_Populare_Rom%C3%A2ne", "credit": "autorii Wikipediei",
@@ -52,14 +54,18 @@ def build(out):
             claims[region(r["region"]), STARTS[r["from"]], STARTS[r["to"]], f"Article „{r['article']}”, revision {r['revision']}."].add(raion)
 
     end = lambda era: {"1950": "1952-08", "1952": "1956-01-09", "1956": "1960-12", "1960": "1968-02-16"}[era]
-    def around(child, parent, eras, note):
+    later = {r["today"]: "h:raion-" + slug(r["raion_1966"]) if r["raion_1966"] else "" for r in varga_rows() if r["region_1966"]}
+    def around(child, parent, eras, note, until=None):
         """Known on the day of the census, possible in the other years from the first to the last of `eras`."""
-        claims[parent, f"{STARTS[min(eras)]}..{DAY}", f"1956-02-22..{end(max(eras))}", note] |= child
+        claims[parent, f"{STARTS[min(eras)]}..{DAY}", f"1956-02-22..{until or end(max(eras))}", note] |= child
 
     for raion, there in raions.items():
         entities.setdefault(raion, known[raion]); entities.setdefault(there, known[there])
         eras = {e for e in ERAS if inside[e, raion]} | {"1956"}
-        around(villages(raion), raion, eras, "The villages that it had in the census of 1956; before and after, its limits may have been others.")
+        note = "The villages that it had in the census of 1956; before and after, its limits may have been others."
+        left = {v for v in villages(raion) if later.get(v, raion) != raion} if "1960" in eras else set()
+        around(villages(raion) - left, raion, eras, note)
+        if left: around(left, raion, eras, note, "1966-03-14")
         if not inside["1956", raion]: around({raion}, there, {"1956"}, "The region is that of the census of 1956.")
     towns = 0
     for there in {r for r in kids if r in known and level(r) == "region"}:

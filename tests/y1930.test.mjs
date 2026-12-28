@@ -24,8 +24,9 @@ for (const [title, name, id, expected, state] of cases) test(title, () => {
   assert.ok(find(name, 3).some((r) => r.entity.id === id), `${name} is not found`);
   assert.deepEqual(on(id, "1930-07-01"), expected);
   assert.equal(on(id, "2027-01-01").state, state);
-  assert.equal(on(id, "1931-01-01").county, undefined, "the source is about 1930 only");
-  assert.equal(nearestTo(all, id, "1932-01-01").county[0].id, "h:" + expected.county);
+  assert.equal(on(id, "1931-01-01").region, undefined, "the source is about 1930 only");
+  assert.ok((unitsOn(all, id, "1931-01-01").county ?? []).every((u) => !u.certain && !u.src.includes("rohgis1930")), "the county goes on, but only as possible");
+  assert.equal(nearestTo(all, id, "1932-01-01").region[0].id, "h:" + expected.region);
 });
 
 test("Sălciile: the map of 1930 agrees with the local sources", () => {

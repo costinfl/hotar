@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T22:18:27Z",
+ "generated_at": "2026-12-28T23:20:45Z",
  "links": "links.json",
  "periods": [
   {
@@ -116,6 +116,38 @@
   },
   {
    "area": "areaRomania",
+   "from": 1932,
+   "last": 1949,
+   "day": "1941-04-06",
+   "levels": [
+    "county",
+    "state"
+   ]
+  },
+  {
+   "area": "areaAll",
+   "from": 1939,
+   "last": 1939,
+   "day": "1939-07-01",
+   "levels": [
+    "county",
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaTransylvania",
+   "from": 1941,
+   "last": 1941,
+   "day": "1941-04-06",
+   "levels": [
+    "district",
+    "county",
+    "state"
+   ]
+  },
+  {
+   "area": "areaRomania",
    "from": 1950,
    "last": 1967,
    "day": "1954-01-01",
@@ -130,6 +162,18 @@
    "from": 1956,
    "last": 1956,
    "day": "1956-02-21",
+   "levels": [
+    "commune",
+    "district",
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaTransylvania",
+   "from": 1961,
+   "last": 1967,
+   "day": "1966-03-15",
    "levels": [
     "commune",
     "district",
@@ -304,9 +348,25 @@
   {
    "path": "rowiki/regions.json",
    "what": "units",
-   "bytes": 330625,
+   "bytes": 336430,
    "sources": [
     "rowikiregions"
+   ]
+  },
+  {
+   "path": "rowiki/counties.json",
+   "what": "units",
+   "bytes": 521402,
+   "sources": [
+    "rowikicounties"
+   ]
+  },
+  {
+   "path": "varga/1941-1966.json",
+   "what": "units",
+   "bytes": 730306,
+   "sources": [
+    "varga"
    ]
   },
   {

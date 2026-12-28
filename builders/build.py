@@ -6,13 +6,13 @@
 Each source has its own folder and licence. To drop one, delete its line below and its folder, and build again."""
 import json, shutil, sys, time
 from datetime import datetime, timezone
-import abroad, base_map, catagrafie_1831, census_1956, dictionary, habsburg, histogis, law_1968, link, ohm_states, rohgis_1904, rohgis_1930, rowiki_1950, rowiki_regions, states_1940, tablou_1931, today_borders, wikidata
+import abroad, base_map, catagrafie_1831, census_1956, dictionary, habsburg, histogis, law_1968, link, ohm_states, rohgis_1904, rohgis_1930, rowiki_1950, rowiki_counties, rowiki_regions, states_1940, tablou_1931, today_borders, varga, wikidata
 from common import ROOT, STORE
 
 FILES = [  # path, what it holds
     ("rohgis/1904.json", "units"), ("dictionary/c1900.json", "units"), ("wikidata/today.json", "units"), ("wikidata/abroad.json", "units"), ("curated/salciile.json", "units"),
     ("ohm/states.json", "units"), ("rohgis/1930.json", "units"), ("rohgis/1930-areas.json", "areas"),
-    ("ohm/provinces.json", "units"), ("ohm/states-1913.json", "units"), ("ohm/areas.json", "areas"), ("histogis/1815-1918.json", "units"), ("histogis/areas.json", "areas"), ("catagrafie/1831.json", "units"), ("census/1956.json", "units"), ("tablou/1931.json", "units"), ("rowiki/1950.json", "units"), ("rowiki/regions.json", "units"), ("law/1968.json", "units"), ("law/1981.json", "units"), ("law/since-1981.json", "units"), ("law/decree-249-1970.json", "units"), ("law/decree-377-1970.json", "units"), ("law/decree-197-1972.json", "units"), ("law/decree-519-1973.json", "units"), ("law/decree-706-1973.json", "units"), ("law/decree-99-1974.json", "units"), ("law/decree-194-1974.json", "units"), ("law/decree-132-1975.json", "units"), ("law/decree-310-1976.json", "units"), ("law/decree-233-1977.json", "units"), ("law/decree-287-1977.json", "units"), ("law/decree-393-1977.json", "units"), ("law/decree-281-1979.json", "units"), ("law/decree-282-1979.json", "units"), ("law/decree-15-1981.json", "units"), ("law/decree-60-1981.json", "units"), ("ohm/borders.json", "borders"), ("ohm/borders-1913.json", "borders"), ("base/water.json", "base"), ("ohm/borders-today.json", "today"), ("base/today.json", "today"),
+    ("ohm/provinces.json", "units"), ("ohm/states-1913.json", "units"), ("ohm/areas.json", "areas"), ("histogis/1815-1918.json", "units"), ("histogis/areas.json", "areas"), ("catagrafie/1831.json", "units"), ("census/1956.json", "units"), ("tablou/1931.json", "units"), ("rowiki/1950.json", "units"), ("rowiki/regions.json", "units"), ("rowiki/counties.json", "units"), ("varga/1941-1966.json", "units"), ("law/1968.json", "units"), ("law/1981.json", "units"), ("law/since-1981.json", "units"), ("law/decree-249-1970.json", "units"), ("law/decree-377-1970.json", "units"), ("law/decree-197-1972.json", "units"), ("law/decree-519-1973.json", "units"), ("law/decree-706-1973.json", "units"), ("law/decree-99-1974.json", "units"), ("law/decree-194-1974.json", "units"), ("law/decree-132-1975.json", "units"), ("law/decree-310-1976.json", "units"), ("law/decree-233-1977.json", "units"), ("law/decree-287-1977.json", "units"), ("law/decree-393-1977.json", "units"), ("law/decree-281-1979.json", "units"), ("law/decree-282-1979.json", "units"), ("law/decree-15-1981.json", "units"), ("law/decree-60-1981.json", "units"), ("ohm/borders.json", "borders"), ("ohm/borders-1913.json", "borders"), ("base/water.json", "base"), ("ohm/borders-today.json", "today"), ("base/today.json", "today"),
 ]
 # What the slider offers: where, first and last year, the day to show for a single year, the levels known.
 PERIODS = [
@@ -27,8 +27,12 @@ PERIODS = [
     {"area": "areaAll", "from": 1919, "last": int(time.strftime("%Y")), "levels": ["state"]},
     {"area": "areaAll", "from": 1930, "last": 1930, "day": "1930-07-01", "levels": ["district", "county", "region", "state"]},
     {"area": "areaAll", "from": 1931, "last": 1931, "day": "1931-07-15", "levels": ["commune", "county", "state"]},
+    {"area": "areaRomania", "from": 1932, "last": 1949, "day": "1941-04-06", "levels": ["county", "state"]},
+    {"area": "areaAll", "from": 1939, "last": 1939, "day": "1939-07-01", "levels": ["county", "region", "state"]},
+    {"area": "areaTransylvania", "from": 1941, "last": 1941, "day": "1941-04-06", "levels": ["district", "county", "state"]},
     {"area": "areaRomania", "from": 1950, "last": 1967, "day": "1954-01-01", "levels": ["district", "region", "state"]},
     {"area": "areaRomania", "from": 1956, "last": 1956, "day": "1956-02-21", "levels": ["commune", "district", "region", "state"]},
+    {"area": "areaTransylvania", "from": 1961, "last": 1967, "day": "1966-03-15", "levels": ["commune", "district", "region", "state"]},
     {"area": "areaRomania", "from": 1968, "last": 1989, "day": "1981-07-27", "levels": ["commune", "county", "state"]},
     {"area": "areaAll", "now": True, "levels": ["commune", "county", "state"]},
 ]
@@ -52,7 +56,8 @@ def main():
     old_kingdom = {q: it for q, it in others.items() if units[area[q]]["county"] == "Dorohoi"}       # the Herța area, now in Ukraine
     linked_1931, joined = tablou_1931.build(out, items)
     linked_1956, joined_1956 = census_1956.build(out, items, settlements)
-    same = link.build(out, settlements, items | old_kingdom, from_dictionary + linked_1956 + linked_1931 + law_1968.build(out, items, settlements), joined + joined_1956)
+    linked_1966 = varga.build(out, items)
+    same = link.build(out, settlements, items | old_kingdom, from_dictionary + linked_1956 + linked_1966 + linked_1931 + law_1968.build(out, items, settlements), joined + joined_1956)
     rowiki_1950.build(out, items)
     rowiki_regions.build(out)
     wikidata.build(out, items, {q for q, it in items.items() if it["level"] == "village"})
@@ -65,6 +70,7 @@ def main():
     places |= {wikidata.id_of(same[r][0], (items | others)[same[r][0]]): then[r] for r in same if then.get(r)}      # nearer to the time than today's point
     _, drawn = habsburg.build(out, places)
     states_1940.build(out, places)
+    rowiki_counties.build(out)
     today_borders.build(out)
     histogis.build(out, places, drawn)
     (out / "curated").mkdir(exist_ok=True)
