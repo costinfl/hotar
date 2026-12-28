@@ -5,8 +5,9 @@ are in laws_acts.csv), the unit before (`county`, `commune`), the unit after (`n
 "*" when the whole unit became the new one, names when only these went, empty when it is the villages that are in the new unit today.
 Without `commune`, all units of the county went to the new county.
 
-The rows are applied to the list of 1981 one after the other. The result must be today's register, unit by unit, or the build stops. A unit is
-certain on the day of its act and "possible" until the next act, or until today's register."""
+The rows are applied to the list of 1981 one after the other. The result must be today's register, unit by unit, or the build stops. Until 25 April 1989
+a unit is certain from the day of its act to the next one, because the consolidated text of law 2/1968 names every act that changed it. Later it is certain
+on the day of its act and "possible" until the next one, or until today's register: law 2/1989 merged communes that decree-law 38/1990 restored."""
 import csv, re
 from collections import defaultdict
 from datetime import date, timedelta
@@ -16,6 +17,16 @@ from wikidata import counties, id_of
 
 KIND = {"commune": "comună", "town": "oraș", "municipality": "municipiu"}
 FILE = "law/since-1981.json"
+MERGED = "1989-04-25"                                     # law 2/1989; until this day every change is known
+
+
+def ending(day):
+    """The end of a claim that an act ended: its day, or an unknown day between MERGED and the act."""
+    return day if day <= MERGED else f"{MERGED}..{date.fromisoformat(day) - timedelta(1)}"
+
+
+def changed(act):
+    return f"Changed by {act[1]}" + ("." if act[0] <= MERGED else f"; changes between {date.fromisoformat(MERGED):%-d %B %Y} and that day are not known.")
 
 
 def plain_name(label):
@@ -108,11 +119,11 @@ def build(out, items, entities, up, units, same, inside, county_ids, state, unti
 
     groups = defaultdict(list)
     for c in claims:
-        after = (date.fromisoformat(c["from"]) + timedelta(1)).isoformat()
-        stop, text = (c["until"][0], f"Changed by {acts[c['until'][1]]['name']}; changes before it are not known.") if c["until"] else (None, "It is the same today; changes in between are not known.")
+        after = max((date.fromisoformat(c["from"]) + timedelta(1)).isoformat(), MERGED)
+        stop, text = (c["until"][0], changed((c["until"][0], acts[c["until"][1]]["name"])) if c["from"] < MERGED else f"Changed by {acts[c['until'][1]]['name']}; changes before it are not known.") if c["until"] else (None, "It is the same today; changes in between are not known.")
         last = (date.fromisoformat(stop) - timedelta(1)).isoformat() if stop else until
         text = " ".join(x for x in (acts[c["act"]]["note"], text) if x)
-        to = f"{after}..{last}" if last > after else stop or until
+        to = stop if stop and (stop <= MERGED or last <= after) else f"{after}..{last}" if last > after else until
         groups[c["parent"], c["from"], to, source(c["act"]), text].append(c["child"])
     sources = {source(a): {"title": f"{acts[a]['title']}, {acts[a]['published']}", "url": acts[a]["url"], **licence} for a in dict.fromkeys(r["act"] for r in rows)}
     claims = [{"child": sorted(set(kids_)), "parent": p, "from": day, "to": to, "src": [src], "note": text} for (p, day, to, src, text), kids_ in groups.items()]

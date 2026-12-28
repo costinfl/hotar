@@ -5,7 +5,7 @@
 {"id":"h:judet-vrancea","level":"county","type":"județ","names":[{"name":"Vrancea","lang":"ro","src":["decree377_1970"]}]}
 ],
 "claims":[
-{"child":["siruta:176347","siruta:176356","siruta:176365","siruta:176374","siruta:176383","siruta:176392","siruta:176409","siruta:176418","siruta:176427","siruta:176436"],"parent":"h:comuna-gura-calitei-judet-vrancea","from":"1970-08-06","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1970-08-07..1981-07-27","src":["decree377_1970"]},
-{"child":["h:comuna-gura-calitei-judet-vrancea"],"parent":"h:judet-vrancea","from":"1970-08-06","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1970-08-07..1981-07-27","src":["decree377_1970"]},
-{"child":["h:judet-vrancea"],"parent":"h:rsr","from":"1970-08-06","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1970-08-07..1981-07-27","src":["decree377_1970"]}
+{"child":["siruta:176347","siruta:176356","siruta:176365","siruta:176374","siruta:176383","siruta:176392","siruta:176409","siruta:176418","siruta:176427","siruta:176436"],"parent":"h:comuna-gura-calitei-judet-vrancea","from":"1970-08-06","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree377_1970"]},
+{"child":["h:comuna-gura-calitei-judet-vrancea"],"parent":"h:judet-vrancea","from":"1970-08-06","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree377_1970"]},
+{"child":["h:judet-vrancea"],"parent":"h:rsr","from":"1970-08-06","fromAttested":true,"note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree377_1970"]}
 ]}

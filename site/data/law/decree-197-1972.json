@@ -5,8 +5,8 @@
 {"id":"h:municipiu-drobeta-turnu-severin-judet-mehedinti","level":"commune","type":"municipiu","names":[{"name":"Drobeta-Turnu Severin","lang":"ro","src":["decree197_1972"]}],"skips":["district"]}
 ],
 "claims":[
-{"child":["h:sat-ada-kaleh-comuna-ada-kaleh-raion-turnu-severin","rohgis:005876"],"parent":"h:municipiu-drobeta-turnu-severin-judet-mehedinti","from":"1972-05-23","note":"Changed by decree 393/1977; changes before it are not known.","to":"1972-05-24..1977-10-28","src":["decree197_1972"]},
-{"child":["siruta:109782","siruta:109791","siruta:109808","siruta:109817"],"parent":"h:municipiu-drobeta-turnu-severin-judet-mehedinti","from":"1972-05-23","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1972-05-24..1981-07-27","src":["decree197_1972"]},
-{"child":["h:municipiu-drobeta-turnu-severin-judet-mehedinti"],"parent":"h:judet-mehedinti","from":"1972-05-23","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1972-05-24..1981-07-27","src":["decree197_1972"]},
-{"child":["h:judet-mehedinti"],"parent":"h:rsr","from":"1972-05-23","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1972-05-24..1981-07-27","src":["decree197_1972"]}
+{"child":["h:sat-ada-kaleh-comuna-ada-kaleh-raion-turnu-severin","rohgis:005876"],"parent":"h:municipiu-drobeta-turnu-severin-judet-mehedinti","from":"1972-05-23","note":"Changed by decree 393/1977.","to":"1977-10-29","src":["decree197_1972"]},
+{"child":["siruta:109782","siruta:109791","siruta:109808","siruta:109817"],"parent":"h:municipiu-drobeta-turnu-severin-judet-mehedinti","from":"1972-05-23","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree197_1972"]},
+{"child":["h:municipiu-drobeta-turnu-severin-judet-mehedinti"],"parent":"h:judet-mehedinti","from":"1972-05-23","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree197_1972"]},
+{"child":["h:judet-mehedinti"],"parent":"h:rsr","from":"1972-05-23","fromAttested":true,"note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree197_1972"]}
 ]}

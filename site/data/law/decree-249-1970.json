@@ -5,7 +5,7 @@
 {"id":"h:judet-caras-severin","level":"county","type":"județ","names":[{"name":"Caraș-Severin","lang":"ro","src":["decree249_1970"]}]}
 ],
 "claims":[
-{"child":["siruta:53719"],"parent":"h:comuna-eftimie-murgu-judet-caras-severin","from":"1970-05-19","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1970-05-20..1981-07-27","src":["decree249_1970"]},
-{"child":["h:comuna-eftimie-murgu-judet-caras-severin"],"parent":"h:judet-caras-severin","from":"1970-05-19","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1970-05-20..1981-07-27","src":["decree249_1970"]},
-{"child":["h:judet-caras-severin"],"parent":"h:rsr","from":"1970-05-19","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1970-05-20..1981-07-27","src":["decree249_1970"]}
+{"child":["siruta:53719"],"parent":"h:comuna-eftimie-murgu-judet-caras-severin","from":"1970-05-19","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree249_1970"]},
+{"child":["h:comuna-eftimie-murgu-judet-caras-severin"],"parent":"h:judet-caras-severin","from":"1970-05-19","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree249_1970"]},
+{"child":["h:judet-caras-severin"],"parent":"h:rsr","from":"1970-05-19","fromAttested":true,"note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree249_1970"]}
 ]}

@@ -94,7 +94,9 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] Communes, towns and counties of 20 December 1968 and 27 July 1981 ([docs/sources-1940-today.md](docs/sources-1940-today.md))
 - [ ] The decrees that changed communes, towns and counties between 1968 and 1981: 16 are in (2026-12-28), the text of 89/1980 is missing ([docs/sources-1940-today.md](docs/sources-1940-today.md))
 - [x] Changes of communes, towns and counties since 27 July 1981: 432 by 187 acts ([docs/sources-1940-today.md](docs/sources-1940-today.md))
-- [ ] Units shown as certain, not only possible, where the consolidated law 2/1968 records no act between two days
+- [x] 20 December 1968 to 24 April 1989: every commune and county certain, not only possible
+- [ ] 1950-1968: which region each raion was in, by period (1950, 1952, 1956, 1960), so also the Hungarian Autonomous Region; sources in [docs/sources-1950-1968.md](docs/sources-1950-1968.md)
+- [ ] 1990-2026 certain in the same way, after the years before 1990 are done
 - [ ] The communes merged for nine months by law 2/1989 (25 April 1989 to 23 January 1990)
 - [ ] The 50 places of 1956 without a match, 22 of them outside Suciu's area: by hand, in `builders/tables/census_1956.csv`
 - [x] Villages known only from the map of 1904, whose new name is in the decree of 1964 or the law of 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))

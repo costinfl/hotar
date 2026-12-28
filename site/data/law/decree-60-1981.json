@@ -5,7 +5,7 @@
 {"id":"h:judet-calarasi","level":"county","type":"județ","names":[{"name":"Călărași","lang":"ro","src":["decree60_1981"]}]}
 ],
 "claims":[
-{"child":["siruta:94134","siruta:94143","siruta:94152"],"parent":"h:comuna-alexandru-odobescu-judet-calarasi","from":"1981-03-24","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1981-03-25..1981-07-27","src":["decree60_1981"]},
-{"child":["h:comuna-alexandru-odobescu-judet-calarasi"],"parent":"h:judet-calarasi","from":"1981-03-24","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1981-03-25..1981-07-27","src":["decree60_1981"]},
-{"child":["h:judet-calarasi"],"parent":"h:rsr","from":"1981-03-24","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1981-03-25..1981-07-27","src":["decree60_1981"]}
+{"child":["siruta:94134","siruta:94143","siruta:94152"],"parent":"h:comuna-alexandru-odobescu-judet-calarasi","from":"1981-03-24","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree60_1981"]},
+{"child":["h:comuna-alexandru-odobescu-judet-calarasi"],"parent":"h:judet-calarasi","from":"1981-03-24","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree60_1981"]},
+{"child":["h:judet-calarasi"],"parent":"h:rsr","from":"1981-03-24","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree60_1981"]}
 ]}

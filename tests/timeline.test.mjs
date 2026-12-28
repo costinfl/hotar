@@ -25,7 +25,7 @@ test("Petreasa: Habsburg units, then single years between gaps", () => {
   assert.equal(at("siruta:4874", "1925-01-01").units, undefined);
   assert.equal(at("siruta:4874", "1960-01-01").units, undefined);
   const later = at("siruta:4874", "1975-01-01").units.commune[0];
-  assert.ok(later.certain && later.partly, "known on two days of 1968 and 1981, only possible in between");
+  assert.ok(later.certain && !later.partly, "the lists of 1968 and 1981 agree, and no act changed it in between");
   assert.deepEqual(ids(at("siruta:4874", "1956-02-21").units.commune), ["h:comuna-arada-raion-campeni"]);
   assert.equal(steps("siruta:67210").at(-1).attested, true, "Pătroaia-Vale, in no list of 1981: only today is known");
   const town = steps("siruta:179560").find((s) => s.from === "2004-04-12");

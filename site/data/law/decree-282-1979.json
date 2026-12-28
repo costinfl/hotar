@@ -5,7 +5,7 @@
 {"id":"h:municipiu-fagaras-judet-brasov","level":"commune","type":"municipiu","names":[{"name":"Făgăraș","lang":"ro","src":["decree282_1979"]}],"skips":["district"]}
 ],
 "claims":[
-{"child":["siruta:40287"],"parent":"h:municipiu-fagaras-judet-brasov","from":"1979-07-01","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1979-07-02..1981-07-27","src":["decree282_1979"]},
-{"child":["h:municipiu-fagaras-judet-brasov"],"parent":"h:judet-brasov","from":"1979-07-01","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1979-07-02..1981-07-27","src":["decree282_1979"]},
-{"child":["h:judet-brasov"],"parent":"h:rsr","from":"1979-07-01","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1979-07-02..1981-07-27","src":["decree282_1979"]}
+{"child":["siruta:40287"],"parent":"h:municipiu-fagaras-judet-brasov","from":"1979-07-01","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree282_1979"]},
+{"child":["h:municipiu-fagaras-judet-brasov"],"parent":"h:judet-brasov","from":"1979-07-01","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree282_1979"]},
+{"child":["h:judet-brasov"],"parent":"h:rsr","from":"1979-07-01","fromAttested":true,"note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree282_1979"]}
 ]}

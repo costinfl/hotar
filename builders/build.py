@@ -29,8 +29,7 @@ PERIODS = [
     {"area": "areaAll", "from": 1931, "last": 1931, "day": "1931-07-15", "levels": ["commune", "county", "state"]},
     {"area": "areaKingdomPart", "from": 1950, "last": 1967, "day": "1951-07-01", "levels": ["district", "region"]},          # only where an article states it
     {"area": "areaRomania", "from": 1956, "last": 1956, "day": "1956-02-21", "levels": ["commune", "district", "region", "state"]},
-    {"area": "areaRomania", "from": 1968, "last": 1968, "day": "1968-12-20", "levels": ["commune", "county", "state"]},
-    {"area": "areaRomania", "from": 1981, "last": 1981, "day": "1981-07-27", "levels": ["commune", "county", "state"]},
+    {"area": "areaRomania", "from": 1968, "last": 1989, "day": "1981-07-27", "levels": ["commune", "county", "state"]},
     {"area": "areaAll", "now": True, "levels": ["commune", "county", "state"]},
 ]
 LOCAL = []  # sources whose licence is not confirmed: (path, what, builder). See NOTICE.md; none is needed for the site.

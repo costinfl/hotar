@@ -5,7 +5,7 @@
 {"id":"h:judet-constanta","level":"county","type":"județ","names":[{"name":"Constanța","lang":"ro","src":["decree132_1975"]}]}
 ],
 "claims":[
-{"child":["siruta:62379","siruta:62388"],"parent":"h:comuna-basarabi-judet-constanta","from":"1975-11-11","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1975-11-12..1981-07-27","src":["decree132_1975"]},
-{"child":["h:comuna-basarabi-judet-constanta"],"parent":"h:judet-constanta","from":"1975-11-11","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1975-11-12..1981-07-27","src":["decree132_1975"]},
-{"child":["h:judet-constanta"],"parent":"h:rsr","from":"1975-11-11","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1975-11-12..1981-07-27","src":["decree132_1975"]}
+{"child":["siruta:62379","siruta:62388"],"parent":"h:comuna-basarabi-judet-constanta","from":"1975-11-11","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree132_1975"]},
+{"child":["h:comuna-basarabi-judet-constanta"],"parent":"h:judet-constanta","from":"1975-11-11","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree132_1975"]},
+{"child":["h:judet-constanta"],"parent":"h:rsr","from":"1975-11-11","fromAttested":true,"note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree132_1975"]}
 ]}

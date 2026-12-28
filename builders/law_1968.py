@@ -8,11 +8,12 @@ docs/sources-1940-today.md), one row for each village or part of a town:
 - village: in the spelling of the time (î); a letter misread in one edition is corrected from the other and from today's name;
 - today: the same place in the other files; match: how it was found (name, other name, spelling, renamed, by hand, 1904, 1956).
 
-A list speaks about its day. Where the next list (for 1981: today's register) has the place in the same commune, or the commune in the same
-county, the claim ends at an unknown moment before that list, so the site says "possible" in between. Where they differ, nothing is said,
-unless a decree gives the day: builders/tables/decrees.csv → law/decree-<number>-<year>.json has one row for each commune or town that a decree of the
+A list speaks about its day. Where the list of 1981 has the place of 1968 in the same commune, or the commune in the same county, it was so all the time:
+the decrees that changed the law in between are known, and none of them ends it. (One, 89/1980, was not found; what it changed differs between the two
+lists.) After 1981 the same holds until 25 April 1989, when law 2/1989 merged communes for nine months; from then to today's register the site says
+"possible". Where two lists differ, nothing is said after the first one's day, unless a decree gives the day: builders/tables/decrees.csv → law/decree-<number>-<year>.json has one row for each commune or town that a decree of the
 Council of State renamed or gave to another county (its unit in the list of 1968, the unit in the list of 1981, and `called`, when its name
-on the day of the decree was still another one). The old unit is then "possible" until that day and the new one certain on it.
+on the day of the decree was still another one). The old unit ends on that day and the new one begins.
 builders/tables/decrees_abolished.csv has the villages that a decree abolished without joining them to another."""
 import csv, re
 from collections import Counter, defaultdict
@@ -57,7 +58,7 @@ REUSED = {f"h:comuna-{c}": "1968" for c in ("baneasa-judet-ilfov", "campani-jude
 REUSED["h:comuna-gradistea-judet-ialomita"] = "1981"
 # Where Wikidata's register differs from the law as it is in force (10 October 2026): Bădărăi has a second commune there, Marsilieni has none.
 WRONG, CORRECT = {("siruta:38919", "siruta:95943")}, {("siruta:92827", "siruta:92783")}
-NEXT = {"1968": "The list of 27 July 1981 has the same; changes in between are not known.", "1981": "It is the same today; changes in between are not known."}
+NEXT = {"1968": "The list of 27 July 1981 has the same, and no known decree changed it in between.", "1981": "No act changed it before law 2/1989, and it is the same today; changes after 25 April 1989 are not known."}
 
 
 def read(year, items, old):
@@ -170,14 +171,11 @@ def decrees(out, lists):
         if not any(c["child"] == county for c in claims): claims.append({"child": county, "parent": STATE, "from": day, **({} if (county, STATE) not in up else {"fromAttested": True}), "until": None})
 
     def lasts(c):
-        """How long a claim of a decree is known to hold: until the next decree, possibly until the list of 1981, or only on its day."""
+        """How long a claim of a decree is known to hold: until the next decree, until the list of 1981, or only on its day."""
         if "to" in c: return {"to": c["to"]}
-        after = (date.fromisoformat(c["from"]) + timedelta(1)).isoformat()
-        if c["until"]:
-            day, number = c["until"]
-            return {"to": f"{after}..{(date.fromisoformat(day) - timedelta(1)).isoformat()}", "note": f"{c.get('note', '')} Changed by decree {number}; changes before it are not known.".strip()}
-        if (c["child"], c["parent"]) in later: return {"to": f"{after}..{EDITIONS['1981'][0]}", "note": f"{c.get('note', '')} {NEXT['1968']}".strip()}
-        return {"to": after, "toAttested": True}
+        if c["until"]: return {"to": c["until"][0], "note": f"{c.get('note', '')} Changed by decree {c['until'][1]}.".strip()}
+        if (c["child"], c["parent"]) in later: return {"to": EDITIONS["1981"][0], "toAttested": True, "note": f"{c.get('note', '')} {NEXT['1968']}".strip()}
+        return {"to": (date.fromisoformat(c["from"]) + timedelta(1)).isoformat(), "toAttested": True}
 
     for number, (new, claims) in files.items():
         src, groups = "decree" + number.replace("/", "_"), defaultdict(list)
@@ -205,8 +203,13 @@ def build(out, items, settlements):
         as_later = lambda u: same.get(u, u) if year == "1981" else u
         groups = defaultdict(list)
         for (child, parent), note in up.items(): groups[parent, note, ended[year].get((child, parent)) or (as_later(child), as_later(parent)) in later].append(child)
-        claims = [{"child": sorted(kids), "parent": p, "from": day, "to": f"{end}..{until if lasts is True else date.fromisoformat(lasts[0]) - timedelta(1)}" if lasts else end, "fromAttested": True, **({} if lasts else {"toAttested": True}), "src": ["law" + year],
-                   **({"note": n} if (n := " ".join(x for x in (note, NEXT[year] if lasts is True else f"Changed by {lasts[1]}; changes before it are not known." if lasts else "") if x)) else {})} for (p, note, lasts), kids in sorted(groups.items(), key=str)]
+        def ends(lasts):
+            """The end of a claim, and what the note says about it."""
+            if not lasts: return {"to": end, "toAttested": True}, ""
+            if lasts is not True: return {"to": laws_1981.ending(lasts[0])}, laws_1981.changed(lasts)
+            return ({"to": until, "toAttested": True} if year == "1968" else {"to": f"{laws_1981.MERGED}..{until}"}), NEXT[year]
+        claims = [{"child": sorted(kids), "parent": p, "from": day, "fromAttested": True, **ends(lasts)[0], "src": ["law" + year],
+                   **({"note": n} if (n := " ".join(x for x in (note, ends(lasts)[1]) if x)) else {})} for (p, note, lasts), kids in sorted(groups.items(), key=str)]
         size = write(out / f"law/{year}.json", {"format": 1, "sources": {"law" + year: {"title": title, "url": url, **LICENCE}}}, entities=[entities[i] for i in sorted(entities)], claims=claims)
         links |= {(t, u) for u, t in same.items()}
         kinds = Counter(e["type"] for e in entities.values() if e["level"] == "commune")

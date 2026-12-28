@@ -45,9 +45,9 @@
 {"id":"rohgis:009813","level":"village","type":"sat","names":[{"name":"Valea Țapului","lang":"ro","src":["decree393_1977"]}]}
 ],
 "claims":[
-{"child":["siruta:112922","siruta:112931","siruta:112940"],"parent":"h:comuna-dubova-judet-mehedinti","from":"1977-10-29","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1977-10-30..1981-07-27","src":["decree393_1977"]},
-{"child":["h:comuna-dubova-judet-mehedinti"],"parent":"h:judet-mehedinti","from":"1977-10-29","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1977-10-30..1981-07-27","src":["decree393_1977"]},
-{"child":["h:judet-mehedinti"],"parent":"h:rsr","from":"1977-10-29","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1977-10-30..1981-07-27","src":["decree393_1977"]},
+{"child":["siruta:112922","siruta:112931","siruta:112940"],"parent":"h:comuna-dubova-judet-mehedinti","from":"1977-10-29","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree393_1977"]},
+{"child":["h:comuna-dubova-judet-mehedinti"],"parent":"h:judet-mehedinti","from":"1977-10-29","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree393_1977"]},
+{"child":["h:judet-mehedinti"],"parent":"h:rsr","from":"1977-10-29","fromAttested":true,"note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree393_1977"]},
 {"child":["rohgis:009762"],"parent":"h:comuna-aliman-judet-constanta","from":"1977-10-28","fromAttested":true,"to":"1977-10-29","src":["decree393_1977"]},
 {"child":["rohgis:009682"],"parent":"h:comuna-saraiu-judet-constanta","from":"1977-10-28","fromAttested":true,"to":"1977-10-29","src":["decree393_1977"]},
 {"child":["rohgis:009868"],"parent":"h:comuna-cogealac-judet-constanta","from":"1977-10-28","fromAttested":true,"to":"1977-10-29","src":["decree393_1977"]},

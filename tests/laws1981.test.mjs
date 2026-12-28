@@ -30,11 +30,11 @@ test("new names: Colibași became Mioveni in 1996, Basarabi became Murfatlar in 
   assert.deepEqual(around("siruta:62379", "2007-12-30", "2007-12-31"), ["oraș Basarabi?", "oraș Murfatlar"]);
 });
 test("Agrij was called Treznea-Agrij from 1988 to 1995", () => {
-  assert.deepEqual(around("siruta:139946", "1988-09-26", "1988-09-27"), ["comună Agrij?", "comună Treznea-Agrij"]);
+  assert.deepEqual(around("siruta:139946", "1988-09-26", "1988-09-27"), ["comună Agrij", "comună Treznea-Agrij"]);
   assert.deepEqual(around("siruta:139946", "1995-12-07", "1995-12-08"), ["comună Treznea-Agrij?", "comună Agrij"]);
 });
 test("counties: Ileana went to Călărași in 1982, the Sectorul agricol Ilfov became a county in 1997", () => {
-  assert.deepEqual(around("siruta:103773", "1982-03-28", "1982-03-29", "county"), ["județ Ialomița?", "județ Călărași?"]);
+  assert.deepEqual(around("siruta:103773", "1982-03-28", "1982-03-29", "county"), ["județ Ialomița", "județ Călărași"]);
   assert.deepEqual(around("siruta:179560", "1997-04-09", "1997-04-10", "county"), ["sector Ilfov?", "județ Ilfov?"]);
 });
 test("on any day since 1981 a village is in one commune, and in one county", () => {

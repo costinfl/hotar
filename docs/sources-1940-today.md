@@ -70,7 +70,11 @@ The numbers of units are those that the law states. What is open:
 ### Decrees between the two lists
 
 `builders/tables/decrees.csv` has one row for each commune or town that a decree renamed or gave to another county; the result is
-one file for each decree, `site/data/law/decree-<number>-<year>.json`. The old unit is "possible" until the day before, the new one is certain on the day.
+one file for each decree, `site/data/law/decree-<number>-<year>.json`. The old unit ends on that day and the new one begins.
+
+**Certain or possible.** From 20 December 1968 to 24 April 1989 every village has a certain commune and county: where the lists of 1968 and 1981 agree and no decree says otherwise,
+it was so all the time. Decree 89/1980 was not found, but what it changed must differ between the two lists; only a change made and undone within these years could be missed.
+After 1981 the consolidated law names every act. Law 2/1989 merged communes on 25 April 1989 for nine months, so from that day the data say "possible" again.
 
 | Decree | In force | What it did |
 |---|---|---|
@@ -110,7 +114,7 @@ legislatie.just.ro and cdep.ro, which list the acts that changed law 2/1968, did
 **Imported** by `builders/laws_1981.py` from `builders/tables/laws.csv` (432 changes, in the order of the days) and `laws_acts.csv` (the 187 acts, 1981–2022, with title,
 place of publication and address): new communes, new names, towns and municipalities, villages and communes that went to another commune or county. The result is one file,
 `site/data/law/since-1981.json`, with one source for each act. The builder applies the changes to the list of 1981 one after the other and stops unless the result is
-exactly today's register, village by village. The new unit is certain on the day the act came into force and "possible" until the next act or today.
+exactly today's register, village by village. Until 25 April 1989 a unit is certain from its act to the next one; later it is certain on the day of the act and "possible" until the next one or today.
 
 **Sources.** The consolidated text of law 2/1968 as in force on 10 October 2026 (a subscriber's copy, read but not kept here) gives, under the table of each county, the acts that changed it and their
 days. What each act did was read in one of three ways:

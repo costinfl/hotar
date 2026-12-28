@@ -66,7 +66,8 @@ Two common cases:
 |---|---|---|
 | describes one year (communes of 1904; the census of 1831) | `from: 1904-01-01`, `to: 1905-01-01`, both attested | certain in 1904, nothing before or after |
 | describes one day (the census of 1956; the communes of 15 July 1931) | `from: 1956-02-21`, `to: 1956-02-22`, both attested | certain on that day; for other days it is the nearest known |
-| two lists agree (the law 2/1968 as published in 1968 and in 1981, and today's register) | `from: 1968-12-20`, attested, `to: 1968-12-21..1981-07-27`, with a note; the next list has its own claim | certain on the day of each list, possible in between; where the lists differ, nothing in between |
+| two lists agree, and the acts between them are known (the law 2/1968 as published in 1968 and in 1981) | `from: 1968-12-20`, attested, `to: 1981-07-27`, attested, with a note; the next list has its own claim | certain all the time; where the lists differ and no act is known, nothing in between |
+| two lists agree, but not every act between them is known (the law as of 1981 and today's register, since law 2/1989) | `from: 1981-07-27`, attested, `to: 1989-04-25..2026-12-26`, with a note | certain until 24 April 1989, then possible |
 | is undated, but published over some years (the dictionary) | `from` and `to`: `1898..1902` | possible from 1898 to 1902 |
 
 An absent `to` always means "still in force", so a source about the past must give one.

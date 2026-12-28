@@ -5,7 +5,7 @@
 {"id":"h:judet-vaslui","level":"county","type":"județ","names":[{"name":"Vaslui","lang":"ro","src":["decree99_1974"]}]}
 ],
 "claims":[
-{"child":["siruta:164286","siruta:164295","siruta:164302","siruta:164311","siruta:164320"],"parent":"h:comuna-dimitrie-cantemir-judet-vaslui","from":"1974-03-23","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1974-03-24..1981-07-27","src":["decree99_1974"]},
-{"child":["h:comuna-dimitrie-cantemir-judet-vaslui"],"parent":"h:judet-vaslui","from":"1974-03-23","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1974-03-24..1981-07-27","src":["decree99_1974"]},
-{"child":["h:judet-vaslui"],"parent":"h:rsr","from":"1974-03-23","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1974-03-24..1981-07-27","src":["decree99_1974"]}
+{"child":["siruta:164286","siruta:164295","siruta:164302","siruta:164311","siruta:164320"],"parent":"h:comuna-dimitrie-cantemir-judet-vaslui","from":"1974-03-23","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree99_1974"]},
+{"child":["h:comuna-dimitrie-cantemir-judet-vaslui"],"parent":"h:judet-vaslui","from":"1974-03-23","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree99_1974"]},
+{"child":["h:judet-vaslui"],"parent":"h:rsr","from":"1974-03-23","fromAttested":true,"note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree99_1974"]}
 ]}

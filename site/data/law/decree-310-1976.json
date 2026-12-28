@@ -5,7 +5,7 @@
 {"id":"h:judet-suceava","level":"county","type":"județ","names":[{"name":"Suceava","lang":"ro","src":["decree310_1976"]}]}
 ],
 "claims":[
-{"child":["siruta:146940","siruta:146959","siruta:146968","siruta:146977","siruta:146986"],"parent":"h:comuna-emil-bodnaras-judet-suceava","from":"1976-09-09","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1976-09-10..1981-07-27","src":["decree310_1976"]},
-{"child":["h:comuna-emil-bodnaras-judet-suceava"],"parent":"h:judet-suceava","from":"1976-09-09","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1976-09-10..1981-07-27","src":["decree310_1976"]},
-{"child":["h:judet-suceava"],"parent":"h:rsr","from":"1976-09-09","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1976-09-10..1981-07-27","src":["decree310_1976"]}
+{"child":["siruta:146940","siruta:146959","siruta:146968","siruta:146977","siruta:146986"],"parent":"h:comuna-emil-bodnaras-judet-suceava","from":"1976-09-09","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree310_1976"]},
+{"child":["h:comuna-emil-bodnaras-judet-suceava"],"parent":"h:judet-suceava","from":"1976-09-09","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree310_1976"]},
+{"child":["h:judet-suceava"],"parent":"h:rsr","from":"1976-09-09","fromAttested":true,"note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree310_1976"]}
 ]}

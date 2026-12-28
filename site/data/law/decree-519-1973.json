@@ -5,7 +5,7 @@
 {"id":"h:judet-caras-severin","level":"county","type":"județ","names":[{"name":"Caraș-Severin","lang":"ro","src":["decree519_1973"]}]}
 ],
 "claims":[
-{"child":["siruta:51886","siruta:51895","siruta:51902","siruta:51911","siruta:51920","siruta:51939"],"parent":"h:comuna-constantin-daicoviciu-judet-caras-severin","from":"1973-09-27","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1973-09-28..1981-07-27","src":["decree519_1973"]},
-{"child":["h:comuna-constantin-daicoviciu-judet-caras-severin"],"parent":"h:judet-caras-severin","from":"1973-09-27","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1973-09-28..1981-07-27","src":["decree519_1973"]},
-{"child":["h:judet-caras-severin"],"parent":"h:rsr","from":"1973-09-27","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1973-09-28..1981-07-27","src":["decree519_1973"]}
+{"child":["siruta:51886","siruta:51895","siruta:51902","siruta:51911","siruta:51920","siruta:51939"],"parent":"h:comuna-constantin-daicoviciu-judet-caras-severin","from":"1973-09-27","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree519_1973"]},
+{"child":["h:comuna-constantin-daicoviciu-judet-caras-severin"],"parent":"h:judet-caras-severin","from":"1973-09-27","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree519_1973"]},
+{"child":["h:judet-caras-severin"],"parent":"h:rsr","from":"1973-09-27","fromAttested":true,"note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree519_1973"]}
 ]}

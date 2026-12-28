@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T20:55:16Z",
+ "generated_at": "2026-12-28T21:09:58Z",
  "links": "links.json",
  "periods": [
   {
@@ -139,18 +139,7 @@
   {
    "area": "areaRomania",
    "from": 1968,
-   "last": 1968,
-   "day": "1968-12-20",
-   "levels": [
-    "commune",
-    "county",
-    "state"
-   ]
-  },
-  {
-   "area": "areaRomania",
-   "from": 1981,
-   "last": 1981,
+   "last": 1989,
    "day": "1981-07-27",
    "levels": [
     "commune",
@@ -314,7 +303,7 @@
   {
    "path": "law/1968.json",
    "what": "units",
-   "bytes": 1490481,
+   "bytes": 1522791,
    "sources": [
     "law1968"
    ]
@@ -322,7 +311,7 @@
   {
    "path": "law/1981.json",
    "what": "units",
-   "bytes": 1498112,
+   "bytes": 1651772,
    "sources": [
     "law1981"
    ]
@@ -330,7 +319,7 @@
   {
    "path": "law/since-1981.json",
    "what": "units",
-   "bytes": 327402,
+   "bytes": 327627,
    "sources": [
     "act102_2003",
     "act103_2002",
@@ -524,7 +513,7 @@
   {
    "path": "law/decree-249-1970.json",
    "what": "units",
-   "bytes": 1626,
+   "bytes": 1671,
    "sources": [
     "decree249_1970"
    ]
@@ -532,7 +521,7 @@
   {
    "path": "law/decree-377-1970.json",
    "what": "units",
-   "bytes": 1741,
+   "bytes": 1786,
    "sources": [
     "decree377_1970"
    ]
@@ -548,7 +537,7 @@
   {
    "path": "law/decree-519-1973.json",
    "what": "units",
-   "bytes": 1725,
+   "bytes": 1770,
    "sources": [
     "decree519_1973"
    ]
@@ -556,7 +545,7 @@
   {
    "path": "law/decree-706-1973.json",
    "what": "units",
-   "bytes": 1362,
+   "bytes": 1377,
    "sources": [
     "decree706_1973"
    ]
@@ -564,7 +553,7 @@
   {
    "path": "law/decree-99-1974.json",
    "what": "units",
-   "bytes": 1621,
+   "bytes": 1666,
    "sources": [
     "decree99_1974"
    ]
@@ -572,7 +561,7 @@
   {
    "path": "law/decree-194-1974.json",
    "what": "units",
-   "bytes": 1520,
+   "bytes": 1565,
    "sources": [
     "decree194_1974"
    ]
@@ -580,7 +569,7 @@
   {
    "path": "law/decree-132-1975.json",
    "what": "units",
-   "bytes": 1567,
+   "bytes": 1612,
    "sources": [
     "decree132_1975"
    ]
@@ -588,7 +577,7 @@
   {
    "path": "law/decree-310-1976.json",
    "what": "units",
-   "bytes": 1724,
+   "bytes": 1769,
    "sources": [
     "decree310_1976"
    ]
@@ -604,7 +593,7 @@
   {
    "path": "law/decree-287-1977.json",
    "what": "units",
-   "bytes": 1967,
+   "bytes": 1982,
    "sources": [
     "decree287_1977"
    ]
@@ -612,7 +601,7 @@
   {
    "path": "law/decree-393-1977.json",
    "what": "units",
-   "bytes": 11354,
+   "bytes": 11399,
    "sources": [
     "decree393_1977"
    ]
@@ -620,7 +609,7 @@
   {
    "path": "law/decree-281-1979.json",
    "what": "units",
-   "bytes": 7363,
+   "bytes": 7618,
    "sources": [
     "decree281_1979"
    ]
@@ -628,7 +617,7 @@
   {
    "path": "law/decree-282-1979.json",
    "what": "units",
-   "bytes": 1529,
+   "bytes": 1574,
    "sources": [
     "decree282_1979"
    ]
@@ -636,7 +625,7 @@
   {
    "path": "law/decree-15-1981.json",
    "what": "units",
-   "bytes": 81151,
+   "bytes": 83656,
    "sources": [
     "decree15_1981"
    ]
@@ -644,7 +633,7 @@
   {
    "path": "law/decree-60-1981.json",
    "what": "units",
-   "bytes": 1569,
+   "bytes": 1614,
    "sources": [
     "decree60_1981"
    ]

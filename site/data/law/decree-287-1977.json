@@ -7,7 +7,7 @@
 {"id":"rohgis:006654","level":"village","type":"sat","names":[{"name":"Cordun","lang":"ro","src":["decree287_1977"]}]}
 ],
 "claims":[
-{"child":["siruta:38410","siruta:38438","siruta:38447"],"parent":"h:comuna-flamanzi-judet-botosani","from":"1977-08-20","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1977-08-21..1981-07-27","src":["decree287_1977"]},
+{"child":["siruta:38410","siruta:38438","siruta:38447"],"parent":"h:comuna-flamanzi-judet-botosani","from":"1977-08-20","note":"The list of 27 July 1981 has the same, and no known decree changed it in between.","to":"1981-07-27","toAttested":true,"src":["decree287_1977"]},
 {"child":["rohgis:006654"],"parent":"h:comuna-flamanzi-judet-botosani","from":"1977-08-19","fromAttested":true,"to":"1977-08-20","src":["decree287_1977"]},
 {"child":["rohgis:006659"],"parent":"h:comuna-nicolae-balcescu-judet-botosani","from":"1977-08-19","fromAttested":true,"to":"1977-08-20","src":["decree287_1977"]}
 ]}
