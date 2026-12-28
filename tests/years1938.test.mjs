@@ -49,3 +49,6 @@ test("a village moved to another raion is not in both on the day of the census o
   }
   assert.ok(n <= 4, String(n));      // around Ceica, the directory itself gives the commune's villages to Beiuș and to Oradea
 });
+test("no name has a piece of the directory's text", () => {
+  for (const e of varga.entities) for (const n of e.names) { assert.doesNotMatch(n.name.replace("Dr. ", ""), /[.,;:•()\d]/, e.id); assert.ok(n.name.length <= 32, n.name); }
+});

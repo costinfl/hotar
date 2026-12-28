@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T23:20:45Z",
+ "generated_at": "2026-12-28T23:25:57Z",
  "links": "links.json",
  "periods": [
   {
@@ -364,7 +364,7 @@
   {
    "path": "varga/1941-1966.json",
    "what": "units",
-   "bytes": 730306,
+   "bytes": 729287,
    "sources": [
     "varga"
    ]

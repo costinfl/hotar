@@ -17583,6 +17583,7 @@
 ["siruta:12572","h:comuna-varadia-de-mures-raion-lipova","name and seat"],
 ["siruta:12643","h:comuna-vinga-raion-arad","name and seat"],
 ["siruta:12689","h:comuna-varfurile-raion-gurahont","name and seat"],
+["siruta:12778","h:comuna-zabrani-raion-lipova","name and seat"],
 ["siruta:12812","h:comuna-zarand-raion-cris","name and seat"],
 ["siruta:12849","h:comuna-zerind-raion-cris","name and seat"],
 ["siruta:12876","h:comuna-zimandu-nou-raion-arad","name and seat"],
@@ -27348,7 +27349,10 @@
 ["h:sat-zladna-comuna-zladna-judet-alba","siruta:1945","spelling"],
 ["h:sat-zlatari-comuna-malaesti-judet-dolj","siruta:72800","spelling"],
 ["h:sat-znide-comuna-garda-de-sus-raion-lunca-vascaului","siruta:4696","spelling"],
-["h:sat-zoloteanca-comuna-cascalia-judet-tighina","cuatm:1034000","by hand"]
+["h:sat-zoloteanca-comuna-cascalia-judet-tighina","cuatm:1034000","by hand"],
+["h:comuna-alparea-also-es-felso-fernezely-koh-raion-oradea","h:comuna-alparea-raion-oradea","the name had a piece of the next line of the source"],
+["h:comuna-zabrani-idokozben-beleolvadt-zabrani-raion-lipova","h:comuna-zabrani-raion-lipova","the name had a piece of the next line of the source"],
+["h:comuna-chichis-megalakulasakor-hozzakerult-a-korabban-dobollo-raion-sfantu-gheorghe","h:comuna-chichis-raion-sfantu-gheorghe","the name had a piece of the next line of the source"]
 ],
 "absorbed":[
 ["h:sat-6-martie-comuna-iana-raion-barlad","siruta:164357","merged into it"],
