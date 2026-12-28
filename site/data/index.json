@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T23:25:57Z",
+ "generated_at": "2026-12-28T23:53:03Z",
  "links": "links.json",
  "periods": [
   {
@@ -80,6 +80,18 @@
    "levels": [
     "commune",
     "county",
+    "state"
+   ]
+  },
+  {
+   "area": "areaTransylvania",
+   "from": 1901,
+   "last": 1918,
+   "day": "1910-12-31",
+   "levels": [
+    "district",
+    "county",
+    "region",
     "state"
    ]
   },
@@ -348,7 +360,7 @@
   {
    "path": "rowiki/regions.json",
    "what": "units",
-   "bytes": 336430,
+   "bytes": 335967,
    "sources": [
     "rowikiregions"
    ]
@@ -356,15 +368,23 @@
   {
    "path": "rowiki/counties.json",
    "what": "units",
-   "bytes": 521402,
+   "bytes": 521148,
    "sources": [
     "rowikicounties"
    ]
   },
   {
+   "path": "varga/1910.json",
+   "what": "units",
+   "bytes": 135307,
+   "sources": [
+    "varga1910"
+   ]
+  },
+  {
    "path": "varga/1941-1966.json",
    "what": "units",
-   "bytes": 729287,
+   "bytes": 729964,
    "sources": [
     "varga"
    ]

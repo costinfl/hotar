@@ -1,4 +1,4 @@
-// 1931-1950 and the censuses of 1941 and 1966 on the published data.
+// 1931-1950 and the censuses of 1910, 1941 and 1966 on the published data.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -51,4 +51,20 @@ test("a village moved to another raion is not in both on the day of the census o
 });
 test("no name has a piece of the directory's text", () => {
   for (const e of varga.entities) for (const n of e.names) { assert.doesNotMatch(n.name.replace("Dr. ", ""), /[.,;:•()\d]/, e.id); assert.ok(n.name.length <= 32, n.name); }
+});
+test("1910: the járás of a village, a town outside the járás; certain on the day of the census only", () => {
+  assert.deepEqual(at("siruta:34020", "1910-12-31"), { district: "Naszódi járás", county: "Beszterce-Naszód vármegye", region: at("siruta:34020", "1900-01-01").region, state: at("siruta:34020", "1900-01-01").state });
+  assert.equal(at("siruta:34020", "1905-01-01").district, "Naszódi járás?"); assert.equal(at("siruta:34020", "1918-12-01").district, undefined);
+  assert.equal(at("siruta:54984", "1910-12-31").commune, "Kolozsvár"); assert.equal(at("siruta:54984", "1910-12-31").district, undefined);
+});
+test("1910: the county is the one that OpenHistoricalMap has, but for a few villages at a limit", () => {
+  const v = read("varga/1910.json"), units = new Set(v.entities.map((e) => e.id)), places = new Set(v.claims.flatMap((c) => c.child).filter((i) => !units.has(i)));
+  assert.ok(places.size > 4200);
+  assert.ok([...places].filter((i) => unitsOn(all, i, "1910-12-31").county.length > 1).length <= 14);
+  assert.equal(v.entities.filter((e) => e.type === "járás").length, 164);
+});
+test("no village has the units of the next entry of the directory", () => {
+  assert.equal(at("siruta:136884", "1966-03-15").commune, "Gerăușa"); assert.equal(at("siruta:136884", "1941-01-31").county, "Szatmár vármegye");
+  assert.equal(at("siruta:34020", "1966-03-15").commune, "Nimigea"); assert.equal(at("siruta:158993", "1941-01-31").county, "Timiș-Torontal?");
+  assert.equal(at("siruta:117792", "1941-01-31").district, "Régeni felső járás");
 });

@@ -1,7 +1,7 @@
-"""Units of the villages of Transylvania, Banat, Crișana and Maramureș in the censuses of 1941 and 1966 → site/data/varga/1941-1966.json.
+"""Units of the villages of Transylvania, Banat, Crișana and Maramureș in the censuses of 1910, 1941 and 1966 → site/data/varga/1910.json and 1941-1966.json.
 
 Árpád E. Varga's directory gives the units of each settlement at each census. builders/tables/varga.csv has what it says for 1941 and 1966,
-one row for each place of today (how it was read: docs/sources-1938-1950.md). In 1941 the north was in Hungary (vármegye and járás,
+and builders/tables/varga_1910.csv for 1910, one row for each place of today (how it was read: docs/sources-1938-1950.md). In 1941 the north was in Hungary (vármegye and járás,
 census of 31 January), the south in Romania (county and plasă, census of 6 April). In 1966 (15 March) it also gives the commune.
 
 The units are certain on the day of the census. Before and after, until the reform on either side, they are "possible"."""
@@ -19,6 +19,9 @@ SOURCE = {
 FULL = {"Mureș-Autonomă Maghiară": ("h:regiune-mures-autonoma-maghiara", [("Regiunea Mureș-Autonomă Maghiară", "ro"), ("Maros-Magyar Autonóm Tartomány", "hu")])}
 SOUTH = ("1940-09-13", "1941-04-06", "1941-04-07"); NORTH = ("1940-09-13", "1941-01-31", "1941-02-01"); LAST = ("1960-12-27", "1966-03-15", "1966-03-16")
 END_1950, END_1968 = "1950-09-05", "1968-02-16"
+
+YEARS_1910 = ("1901-01-01", "1910-12-31", "1911-01-01"); END_1918 = "1918-11-30"
+MUNICIPAL = {"Arad", "Kolozsvár", "Marosvásárhely", "Nagyvárad", "Szatmárnémeti", "Temesvár"}
 
 
 def rows(): return list(csv.DictReader(open(ROOT / "builders/tables/varga.csv", encoding="utf-8")))
@@ -88,3 +91,25 @@ def build(out, items):
     count = lambda level, kind: sum(e["level"] == level and e["type"] == kind for e in entities.values())
     print(f"Varga 1941 and 1966: {count('district', 'plasă')} plăși, {count('district', 'járás')} járás, {count('commune', 'comună')} communes, {count('commune', 'oraș')} towns, {len(same)} communes are communes today, {size/1e6:.1f} MB")
     return [[a, b, "name and seat"] for a, b in sorted(same.items())]
+
+
+def build_1910(out):
+    """County and járás of each place, or its town, in the census of 31 December 1910. "Possible" from 1901 to November 1918."""
+    entities, claims = {}, defaultdict(set)
+    def unit(id_, level, kind, name, **more):
+        entities.setdefault(id_, {"id": id_, "level": level, "type": kind, "names": [{"name": name, "lang": "hu"}], **more}); return id_
+    def around(child, parent, note=""): claims[parent, note].add(child)
+    for r in csv.DictReader(open(ROOT / "builders/tables/varga_1910.csv", encoding="utf-8")):
+        name = r["county"]; county = unit("h:varmegye-" + slug(name), "county", "vármegye", name + " vármegye", full=True)
+        if r["town"]:
+            town = unit(f"h:varos-{slug(r['town'])}-{slug(name)}", "commune", "oraș", r["town"], skips=["district"])
+            around(r["today"], town); around(town, county, "A town with municipal rights (törvényhatósági jogú város): inside the county, but not under it." if r["town"] in MUNICIPAL else "")
+        else:
+            jaras = unit(f"h:jaras-{slug(r['district'])}-{slug(name)}", "district", "járás", r["district"] + " járás", full=True)
+            around(r["today"], jaras); around(jaras, county)
+    a, b, c = YEARS_1910
+    listed = [{"child": sorted(ks), "parent": p, "from": f"{a}..{b}", "to": f"{c}..{END_1918}", "src": ["varga1910"], **({"note": note} if note else {})} for (p, note), ks in sorted(claims.items())]
+    source = {**SOURCE, "changes": SOURCE["changes"].replace("the censuses of 1941 and 1966", "the census of 1910").replace("Names of units in today's spelling.", "Names of units as in the source.")}
+    size = write(out / "varga/1910.json", {"format": 1, "sources": {"varga1910": source}}, entities=[entities[i] for i in sorted(entities)], claims=listed)
+    count = lambda level: sum(e["level"] == level for e in entities.values())
+    print(f"Varga 1910: {count('county')} counties, {count('district')} járás, {count('commune')} towns, {size/1e6:.1f} MB")
