@@ -64,7 +64,7 @@ test("every place has a chain to the state, in one commune unless it is several 
 
 test("a place that is not found today keeps the name of the census, and can be searched", () => {
   const gone = file.entities.filter((e) => e.level === "village" && e.id.startsWith("h:sat-"));
-  assert.ok(gone.length === 118, String(gone.length));
+  assert.ok(gone.length === 119, String(gone.length));
   const find = searcher(all.entities.filter((e) => e.level === "village"));
   const one = gone.find((e) => e.names[0].name === "Gogan-Varolea");
   assert.ok(find("Gogan-Varolea", 10).some((r) => r.entity.id === one.id));
