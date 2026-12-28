@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T08:36:31Z",
+ "generated_at": "2026-12-28T08:44:47Z",
  "links": "links.json",
  "periods": [
   {
@@ -226,7 +226,7 @@
   {
    "path": "rohgis/1930.json",
    "what": "units",
-   "bytes": 597250,
+   "bytes": 596610,
    "sources": [
     "rohgis1930"
    ]
@@ -250,7 +250,7 @@
   {
    "path": "ohm/states-1913.json",
    "what": "units",
-   "bytes": 1623049,
+   "bytes": 1619849,
    "sources": [
     "ohm"
    ]
@@ -290,7 +290,7 @@
   {
    "path": "census/1956.json",
    "what": "units",
-   "bytes": 1918496,
+   "bytes": 1922717,
    "sources": [
     "census1956"
    ]
@@ -298,7 +298,7 @@
   {
    "path": "tablou/1931.json",
    "what": "units",
-   "bytes": 3577625,
+   "bytes": 3577791,
    "sources": [
     "tablou1931"
    ]
@@ -306,7 +306,7 @@
   {
    "path": "rowiki/1950.json",
    "what": "units",
-   "bytes": 773285,
+   "bytes": 774443,
    "sources": [
     "rowiki1950"
    ]
@@ -314,7 +314,7 @@
   {
    "path": "law/1968.json",
    "what": "units",
-   "bytes": 1484931,
+   "bytes": 1484559,
    "sources": [
     "law1968"
    ]

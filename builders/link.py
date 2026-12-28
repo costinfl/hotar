@@ -4,7 +4,7 @@
 only a neighbour, so it is listed under "near" and shown as not confirmed. builders/tables/links.csv overrides both.
 
 "joined": a place that is part of another one today, with the source that says so. builders/tables/quarters.csv has the old villages that
-are quarters of a town, tablou_1931.py adds those of 1931."""
+are quarters of a town or were merged into another village, tablou_1931.py adds those of 1931."""
 import csv
 from collections import Counter, defaultdict
 from articles import close, key

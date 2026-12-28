@@ -94,7 +94,8 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] Communes, towns and counties of 20 December 1968 and 27 July 1981 ([docs/sources-1940-today.md](docs/sources-1940-today.md))
 - [ ] The decrees that changed communes, towns and counties between 1968 and 1981: 194/1974 and 15/1981 are in, the others wait for the state sites ([docs/sources-1940-today.md](docs/sources-1940-today.md))
 - [ ] The 50 places of 1956 without a match, 22 of them outside Suciu's area: by hand, in `builders/tables/census_1956.csv`
-- [ ] Villages of 1931 and 1956 known only from the map of 1904, though the decree of 1964 or the law of 1968 gives their new name (*Vieroși*, Făgetul): link them to today's
+- [x] Villages known only from the map of 1904, whose new name is in the decree of 1964 or the law of 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
+- [ ] Villages known only from the map of 1904 that the law of 1968 merged under their own name (some 600): say which village they joined
 - [x] The years around 1956, only where an article on ro.wikipedia states them (own file, CC BY-SA)
 
 Order: 1968–today, 1950–1968, 1918–1950, 1864–1918, then earlier. Each period is released by county when it is complete.

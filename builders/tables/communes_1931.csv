@@ -609,7 +609,7 @@ Argeș,31,Drăguțești,rural,Cotmeana,,21,siruta:15992,name
 Argeș,31,Drăguțești,rural,Dealul-Boului,,21,siruta:16034,other name
 Argeș,31,Drăguțești,rural,Săpunari,,21,siruta:17487,name
 Argeș,31,Drăguțești,rural,Spiridoni,,21,siruta:16098,name
-Argeș,32,Fâlfani,rural,Căcărăzeni,,21,rohgis:003431,spelling
+Argeș,32,Fâlfani,rural,Căcărăzeni,,21,siruta:18965,renamed
 Argeș,32,Fâlfani,rural,Cochinești,,21,siruta:18956,name
 Argeș,32,Fâlfani,rural,Fâlfani,yes,21,siruta:18974,name
 Argeș,33,Găvana,rural,Găvana,yes,21,rohgis:003597,name
@@ -821,7 +821,7 @@ Argeș,68,Șuici,rural,Sălătrucu-de-Sus,,25,rohgis:003574,name
 Argeș,68,Șuici,rural,Șuici,yes,25,siruta:19150,name
 Argeș,68,Șuici,rural,Văleni,,25,siruta:18572,name
 Argeș,69,Teiu,rural,Leșile,,25,siruta:19230,name
-Argeș,69,Teiu,rural,Teiu-din-Deal,,25,rohgis:003478,name
+Argeș,69,Teiu,rural,Teiu-din-Deal,,25,siruta:19221,renamed
 Argeș,69,Teiu,rural,Teiu-din-Vale,yes,25,rohgis:003477,name
 Argeș,70,Tigveni,rural,Bârzeștii-de-Jos,,25,siruta:19294,spelling
 Argeș,70,Tigveni,rural,Bârzeștii-de-Sus,,25,siruta:19301,spelling
@@ -871,7 +871,7 @@ Argeș,76,Valea Danului,rural,Bolculești,,26,siruta:19668,name
 Argeș,76,Valea Danului,rural,Borobonești,,26,siruta:19677,spelling
 Argeș,76,Valea Danului,rural,Ciurești,,26,rohgis:003323,name
 Argeș,76,Valea Danului,rural,Herișani,,26,rohgis:003324,name
-Argeș,76,Valea Danului,rural,Rădești,yes,26,rohgis:003322,name
+Argeș,76,Valea Danului,rural,Rădești,yes,26,siruta:19640,renamed
 Argeș,76,Valea Danului,rural,Vernești,,26,siruta:19686,name
 Argeș,77,Valea Iașului,rural,Bărbătești,,26,siruta:19720,spelling
 Argeș,77,Valea Iașului,rural,Borovinești,,26,siruta:19739,name
@@ -1380,7 +1380,7 @@ Baia,8,Cristești,rural,Homița,,36,siruta:96655,name
 Baia,9,Dolhasca,rural,Corni,,36,siruta:149245,name
 Baia,9,Dolhasca,rural,Dolhasca,yes,36,siruta:148015,name
 Baia,9,Dolhasca,rural,Gulia,,36,siruta:148033,name
-Baia,9,Dolhasca,rural,Lingurari,,36,rohgis:006883,name
+Baia,9,Dolhasca,rural,Lingurari,,36,siruta:148051,renamed
 Baia,9,Dolhasca,rural,Poiana-Răftivanului,,36,siruta:148042,other name
 Baia,9,Dolhasca,rural,Valea Poienei,,36,siruta:148088,name
 Baia,9,Dolhasca,rural,Vameni,,36,rohgis:006886,name
@@ -2724,7 +2724,7 @@ Buzău,5,Băești-Aldeni,rural,Băești,,75,siruta:46046,name
 Buzău,5,Băești-Aldeni,rural,Ciuciurile,yes,75,rohgis:000769,name
 Buzău,5,Băești-Aldeni,rural,Manasia,,75,siruta:46073,name
 Buzău,5,Băești-Aldeni,rural,Podeni,,75,rohgis:000772,name
-Buzău,5,Băești-Aldeni,rural,Papaneți,,75,rohgis:000767,spelling
+Buzău,5,Băești-Aldeni,rural,Papaneți,,75,siruta:46064,renamed
 Buzău,6,Bălănești,rural,Bălănești,yes,75,siruta:46581,name
 Buzău,6,Bălănești,rural,Bercești,,75,siruta:46590,name
 Buzău,6,Bălănești,rural,Bodromirești,,75,rohgis:000641,name
@@ -3211,7 +3211,7 @@ Buzău,105,Tisău,rural,Sf. Gheorghe,,85,siruta:49741,merged
 Buzău,105,Tisău,rural,Strățeni,,85,siruta:49732,spelling
 Buzău,105,Tisău,rural,Tisău,,85,siruta:49741,name
 Buzău,105,Tisău,rural,Valea Caprei,,85,rohgis:000903,name
-Buzău,105,Tisău,rural,Valea-Rea,yes,85,rohgis:000904,name
+Buzău,105,Tisău,rural,Valea-Rea,yes,85,siruta:49714,renamed
 Buzău,106,Tohani,rural,Gura-Vadului,,85,siruta:133697,name
 Buzău,106,Tohani,rural,Perșunari,,85,siruta:133704,name
 Buzău,106,Tohani,rural,Tohani,yes,85,siruta:133713,name
@@ -4676,7 +4676,7 @@ Constanța,73,Saligny,rural,Ștefan cel Mare,,133,siruta:62342,name
 Constanța,74,Săcele,rural,Săcele,yes,133,siruta:62887,name
 Constanța,74,Săcele,rural,Traian,,133,siruta:62896,name
 Constanța,74,Săcele,rural,Vadul,,133,siruta:61540,name
-Constanța,75,Seimeni,rural,Seimenii Mari,yes,133,rohgis:009769,name
+Constanța,75,Seimeni,rural,Seimenii Mari,yes,133,siruta:62912,renamed
 Constanța,75,Seimeni,rural,Seimenii Mici,,133,siruta:62930,name
 Constanța,76,Sibioara,rural,Palazu-Mic,,133,siruta:62226,name
 Constanța,76,Sibioara,rural,Piatra,,133,siruta:62235,name
@@ -5160,7 +5160,7 @@ Dâmbovița,120,Valea Lungă Cricov,rural,Valea Lungă Cricov,yes,147,siruta:690
 Dâmbovița,121,Valea Lungă Gorgota,rural,Gorgota Valea Lungă,yes,147,siruta:69143,by hand
 Dâmbovița,121,Valea Lungă Gorgota,rural,Ogrea,,147,siruta:69152,other name
 Dâmbovița,121,Valea Lungă Gorgota,rural,Moșia Mică,,147,siruta:69107,name
-Dâmbovița,121,Valea Lungă Gorgota,rural,Strâmbu,,147,rohgis:002276,name
+Dâmbovița,121,Valea Lungă Gorgota,rural,Strâmbu,,147,siruta:69090,renamed
 Dâmbovița,121,Valea Lungă Gorgota,rural,Stubeele,,147,rohgis:002277,spelling
 Dâmbovița,121,Valea Lungă Gorgota,rural,Tisa,,147,rohgis:002278,name
 Dâmbovița,121,Valea Lungă Gorgota,rural,Valea Lungă de Vârfuri,,147,,
@@ -6149,7 +6149,7 @@ Fălciu,9,Crasna,rural,Corni Albești,,174,siruta:162032,name
 Fălciu,9,Crasna,rural,Crasna,yes,174,siruta:162041,name
 Fălciu,9,Crasna,rural,Gura Albești,,174,siruta:162050,name
 Fălciu,10,Crețești,rural,Budești,,174,siruta:163226,name
-Fălciu,10,Crețești,rural,Crețeștii-de-Jos,yes,174,rohgis:008890,name
+Fălciu,10,Crețești,rural,Crețeștii-de-Jos,yes,174,siruta:163217,renamed
 Fălciu,10,Crețești,rural,Crețeștii-de-Sus,,174,siruta:163235,name
 Fălciu,10,Crețești,rural,Curteni,,174,siruta:165087,name
 Fălciu,10,Crețești,rural,Lohanul,,174,,
@@ -6559,7 +6559,7 @@ Gorj,81,Pojaru,rural,Cionți,,183,siruta:79424,name
 Gorj,81,Pojaru,rural,Motorgi,,183,siruta:79433,name
 Gorj,81,Pojaru,rural,Nămetele,,183,rohgis:005552,name
 Gorj,81,Pojaru,rural,Pojaru,yes,183,siruta:79479,name
-Gorj,81,Pojaru,rural,Strâmba,,183,rohgis:005562,name
+Gorj,81,Pojaru,rural,Strâmba,,183,siruta:79488,renamed
 Gorj,81,Pojaru,rural,Zăvelcești,,183,rohgis:005548,hint
 Gorj,82,Pojogeni,rural,Cerătu,,183,rohgis:005469,name
 Gorj,82,Pojogeni,rural,Comănești,,183,rohgis:005531,name
@@ -6618,7 +6618,7 @@ Gorj,95,Sâmbotin,rural,Pajiștele,,184,siruta:82029,name
 Gorj,95,Sâmbotin,rural,Porceni-Birnici,,184,siruta:79344,other name
 Gorj,95,Sâmbotin,rural,Porceni-Moșneni,,184,siruta:82010,other name
 Gorj,95,Sâmbotin,rural,Sâmbotin,yes,184,siruta:81996,name
-Gorj,96,Sârbești,rural,Ciuperceni,,184,rohgis:005465,name
+Gorj,96,Sârbești,rural,Ciuperceni,,184,siruta:78560,renamed
 Gorj,96,Sârbești,rural,Sârbești,yes,184,siruta:78597,name
 Gorj,97,Schela,rural,Arsurile,,185,siruta:82001,spelling
 Gorj,97,Schela,rural,Horez,,185,siruta:78114,name
@@ -6637,7 +6637,7 @@ Gorj,100,Stănești,rural,Stănești,yes,185,siruta:82145,name
 Gorj,101,Stejerei,rural,Arderea,,185,rohgis:005823,name
 Gorj,101,Stejerei,rural,Pinoasa,,185,siruta:79807,name
 Gorj,101,Stejerei,rural,Stejerei,yes,185,siruta:79816,name
-Gorj,102,Strâmba. Jiu,rural,Stejarul,,185,rohgis:005646,name
+Gorj,102,Strâmba. Jiu,rural,Stejarul,,185,siruta:82751,renamed
 Gorj,102,Strâmba. Jiu,rural,Strâmba. Jiu,yes,185,siruta:82662,name
 Gorj,103,Stroești,rural,Coasta,,185,rohgis:005757,name
 Gorj,103,Stroești,rural,Rasovița,,185,siruta:80702,name
@@ -7444,7 +7444,7 @@ Ialomița,57,Hagieni,rural,Hagieni,yes,211,siruta:94027,name
 Ialomița,58,Horia,rural,Horia,yes,211,siruta:100950,name
 Ialomița,59,Iazu,rural,Iazu,yes,211,siruta:94447,name
 Ialomița,59,Iazu,rural,Victoria Mărășești,,211,h:sat-victoria-marasesti-comuna-iazu-raion-slobozia,name
-Ialomița,60,Independența,rural,Fleva,,211,rohgis:001496,name
+Ialomița,60,Independența,rural,Fleva,,211,siruta:93806,renamed
 Ialomița,60,Independența,rural,Independența,yes,211,siruta:93780,name
 Ialomița,61,Ion Ghica,rural,Ion Ghica,yes,212,siruta:93174,name
 Ialomița,61,Ion Ghica,rural,Ivănești,,212,siruta:93183,name
@@ -7962,7 +7962,7 @@ Ilfov,45,Dobreni-Câmpurelu,rural,Câmpurelu,,223,siruta:102099,name
 Ilfov,46,Domnești,rural,Călțuna,,223,rohgis:002030,longer name
 Ilfov,46,Domnești,rural,Ciutaci,,223,rohgis:002032,name
 Ilfov,46,Domnești,rural,Domneștii-de-Jos,,223,rohgis:002029,name
-Ilfov,46,Domnești,rural,Domnestii-de-Sus,yes,223,rohgis:002023,name
+Ilfov,46,Domnești,rural,Domnestii-de-Sus,yes,223,siruta:102589,renamed
 Ilfov,46,Domnești,rural,Domnești-Sârbi,,223,rohgis:002031,name
 Ilfov,46,Domnești,rural,Olteni,,223,siruta:102053,name
 Ilfov,46,Domnești,rural,Tugheșu,,223,siruta:102598,spelling
@@ -7970,11 +7970,11 @@ Ilfov,47,Dragomirești,rural,Dragomirești-Deal,yes,223,siruta:102623,name
 Ilfov,47,Dragomirești,rural,Dragomirești-Vale,,223,siruta:102614,name
 Ilfov,47,Dragomirești,rural,Zurbaua,,223,siruta:102632,name
 Ilfov,48,Drăgoești,rural,Drăgoești-de-Jos,,223,rohgis:001771,name
-Ilfov,48,Drăgoești,rural,Drăgoești-Măeni,,223,rohgis:001773,name
+Ilfov,48,Drăgoești,rural,Drăgoești-Măeni,,223,siruta:102650,renamed
 Ilfov,48,Drăgoești,rural,Drăgoești Snagov,yes,223,rohgis:001772,spelling
 Ilfov,48,Drăgoești,rural,Drăgoești-de-Sus,,223,rohgis:001770,name
 Ilfov,48,Drăgoești,rural,Drăgoești-Valea-Bisericii,,223,rohgis:001774,name
-Ilfov,49,Dridu-Sărindarele,rural,Dridu-Movila,,223,rohgis:001796,name
+Ilfov,49,Dridu-Sărindarele,rural,Dridu-Movila,,223,siruta:102712,renamed
 Ilfov,49,Dridu-Sărindarele,rural,Dridu-Snagov,,223,siruta:102721,name
 Ilfov,49,Dridu-Sărindarele,rural,Pătrimea din Luncă,,223,,merged
 Ilfov,49,Dridu-Sărindarele,rural,Sărindarul-de-Jos,yes,223,rohgis:001801,name
@@ -8077,7 +8077,7 @@ Ilfov,76,Merii-Petchi,rural,Sudiți,,226,rohgis:001824,name
 Ilfov,77,Măgurele,rural,Dumitrana,,226,siruta:179436,name
 Ilfov,77,Măgurele,rural,Filipescu,,226,siruta:179427,other name
 Ilfov,77,Măgurele,rural,Ghermani,,226,rohgis:002045,name
-Ilfov,77,Măgurele,rural,Oteteleșeanu,yes,226,rohgis:002046,spelling
+Ilfov,77,Măgurele,rural,Oteteleșeanu,yes,226,siruta:179418,renamed
 Ilfov,78,Mănăstirea,rural,Coconi,,226,siruta:104207,name
 Ilfov,78,Mănăstirea,rural,Mănăstirea,yes,226,siruta:104190,other name
 Ilfov,79,Mihai-Vodă,rural,Crivina,,226,siruta:101216,name
@@ -8126,7 +8126,7 @@ Ilfov,94,Principele Mihai,rural,Suliman,,227,rohgis:001872,name
 Ilfov,95,Progresu,rural,Progresu,yes,227,siruta:105240,name
 Ilfov,96,Prundu,rural,Comeni,,227,rohgis:002664,spelling
 Ilfov,96,Prundu,rural,Prundu,yes,227,siruta:104699,name
-Ilfov,97,Postăvari-Orăști,rural,Filastache,,227,rohgis:001918,name
+Ilfov,97,Postăvari-Orăști,rural,Filastache,,227,siruta:102981,renamed
 Ilfov,97,Postăvari-Orăști,rural,Orăști,,227,siruta:102963,name
 Ilfov,97,Postăvari-Orăști,rural,Postăvari,yes,227,siruta:103005,name
 Ilfov,98,Preazna,rural,Codreni,,227,siruta:103586,name
@@ -8756,7 +8756,7 @@ Mehedinți,43,Crainici,rural,Bala-de-Sus,,245,siruta:110312,name
 Mehedinți,43,Crainici,rural,Brativoești,,245,siruta:110330,name
 Mehedinți,43,Crainici,rural,Comănești,,245,siruta:110367,name
 Mehedinți,43,Crainici,rural,Crainici,yes,245,siruta:110376,name
-Mehedinți,43,Crainici,rural,Lăturoasa,,245,rohgis:006328,name
+Mehedinți,43,Crainici,rural,Lăturoasa,,245,siruta:110321,renamed
 Mehedinți,43,Crainici,rural,Molani,,245,siruta:110401,name
 Mehedinți,44,Crăguești,rural,Băsești,,245,siruta:110704,name
 Mehedinți,44,Crăguești,rural,Budănești,,245,siruta:112281,name
@@ -8793,7 +8793,7 @@ Mehedinți,57,Fântâna-Domnească,rural,Mijar ca,,245,siruta:113368,name
 Mehedinți,58,Fântânele Negre,rural,Fântânele Negre,yes,246,siruta:113171,spelling
 Mehedinți,58,Fântânele Negre,rural,Valea-Porumbului,,246,rohgis:005990,name
 Mehedinți,58,Fântânele Negre,rural,Valea-Prunișorului,,246,,merged
-Mehedinți,59,Flămânda,rural,Flămânda,yes,246,rohgis:005954,name
+Mehedinți,59,Flămânda,rural,Flămânda,yes,246,siruta:112557,renamed
 Mehedinți,60,Florești,rural,Bâsâci,,246,siruta:111729,other name
 Mehedinți,60,Florești,rural,Cătieni,,246,rohgis:006168,spelling
 Mehedinți,60,Florești,rural,Copăcioasa,,246,siruta:111701,name
@@ -9034,7 +9034,7 @@ Mehedinți,145,Țirioiu,rural,Țirioiu,yes,251,siruta:81718,name
 Mehedinți,146,Valea-Anilor,rural,Valea-Anilor,yes,251,siruta:111435,name
 Mehedinți,147,Văgiulești,rural,Cârciu,,251,siruta:82797,name
 Mehedinți,147,Văgiulești,rural,Ungureni,,251,siruta:82788,merged
-Mehedinți,147,Văgiulești,rural,Valea-Rea,,251,rohgis:006066,name
+Mehedinți,147,Văgiulești,rural,Valea-Rea,,251,siruta:82822,renamed
 Mehedinți,147,Văgiulești,rural,Văgiulești,yes,251,siruta:82788,name
 Mehedinți,148,Vânători,rural,Vânători,yes,252,siruta:113858,name
 Mehedinți,149,Vânjuleț,rural,Hotărani,,252,siruta:113910,name
@@ -9512,7 +9512,7 @@ Muscel,76,Vlădești,rural,Prislop,,268,rohgis:003174,name
 Muscel,76,Vlădești,rural,Vlădeștii-de-Jos,yes,268,siruta:20000,hint
 Muscel,76,Vlădești,rural,Vlădeștii-de-Sus,,268,rohgis:003171,name
 Muscel,77,Vieroși,rural,Colibași,,268,siruta:13338,name
-Muscel,77,Vieroși,rural,Vieroși,yes,268,rohgis:003243,name
+Muscel,77,Vieroși,rural,Vieroși,yes,268,siruta:13347,renamed
 Muscel,78,Voinești,rural,Răceni,,268,rohgis:003079,longer name
 Muscel,78,Voinești,rural,Valea-Foii,,268,rohgis:003078,name
 Muscel,78,Voinești,rural,Voinești,yes,268,siruta:16935,name
@@ -9794,7 +9794,7 @@ Neamț,37,Pângărați,rural,Pângărăcior,yes,277,siruta:123638,name
 Neamț,37,Pângărați,rural,Scăricica,,277,siruta:124983,name
 Neamț,37,Pângărați,rural,Stejaru,,277,siruta:123665,name
 Neamț,38,Petricani,rural,Boiștea,,277,siruta:123442,name
-Neamț,38,Petricani,rural,Grași,,277,rohgis:007513,name
+Neamț,38,Petricani,rural,Grași,,277,siruta:124689,renamed
 Neamț,38,Petricani,rural,Petricani,,277,siruta:123433,name
 Neamț,38,Petricani,rural,Răbâia,yes,277,rohgis:007520,name
 Neamț,38,Petricani,rural,Târpeștu,,277,siruta:123451,name
@@ -10167,7 +10167,7 @@ Olt,51,Isvoru,rural,Fata,,288,siruta:19882,name
 Olt,51,Isvoru,rural,Isvoru de-Jos,,288,siruta:19908,name
 Olt,51,Isvoru,rural,Isvoru-de-Sus,yes,288,siruta:19917,name
 Olt,51,Isvoru,rural,Rățoiu,,288,siruta:19953,name
-Olt,52,Leleasca,rural,Leleasca,yes,288,siruta:127420,name
+Olt,52,Leleasca,rural,Leleasca,yes,288,rohgis:004018,name
 Olt,52,Leleasca,rural,Tonești-Vătășești,,288,siruta:127466,other name
 Olt,53,Lisa,rural,Lisa,yes,288,siruta:128695,name
 Olt,53,Lisa,rural,Moșteni,,288,siruta:128702,name
@@ -10177,7 +10177,7 @@ Olt,54,Mărgineni,rural,Mihăilești-Popești,,288,siruta:128793,name
 Olt,55,Mierlești,rural,Catanele,,288,siruta:128677,name
 Olt,55,Mierlești,rural,Măgura,,288,siruta:128089,name
 Olt,55,Mierlești,rural,Mierlești,yes,288,,
-Olt,56,Mihăiești-de-Jos,rural,Mihăiești-de-Jos,yes,288,rohgis:004080,name
+Olt,56,Mihăiești-de-Jos,rural,Mihăiești-de-Jos,yes,288,siruta:127554,renamed
 Olt,57,Mihăiești-de-Sus,rural,Mihăiești-de-Sus,yes,289,siruta:127545,other name
 Olt,58,Milcov,rural,Milcovu-din-Deal,yes,289,siruta:127590,name
 Olt,58,Milcov,rural,Milcovu-din-Vale,,289,siruta:127607,name
@@ -10204,7 +10204,7 @@ Olt,63,Otești,rural,Otești-de-Sus,,289,siruta:126567,name
 Olt,64,Păroși,rural,Mijlocu,,289,rohgis:004026,name
 Olt,64,Păroși,rural,Morlovești,,289,rohgis:004027,name
 Olt,64,Păroși,rural,Păroși,yes,289,,
-Olt,64,Păroși,rural,Ștefănești,,289,rohgis:004028,name
+Olt,64,Păroși,rural,Ștefănești,,289,siruta:127420,renamed
 Olt,65,Perieți,rural,Mierleștii-de-Sus,,289,siruta:128098,name
 Olt,65,Perieți,rural,Perieții-de-Mijloc,yes,289,siruta:128061,other name
 Olt,65,Perieți,rural,Perieții-de-Sus,,289,rohgis:004146,name
@@ -10281,7 +10281,7 @@ Olt,89,Teiuși,rural,Teiuși,yes,291,siruta:128855,name
 Olt,90,Teslui,rural,Curtișoara,,291,siruta:126442,name
 Olt,90,Teslui,rural,Raițu,,291,siruta:126497,name
 Olt,90,Teslui,rural,Teslui,yes,291,siruta:129399,name
-Olt,91,Titulești,rural,Titulești,,291,rohgis:004096,name
+Olt,91,Titulești,rural,Titulești,,291,siruta:127723,renamed
 Olt,91,Titulești,rural,Ungurei,yes,291,rohgis:004095,name
 Olt,92,Topana,rural,Bădărai,,291,rohgis:004014,name
 Olt,92,Topana,rural,Topana,yes,291,siruta:129512,name
@@ -10652,7 +10652,7 @@ Prahova,36,Chițorani,rural,Chițorani,yes,301,siruta:130810,name
 Prahova,36,Chițorani,rural,Valea-Orhei,,301,siruta:130838,spelling
 Prahova,37,Ciorani,rural,Cioranii-de-Jos,yes,301,siruta:132690,name
 Prahova,37,Ciorani,rural,Cioranii-de-Sus,,301,siruta:132707,name
-Prahova,38,Ciumați,rural,Ciumați,,301,rohgis:001096,name
+Prahova,38,Ciumați,rural,Ciumați,,301,siruta:133483,renamed
 Prahova,38,Ciumați,rural,Fănari,,301,siruta:133447,other name
 Prahova,38,Ciumați,rural,Independența,,301,siruta:133456,name
 Prahova,38,Ciumați,rural,Olari,yes,301,siruta:133474,name
@@ -10754,10 +10754,10 @@ Prahova,76,Livadea,rural,Podul Ursului,,303,siruta:136170,name
 Prahova,77,Loloiasca,rural,Loloiasca,yes,303,siruta:135912,name
 Prahova,78,Măgureni,rural,Cocărăști Capli,,303,siruta:134078,spelling
 Prahova,78,Măgureni,rural,Măgureni,yes,303,siruta:134069,name
-Prahova,78,Măgureni,rural,Păroasa,,303,rohgis:001162,name
+Prahova,78,Măgureni,rural,Păroasa,,303,siruta:134087,renamed
 Prahova,79,Magurele,rural,Coada Malului,,303,siruta:134032,name
 Prahova,79,Magurele,rural,Magurele,yes,303,siruta:134023,name
-Prahova,79,Magurele,rural,Protosinghelul,,303,rohgis:001261,name
+Prahova,79,Magurele,rural,Protosinghelul,,303,siruta:134041,renamed
 Prahova,80,Mălăești,rural,Dumbrăvești,,303,siruta:131470,name
 Prahova,80,Mălăești,rural,Mălăeștii-de-Jos,,303,siruta:131498,name
 Prahova,80,Mălăești,rural,Mălăeștii-de-Sus,,303,siruta:131504,name
@@ -10845,9 +10845,9 @@ Prahova,113,Predeal-Sărari,rural,Predealu,yes,305,siruta:134764,name
 Prahova,113,Predeal-Sărari,rural,Sărari,,305,siruta:134791,name
 Prahova,114,Provița de-Jos,rural,Drăgăneasa,,305,siruta:134871,name
 Prahova,114,Provița de-Jos,rural,Provița de-Jos,yes,305,siruta:134862,name
-Prahova,115,Provița de-Sus,rural,Fricoasa,,305,rohgis:001411,name
+Prahova,115,Provița de-Sus,rural,Fricoasa,,305,siruta:134915,renamed
 Prahova,115,Provița de-Sus,rural,Provița de-Sus,yes,305,siruta:134906,name
-Prahova,115,Provița de-Sus,rural,Secături,,305,rohgis:001443,hint
+Prahova,115,Provița de-Sus,rural,Secături,,305,siruta:135672,renamed
 Prahova,116,Puchenii-Crainici,rural,Moara,,305,siruta:134979,name
 Prahova,116,Puchenii-Crainici,rural,Odâile,,305,siruta:134988,spelling
 Prahova,116,Puchenii-Crainici,rural,Puchenii-Crainici,yes,305,rohgis:001031,name
@@ -10962,7 +10962,7 @@ Prahova,,Ploeștiori,suburban,Țânțăreni,,478,siruta:130703,name
 Prahova,,Poiana-de-Câmpina,suburban,Bobolia,,478,siruta:131292,name
 Prahova,,Poiana-de-Câmpina,suburban,Piatra,,478,siruta:134880,name
 Prahova,,Poiana-de-Câmpina,suburban,Poiana-de-Câmpina,yes,478,siruta:131283,spelling
-Prahova,,Poiana-de-Câmpina,suburban,Vrăjitoarea,,478,rohgis:001405,name
+Prahova,,Poiana-de-Câmpina,suburban,Vrăjitoarea,,478,siruta:131309,renamed
 Putna,1,Andrieșu,rural,Andrieșu-de-Jos,yes,309,siruta:175135,spelling
 Putna,1,Andrieșu,rural,Andrieșu-de-Sus,,309,siruta:175144,spelling
 Putna,1,Andrieșu,rural,Fetig,,309,siruta:175162,name
@@ -10987,7 +10987,7 @@ Putna,8,Bolotești,rural,Purcelești,,309,siruta:175411,other name
 Putna,8,Bolotești,rural,Scânteia,,309,siruta:176533,name
 Putna,9,Broșteni,rural,Broșteni,yes,309,siruta:175475,name
 Putna,9,Broșteni,rural,Pitulușa,,309,siruta:175493,name
-Putna,9,Broșteni,rural,Valea-Rea,,309,rohgis:000150,name
+Putna,9,Broșteni,rural,Valea-Rea,,309,siruta:176720,renamed
 Putna,10,Burcioaia,rural,Burcioaia,yes,309,siruta:174888,name
 Putna,11,Călieni,rural,Călieni,yes,309,rohgis:009055,name
 Putna,12,Câmpurile,rural,Câmpurile-de-Jos,yes,309,rohgis:009190,name
@@ -11214,7 +11214,7 @@ Putna,,Mândrești-Moldova,suburban,Mândrești-Moldova,yes,478,siruta:174762,na
 Putna,,Mândrești-Munteni,suburban,Mândrești-Munteni,yes,478,siruta:174771,name
 Putna,,Neicu,suburban,Neicu,yes,478,siruta:175108,name
 Putna,,Pățăști,suburban,Botești,,478,rohgis:009059,name
-Putna,,Pățăști,suburban,Pățăști,yes,478,rohgis:009058,spelling
+Putna,,Pățăști,suburban,Pățăști,yes,478,siruta:175037,renamed
 Putna,,Petrești,suburban,Petrești,yes,478,siruta:178661,name
 Putna,,Ruginești,suburban,Ruginești,yes,478,siruta:177566,name
 Putna,,Ruginești,suburban,Văleni,,478,siruta:177593,name
@@ -13879,7 +13879,7 @@ Tecuci,19,Găiceana,rural,Petroasa,,403,rohgis:009336,hint
 Tecuci,19,Găiceana,rural,Popești,,403,siruta:22709,name
 Tecuci,19,Găiceana,rural,Recea,,403,rohgis:009338,name
 Tecuci,19,Găiceana,rural,Tg.-Găiceana,yes,403,siruta:22674,name
-Tecuci,19,Găiceana,rural,Unguri,,403,rohgis:009339,name
+Tecuci,19,Găiceana,rural,Unguri,,403,siruta:22683,renamed
 Tecuci,19,Găiceana,rural,Valea-Morei,,403,rohgis:009340,name
 Tecuci,19,Găiceana,rural,Zlătăreasa,,403,rohgis:009341,name
 Tecuci,20,Glăvănești,rural,Glăvănești,,403,siruta:22843,name
@@ -14004,7 +14004,7 @@ Teleorman,1,Albești,rural,Albești,yes,407,siruta:154870,name
 Teleorman,1,Albești,rural,Dulceanca,,407,siruta:154898,name
 Teleorman,2,Antonești,rural,Antonești,yes,407,siruta:152378,name
 Teleorman,2,Antonești,rural,Cetatea,,407,siruta:153883,name
-Teleorman,3,Atârnați,rural,Atârnați,yes,407,siruta:152886,other name
+Teleorman,3,Atârnați,rural,Atârnați,yes,407,siruta:153357,other name
 Teleorman,3,Atârnați,rural,Nichita,,407,,merged
 Teleorman,4,Balaci,rural,Balaci,yes,407,siruta:152001,name
 Teleorman,4,Balaci,rural,Cățălești,,407,siruta:152010,spelling
@@ -14075,7 +14075,7 @@ Teleorman,40,Dracea,rural,Slata,,409,siruta:152715,spelling
 Teleorman,41,Drăcșani,rural,Drăcșănel,yes,409,siruta:152822,spelling
 Teleorman,41,Drăcșani,rural,Muți,,409,siruta:152859,other name
 Teleorman,41,Drăcșani,rural,Odobeasca,,409,siruta:152831,name
-Teleorman,42,Drăgănești,rural,Atârnați,,409,rohgis:002910,name
+Teleorman,42,Drăgănești,rural,Atârnați,,409,siruta:152886,renamed
 Teleorman,42,Drăgănești,rural,Drăgănești,yes,409,rohgis:002945,name
 Teleorman,42,Drăgănești,rural,Tigania,,409,siruta:154889,other name
 Teleorman,42,Drăgănești,rural,Văcărești,,409,siruta:152895,name
@@ -15765,7 +15765,7 @@ Vâlcea,34,Frățila,rural,Săliștea,,461,siruta:71420,spelling
 Vâlcea,34,Frățila,rural,Stoicești,yes,461,siruta:71448,name
 Vâlcea,35,Frâncești,rural,Frâncești,yes,461,siruta:169903,name
 Vâlcea,35,Frâncești,rural,Mahalaua Mare,,461,,
-Vâlcea,35,Frâncești,rural,Mălăețu,,461,rohgis:004643,name
+Vâlcea,35,Frâncești,rural,Mălăețu,,461,siruta:169985,renamed
 Vâlcea,35,Frâncești,rural,Pădurețu,,461,siruta:168416,name
 Vâlcea,35,Frâncești,rural,Rudăria,,461,rohgis:004641,hint
 Vâlcea,36,Fumureni,rural,Fumureni,yes,461,siruta:170998,name
@@ -15868,7 +15868,7 @@ Vâlcea,56,Măciuca,rural,Popești,,463,siruta:171174,name
 Vâlcea,57,Mădulari-Beica,rural,Bălășoara,,463,siruta:171227,spelling
 Vâlcea,57,Mădulari-Beica,rural,Bănțești,,463,siruta:171236,name
 Vâlcea,57,Mădulari-Beica,rural,Dimulești,,463,siruta:171245,name
-Vâlcea,57,Mădulari-Beica,rural,Hălești,yes,463,rohgis:004830,name
+Vâlcea,57,Mădulari-Beica,rural,Hălești,yes,463,siruta:171218,renamed
 Vâlcea,57,Mădulari-Beica,rural,Iacovile,,463,siruta:171254,name
 Vâlcea,57,Mădulari-Beica,rural,Mamu,,463,siruta:171263,name
 Vâlcea,58,Măldărești,rural,Buteni,,463,,
@@ -16035,7 +16035,7 @@ Vâlcea,93,Slăvești,rural,Bădițoiu,,466,rohgis:004688,name
 Vâlcea,93,Slăvești,rural,Dealu-Sărata,,466,rohgis:004689,name
 Vâlcea,93,Slăvești,rural,Slăvești,,466,rohgis:004691,name
 Vâlcea,93,Slăvești,rural,Saratu,,466,rohgis:004690,spelling
-Vâlcea,93,Slăvești,rural,Strâmba,,466,rohgis:004692,name
+Vâlcea,93,Slăvești,rural,Strâmba,,466,siruta:168639,renamed
 Vâlcea,93,Slăvești,rural,Târgul-Gângulești,yes,466,siruta:168657,name
 Vâlcea,94,Stănești,rural,Bărcănești,,466,siruta:173150,name
 Vâlcea,94,Stănești,rural,Buiești,,466,siruta:173203,spelling
@@ -16060,8 +16060,8 @@ Vâlcea,97,Stroești,rural,Stroești,,467,siruta:173542,name
 Vâlcea,97,Stroești,rural,Valea-Orli,,467,,
 Vâlcea,98,Sutești,rural,Baroșești,,467,siruta:173613,spelling
 Vâlcea,98,Sutești,rural,Mazilu,,467,siruta:173640,other name
-Vâlcea,98,Sutești,rural,Petroasa,,467,rohgis:004797,spelling
-Vâlcea,98,Sutești,rural,Sutești,yes,467,siruta:173604,name
+Vâlcea,98,Sutești,rural,Petroasa,,467,siruta:173604,renamed
+Vâlcea,98,Sutești,rural,Sutești,yes,467,rohgis:004794,name
 Vâlcea,98,Sutești,rural,Verdea,,467,siruta:173677,name
 Vâlcea,99,Șerbănești,rural,Cernelele,,467,siruta:172037,name
 Vâlcea,99,Șerbănești,rural,Șerbănești,yes,467,siruta:172055,name
@@ -16107,7 +16107,7 @@ Vâlcea,109,Voicești,rural,Runcu,,468,siruta:127206,other name
 Vâlcea,109,Voicești,rural,Tighina,,468,siruta:174236,name
 Vâlcea,109,Voicești,rural,Voiceștii-de-Mijloc,yes,468,siruta:174227,other name
 Vâlcea,109,Voicești,rural,Voiceștii-din-Vale,,468,siruta:174245,name
-Vâlcea,110,Voineasa,rural,Rudaru,,468,rohgis:004502,other name
+Vâlcea,110,Voineasa,rural,Rudaru,,468,siruta:174272,renamed
 Vâlcea,110,Voineasa,rural,Voineasa,yes,468,siruta:174263,name
 Vâlcea,111,Zătreni,rural,Biserica Zătreni,,468,siruta:174307,by hand
 Vâlcea,111,Zătreni,rural,Butani,,468,siruta:174316,name
@@ -16144,7 +16144,7 @@ Vlașca,1,Adunații-Copăceni,rural,Adunații-Copăceni,yes,469,siruta:100790,na
 Vlașca,1,Adunații-Copăceni,rural,Pârlita,,469,rohgis:002691,name
 Vlașca,2,Arsache,rural,Arsache,yes,469,siruta:105918,other name
 Vlașca,2,Arsache,rural,Cetățuia,,469,siruta:103210,name
-Vlașca,3,Asan-Aga,rural,Asan-Aga,yes,469,rohgis:002595,name
+Vlașca,3,Asan-Aga,rural,Asan-Aga,yes,469,siruta:152289,renamed
 Vlașca,4,Babele,rural,Babele,yes,469,siruta:102008,other name
 Vlașca,4,Babele,rural,Sterea,,469,siruta:102026,name
 Vlașca,5,Băbăița,rural,Băbăița,yes,469,siruta:152047,name

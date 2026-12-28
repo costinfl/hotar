@@ -59,7 +59,7 @@ test("every place has a chain to the state, in one commune unless it is several 
     if (claims.length > 1) { twice++; assert.ok(claims.every((c) => /^Part of it/.test(c.note)), id); }
     for (let at = claims[0].parent, n = 0; at !== "h:rpr"; at = up.get(at)[0].parent) assert.ok(++n < 5, id);
   }
-  assert.ok(places === 14139 && twice < 5, `${places} ${twice}`);
+  assert.ok(places === 14138 && twice < 5, `${places} ${twice}`);
 });
 
 test("a place that is not found today keeps the name of the census, and can be searched", () => {

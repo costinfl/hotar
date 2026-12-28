@@ -121,7 +121,7 @@ test("former ids lead to a place in the data", () => {
   for (const [old, now] of [...moved, ...absorbed]) next.set(old, [...(next.get(old) ?? []), now]);
   const ends = (id, seen = []) => { assert.ok(!seen.includes(id), `a circle: ${id}`); return next.has(id) ? next.get(id).flatMap((n) => ends(n, [...seen, id])) : [id]; };
   for (const [old] of [...moved, ...absorbed]) { assert.ok(!present.has(old), `${old} is in the data`); for (const id of ends(old)) assert.ok(present.has(id), `${old} → ${id}`); }
-  assert.equal(new Set([...moved, ...absorbed].map(([old]) => old)).size, 1843, "add to this number, never take away");
+  assert.equal(new Set([...moved, ...absorbed].map(([old]) => old)).size, 1845, "add to this number, never take away");
   assert.deepEqual(moved.filter(([old]) => absorbed.some(([o]) => o === old)), []);
   // half a village of today is not that village: issue 2
   assert.deepEqual(moved.filter((l) => l[2] === "part"), []);
@@ -146,4 +146,14 @@ test("two communes never share an id, and two of today's never lead to one entry
     const lists = [...by].map(([path, ids]) => [path, ids.filter((k) => at.has(k)).map((k) => at.get(k))]).filter(([, p]) => p.length);
     for (const [i, [one, a]] of lists.entries()) for (const [other, b] of lists.slice(i + 1)) assert.ok(a.some((p) => b.some((q) => km(p, q) < 12)), `${id} is another commune in ${other} than in ${one}`);
   }
+});
+
+test("a village of 1904 that was renamed in 1964 or 1968 is today's village, and one that was merged names the village it joined", () => {
+  const same = new Map(links.same.map(([a, b]) => [b, a])), joined = new Map(links.joined.map(([a, b]) => [a, b]));
+  assert.equal(same.get("rohgis:003243"), "siruta:13347", "Vieroși is Făgetu");
+  assert.equal(same.get("rohgis:009339"), "siruta:22683", "Unguri is Arini");
+  assert.equal(joined.get("rohgis:005339"), "siruta:70539", "Amzulești joined Afumați");
+  // in 1968 a neighbour took the name of the village that was abolished
+  assert.deepEqual([same.get("rohgis:004797"), joined.get("rohgis:004794")], ["siruta:173604", "siruta:173613"], "Pietroasa is Sutești, the old Sutești joined Boroșești");
+  assert.deepEqual([same.get("rohgis:004028"), joined.get("rohgis:004018")], ["siruta:127420", "siruta:127466"], "Ștefănești is Leleasca, the old Leleasca joined Tonești");
 });
