@@ -23,7 +23,8 @@ test("Sălciile: from Ialomița to Prahova, through the plăși and the raion", 
 test("Petreasa: Habsburg units, then single years between gaps", () => {
   assert.deepEqual(ids(at("siruta:4874", "1900-01-01").units.county), ["h:varmegye-torda-aranyos"]);
   assert.equal(at("siruta:4874", "1925-01-01").units, undefined);
-  assert.equal(at("siruta:4874", "1960-01-01").units, undefined);
+  const between = at("siruta:4874", "1960-01-01").units;
+  assert.equal(between.commune, undefined); assert.deepEqual(between.district.map((u) => [u.id, u.certain]), [["h:raion-campeni", false]], "the raion is possible, the commune not known");
   const later = at("siruta:4874", "1975-01-01").units.commune[0];
   assert.ok(later.certain && !later.partly, "the lists of 1968 and 1981 agree, and no act changed it in between");
   assert.deepEqual(ids(at("siruta:4874", "1956-02-21").units.commune), ["h:comuna-arada-raion-campeni"]);

@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T21:09:58Z",
+ "generated_at": "2026-12-28T22:18:27Z",
  "links": "links.json",
  "periods": [
   {
@@ -115,13 +115,14 @@
    ]
   },
   {
-   "area": "areaKingdomPart",
+   "area": "areaRomania",
    "from": 1950,
    "last": 1967,
-   "day": "1951-07-01",
+   "day": "1954-01-01",
    "levels": [
     "district",
-    "region"
+    "region",
+    "state"
    ]
   },
   {
@@ -298,6 +299,14 @@
    "bytes": 775460,
    "sources": [
     "rowiki1950"
+   ]
+  },
+  {
+   "path": "rowiki/regions.json",
+   "what": "units",
+   "bytes": 330625,
+   "sources": [
+    "rowikiregions"
    ]
   },
   {

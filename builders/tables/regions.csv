@@ -1,0 +1,69 @@
+region,from,to,article,revision,raions
+Arad,1950,1952,Regiunea Arad,17868820,Arad; Criș; Gurahonț; Ineu; Lipova
+Arad,1952,1956,Regiunea Arad,17868820,Arad; Criș; Gurahonț; Ineu; Lipova; Sânnicolau Mare
+Argeș,1950,1952,Regiunea Argeș,17868821,Costești; Curtea de Argeș; Muscel; Pitești; Slatina
+Argeș,1960,1968,Regiunea Argeș,17868821,Băbeni-Bistrița; Costești; Curtea de Argeș; Drăgănești-Olt; Drăgășani; Găești; Horezu; Loviștea; Muscel; Pitești; Râmnicu Vâlcea; Slatina; Topoloveni
+Autonomă Maghiară,1952,1956,Regiunea Autonomă Maghiară,17559558,Ciuc; Gheorgheni; Odorhei; Reghin; Sângieorgiu-de-Pădure; Sfântu Gheorghe; Târgu Mureș; Târgu Secuiesc; Toplița
+Autonomă Maghiară,1956,1960,Regiunea Autonomă Maghiară,17559558,Ciuc; Cristuru Secuiesc; Gheorgheni; Odorhei; Reghin; Sângieorgiu-de-Pădure; Sfântu Gheorghe; Târgu Mureș; Târgu Secuiesc; Toplița
+Bacău,1950,1952,Regiunea Bacău,17413243,Bacău; Buhuși; Moinești; Piatra-Neamț; Târgu Neamț; Târgu Ocna
+Bacău,1952,1956,Regiunea Bacău,17413243,Bacău; Buhuși; Ceahlău; Moinești; Piatra-Neamț; Târgu Neamț; Târgu Ocna
+Bacău,1956,1960,Regiunea Bacău,17413243,Adjud; Bacău; Buhuși; Moinești; Piatra-Neamț; Roman; Târgu Neamț; Târgu Ocna; Zeletin
+Bacău,1960,1968,Regiunea Bacău,17413243,Adjud; Bacău; Moinești; Piatra-Neamț; Roman; Târgu Neamț; Târgu Ocna
+Bacău,1960,1964,Regiunea Bacău,17413243,Buhuși
+Baia Mare,1950,1952,Regiunea Baia Mare,15298955,Baia Mare; Carei; Cehu Silvaniei; Lăpuș; Oaș; Satu Mare; Sighet
+Baia Mare,1952,1960,Regiunea Baia Mare,15298955,Baia Mare; Carei; Cehu Silvaniei; Lăpuș; Oaș; Satu Mare; Sighet; Vișeu; Tășnad
+Banat,1960,1968,Regiunea Banat,16964532,Arad; Bozovici; Caransebeș; Deta; Făget; Lipova; Lugoj; Moldova Nouă; Oravița; Orșova; Sânnicolau Mare; Timișoara
+Bihor,1950,1952,Regiunea Bihor,15195721,Aleșd; Beiuș; Marghita; Oradea; Salonta; Săcueni; Șimleu
+Bârlad,1950,1952,Regiunea Bârlad,17868839,Bârlad; Fălciu; Huși; Vaslui; Zeletin
+Bârlad,1952,1956,Regiunea Bârlad,17868839,Bârlad; Focșani; Huși; Murgeni; Panciu; Tecuci; Vaslui; Vrancea; Zeletin
+Botoșani,1950,1952,Regiunea Botoșani,17868838,Botoșani; Darabani; Dorohoi; Săveni; Trușești
+Brașov,1960,1968,Regiunea Brașov,12368433,Agnita; Făgăraș; Mediaș; Rupea; Sfântu Gheorghe; Sibiu; Sighișoara; Târgu Secuiesc
+București,1950,1952,Regiunea București,12368434,Brănești; București; Crevedia; Giurgiu; Mihăilești; Oltenița; Răcari; Snagov; Vidra
+București,1952,1960,Regiunea București,12368434,Alexandria; Brănești; București; Călărași; Crevedia; Drăgănești-Vlașca; Giurgiu; Lehliu; Mihăilești; Oltenița; Răcari; Roșiori de Vede; Slobozia; Snagov; Turnu Măgurele; Vârtoapele; Vida; Vidra; Zimnicea
+București,1960,1968,Regiunea București,12368434,Alexandria; Brănești; București; Călărași; Crevedia; Drăgănești-Vlașca; Fetești; Giurgiu; Lehliu; Mihăilești; Oltenița; Răcari; Roșiori de Vede; Slobozia; Snagov; Turnu Măgurele; Urziceni; Vârtoapele; Vida; Vidra; Zimnicea
+Buzău,1950,1952,Regiunea Buzău,12516893,Beceni; Buzău; Cislău; Mizil; Pogoanele; Râmnicu Sărat
+Cluj,1950,1952,Regiunea Cluj,15298959,Aiud; Câmpeni; Cluj; Dej; Gherla; Huedin; Jibou; Turda
+Cluj,1952,1960,Regiunea Cluj,15298959,Aiud; Beclean; Bistrița; Câmpeni; Cluj; Dej; Gherla; Huedin; Jibou; Luduș; Năsăud; Sărmaș; Turda; Zalău
+Cluj,1960,1968,Regiunea Cluj,15298959,Aiud; Bistrița; Câmpeni; Dej; Gherla; Huedin; Năsăud; Turda; Zalău
+Constanța,1950,1952,Regiunea Constanța,12637876,Adamclisi; Constanța; Hârșova; Istria; Medgidia; Negru Vodă
+Constanța,1952,1960,Regiunea Constanța,12637876,Adamclisi; Constanța; Fetești; Hârșova; Istria; Medgidia; Negru Vodă
+Craiova,1952,1960,Regiunea Craiova,12368440,Amaradia; Baia de Aramă; Balș; Băilești; Calafat; Caracal; Corabia; Craiova; Cujmir; Filiași; Gilort; Gura Jiului; Novaci; Oltețu; Plenița; Segarcea; Strehaia; Târgu Jiu; Turnu Severin; Vânju Mare
+Oltenia,1960,1968,Regiunea Oltenia,18051759,Amaradia; Baia de Aramă; Balș; Băilești; Calafat; Caracal; Corabia; Craiova; Cujmir; Filiași; Gilort; Gura Jiului; Novaci; Oltețu; Plenița; Segarcea; Strehaia; Târgu Jiu; Turnu Severin; Vânju Mare
+Crișana,1960,1968,Regiunea Crișana,16431552,Aleșd; Beiuș; Criș; Gurahonț; Ineu; Lunca-Vașcăului; Marghita; Oradea; Salonta; Săcueni; Șimleu
+Dobrogea,1960,1968,Regiunea Dobrogea,12368442,Adamclisi; Constanța; Hârșova; Istria; Măcin; Medgidia; Negru Vodă; Tulcea
+Dolj,1950,1952,Regiunea Dolj,17868840,Balș; Băilești; Calafat; Caracal; Corabia; Craiova; Cujmir; Gura Jiului; Plenița; Segarcea
+Galați,1950,1952,Regiunea Galați,15748960,Brăila; Bujor; Călmățui; Filimon Sârbu; Galați; Măcin; Tulcea
+Galați,1956,1960,Regiunea Galați,15748960,Berești; Brăila; Bujor; Călmățui; Filimon Sârbu; Focșani; Galați; Liești; Panciu; Tecuci; Vrancea
+Galați,1956,1959,Regiunea Galați,15748960,Măcin
+Galați,1960,1968,Regiunea Galați,15748960,Brăila; Bujor; Făurei; Focșani; Galați; Panciu; Tecuci
+Gorj,1950,1952,Regiunea Gorj,17868841,Amaradia; Baia de Aramă; Filiași; Gilort; Novaci; Oltețu; Strehaia; Târgu Jiu; Turnu Severin; Vânju Mare
+Hunedoara,1950,1952,Regiunea Hunedoara,15298962,Alba; Brad; Deva; Hațeg; Hunedoara; Orăștie; Petroșeni
+Hunedoara,1952,1960,Regiunea Hunedoara,15298962,Alba; Brad; Deva; Hațeg; Hunedoara; Orăștie; Petroșeni; Sebeș
+Hunedoara,1960,1968,Regiunea Hunedoara,15298962,Alba; Brad; Deva; Hațeg; Hunedoara; Ilia; Orăștie; Petroșeni; Sebeș
+Ialomița,1950,1952,Regiunea Ialomița,17868842,Călărași; Fetești; Lehliu; Slobozia; Urziceni
+Iași,1950,1952,Regiunea Iași,17118372,Hârlău; Iași; Negrești; Pașcani; Roman; Târgu Frumos; Vlădeni
+Iași,1952,1956,Regiunea Iași,17118372,Botoșani; Darabani; Dorohoi; Hârlău; Huși; Iași; Negrești; Pașcani; Roman; Săveni; Târgu Frumos; Trușești; Vaslui; Vlădeni
+Iași,1956,1960,Regiunea Iași,17118372,Bârlad; Hârlău; Huși; Iași; Murgeni; Negrești; Pașcani; Târgu Frumos; Vaslui; Vlădeni
+Iași,1960,1968,Regiunea Iași,17118372,Bârlad; Hârlău; Huși; Iași; Negrești; Pașcani; Vaslui
+Maramureș,1960,1968,Regiunea Maramureș,13435645,Baia Mare; Carei; Cehu Silvaniei; Lăpuș; Oaș; Satu Mare; Sighet; Vișeu
+Mureș,1950,1952,Regiunea Mureș,17868843,Gheorgheni; Luduș; Reghin; Sângieorgiu-de-Pădure; Sărmaș; Târgu Mureș; Târnăveni
+Mureș-Autonomă Maghiară,1960,1968,Regiunea Mureș-Autonomă Maghiară,16727220,Ciuc; Gheorgheni; Luduș; Odorhei; Reghin; Târgu Mureș; Târnăveni; Toplița
+Oradea,1952,1956,Regiunea Oradea,12368457,Aleșd; Beiuș; Marghita; Oradea; Salonta; Săcueni; Șimleu
+Oradea,1956,1960,Regiunea Oradea,12368457,Aleșd; Beiuș; Criș; Gurahonț; Ineu; Lunca-Vașcăului; Marghita; Oradea; Salonta; Săcueni; Șimleu
+Pitești,1952,1960,Regiunea Pitești,12368458,Băbeni-Bistrița; Costești; Curtea de Argeș; Drăgănești-Olt; Drăgășani; Găești; Horezu; Muscel; Pitești; Potcoava; Râmnicu Vâlcea; Slatina; Topoloveni; Vedea
+Ploiești,1952,1956,Regiunea Ploiești,16639772,Beceni; Buzău; Câmpina; Cislău; Cricov; Mizil; Ploiești; Pogoanele; Pucioasa; Râmnicu Sărat; Sinaia; Târgoviște; Teleajen; Urziceni
+Ploiești,1956,1968,Regiunea Ploiești,16639772,Beceni; Buzău; Câmpina; Cislău; Cricov; Mizil; Ploiești; Pogoanele; Pucioasa; Râmnicu Sărat; Târgoviște; Teleajen
+Prahova,1950,1952,Regiunea Prahova,14078353,Câmpina; Ploiești; Pucioasa; Târgoviște; Teleajen
+Putna,1950,1952,Regiunea Putna,17868850,Adjud; Focșani; Năruja; Panciu; Tecuci; Măicănești
+Rodna,1950,1952,Regiunea Rodna,17868851,Bistrița; Beclean; Năsăud; Vișeu
+Severin,1950,1952,Regiunea Severin,17868856,Almaș; Caransebeș; Moldova Nouă; Oravița; Reșița
+Sibiu,1950,1952,Regiunea Sibiu,17868857,Agnita; Făgăraș; Mediaș; Sebeș; Sibiu; Sighișoara
+Stalin,1950,1952,Regiunea Stalin,17721855,Ciuc; Odorhei; Racoș; Stalin; Sfântu Gheorghe; Târgu Secuiesc
+Stalin,1952,1960,Regiunea Stalin,17721855,Agnita; Codlea; Făgăraș; Mediaș; Rupea; Sibiu; Sighișoara; Târnăveni
+Suceava,1950,1956,Regiunea Suceava,16383764,Câmpulung; Fălticeni; Gura Humorului; Rădăuți; Siret; Suceava; Vatra Dornei
+Suceava,1956,1960,Regiunea Suceava,16383764,Botoșani; Câmpulung; Darabani; Dorohoi; Fălticeni; Gura Humorului; Rădăuți; Săveni; Siret; Suceava; Trușești; Vatra Dornei
+Suceava,1960,1968,Regiunea Suceava,16383764,Botoșani; Câmpulung; Dorohoi; Fălticeni; Gura Humorului; Rădăuți; Săveni; Suceava; Vatra Dornei
+Teleorman,1950,1952,Regiunea Teleorman,12368467,Alexandria; Brănești; Domnești; Drăgănești-Vlașca; Giurgiu; Olteni; Oltenița; Răcari; Roșiori de Vede; Turnu Măgurele; Videle; Vidra; Zimnicea
+Timișoara,1952,1956,Regiunea Timișoara,17868859,Almaș; Caransebeș; Deta; Făget; Lugoj; Moldova Nouă; Oravița; Reșița; Timișoara
+Timișoara,1956,1960,Regiunea Timișoara,17868859,Arad; Bozovici; Caransebeș; Ciacova; Făget; Gătaia; Jimbolia; Lipova; Moldova Nouă; Oravița; Orșova; Pecica; Reșița; Sânnicolau Mare; Timișoara
+Vâlcea,1950,1952,Regiunea Vâlcea,17868864,Bălcești; Horezu; Lădești; Loviștea; Râmnicu Vâlcea

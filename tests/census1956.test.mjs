@@ -34,9 +34,10 @@ for (const [title, id, expected] of cases) test(title, () => {
   assert.equal(outside, !expected.district);
 });
 
-test("one day only: nothing is said about the day after, but it is offered as the nearest", () => {
-  assert.equal(on("siruta:57911", "1956-02-22").district, undefined);
-  assert.equal(nearestTo(all, "siruta:57911", "1957-01-01").district[0].id, "h:raion-cluj");
+test("one day only: the commune is not known on the day after, but it is offered as the nearest; the raion is possible", () => {
+  assert.equal(on("siruta:57911", "1956-02-22").commune, undefined);
+  assert.equal(nearestTo(all, "siruta:57911", "1957-01-01").commune[0].id, unitsOn(all, "siruta:57911", DAY).commune[0].id);
+  assert.deepEqual(unitsOn(all, "siruta:57911", "1956-02-22").district.map((u) => [u.id, u.certain]), [["h:raion-cluj", false]]);
   assert.equal(index.periods.find((p) => p.from === 1956).day, DAY);
 });
 
