@@ -131,5 +131,5 @@ remained, are in. Law 223/2026 takes effect on 10 January 2027. Acts that change
 
 ## Not found
 - The first edition, of 17 February 1968 (Buletinul Oficial 17). Its list of abolished villages is in use already ([sources-1950-1968.md](sources-1950-1968.md)).
-- Communes, plăși and counties of 1940-1950.
+- Communes, plăși and counties of 1940-1950: see [sources-1938-1950.md](sources-1938-1950.md).
 - legislatie.just.ro does not answer from the build machine (error 520).

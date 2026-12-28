@@ -96,6 +96,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] Changes of communes, towns and counties since 27 July 1981: 432 by 187 acts ([docs/sources-1940-today.md](docs/sources-1940-today.md))
 - [x] 20 December 1968 to 24 April 1989: every commune and county certain, not only possible
 - [x] 1950-1968: which region each raion was in, by period (1950, 1952, 1956, 1960), so also the Hungarian Autonomous Region; sources in [docs/sources-1950-1968.md](docs/sources-1950-1968.md)
+- [ ] Counties and plăși of 1938-1950, and the communes of 1966 in Transylvania ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
 - [ ] 1990-2026 certain in the same way, after the years before 1990 are done
 - [ ] The communes merged for nine months by law 2/1989 (25 April 1989 to 23 January 1990)
 - [ ] The 50 places of 1956 without a match, 22 of them outside Suciu's area: by hand, in `builders/tables/census_1956.csv`
