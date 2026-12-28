@@ -45,7 +45,7 @@ def build(out, items):
         entities.setdefault(id_, {"id": id_, "level": level, "type": kind, "names": [{"name": name, "lang": "ro"}], **more}); return id_
 
     unit("h:regatul-romaniei", "state", "stat", "Regatul României")
-    halves, renamed = defaultdict(list), {(r["today"], r["village"]) for r in rows if r["match"] in ("renamed", "merged")}
+    halves, renamed = defaultdict(list), {(r["today"], r["village"]) for r in rows if r["match"] in ("renamed", "merged", "other name", "by hand", "hint", "far")}
     for r in rows:
         if r["today"]: halves[r["today"]].append(r["village"])
     # the names of 1931 are given where one is not today's (its other names there have no date); then all of them, if several villages are one today

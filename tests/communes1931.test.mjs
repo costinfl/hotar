@@ -84,7 +84,7 @@ test("a place that is not found today keeps the name of the table, without a poi
 
 test("Caliacra and Durostor: old names are kept with today's village, deserted villages have no point", () => {
   const names = (id) => file.entities.find((e) => e.id === id).names.map((n) => n.name);
-  assert.deepEqual(names("ekatte:14711").sort(), ["Cioban-Cuius", "Mamucichioi"], "both are part of General Toșevo now");
+  assert.deepEqual(names("ekatte:14711").sort(), ["Casim", "Cioban-Cuius", "Mamucichioi"], "Casim is General Toșevo, the others are part of it now");
   const south = table.filter((l) => ["Caliacra", "Durostor"].includes(l[0]));
   assert.ok(south.filter((l) => l.at(-1) === "deserted").every((l) => !l.at(-2)));
   assert.ok(south.filter((l) => !l.at(-2)).length <= 60);
@@ -169,4 +169,14 @@ test("Caliacra, second reading: names that the Romanian administration gave", ()
   assert.equal(today("34", "Prisăcani"), "ekatte:58832");
   assert.equal(today("35", "Idris-Cuiusu"), "ekatte:48982");         // not deserted
   assert.deepEqual([today("37", "Simionova"), today("37", "Serenino")], ["ekatte:00360", "ekatte:70634"]);
+});
+
+test("a village keeps its own name of 1931 when others merged into it: issue 4", () => {
+  const names = (id) => file.entities.find((e) => e.id === id)?.names.map((n) => n.name) ?? [];
+  for (const [id, name] of [["ekatte:18160", "Rasoviceni"], ["ekatte:23769", "Dropia"], ["ekatte:31245", "Embie Mahle"], ["ekatte:32467", "Ciflic"], ["ekatte:40885", "Melecler"],
+    ["ekatte:10149", "Denizler"], ["ekatte:55186", "Doccelar"], ["ekatte:69078", "Satu-Vechi"], ["katottg:UA51080090010094143", "Sofian"], ["cuatm:9201000", "Ungheni-Sat"],
+    ["cuatm:9201000", "Ungheni-Târg"], ["cuatm:5729000", "Tocita-Răducani"], ["cuatm:6434000", "Puțunteii-Mari"], ["cuatm:7830000", "Rughi"], ["cuatm:1015003", "Troițca-Nouă"],
+    ["cuatm:2727001", "Constantinești"], ["cuatm:8901000", "Telenești-Sat"], ["cuatm:6203000", "Otaci-Sat"], ["siruta:24436", "Plopana-Sat"], ["siruta:165023", "Sărățenii-de-Jos"]]) {
+    assert.ok(names(id).includes(name), `${id}: ${name} is missing from ${names(id)}`);
+  }
 });
