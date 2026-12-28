@@ -153,6 +153,9 @@ test("a village of 1904 that was renamed in 1964 or 1968 is today's village, and
   assert.equal(same.get("rohgis:003243"), "siruta:13347", "Vieroși is Făgetu");
   assert.equal(same.get("rohgis:009339"), "siruta:22683", "Unguri is Arini");
   assert.equal(joined.get("rohgis:005339"), "siruta:70539", "Amzulești joined Afumați");
+  assert.deepEqual([joined.get("rohgis:009001"), same.get("rohgis:009001")], ["siruta:97223", undefined], "the old Zberoaia joined Scoposeni; today's is Zberoaia Nouă");
+  assert.equal(joined.get("rohgis:007424"), "siruta:122962", "Boboteni joined Audia, which is Hangu since 1968");
+  assert.ok(links.joined.filter(([, , src]) => src === "Law 2/1968").length > 700);
   // in 1968 a neighbour took the name of the village that was abolished
   assert.deepEqual([same.get("rohgis:004797"), joined.get("rohgis:004794")], ["siruta:173604", "siruta:173613"], "Pietroasa is Sutești, the old Sutești joined Boroșești");
   assert.deepEqual([same.get("rohgis:004028"), joined.get("rohgis:004018")], ["siruta:127420", "siruta:127466"], "Ștefănești is Leleasca, the old Leleasca joined Tonești");

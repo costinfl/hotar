@@ -1350,7 +1350,7 @@ Bacău,,Tg.-Ocna,town,Tg.-Ocna,yes,476,siruta:20974,name
 Baia,1,Baia,rural,Baia,yes,36,siruta:146913,name
 Baia,1,Baia,rural,Bogata,,36,siruta:146922,name
 Baia,2,Bogdănești,rural,Bogdănești,yes,36,siruta:147063,name
-Baia,3,Boroaia,rural,Bărăști,,36,siruta:147090,name
+Baia,3,Boroaia,rural,Bărăști,,36,siruta:147090,part
 Baia,3,Boroaia,rural,Boroaia,yes,36,siruta:147081,name
 Baia,3,Boroaia,rural,Giulești,,36,siruta:147107,name
 Baia,3,Boroaia,rural,Moișa,,36,siruta:147116,name
@@ -1364,7 +1364,7 @@ Baia,4,Brusturi,rural,Tărzia,,36,siruta:122016,other name
 Baia,5,Budeni,rural,Buda,,36,siruta:97624,name
 Baia,5,Budeni,rural,Budeni,yes,36,siruta:148024,name
 Baia,5,Budeni,rural,Siliștea-Nouă,,36,siruta:148079,name
-Baia,6,Ciumulești,rural,Bărăști-Ciumulești,,36,rohgis:006945,name
+Baia,6,Ciumulești,rural,Bărăști-Ciumulești,,36,siruta:147090,part
 Baia,6,Ciumulești,rural,Ciumulești,yes,36,siruta:150793,name
 Baia,6,Ciumulești,rural,Ioneasa,,36,siruta:150837,name
 Baia,6,Ciumulești,rural,Mesteceni,,36,siruta:150846,name
