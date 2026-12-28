@@ -4,6 +4,7 @@ h:sat-6-martie-comuna-iana-raion-barlad,siruta:164357,absorbed,merged into it
 h:sat-acbunar-comuna-ghiulerchioi-judet-durostor,ekatte:04145,same,renamed
 h:sat-acbunaru-mic-comuna-avdula-judet-durostor,ekatte:46334,same,renamed
 h:sat-adamesti-comuna-ploscos-raion-turda,siruta:59005,absorbed,merged into it
+h:sat-adincata-comuna-aliman-raion-adamclisi,rohgis:009762,same,other name
 h:sat-adunati-comuna-nucet-raion-targoviste,h:sat-adunati-comuna-cazaci-judet-dambovita,same,one id for 1931 and 1956
 h:sat-afumati-comuna-sapte-sate-judet-lapusna,cuatm:6027000,absorbed,merged into it
 h:sat-agastin-comuna-apa-asau-raion-moinesti,siruta:21141,absorbed,merged into it
@@ -18,6 +19,7 @@ h:sat-alaclise-comuna-teche-judet-caliacra,ekatte:78639,same,renamed
 h:sat-alba-iulia-comuna-filimon-sarbu-raion-tulcea,siruta:160582,same,by hand
 h:sat-albesti-comuna-albesti-judet-arad,siruta:10079,same,spelling
 h:sat-albesti-comuna-albesti-muru-judet-prahova,siruta:131951,same,spelling
+h:sat-albina-comuna-saraiu-raion-harsova,rohgis:009682,same,other name
 h:sat-albinestii-noui-comuna-navarnet-judet-balti,cuatm:4310001,same,by hand
 h:sat-alecsandri-comuna-odobesti-raion-bacau,siruta:25415,absorbed,merged into it
 h:sat-alesi-comuna-urziceanca-raion-racari,siruta:101886,absorbed,merged into it
@@ -35,6 +37,7 @@ h:sat-alma-comuna-alma-judet-tarnava-mica,siruta:144018,same,name
 h:sat-alma-intre-vii-comuna-mosna-raion-medias,siruta:145122,same,spelling
 h:sat-alris-comuna-alris-judet-tarnava-mica,siruta:118227,same,spelling
 h:sat-anadoli-comuna-dancauti-judet-hotin,katottg:UA73040190020037491,same,other name
+h:sat-andreesti-comuna-muereasca-raion-ramnicu-valcea,siruta:171557,same,spelling
 h:sat-andrei-barbulescu-comuna-gheraseni-judet-buzau,siruta:46812,absorbed,merged into it
 h:sat-andrica-comuna-stanciova-raion-timisoara,siruta:158387,absorbed,merged into it
 h:sat-antoneni-comuna-copaceni-judet-balti,cuatm:7417001,same,by hand
@@ -83,6 +86,7 @@ h:sat-baimaz-comuna-baimaz-judet-tighina,cuatm:1015001,same,by hand
 h:sat-baita-comuna-baita-raion-cehu-silvaniei,siruta:107127,same,by hand
 h:sat-bajeneslii-mari-comuna-babana-judet-arges,siruta:14101,absorbed,part
 h:sat-bajenestii-mici-comuna-babana-judet-arges,siruta:14101,absorbed,part
+h:sat-balaca-comuna-scaeni-raion-ploiesti,rohgis:001271,same,name
 h:sat-balani-comuna-barsesti-judet-gorj,siruta:82163,same,spelling
 h:sat-balani-comuna-pociovalistea-judet-gorj,rohgis:005429,same,spelling
 h:sat-balau-comuna-balau-judet-salaj,siruta:140155,same,spelling
@@ -91,6 +95,7 @@ h:sat-baleiu-comuna-baleiu-judet-bihor,siruta:29788,same,spelling
 h:sat-balmeni-comuna-vladesti-judet-muscel,rohgis:003173,same,spelling
 h:sat-balta-comuna-balta-judet-cluj,siruta:119260,same,spelling
 h:sat-baltagiu-nou-comuna-balabanlar-judet-durostor,ekatte:06032,same,renamed
+h:sat-baltatii-noi-comuna-baltati-raion-ramnicu-sarat,siruta:50031,absorbed,merged into it
 h:sat-balteni-comuna-liteni-raion-falticeni,siruta:149272,absorbed,merged into it
 h:sat-balticel-andrei-comuna-budieni-raion-targu-jiu,siruta:81898,absorbed,merged into it
 h:sat-balus-comuna-plugari-raion-harlau,siruta:98346,absorbed,merged into it
@@ -98,6 +103,7 @@ h:sat-balutoaia-comuna-zavideni-judet-valcea,siruta:172493,absorbed,merged into 
 h:sat-banesti-comuna-banesti-judet-bihor,siruta:9958,same,by hand
 h:sat-banila-comuna-banila-judet-storojinet-2,katottg:UA73060490020044899,same,other name
 h:sat-banu-comuna-raci-judet-gorj,siruta:79175,same,spelling
+h:sat-barasti-ciumulesti-comuna-ciumulesti-raion-falticeni,rohgis:006945,same,name
 h:sat-barasti-comuna-barasti-de-cepturi-judet-olt,siruta:125775,same,longer name
 h:sat-barasti-comuna-paltin-raion-vrancea,siruta:177138,absorbed,merged into it
 h:sat-barbangeni-comuna-roesti-judet-valcea,siruta:172625,same,spelling
@@ -232,6 +238,7 @@ h:sat-bucovinesti-comuna-argel-raion-campulung,siruta:149557,absorbed,merged int
 h:sat-bucureni-comuna-ghelengic-judet-caliacra,ekatte:39061,same,by hand
 h:sat-buda-comuna-cleja-raion-bacau,siruta:21864,absorbed,merged into it
 h:sat-budai-comuna-liteni-raion-falticeni,siruta:149272,absorbed,merged into it
+h:sat-budesti-comuna-arieseni-raion-lunca-vascaului,siruta:2416,same,spelling
 h:sat-budesti-comuna-vidra-raion-campeni,siruta:8755,absorbed,merged into it
 h:sat-budiasca-comuna-magura-raion-alexandria,h:sat-budoiasca-comuna-magura-judet-vlasca,same,one id for 1931 and 1956
 h:sat-budint-comuna-ictar-raion-lugoj,siruta:158993,absorbed,part of it
@@ -420,6 +427,7 @@ h:sat-chitesti-comuna-panatau-judet-buzau,rohgis:000514,same,spelling
 h:sat-chiutuclia-comuna-chiose-aidin-judet-durostor,ekatte:21720,same,renamed
 h:sat-chizil-comuna-slobozia-judet-cetatea-alba,cuatm:8501000,same,renamed
 h:sat-ciauschioi-comuna-casimcea-judet-tulcea,siruta:160029,absorbed,part
+h:sat-ciincai-comuna-curtisoara-raion-targu-jiu,rohgis:005408,same,spelling
 h:sat-cilnicesti-comuna-severinesti-raion-turnu-severin,siruta:111195,absorbed,merged into it
 h:sat-cimpenesti-comuna-baia-de-aries-raion-campeni,siruta:2933,absorbed,merged into it
 h:sat-cimpu-lat-comuna-stanciova-raion-timisoara,siruta:158387,absorbed,merged into it
@@ -434,12 +442,15 @@ h:sat-ciocana-veche-comuna-colonita-judet-lapusna,cuatm:0144000,absorbed,merged 
 h:sat-ciocanesti-comuna-albesti-judet-arges,siruta:15457,same,spelling
 h:sat-ciolanii-baditesti-comuna-zegaia-judet-mehedinti,siruta:112147,same,two villages on one line
 h:sat-ciolanii-baditesti-comuna-zegaia-judet-mehedinti,siruta:112156,same,two villages on one line
+h:sat-cioperci-comuna-valea-seaca-raion-targu-ocna,rohgis:008524,same,spelling
 h:sat-ciornei-deal-comuna-socrujeni-raion-trusesti,siruta:37510,absorbed,merged into it
 h:sat-ciornita-comuna-cosarnita-judet-soroca,cuatm:4514000,same,by hand
 h:sat-cioropcanii-noui-comuna-sculeni-judet-balti,cuatm:9218000,absorbed,merged into it
 h:sat-cioropcanii-vechi-comuna-sculeni-judet-balti,cuatm:9218000,absorbed,merged into it
+h:sat-circanesti-comuna-garda-de-sus-raion-lunca-vascaului,siruta:4623,same,renamed
 h:sat-cirecci-comuna-uzulchioi-judet-durostor,ekatte:58709,same,renamed
 h:sat-ciresu-nou-comuna-criciova-raion-lugoj,siruta:156543,absorbed,merged into it
+h:sat-cirligu-comuna-dulcesti-raion-roman,siruta:122506,same,other name
 h:sat-ciuani-comuna-mereni-raion-videle,siruta:153302,absorbed,merged into it
 h:sat-ciuciu-comuna-chetani-raion-ludus,siruta:6093,same,renamed
 h:sat-ciucurova-comuna-balagea-judet-caliacra,ekatte:58339,same,renamed
@@ -503,6 +514,7 @@ h:sat-cordon-comuna-c-a-rosetti-raion-tulcea,siruta:159909,same,spelling
 h:sat-cormeni-comuna-cormeni-judet-somes,siruta:55641,same,spelling
 h:sat-cornet-comuna-valea-sarei-judet-putna,siruta:178322,absorbed,merged into it
 h:sat-cornetelu-comuna-bucsesti-raion-moinesti,siruta:24677,absorbed,merged into it
+h:sat-cornetu-comuna-sibiciu-de-sus-raion-cislau,siruta:48370,same,spelling
 h:sat-cornut-comuna-cornut-judet-salaj,siruta:137167,same,spelling
 h:sat-cororu-comuna-olanu-judet-arges,siruta:170033,same,spelling
 h:sat-cosereni-comuna-sarbii-magura-raion-potcoava,siruta:127929,absorbed,merged into it
@@ -579,6 +591,7 @@ h:sat-deleni-comuna-valea-glodului-raion-falticeni,siruta:151228,absorbed,merged
 h:sat-deli-jusuflar-comuna-vischioi-judet-durostor,ekatte:81075,absorbed,merged into it
 h:sat-demir-hagi-comuna-pavlovca-judet-cetatea-alba,katottg:UA51060150060076152,same,renamed
 h:sat-denicler-comuna-carasular-judet-caliacra,ekatte:48088,same,renamed
+h:sat-deparati-hirlesti-comuna-deparati-harlesti-raion-olteni,siruta:154781,same,renamed
 h:sat-dessa-comuna-dessa-judet-dolj,siruta:72043,same,spelling
 h:sat-dihtenit-comuna-dihtenit-judet-radauti,katottg:UA73020130050030754,same,spelling
 h:sat-dinceni-comuna-podu-turcului-raion-zeletin,siruta:24533,absorbed,merged into it
@@ -596,6 +609,7 @@ h:sat-dolea-comuna-ponorel-raion-campeni,siruta:8773,absorbed,merged into it
 h:sat-domald-comuna-hundorf-raion-sighisoara,h:sat-domald-comuna-domald-judet-tarnava-mica,same,one id for 1931 and 1956
 h:sat-domniu-comuna-domniu-judet-salaj,siruta:142747,same,spelling
 h:sat-dora-comuna-dora-judet-satu-mare,siruta:137700,same,spelling
+h:sat-dorna-comuna-dorna-raion-vatra-dornei,siruta:148159,same,renamed
 h:sat-dostina-comuna-teaca-raion-bistrita,siruta:34994,absorbed,merged into it
 h:sat-dosu-salciei-comuna-silivasu-de-campie-raion-sarmas,siruta:34431,absorbed,merged into it
 h:sat-dosul-glodului-comuna-ceanu-mare-raion-turda,siruta:56960,absorbed,merged into it
@@ -621,6 +635,7 @@ h:sat-dumbrava-rosie-din-deal-comuna-savinesti-raion-piatra-neamt,siruta:120842,
 h:sat-dumbrava-rosie-din-vale-comuna-savinesti-raion-piatra-neamt,siruta:120833,absorbed,merged into it
 h:sat-dumbravita-butuceni-comuna-suraia-raion-focsani,siruta:177851,absorbed,merged into it
 h:sat-dumitresti-comuna-raduleni-judet-soroca,cuatm:4510002,same,by hand
+h:sat-dumitresti-comuna-schitu-duca-raion-iasi,rohgis:008118,same,name
 h:sat-dumitresti-galatei-poieni-comuna-poieni-judet-iasi,siruta:98854,same,spelling
 h:sat-dunduc-comuna-baimaz-judet-tighina,cuatm:1015002,same,renamed
 h:sat-dupa-deal-comuna-archiud-raion-bistrita,siruta:35009,absorbed,merged into it
@@ -645,6 +660,7 @@ h:sat-emirchioi-comuna-atmageaua-tatareasca-judet-durostor,ekatte:70336,same,ren
 h:sat-enachesti-comuna-baimaclia-judet-cahul,cuatm:2122000,same,by hand
 h:sat-eni-mahle-comuna-cadievo-judet-caliacra,ekatte:53432,same,renamed
 h:sat-enigea-haidar-comuna-carali-judet-caliacra,ekatte:39284,same,renamed
+h:sat-enuta-comuna-poenari-raion-domnesti,siruta:105696,same,renamed
 h:sat-ereni-comuna-ereni-judet-mures,siruta:116661,same,spelling
 h:sat-eresteghin-comuna-moacsa-raion-sfantu-gheorghe,h:sat-eresteghiu-comuna-eresteghiu-judet-trei-scaune,same,one id for 1931 and 1956
 h:sat-ergi-comuna-armutlia-judet-caliacra,ekatte:30781,same,renamed
@@ -676,9 +692,11 @@ h:sat-fersampenanzul-mic-comuna-fersampenanzul-mic-judet-cetatea-alba,katottg:UA
 h:sat-figiresti-comuna-colti-judet-buzau,rohgis:000490,same,spelling
 h:sat-fintinele-comuna-triteni-raion-turda,siruta:59719,absorbed,merged into it
 h:sat-fintinele-noi-comuna-fantanele-raion-vladeni,siruta:97081,absorbed,merged into it
+h:sat-firtigi-comuna-hangu-raion-ceahlau,rohgis:007425,same,name
 h:sat-fiscaraiu-comuna-ceanu-mare-raion-turda,siruta:56906,absorbed,merged into it
 h:sat-fistaresti-comuna-avram-iancu-raion-campeni,siruta:2595,absorbed,merged into it
 h:sat-flamanda-comuna-gotesti-judet-cahul,cuatm:2123000,absorbed,merged into it
+h:sat-florescu-comuna-poenari-raion-domnesti,rohgis:001995,same,name
 h:sat-floresti-comuna-valea-seaca-raion-bacau,siruta:23788,absorbed,merged into it
 h:sat-floresti-sat-comuna-floresti-judet-soroca,cuatm:4501000,absorbed,part of it
 h:sat-florestii-noui-comuna-floresti-judet-soroca,cuatm:4501000,absorbed,part of it
@@ -686,6 +704,7 @@ h:sat-florica-comuna-balta-alba-raion-filimon-sarbu,siruta:44943,absorbed,merged
 h:sat-floriile-comuna-carmen-sylva-judet-tulcea,rohgis:009981,same,far
 h:sat-folia-comuna-folia-raion-ciacova,siruta:159357,same,spelling
 h:sat-forau-comuna-forau-judet-bihor,siruta:31949,same,spelling
+h:sat-fotachesti-comuna-videle-raion-videle,rohgis:002765,same,name
 h:sat-frasari-comuna-frasari-judet-durostor,ekatte:57251,same,renamed
 h:sat-frasinu-comuna-negresti-raion-negru-voda,siruta:61345,absorbed,merged into it
 h:sat-frumusele-comuna-madarjac-raion-targu-frumos,siruta:97786,absorbed,merged into it
@@ -697,6 +716,8 @@ h:sat-fundulea-gh-razorea-comuna-fundulea-judet-ilfov,siruta:103041,absorbed,mer
 h:sat-fundulea-mardaloescu-comuna-fundulea-judet-ilfov,siruta:103041,absorbed,merged into it
 h:sat-fundulea-mihailescu-comuna-fundulea-judet-ilfov,siruta:103041,absorbed,merged into it
 h:sat-funduri-noui-comuna-parlitii-de-sus-judet-balti,cuatm:4818000,same,by hand
+h:sat-furca-comuna-petrosani-raion-adamclisi,rohgis:009713,same,other name
+h:sat-furculesti-comuna-videle-raion-videle,rohgis:002766,same,name
 h:sat-gageanu-comuna-regele-carol-al-ii-lea-judet-ramnicu-sarat,siruta:46386,same,renamed
 h:sat-gagiiu-comuna-capreni-raion-amaradia,siruta:79558,absorbed,merged into it
 h:sat-gagu-moriseasca-comuna-dascalu-creata-judet-ilfov,rohgis:001731,same,two villages on one line
@@ -795,6 +816,7 @@ h:sat-gura-aninoase-cojanu-comuna-tarcov-judet-buzau,rohgis:000700,same,two vill
 h:sat-gura-aninoase-cojanu-comuna-tarcov-judet-buzau,siruta:45138,same,two villages on one line
 h:sat-gura-crivatuliui-comuna-coada-isvorului-judet-prahova,siruta:134283,same,spelling
 h:sat-gura-iutii-comuna-bogoltin-raion-orsova,siruta:52339,absorbed,merged into it
+h:sat-gura-tiganesti-comuna-lichitiseni-raion-zeletin,siruta:26270,same,renamed
 h:sat-gura-vladnici-comuna-stroesti-raion-pascani,h:sat-gura-vladnic-comuna-stolniceni-ghitescu-judet-baia,same,one id for 1931 and 1956
 h:sat-gurahont-balcele-comuna-gurahont-balcele-judet-arad,siruta:10952,same,longer name
 h:sat-gutri-comuna-baia-de-aries-raion-campeni,siruta:2924,absorbed,merged into it
@@ -822,6 +844,7 @@ h:sat-hartabei-comuna-trepteni-judet-arges,rohgis:003807,same,spelling
 h:sat-hasan-faca-comuna-hasan-faca-judet-durostor,ekatte:18018,same,renamed
 h:sat-hasdad-comuna-hasdad-judet-hunedoara,siruta:86865,same,spelling
 h:sat-hasi-kisoler-comuna-hasi-kioseler-judet-caliacra,ekatte:72196,same,renamed
+h:sat-hazu-moara-dediului-comuna-tavadaresti-raion-zeletin,siruta:22246,absorbed,merged into it
 h:sat-heltin-comuna-caiuti-judet-bacau,siruta:21800,same,spelling
 h:sat-hendorf-comuna-hendorf-raion-agnita,siruta:144385,same,renamed
 h:sat-herasti-comuna-grebanu-judet-ramnicu-sarat,rohgis:000062,same,spelling
@@ -871,6 +894,7 @@ h:sat-infratirea-comuna-valea-rea-raion-buzau,siruta:49741,absorbed,merged into 
 h:sat-ingaresti-vulpeni-comuna-general-averescu-judet-neamt,siruta:124867,same,spelling
 h:sat-intre-dealuri-comuna-pietrari-raion-targoviste,siruta:66287,absorbed,merged into it
 h:sat-intre-paduri-comuna-sanmihaiu-de-campie-raion-beclean,siruta:34486,absorbed,merged into it
+h:sat-inuri-comuna-topoloveni-raion-topoloveni,rohgis:003254,same,name
 h:sat-iobageni-comuna-vargata-raion-targu-mures,siruta:120129,same,renamed
 h:sat-ion-bratianu-comuna-cubolta-judet-balti,cuatm:7421001,same,renamed
 h:sat-ion-iacomi-comuna-radesti-raion-beresti,siruta:75597,absorbed,merged into it
@@ -941,6 +965,7 @@ h:sat-lucavatul-de-sus-comuna-lucavatul-de-sus-judet-storojinet,katottg:UA730200
 h:sat-ludesti-comuna-ludesti-judet-hunedoara,siruta:90404,same,other name
 h:sat-ludfarca-comuna-remetea-raion-gheorgheni,siruta:85421,absorbed,merged into it
 h:sat-lueriu-comuna-lueriu-raion-reghin,siruta:119741,same,spelling
+h:sat-lunca-comuna-ciurea-raion-iasi,siruta:96263,absorbed,merged into it
 h:sat-lunca-comuna-lunca-judet-maramures,siruta:107387,same,other name
 h:sat-lunca-comuna-plesesti-raion-falticeni,siruta:151166,absorbed,merged into it
 h:sat-lunca-comuna-ponorel-raion-campeni,siruta:8657,same,by hand
@@ -1020,9 +1045,11 @@ h:sat-mihailesti-comuna-copaceni-judet-balti,cuatm:7429002,same,by hand
 h:sat-milestii-mari-comuna-milestii-mari-judet-lapusna,cuatm:6024000,same,far
 h:sat-milosesti-comuna-ludesti-raion-gaesti,siruta:67853,same,spelling
 h:sat-mina-chepet-comuna-chepet-raion-sfantu-gheorghe,siruta:63483,absorbed,merged into it
+h:sat-minastirea-saon-comuna-somova-raion-tulcea,rohgis:009931,same,name
 h:sat-minereni-comuna-lueta-raion-odorhei,siruta:84638,absorbed,merged into it
 h:sat-mircea-comuna-scortoasa-raion-beceni,siruta:49322,absorbed,merged into it
 h:sat-mircea-voda-comuna-arman-judet-caliacra,ekatte:36467,absorbed,merged into it
+h:sat-mircesti-comuna-ion-corvin-raion-adamclisi,rohgis:009798,same,other name
 h:sat-mireni-comuna-hartop-judet-tighina,cuatm:2910002,same,by hand
 h:sat-mitoc-comuna-adancata-judet-dorohoi,siruta:146361,same,spelling
 h:sat-mitropolia-comuna-tancabesti-judet-ilfov,rohgis:002127,same,longer name
@@ -1095,6 +1122,7 @@ h:sat-obilestii-vechi-comuna-nemteni-judet-lapusna,cuatm:5337000,absorbed,part o
 h:sat-obirseni-razesi-comuna-obarseni-raion-barlad,siruta:166930,absorbed,merged into it
 h:sat-ochiul-rosi-noui-comuna-geamana-judet-tighina,cuatm:1026000,same,by hand
 h:sat-ocnita-gara-comuna-lipnic-judet-soroca,cuatm:6201000,same,by hand
+h:sat-odai-comuna-ciocile-raion-calmatui,siruta:42995,same,other name
 h:sat-odai-comuna-sichevita-raion-moldova-noua,siruta:53979,absorbed,merged into it
 h:sat-odaia-comuna-amarastii-de-jos-raion-caracal,siruta:70646,absorbed,merged into it
 h:sat-odaile-comuna-jilava-raion-nicolae-balcescu,siruta:179392,absorbed,merged into it
@@ -1109,6 +1137,7 @@ h:sat-olpret-comuna-olpret-raion-dej,siruta:56103,same,renamed
 h:sat-oltateni-bolboaca-comuna-stirbei-judet-romanati,siruta:170667,same,spelling
 h:sat-olucli-comuna-pandacli-judet-durostor,ekatte:40751,same,renamed
 h:sat-omur-faca-comuna-trupciular-judet-caliacra,ekatte:29035,same,renamed
+h:sat-oncestii-noi-comuna-lozinca-raion-zeletin,siruta:23877,same,renamed
 h:sat-opancea-comuna-opancea-judet-caliacra,ekatte:53597,same,renamed
 h:sat-opinca-comuna-marandeni-judet-balti,cuatm:4333002,same,renamed
 h:sat-oprea-cartisoara-comuna-oprea-cartisoara-judet-fagaras,siruta:144544,absorbed,part of it
@@ -1122,6 +1151,7 @@ h:sat-oroiul-de-campie-comuna-oroiul-de-campie-judet-mures,siruta:115478,absorbe
 h:sat-orzari-comuna-comana-raion-negru-voda,siruta:61461,absorbed,merged into it
 h:sat-otaci-targ-comuna-otaci-judet-soroca,cuatm:6203000,absorbed,part of it
 h:sat-oxentia-comuna-molovata-judet-orhei,cuatm:3818000,same,by hand
+h:sat-padureni-comuna-mihalaseni-raion-trusesti,siruta:38287,same,by hand
 h:sat-paduretu-comuna-scundu-judet-valcea,siruta:172956,absorbed,merged into it
 h:sat-paisani-comuna-sasca-judet-baia,siruta:147839,same,spelling
 h:sat-palamida-comuna-valea-seaca-raion-adjud,h:sat-palamida-comuna-mandrisca-judet-putna,same,one id for 1931 and 1956
@@ -1129,6 +1159,8 @@ h:sat-palanca-comuna-uidesti-raion-falticeni,siruta:148596,absorbed,merged into 
 h:sat-palei-comuna-irimesti-raion-oltetu,siruta:168513,absorbed,merged into it
 h:sat-palevin-comuna-sichevita-raion-moldova-noua,siruta:53979,absorbed,merged into it
 h:sat-palmesti-comuna-duda-judet-falciu,siruta:162185,same,spelling
+h:sat-panadopol-comuna-ileana-raion-lehliu,rohgis:001870,same,spelling
+h:sat-pancesti-tirg-comuna-sascut-targ-raion-adjud,rohgis:009099,same,name
 h:sat-pandacli-comuna-pandacli-judet-durostor,ekatte:10210,same,renamed
 h:sat-papaneti-comuna-baesti-aldeni-judet-buzau,rohgis:000767,same,spelling
 h:sat-papuccilar-comuna-bazarghian-judet-durostor,ekatte:32839,absorbed,merged into it
@@ -1154,6 +1186,7 @@ h:sat-patalageni-comuna-pipirig-judet-neamt,siruta:123576,same,spelling
 h:sat-patasti-comuna-patasti-judet-putna,rohgis:009058,same,spelling
 h:sat-patrautii-sucevei-comuna-patrautii-sucevei-judet-suceava,siruta:149842,same,by hand
 h:sat-patrimea-din-lunca-comuna-cosereni-raion-urziceni,h:sat-patrimea-din-lunca-comuna-dridu-sarindarele-judet-ilfov,same,one id for 1931 and 1956
+h:sat-patroaia-vale-comuna-patroaia-raion-gaesti,siruta:67210,same,name
 h:sat-pausesti-ursaresti-comuna-pausesti-otasau-judet-valcea,rohgis:004557,same,longer name
 h:sat-pava-comuna-zabala-raion-targu-secuiesc,h:sat-pava-comuna-pava-judet-trei-scaune,same,one id for 1931 and 1956
 h:sat-pe-podirei-comuna-archiud-raion-bistrita,siruta:35009,absorbed,merged into it
@@ -1168,6 +1201,7 @@ h:sat-perdele-comuna-dornesti-raion-radauti,siruta:148300,absorbed,merged into i
 h:sat-perifaca-comuna-casim-judet-caliacra,ekatte:61159,same,renamed
 h:sat-perii-comuna-perii-brosteni-judet-teleorman,rohgis:002978,same,longer name
 h:sat-peris-comuna-olteni-raion-negru-voda,siruta:61933,absorbed,merged into it
+h:sat-pesceana-cueni-comuna-pesceana-raion-babeni-bistrita,siruta:172288,same,renamed
 h:sat-petea-de-campie-comuna-petea-de-campie-judet-mures,siruta:115487,same,other name
 h:sat-petiu-comuna-petiu-judet-satu-mare,siruta:138486,same,spelling
 h:sat-petiuta-comuna-bunesti-raion-falticeni,siruta:147483,absorbed,merged into it
@@ -1182,6 +1216,7 @@ h:sat-pidecauti-comuna-pidecauti-judet-cernauti,katottg:UA73060390050010789,same
 h:sat-pietrisu-comuna-costesti-raion-targu-frumos,siruta:95541,absorbed,merged into it
 h:sat-pincota-comuna-harau-raion-ilia,siruta:89810,absorbed,merged into it
 h:sat-pipa-poeni-comuna-nuseni-raion-beclean,siruta:34084,absorbed,merged into it
+h:sat-pipera-comuna-cetatea-voluntareasca-raion-1-mai,rohgis:001700,same,name
 h:sat-pirciu-comuna-arada-raion-campeni,siruta:4874,same,renamed
 h:sat-piriu-asodului-comuna-tulghes-raion-gheorgheni,siruta:86142,absorbed,merged into it
 h:sat-pirli-dangilar-comuna-sahinlar-judet-durostor,ekatte:17590,absorbed,merged into it
@@ -1198,6 +1233,7 @@ h:sat-piticu-comuna-bumbesti-piticu-raion-novaci,siruta:79371,absorbed,merged in
 h:sat-pitigaia-comuna-piscani-judet-muscel,rohgis:003224,absorbed,part
 h:sat-pitracli-comuna-bosna-judet-durostor,ekatte:03017,same,renamed
 h:sat-pitulicea-cafurita-comuna-glodeanu-sarat-judet-buzau,siruta:46901,same,by hand
+h:sat-piua-petrei-comuna-piua-petrei-raion-fetesti,rohgis:001589,same,name
 h:sat-ploca-comuna-sichevita-raion-moldova-noua,siruta:54029,absorbed,merged into it
 h:sat-plopana-targ-comuna-plopana-judet-tutova,siruta:24436,absorbed,part of it
 h:sat-plopeni-comuna-baccealia-judet-tighina,cuatm:2710003,same,by hand
@@ -1210,9 +1246,11 @@ h:sat-podeni-comuna-comanesti-judet-bacau,siruta:20849,same,spelling
 h:sat-podgoria-comuna-copou-judet-iasi,rohgis:007154,same,longer name
 h:sat-podul-greci-comuna-greaca-judet-ilfov,siruta:103498,same,spelling
 h:sat-poenari-comuna-manastireni-raion-botosani,siruta:39578,absorbed,merged into it
+h:sat-poenesti-minastire-comuna-poenesti-raion-vaslui,siruta:165345,same,renamed
 h:sat-poenestii-ghiga-comuna-poenesti-judet-vaslui,rohgis:008030,same,spelling
 h:sat-poeni-comuna-aninoasa-raion-filiasi,siruta:78659,absorbed,merged into it
 h:sat-poeni-comuna-poeni-judet-suceava,siruta:150640,same,longer name
+h:sat-poenita-comuna-petrosani-raion-adamclisi,rohgis:009689,same,other name
 h:sat-poenita-comuna-sulita-raion-botosani,siruta:39104,absorbed,merged into it
 h:sat-poiana-alexe-comuna-rediu-puscasi-judet-vaslui,siruta:164623,same,spelling
 h:sat-poiana-comuna-gugesti-raion-focsani,siruta:176310,absorbed,merged into it
@@ -1241,6 +1279,7 @@ h:sat-porcescu-comuna-breaza-raion-campulung,siruta:147223,same,renamed
 h:sat-porcesti-comuna-porcesti-raion-reghin,siruta:115940,same,renamed
 h:sat-posada-comuna-cavadinesti-raion-beresti,siruta:75873,absorbed,merged into it
 h:sat-posta-comuna-pietrosele-judet-buzau,siruta:48496,absorbed,merged
+h:sat-posta-comuna-posta-raion-buzau,siruta:48780,same,renamed
 h:sat-posta-lazarescu-comuna-odobesti-raion-titu,h:sat-posta-lazarescu-comuna-tomsani-judet-dambovita,same,one id for 1931 and 1956
 h:sat-poteca-comuna-burdusaci-raion-zeletin,siruta:24882,absorbed,merged into it
 h:sat-prajesti-stanesti-comuna-magiresti-judet-bacau,siruta:23403,same,two villages on one line
@@ -1329,6 +1368,7 @@ h:sat-reziler-comuna-ilanlac-judet-caliacra,ekatte:23769,absorbed,merged into it
 h:sat-rimna-comuna-petreanu-raion-focsani,siruta:177325,absorbed,merged into it
 h:sat-ripa-de-lupoaia-comuna-zegujani-raion-baia-de-arama,siruta:78230,same,by hand
 h:sat-ripa-de-zegujani-comuna-zegujani-raion-baia-de-arama,siruta:78230,absorbed,merged into it
+h:sat-ripiceni-fabrica-comuna-ripiceni-raion-trusesti,siruta:38740,same,renamed
 h:sat-risca-peste-vale-comuna-rasca-raion-falticeni,siruta:150123,absorbed,merged into it
 h:sat-roadas-comuna-roadas-judet-tarnava-mare,siruta:40740,same,spelling
 h:sat-roana-comuna-roana-judet-odorhei,siruta:116849,same,spelling
@@ -1377,6 +1417,7 @@ h:sat-sanmartinul-sarb-comuna-sanmartinul-sarb-judet-timis-torontal,siruta:15809
 h:sat-sara-mese-comuna-sara-mese-judet-caliacra,ekatte:17275,same,renamed
 h:sat-sara-musa-comuna-caramanla-judet-caliacra,ekatte:67550,same,renamed
 h:sat-saramamut-comuna-ceamurlia-judet-caliacra,ekatte:00374,same,renamed
+h:sat-sarata-greaca-comuna-draguseni-raion-saveni,siruta:37208,same,renamed
 h:sat-saratenil-de-sus-comuna-schineni-judet-tutova,siruta:165023,absorbed,part of it
 h:sat-saratica-comuna-dochia-raion-piatra-neamt,siruta:122720,absorbed,merged into it
 h:sat-saratica-noua-comuna-ceaga-judet-tighina,katottg:UA51060050230039207,same,renamed
@@ -1399,6 +1440,8 @@ h:sat-satu-nou-comuna-posta-raion-buzau,siruta:48815,absorbed,merged into it
 h:sat-satu-rau-comuna-satu-rau-judet-arad,siruta:10248,same,renamed
 h:sat-satu-vechi-comuna-satu-vechi-judet-durostor,ekatte:69078,same,hint
 h:sat-saturau-comuna-saturau-raion-gurahont,siruta:10248,same,renamed
+h:sat-sauna-comuna-somova-judet-tulcea,rohgis:009931,same,spelling
+h:sat-scaeni-comuna-scaeni-raion-ploiesti,rohgis:001270,same,name
 h:sat-schinoasa-comuna-gura-galbena-judet-tighina,cuatm:2922002,same,by hand
 h:sat-schinoasa-noua-comuna-isirlia-noua-judet-tighina,cuatm:1214000,absorbed,merged into it
 h:sat-schitu-comuna-ploscuteni-raion-adjud,siruta:176490,absorbed,merged into it
@@ -1418,9 +1461,11 @@ h:sat-selghi-bugeac-comuna-ralman-asiclar-judet-durostor,ekatte:53494,absorbed,m
 h:sat-selim-cuius-comuna-preselenti-judet-caliacra,ekatte:38217,same,renamed
 h:sat-semizali-comuna-opancea-judet-caliacra,ekatte:23128,absorbed,merged into it
 h:sat-senova-comuna-senova-judet-durostor,ekatte:70682,same,spelling
+h:sat-serban-raducanu-comuna-cioara-doicesti-raion-calmatui,siruta:42833,absorbed,merged into it
 h:sat-serban-voda-comuna-dofteana-raion-targu-ocna,siruta:22451,same,by hand
 h:sat-serbanesti-comuna-lupsa-raion-campeni,siruta:5434,absorbed,merged into it
 h:sat-serbesti-comuna-costisa-judet-neamt,rohgis:007593,same,spelling
+h:sat-serbesti-comuna-stefan-cel-mare-raion-piatra-neamt,siruta:124420,same,renamed
 h:sat-sergheavca-bai-comuna-saba-colonie-judet-cetatea-alba,katottg:UA51040070040037737,same,longer name
 h:sat-serghiesti-comuna-drochia-judet-soroca,cuatm:3628001,same,by hand
 h:sat-serpesti-comuna-ploscos-raion-turda,siruta:59005,absorbed,merged into it
@@ -1514,6 +1559,7 @@ h:sat-stodolna-comuna-izvoare-judet-orhei,cuatm:6719000,absorbed,merged into it
 h:sat-stoienesti-comuna-tiganca-judet-cahul,cuatm:2131000,same,by hand
 h:sat-stolmaia-comuna-rezina-judet-orhei,cuatm:6701003,same,by hand
 h:sat-stolojani-jiu-comuna-turceni-raion-filiasi,siruta:82626,absorbed,merged into it
+h:sat-strachina-comuna-sendriceni-raion-dorohoi,rohgis:006442,same,spelling
 h:sat-stramba-comuna-stramba-judet-balti,cuatm:7131000,absorbed,merged into it
 h:sat-straminoasa-de-sus-comuna-plopana-raion-bacau,siruta:24506,absorbed,merged into it
 h:sat-strateni-comuna-tisau-judet-buzau,siruta:49732,same,spelling
@@ -1531,6 +1577,7 @@ h:sat-sub-piatra-comuna-lupsa-raion-campeni,siruta:5416,absorbed,merged into it
 h:sat-sub-pogara-comuna-cornereva-raion-orsova,siruta:52482,absorbed,merged into it
 h:sat-sucuiugiuc-comuna-baharchioi-judet-durostor,ekatte:12721,same,renamed
 h:sat-suharu-ilov-comuna-ciovarnasani-judet-mehedinti,siruta:111202,same,spelling
+h:sat-suica-de-sus-comuna-tatulesti-raion-vedea,siruta:128846,absorbed,merged into it
 h:sat-suiuciuc-comuna-suiuciuc-judet-durostor,ekatte:11764,same,renamed
 h:sat-suiuciucul-turcesc-comuna-mihaileni-judet-caliacra,ekatte:72693,same,renamed
 h:sat-suliman-faca-comuna-vulturesti-judet-caliacra,ekatte:69643,same,renamed
@@ -1555,6 +1602,7 @@ h:sat-talpa-lefesti-comuna-talpa-raion-olteni,h:sat-talpa-lefesti-comuna-talpa-b
 h:sat-talpeni-netoti-comuna-bratasani-raion-olteni,h:sat-talpeni-netoti-comuna-bratasani-judet-teleorman,same,one id for 1931 and 1956
 h:sat-tambola-comuna-marandeni-judet-balti,cuatm:7433000,same,by hand
 h:sat-tandarei-comuna-tandarei-judet-ialomita,siruta:92774,same,spelling
+h:sat-tandarei-gara-comuna-tandarei-raion-fetesti,siruta:92774,absorbed,merged into it
 h:sat-tanti-comuna-draganesti-judet-baia,siruta:121992,same,spelling
 h:sat-tapa-comuna-calu-raion-piatra-neamt,siruta:123497,same,renamed
 h:sat-tapaesti-comuna-crapaturile-judet-valcea,siruta:173926,same,spelling
@@ -1598,6 +1646,7 @@ h:sat-tircanesti-comuna-scarisoara-raion-lunca-vascaului,siruta:7339,same,spelli
 h:sat-tircov-izvor-comuna-cojanu-raion-buzau,siruta:45129,absorbed,merged into it
 h:sat-titu-comuna-corbita-raion-zeletin,siruta:175867,same,spelling
 h:sat-titu-maiorescu-comuna-opancea-judet-caliacra,ekatte:22988,same,renamed
+h:sat-titu-tirg-comuna-titu-raion-titu,rohgis:002485,same,by hand
 h:sat-toccilar-comuna-aiorman-judet-caliacra,ekatte:66946,same,renamed
 h:sat-tocita-raducani-comuna-razesi-judet-cahul,cuatm:5729000,same,by hand
 h:sat-tocmachioi-comuna-siniru-nou-judet-durostor,ekatte:81712,same,renamed
@@ -1633,6 +1682,7 @@ h:sat-tufa-costieni-comuna-mihailesti-raion-domnesti,siruta:104145,absorbed,merg
 h:sat-tufeni-din-deal-comuna-tufeni-din-vale-raion-potcoava,siruta:129594,absorbed,merged into it
 h:sat-tughesu-comuna-domnesti-judet-ilfov,siruta:102598,same,spelling
 h:sat-tunel-comuna-magura-ilvei-raion-nasaud,siruta:33756,absorbed,merged into it
+h:sat-turbatu-comuna-turbatu-raion-giurgiu,siruta:102927,same,renamed
 h:sat-turcesti-comuna-salciua-raion-campeni,siruta:6985,absorbed,merged into it
 h:sat-turcsmil-comuna-turcsmil-judet-durostor,ekatte:51956,same,renamed
 h:sat-tureatca-culiceni-comuna-tureatca-judet-dorohoi,katottg:UA73060130050080939,same,two villages on one line
@@ -1642,6 +1692,7 @@ h:sat-tusnad-bai-comuna-tusnad-bai-raion-ciuc,siruta:83437,same,other name
 h:sat-tuzora-comuna-calarasi-sat-judet-lapusna,cuatm:2532000,same,by hand
 h:sat-tvardita-noua-comuna-vozneseni-judet-tighina,katottg:UA51060050080097464,same,renamed
 h:sat-udresti-zamfiresti-comuna-drogu-judet-ramnicu-sarat,siruta:43233,same,spelling
+h:sat-uesti-comuna-uesti-raion-videle,siruta:101449,same,spelling
 h:sat-uisentes-comuna-uisentes-judet-timis-torontal,siruta:155270,same,other name
 h:sat-ulareasa-comuna-stoina-raion-amaradia,siruta:82323,absorbed,merged into it
 h:sat-uliesti-dambovita-comuna-uliesti-judet-dambovita,siruta:68985,absorbed,part of it
@@ -1652,6 +1703,7 @@ h:sat-ungheni-comuna-sarbii-magura-raion-potcoava,siruta:127929,absorbed,merged 
 h:sat-unguras-comuna-unguras-judet-salaj,siruta:142435,same,other name
 h:sat-ungureni-comuna-fantanele-raion-mizil,siruta:133287,absorbed,merged into it
 h:sat-ungureni-comuna-vagiulesti-raion-strehaia,siruta:82788,absorbed,merged into it
+h:sat-urdesti-sat-comuna-gagesti-raion-murgeni,rohgis:008963,same,name
 h:sat-urisov-comuna-urisov-judet-somes,siruta:56764,same,spelling
 h:sat-ursciu-comuna-visinesti-raion-pucioasa,siruta:69438,same,spelling
 h:sat-urvis-beliu-comuna-urvis-beliu-judet-bihor,siruta:11290,same,spelling
@@ -1696,6 +1748,7 @@ h:sat-valea-mare-comuna-sichevita-raion-moldova-noua,siruta:53906,absorbed,merge
 h:sat-valea-mica-comuna-sichevita-raion-moldova-noua,siruta:53906,absorbed,merged into it
 h:sat-valea-mijlocie-comuna-cristolt-raion-jibou,siruta:140789,absorbed,merged into it
 h:sat-valea-mitei-comuna-ciocani-raion-barlad,siruta:165318,absorbed,merged into it
+h:sat-valea-muscelului-comuna-valea-muscelului-raion-cislau,siruta:48414,same,by hand
 h:sat-valea-neagra-de-jos-comuna-valea-neagra-de-jos-raion-lunca-vascaului,siruta:30835,same,renamed
 h:sat-valea-neagului-comuna-budeasa-judet-arges,rohgis:003669,same,spelling
 h:sat-valea-opriseni-comuna-ploscos-raion-turda,siruta:59005,absorbed,merged into it
@@ -1716,6 +1769,7 @@ h:sat-valea-serpilor-comuna-telesti-raion-targu-jiu,siruta:82421,absorbed,merged
 h:sat-valea-singatinului-comuna-apoldu-de-jos-raion-sebes,siruta:143940,absorbed,merged into it
 h:sat-valea-stejarului-comuna-stanciova-raion-timisoara,siruta:158387,absorbed,merged into it
 h:sat-valea-sulitei-comuna-racovita-raion-ramnicu-valcea,siruta:167810,absorbed,merged into it
+h:sat-valea-tapului-comuna-tudor-vladimirescu-raion-adamclisi,rohgis:009813,same,other name
 h:sat-valea-tinoasa-comuna-ceanu-mare-raion-turda,siruta:56960,absorbed,merged into it
 h:sat-valea-ungurului-comuna-plopis-raion-simleu,siruta:142355,same,renamed
 h:sat-valea-uzului-comuna-sanmartin-raion-ciuc,siruta:85831,same,name
@@ -1762,6 +1816,7 @@ h:sat-vilcelele-rele-comuna-bretea-romana-raion-hateg,siruta:88751,same,renamed
 h:sat-vinesti-comuna-savarsin-raion-lipova,h:sat-vinesti-comuna-vinesti-judet-arad,same,one id for 1931 and 1956
 h:sat-vintileanca-comuna-vintileanca-judet-cernauti,katottg:UA73060290030095550,same,by hand
 h:sat-vintilesti-comuna-bordei-verde-raion-calmatui,siruta:42922,absorbed,merged into it
+h:sat-virciorova-comuna-varciorova-raion-turnu-severin,rohgis:005876,same,name
 h:sat-virsi-comuna-bistra-raion-campeni,siruta:3360,same,by hand
 h:sat-virtej-comuna-barcani-raion-codlea,siruta:63642,absorbed,merged into it
 h:sat-vischioi-comuna-vischioi-judet-durostor,ekatte:78118,same,renamed
@@ -1796,6 +1851,7 @@ h:sat-zarlincior-comuna-zarlincior-judet-severin,siruta:54715,same,spelling
 h:sat-zastanca-ii-a-comuna-ocolina-judet-soroca,cuatm:7842000,same,by hand
 h:sat-zatna-comuna-marasu-raion-harsova,siruta:43509,absorbed,merged into it
 h:sat-zaviniace-comuna-zaviniace-judet-cernauti,katottg:UA73060310020074527,same,spelling
+h:sat-zberoaia-noua-comuna-gorban-raion-husi,siruta:97232,same,renamed
 h:sat-zeletinu-de-jos-comuna-podu-turcului-raion-zeletin,siruta:24533,absorbed,merged into it
 h:sat-zgma-comuna-zgurita-judet-soroca,cuatm:3636000,absorbed,merged into it
 h:sat-zidari-comuna-izvoarele-raion-slatina,siruta:127402,absorbed,merged into it

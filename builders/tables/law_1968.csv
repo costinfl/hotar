@@ -4721,7 +4721,7 @@ Constanța,Albești,commune,,Coroana,siruta:60972,name
 Constanța,Albești,commune,,Cotu Văii,siruta:60981,name
 Constanța,Albești,commune,,Vîrtop,siruta:60990,name
 Constanța,Aliman,commune,,Aliman,siruta:61014,name
-Constanța,Aliman,commune,,Adîncata,h:sat-adincata-comuna-aliman-raion-adamclisi,1956
+Constanța,Aliman,commune,,Adîncata,rohgis:009762,1904
 Constanța,Aliman,commune,,Dunăreni,siruta:61032,name
 Constanța,Aliman,commune,,Floriile,siruta:61041,name
 Constanța,Aliman,commune,,Vlahii,siruta:61050,name
@@ -4729,7 +4729,7 @@ Constanța,Băneasa,commune,,Băneasa,siruta:61078,name
 Constanța,Băneasa,commune,,Făurei,siruta:61087,name
 Constanța,Băneasa,commune,,Negureni,siruta:61096,name
 Constanța,Băneasa,commune,,Tudor Vladimirescu,siruta:61103,name
-Constanța,Băneasa,commune,,Valea Țapului,h:sat-valea-tapului-comuna-tudor-vladimirescu-raion-adamclisi,1956
+Constanța,Băneasa,commune,,Valea Țapului,rohgis:009813,1904
 Constanța,Castelu,commune,,Castelu,siruta:61130,name
 Constanța,Castelu,commune,,Cuza Vodă,siruta:61149,name
 Constanța,Castelu,commune,,Nisipari,siruta:61158,name
@@ -4777,7 +4777,7 @@ Constanța,Cumpana,commune,,Straja,siruta:61666,name
 Constanța,Deleni,commune,,Deleni,siruta:61684,name
 Constanța,Deleni,commune,,Petroșani,siruta:61693,name
 Constanța,Deleni,commune,,Pietreni,siruta:61700,name
-Constanța,Deleni,commune,,Poienița,,
+Constanța,Deleni,commune,,Poienița,rohgis:009689,1904
 Constanța,Deleni,commune,,Șipotele,siruta:61728,name
 Constanța,Dobromir,commune,,Dobromir,siruta:61746,name
 Constanța,Dobromir,commune,,Cetatea,siruta:61755,name
@@ -4800,7 +4800,7 @@ Constanța,Independența,commune,,Tufani,siruta:61942,name
 Constanța,Ion Corvin,commune,,Ion Corvin,siruta:61960,name
 Constanța,Ion Corvin,commune,,Brebeni,siruta:61979,name
 Constanța,Ion Corvin,commune,,Crîngu,siruta:61988,name
-Constanța,Ion Corvin,commune,,Mircești,h:sat-mircesti-comuna-ion-corvin-raion-adamclisi,1956
+Constanța,Ion Corvin,commune,,Mircești,rohgis:009798,1904
 Constanța,Ion Corvin,commune,,Rariștea,siruta:62002,name
 Constanța,Ion Corvin,commune,,Viile,siruta:62011,name
 Constanța,Istria,commune,,Istria,siruta:62039,name
@@ -4868,7 +4868,7 @@ Constanța,Poarta Albă,commune,,Nazarcea,siruta:62789,name
 Constanța,Rasova,commune,,Rasova,siruta:62805,name
 Constanța,Rasova,commune,,Cochirleni,siruta:62814,name
 Constanța,Saraiu,commune,,Saraiu,siruta:62832,name
-Constanța,Saraiu,commune,,Albina,h:sat-albina-comuna-saraiu-raion-harsova,1956
+Constanța,Saraiu,commune,,Albina,rohgis:009682,1904
 Constanța,Saraiu,commune,,Dulgheru,siruta:62850,spelling
 Constanța,Saraiu,commune,,Stejaru,siruta:62869,name
 Constanța,Săcele,commune,,Săcele,siruta:62887,name
@@ -7207,7 +7207,7 @@ Ialomița,Făcăeni,commune,,Progresu,siruta:93593,name
 Ialomița,Gheorghe Doja,commune,,Gheorghe Doja,siruta:93619,name
 Ialomița,Gheorghe Lazăr,commune,,Gheorghe Lazăr,siruta:93637,name
 Ialomița,Giurgeni,commune,,Giurgeni,siruta:93655,name
-Ialomița,Giurgeni,commune,,Piua Petrii,h:sat-piua-petrei-comuna-piua-petrei-raion-fetesti,1956
+Ialomița,Giurgeni,commune,,Piua Petrii,rohgis:001589,1904
 Ialomița,Giurgeni,commune,,Răchitoasa,h:sat-rachitoasa-comuna-rachitoasa-raion-fetesti,1956
 Ialomița,Grădiștea,commune,,Grădiștea,siruta:93673,name
 Ialomița,Grădiștea,commune,,Bogata,siruta:93682,name
@@ -8396,7 +8396,7 @@ Mehedinți,Turnu Severin,municipality,,Ada-Kaleh,h:sat-ada-kaleh-comuna-ada-kale
 Mehedinți,Turnu Severin,municipality,,Gura Văii,siruta:109791,name
 Mehedinți,Turnu Severin,municipality,,Dudașu Schelei,siruta:109808,name
 Mehedinți,Turnu Severin,municipality,,Schela Cladovei,siruta:109817,name
-Mehedinți,Turnu Severin,municipality,,Vîrciorova,h:sat-virciorova-comuna-varciorova-raion-turnu-severin,1956
+Mehedinți,Turnu Severin,municipality,,Vîrciorova,rohgis:005876,1904
 Mehedinți,Șimian,suburban,Turnu Severin,Șimian,siruta:109835,name
 Mehedinți,Șimian,suburban,Turnu Severin,Cerneți,siruta:109844,name
 Mehedinți,Șimian,suburban,Turnu Severin,Dedovița Nouă,siruta:109853,name

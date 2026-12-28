@@ -154,7 +154,7 @@ Five more were corrected after [issue 1](https://github.com/costinfl/hotar/issue
 of Lisa, *Brusturi* (Bihor) that of a hamlet of Finiș first listed in 1956 (Suciu), and *Văcărești* (Gostinari, Ilfov) that of the one at Bucharest; it and
 *Gostinari Belu*, open until then, are the two villages of that commune in the dictionary of 1898-1902.
 
-648 places have no match now. 167 of them are explained (121 merged, mostly into another commune, 46 deserted). Most of the others are hamlets, estates and stations, many of them in Bessarabia.
+648 places have no match now. 168 of them are explained (122 merged, mostly into another commune, 46 deserted). Most of the others are hamlets, estates and stations, many of them in Bessarabia.
 
 ### Checked against the printed totals
 For 60 of the 71 counties the communes and villages equal the "Recapitulație". For the others the rows were counted again on the scan, and they

@@ -59,12 +59,12 @@ test("every place has a chain to the state, in one commune unless it is several 
     if (claims.length > 1) { twice++; assert.ok(claims.every((c) => /^Part of it/.test(c.note)), id); }
     for (let at = claims[0].parent, n = 0; at !== "h:rpr"; at = up.get(at)[0].parent) assert.ok(++n < 5, id);
   }
-  assert.ok(places === 14147 && twice < 5, `${places} ${twice}`);
+  assert.ok(places === 14139 && twice < 5, `${places} ${twice}`);
 });
 
 test("a place that is not found today keeps the name of the census, and can be searched", () => {
   const gone = file.entities.filter((e) => e.level === "village" && e.id.startsWith("h:sat-"));
-  assert.ok(gone.length === 173, String(gone.length));
+  assert.ok(gone.length === 118, String(gone.length));
   const find = searcher(all.entities.filter((e) => e.level === "village"));
   const one = gone.find((e) => e.names[0].name === "Gogan-Varolea");
   assert.ok(find("Gogan-Varolea", 10).some((r) => r.entity.id === one.id));
@@ -106,4 +106,15 @@ test("places of 1956 found with Suciu's dictionary: under today's village, or li
   assert.equal(ids.length, rows, "every row of joined_1956.csv is a link");
   assert.deepEqual(joined.get("h:sat-tufari-comuna-jupalnic-raion-orsova"), ["Orșova", "Romanian Wikipedia, Orșova"]);
   assert.match(joined.get("h:sat-podgoria-comuna-osorheiu-raion-oradea")[1], /^Suciu II/);
+});
+
+test("places of 1956 found with the official lists: two villages that exchanged names keep apart", () => {
+  const table = readFileSync(new URL("../builders/tables/census_1956.csv", import.meta.url), "utf8").trim().split(/\r?\n/).map((l) => l.split(","));
+  const row = (commune, village) => table.find((l) => l[2] === commune && l[4] === village).slice(6);
+  assert.deepEqual(row("Ripiceni", "Ripiceni-Fabrică"), ["siruta:38740", "renamed"]);                // Ripiceni today
+  assert.deepEqual(row("Ripiceni", "Ripiceni"), ["siruta:38795", "renamed"]);                        // Ripicenii Vechi
+  assert.deepEqual(row("Cetatea-Voluntărească", "Cetatea"), ["siruta:179560", "renamed"]);           // Voluntari, not Cetatea of Giurgiu
+  assert.deepEqual(row("Turbatu", "Turbatu"), ["siruta:102927", "renamed"]);                         // that one
+  assert.deepEqual(row("Ion Corvin", "Mircești"), ["rohgis:009798", "other name"]);                  // Demircea in 1904
+  assert.deepEqual(row("Dropia", "Dropia"), ["", "deserted"]);
 });

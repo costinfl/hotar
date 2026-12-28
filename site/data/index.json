@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T20:22:37Z",
+ "generated_at": "2026-12-28T00:07:25Z",
  "links": "links.json",
  "periods": [
   {
@@ -290,7 +290,7 @@
   {
    "path": "census/1956.json",
    "what": "units",
-   "bytes": 1922796,
+   "bytes": 1918496,
    "sources": [
     "census1956"
    ]
@@ -298,7 +298,7 @@
   {
    "path": "tablou/1931.json",
    "what": "units",
-   "bytes": 3576766,
+   "bytes": 3575465,
    "sources": [
     "tablou1931"
    ]
@@ -306,7 +306,7 @@
   {
    "path": "rowiki/1950.json",
    "what": "units",
-   "bytes": 773070,
+   "bytes": 773285,
    "sources": [
     "rowiki1950"
    ]
@@ -314,7 +314,7 @@
   {
    "path": "law/1968.json",
    "what": "units",
-   "bytes": 1486249,
+   "bytes": 1484931,
    "sources": [
     "law1968"
    ]
