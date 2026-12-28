@@ -1,0 +1,13 @@
+{"format":1,
+"sources":{"decree287_1977":{"title":"Decretul Consiliului de Stat nr. 287/1977, as told by the newspaper Clopotul (Botoșani) nr. 4323/1977, p. 3; its day, 20 August 1977, from D. and E. Ghinea, Localitățile din România, Editura Enciclopedică 2000","url":"https://lege5.ro/Gratuit/he3danjs/legea-nr-58-1977-pentru-aprobarea-decretului-consiliului-de-stat-nr-287-1977-pentru-modificarea-anexei-la-legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romani","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Only which village was in which commune, town and county was transcribed; misread letters corrected; places matched to today's by name and position."}},
+"entities":[
+{"id":"h:comuna-flamanzi-judet-botosani","level":"commune","type":"comună","names":[{"name":"Flămânzi","lang":"ro","src":["decree287_1977"]}],"skips":["district"]},
+{"id":"h:comuna-nicolae-balcescu-judet-botosani","level":"commune","type":"comună","names":[{"name":"Nicolae Bălcescu","lang":"ro","src":["decree287_1977"]}],"skips":["district"]},
+{"id":"h:judet-botosani","level":"county","type":"județ","names":[{"name":"Botoșani","lang":"ro","src":["decree287_1977"]}]},
+{"id":"rohgis:006654","level":"village","type":"sat","names":[{"name":"Cordun","lang":"ro","src":["decree287_1977"]}]}
+],
+"claims":[
+{"child":["siruta:38410","siruta:38438","siruta:38447"],"parent":"h:comuna-flamanzi-judet-botosani","from":"1977-08-20","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1977-08-21..1981-07-27","src":["decree287_1977"]},
+{"child":["rohgis:006654"],"parent":"h:comuna-flamanzi-judet-botosani","from":"1977-08-19","fromAttested":true,"to":"1977-08-20","src":["decree287_1977"]},
+{"child":["rohgis:006659"],"parent":"h:comuna-nicolae-balcescu-judet-botosani","from":"1977-08-19","fromAttested":true,"to":"1977-08-20","src":["decree287_1977"]}
+]}

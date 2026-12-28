@@ -83,26 +83,30 @@ one file for each decree, `site/data/law/decree-<number>-<year>.json`. The old u
 | 194/1974 | 18 October 1974 | Cluj is called Cluj-Napoca (title and date) |
 | 132/1975 | 11 November 1975 | Murfatlar is called Basarabi (title and date) |
 | 310/1976 | 9 September 1976 | Bădeuți is called Emil Bodnaraș (title and date) |
+| 233/1977 | 26 July 1977 | Boanca (Fundulea), Săruleștii de Jos (Sărulești) and Vărbilău (Sinești) abolished |
+| 287/1977 | 20 August 1977 | the commune Nicolae Bălcescu (Botoșani) joined Flămînzi, Cordun joined the village Flămînzi and Bosînceni the village Nicolae Bălcescu |
 | 393/1977 | 29 October 1977 | 25 places abolished: under the Iron Gates lake, in the Bărăgan and in Dobrogea; Plavișevița is called Dubova |
 | 281/1979, 282/1979 | 1 July 1979 | eight county seats, and Făgăraș, become municipalities (published on 1 August) |
 | 15/1981 | 23 January 1981 | the counties Ilfov and Ialomița became Giurgiu, Ialomița and Călărași; Sectorul agricol Ilfov under Bucharest; seven communes to Dîmbovița; its annex was compared with the list of July 1981 village by village |
 | 60/1981 | 24 March 1981 | Nicolae Bălcescu (Călărași) is called Alexandru Odobescu |
 
-All are imported. They were found in the contents of the bulletins on [lege5.ro](https://lege5.ro/MonitorOficial), read issue by issue; the day is the one of the bulletin,
-unless the decree names another. `builders/tables/decrees_abolished.csv` has the villages that 393/1977 abolished without joining them to another;
+All are imported. Those of 1977 before 393 are not in the contents on lege5.ro; the text of 233 is in Buletinul Oficial, partea I, nr. 75, page 2. For 287 there is only a report of its
+content, in the newspaper *Clopotul* (Botoșani) nr. 4323/1977, page 3; the day comes from D. and E. Ghinea, *Localitățile din România. Dicționar* (Editura Enciclopedică, 2000), which
+gives 26 July 1977 for 233 as well, the day of its bulletin. Laws 48 and 58/1977 approved them. The others were found in the contents of the bulletins on [lege5.ro](https://lege5.ro/MonitorOficial), read issue by issue; the day is the one of the bulletin,
+unless the decree names another. `builders/tables/decrees_abolished.csv` has the villages that 233, 287 and 393/1977 abolished;
 the decree shows them in their commune until the day before.
 
 Decree 42/1971 moved the seat of Drînceni to Ghermănești and 54/1978 that of Vultureni (Bacău) to Vultureni: seats are not in the data, so they change nothing here.
 
-**Text still missing**: 233/1977, 287/1977 and 89/1980 also changed the annex. Between the two lists these have no act yet: Nicolae Bălcescu (Botoșani),
-now in Flămînzi; Toporu, from Teleorman to Ilfov; Bujoi, Cordun, Bosînceni, Dudescu, Brebu, Boanca, Săruleștii de Jos, Vărbilău and Deleni (Ion Creangă),
-gone by 1981; and 14 villages that only the list of 1981 has.
+**Text still missing**: 89/1980 (Buletinul Oficial 24 of 25 March 1980, approved by law 20/1980) also changed the annex. Between the two lists these have no act yet: Bujoi (Bogați), Dudescu (Zăvoaia),
+Brebu (Movila Banului) and Deleni (Ion Creangă), gone by 1981; and 14 villages that only the list of 1981 has. Ghinea's dictionary does not say when Bujoi and Dudescu, villages today again, came or went.
 
-What the annex of 1981 shows besides: the commune Alexandru Odobescu was still called Nicolae Bălcescu in January 1981, so Călărași had two communes of that name for two months. Toporu was in Teleorman
-in 1968 and is in the annex under Giurgiu, but the decree divides only Ilfov and Ialomița, so it had moved earlier: a gap until then.
+What the annex of 1981 shows besides: the commune Alexandru Odobescu was still called Nicolae Bălcescu in January 1981, so Călărași had two communes of that name for two months. Toporu went from Teleorman
+to Giurgiu with decree 15/1981: its annex has the commune under Giurgiu, and Ghinea says it was in Teleorman until that day.
 
 legislatie.just.ro and cdep.ro, which list the acts that changed law 2/1968, did not answer on 27 and 28 December 2026.
-After July 1981: decrees 263, 320 and 366/1981, 368/1985, 209/1986.
+After July 1981: decrees 263, 320 and 366/1981, 115 and 408/1982, 368/1985, 209/1986, 279/1988, decree-law 38/1990 and about 180 laws since 1993. The consolidated text on Lege5
+(a subscriber's copy, read but not kept here) names the act and its day under each table that it changed.
 
 ## Not found
 - The first edition, of 17 February 1968 (Buletinul Oficial 17). Its list of abolished villages is in use already ([sources-1950-1968.md](sources-1950-1968.md)).

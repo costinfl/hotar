@@ -1489,7 +1489,7 @@ Baia-Mare,Tășnad,Tășnad,village,Moara-Banfi,77,siruta:136704,renamed
 Baia-Mare,Tășnad,Tășnad,village,Rațiu,77,siruta:136688,name
 Baia-Mare,Tășnad,Tășnad,village,Sărăuad,77,siruta:136697,name
 Baia-Mare,Tășnad,Tășnad,village,Tășnad,77,siruta:136651,name
-Baia-Mare,Tășnad,Tășnad,village,Tășnadu-Nou,77,,
+Baia-Mare,Tășnad,Tășnad,village,Tășnadu-Nou,77,,merged
 Baia-Mare,Tășnad,Acîș,village,Acîș,77,siruta:136722,name
 Baia-Mare,Tășnad,Acîș,village,Mihăeni,77,siruta:136740,name
 Baia-Mare,Tășnad,Acîș,village,Unimăt,77,siruta:136759,name
@@ -1930,7 +1930,7 @@ București,Lehliu,Răsvani,village,Valea-Seacă,82,siruta:93922,name
 București,Lehliu,Sălcioara,village,Dibești,82,,deserted
 București,Lehliu,Sălcioara,village,Rași,82,siruta:94367,name
 București,Lehliu,Sălcioara,village,Sălcioara,82,siruta:94349,name
-București,Lehliu,Siliștea,village,Milotina,82,,
+București,Lehliu,Siliștea,village,Milotina,82,,merged
 București,Lehliu,Siliștea,village,Siliștea,82,siruta:105758,name
 București,Lehliu,Ștefănești,village,Cair,82,siruta:103817,other name
 București,Lehliu,Ștefănești,village,Odaia-Protopopului,82,siruta:103835,other name
@@ -3847,7 +3847,7 @@ Cluj,Năsăud,Rebra,village,Rebra,99,siruta:34271,name
 Cluj,Năsăud,Rebrișoara,village,Gersa I,99,siruta:34306,name
 Cluj,Năsăud,Rebrișoara,village,Gersa II,99,siruta:34315,spelling
 Cluj,Năsăud,Rebrișoara,village,Gersa III,99,,merged
-Cluj,Năsăud,Rebrișoara,village,Gersa IV,99,,
+Cluj,Năsăud,Rebrișoara,village,Gersa IV,99,,merged
 Cluj,Năsăud,Rebrișoara,village,Poderei,99,siruta:34324,name
 Cluj,Năsăud,Rebrișoara,village,Rebrișoara,99,siruta:34299,spelling
 Cluj,Năsăud,Romuli,village,Dealu Ștefăniței,99,siruta:34388,spelling
@@ -6142,7 +6142,7 @@ Craiova,Turnu-Severin,Malovățu,village,Colibași,123,siruta:112691,name
 Craiova,Turnu-Severin,Malovățu,village,Lazu,123,siruta:112708,name
 Craiova,Turnu-Severin,Malovățu,village,Malovățu,123,siruta:112673,name
 Craiova,Turnu-Severin,Malovățu,village,Negrești,123,siruta:112717,name
-Craiova,Turnu-Severin,Malovățu,village,Pitulași,123,rohgis:005909,1904
+Craiova,Turnu-Severin,Malovățu,village,Pitulași,123,siruta:112726,renamed
 Craiova,Turnu-Severin,Malovățu,village,Puținei,123,siruta:112502,name
 Craiova,Turnu-Severin,Malovățu,village,Țigăreni,123,rohgis:005908,1904
 Craiova,Turnu-Severin,Malovățu,village,23 August,123,siruta:112735,name
@@ -6589,7 +6589,7 @@ Galați,Galați,Braniștea,village,Traian,128,siruta:75748,name
 Galați,Galați,Braniștea,village,Vasile Alecsandri,128,siruta:75757,name
 Galați,Galați,Filești,village,Cătușa,128,,merged
 Galați,Galați,Filești,village,Filești,128,rohgis:009502,1904
-Galați,Galați,Filești,village,Șoldana,128,,
+Galați,Galați,Filești,village,Șoldana,128,,merged
 Galați,Galați,Frumușița,village,Frumușița,128,siruta:76326,name
 Galați,Galați,Frumușița,village,Ijdileni,128,siruta:76335,spelling
 Galați,Galați,Frumușița,village,Tămăoani,128,siruta:76344,name
@@ -6684,7 +6684,7 @@ Galați,Măcin,Horia,village,Islam Geaferca,129,siruta:160555,spelling
 Galați,Măcin,Jijila,village,Jijila,129,siruta:160626,name
 Galați,Măcin,Luncavița,village,Luncavița,129,siruta:160699,name
 Galați,Măcin,Luncavița,village,Rachelu,129,siruta:160706,name
-Galați,Măcin,Mircea-Vodă,village,General Dragalina,129,,
+Galați,Măcin,Mircea-Vodă,village,General Dragalina,129,,merged
 Galați,Măcin,Mircea-Vodă,village,General Praporgescu,129,siruta:160145,name
 Galați,Măcin,Mircea-Vodă,village,Mircea-Vodă,129,siruta:160154,name
 Galați,Măcin,Ostrov,village,Frecăței,129,siruta:43126,name
@@ -7204,7 +7204,7 @@ Hunedoara,Hunedoara,Ghelar,village,Ghelar,134,siruta:86892,name
 Hunedoara,Hunedoara,Ghelar,village,Govăjdia,134,siruta:86909,name
 Hunedoara,Hunedoara,Ghelar,village,Plop,134,siruta:86918,name
 Hunedoara,Hunedoara,Ghelar,village,Ruda,134,siruta:86927,name
-Hunedoara,Hunedoara,Teliuc,village,Cerna,134,,
+Hunedoara,Hunedoara,Teliuc,village,Cerna,134,,merged
 Hunedoara,Hunedoara,Teliuc,village,Cinciș-Cerna,134,siruta:86954,by hand
 Hunedoara,Hunedoara,Teliuc,village,Lingina,134,siruta:86963,renamed
 Hunedoara,Hunedoara,Teliuc,village,Teliucu-Inferior,134,siruta:86945,name
@@ -8325,7 +8325,7 @@ Iași,Vaslui,Costești,village,Puntișeni,146,siruta:163182,name
 Iași,Vaslui,Costești,village,Rădești,146,siruta:163191,name
 Iași,Vaslui,Coșești,village,Coșca,145,siruta:164455,name
 Iași,Vaslui,Coșești,village,Coșești,145,siruta:164464,name
-Iași,Vaslui,Coșești,village,Fundătura-Coșca,145,,
+Iași,Vaslui,Coșești,village,Fundătura-Coșca,145,,merged
 Iași,Vaslui,Coșești,village,Valea-Oanei,146,siruta:164534,name
 Iași,Vaslui,Cozmești,village,Bălești,145,siruta:163404,name
 Iași,Vaslui,Cozmești,village,Cozmești,145,siruta:163413,name
@@ -10589,7 +10589,7 @@ Pitești,Topoloveni,Rîncăciov,village,Cîrstieni,167,siruta:15144,name
 Pitești,Topoloveni,Rîncăciov,village,Glodu,167,siruta:15153,name
 Pitești,Topoloveni,Rîncăciov,village,Rîncăciov,167,siruta:15180,name
 Pitești,Topoloveni,Rîncăciov,village,Rudarii-din-Deal,167,siruta:15215,other name
-Pitești,Topoloveni,Rîncăciov,village,Rudarii-din-Vale,167,,
+Pitești,Topoloveni,Rîncăciov,village,Rudarii-din-Vale,167,,merged
 Pitești,Topoloveni,Rîncăciov,village,Urlucea,167,siruta:15206,name
 Pitești,Topoloveni,Siliștea,village,Cireșu,167,siruta:15260,name
 Pitești,Topoloveni,Siliștea,village,Gruiu,167,siruta:15288,name

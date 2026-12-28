@@ -47,7 +47,7 @@ test("decree 15/1981: Ilfov and Ialomița were divided on 23 January 1981", () =
   const days = ["1981-01-22", "1981-01-23", "1981-01-24", "1981-07-27"], county = (id) => days.map((d) => at(id, d, "county"));
   assert.deepEqual(county("siruta:179560"), ["municipiu București?", "sector Ilfov", "sector Ilfov?", "sector Ilfov"], "Voluntari");
   assert.deepEqual(county("siruta:101573"), ["județ Ilfov?", "județ Dâmbovița", "județ Dâmbovița?", "județ Dâmbovița"], "Butimanu");
-  assert.deepEqual(county("siruta:154718"), ["", "județ Giurgiu", "județ Giurgiu?", "județ Giurgiu"], "Toporu, in Teleorman in 1968: no source says when it left");
+  assert.deepEqual(county("siruta:154718"), ["județ Teleorman?", "județ Giurgiu", "județ Giurgiu?", "județ Giurgiu"], "Toporu, in Teleorman until that day");
 });
 test("Gălățui: its commune was still called Nicolae Bălcescu in January 1981", () => {
   assert.deepEqual(["1975-01-01", "1981-01-23", "1981-03-01", "1981-07-27"].map((d) => at("siruta:94152", d, "commune")), ["comună Nicolae Bălcescu?", "comună Nicolae Bălcescu", "comună Nicolae Bălcescu?", "comună Alexandru Odobescu"]);
@@ -58,6 +58,15 @@ test("decrees of 1970-1981: the day a commune or town got its new name or rank",
   assert.deepEqual(around("siruta:51895", "1973-09-26", "1973-09-27"), ["comună Căvăran?", "comună Constantin Daicoviciu"], "decree 519/1973");
   assert.deepEqual(around("siruta:112931", "1977-10-28", "1977-10-29"), ["comună Plavișevița?", "comună Dubova"], "decree 393/1977");
   assert.deepEqual(around("siruta:151807", "1979-06-30", "1979-07-01"), ["oraș Alexandria?", "municipiu Alexandria"], "decree 281/1979");
+});
+test("decrees 233 and 287/1977: villages abolished, and Nicolae Bălcescu joined the commune Flămînzi", () => {
+  // the name shown is the first one read: the list of 1931 prints "Flamanzi"
+  const on = (id, ...days) => days.map((d) => at(id, d, "commune")), [boanca, varbilau] = ["rohgis:001762", "h:sat-varbilau-comuna-hagiesti-raion-branesti"];
+  assert.deepEqual(on(boanca, "1970-01-01", "1977-07-25", "1977-07-26"), ["comună Fundulea?", "comună Fundulea", ""]);
+  assert.deepEqual(on(varbilau, "1977-07-25", "1977-07-26"), ["comună Sinești", ""]);
+  assert.deepEqual(on("siruta:38410", "1977-08-19", "1977-08-20", "1980-01-01", "1981-07-27"), ["comună Nicolae Bălcescu?", "comună Flamanzi", "comună Flamanzi?", "comună Flamanzi"]);
+  assert.deepEqual(on("siruta:37299", "1970-01-01", "1977-08-20", "1981-07-27"), ["comună Flamanzi?", "comună Flamanzi?", "comună Flamanzi"], "the commune it joined goes on");
+  assert.deepEqual(on("rohgis:006659", "1977-08-19", "1977-08-20"), ["comună Nicolae Bălcescu", ""], "Bosînceni");
 });
 test("decree 393/1977: the villages under the Iron Gates lake and in the Bărăgan were abolished", () => {
   const days = ["1970-01-01", "1977-10-28", "1977-10-29"], ada = "h:sat-ada-kaleh-comuna-ada-kaleh-raion-turnu-severin";

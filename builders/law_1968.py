@@ -37,6 +37,8 @@ DECREES = {  # number: (title, address)
     "519/1973": ("Decretul Consiliului de Stat nr. 519/1973, Buletinul Oficial nr. 145 din 27 septembrie 1973", "https://lege5.ro/Gratuit/gm2dknjxgaza/decretul-nr-519-1973-privind-atribuirea-numelui-constantin-daicoviciu-comunei-cavaran-din-judetul-caras-severin"),
     "706/1973": ("Decretul Consiliului de Stat nr. 706/1973, Buletinul Oficial nr. 210 din 30 decembrie 1973", "https://lege5.ro/Gratuit/gm2dknrqha3q/decretul-nr-706-1973-pentru-modificarea-anexei-la-legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romania"),
     "99/1974": ("Decretul Consiliului de Stat nr. 99/1974, Buletinul Oficial nr. 39 din 23 martie 1974", "https://lege5.ro/Gratuit/he2dmnrr/decretul-nr-99-1974-privind-atribuirea-numelui-dimitrie-cantemir-comunei-hurdugi-din-judetul-vaslui"),
+    "233/1977": ("Decretul Consiliului de Stat nr. 233/1977, Buletinul Oficial, partea I, nr. 75 din 26 iulie 1977", "https://lege5.ro/Gratuit/he3danbr/legea-nr-48-1977-pentru-aprobarea-decretului-consiliului-de-stat-nr-233-1977-pentru-modificarea-anexei-la-legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romani"),
+    "287/1977": ("Decretul Consiliului de Stat nr. 287/1977, as told by the newspaper Clopotul (Botoșani) nr. 4323/1977, p. 3; its day, 20 August 1977, from D. and E. Ghinea, Localitățile din România, Editura Enciclopedică 2000", "https://lege5.ro/Gratuit/he3danjs/legea-nr-58-1977-pentru-aprobarea-decretului-consiliului-de-stat-nr-287-1977-pentru-modificarea-anexei-la-legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romani"),
     "393/1977": ("Decretul Consiliului de Stat nr. 393/1977, Buletinul Oficial nr. 113 din 29 octombrie 1977", "https://lege5.ro/Gratuit/he2tqmju/decretul-nr-393-1977-pentru-modificarea-anexei-la-legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romania"),
     "281/1979": ("Decretul Consiliului de Stat nr. 281/1979, Buletinul Oficial nr. 69 din 1 august 1979", "https://lege5.ro/Gratuit/he3dmojq/decretul-nr-281-1979-pentru-organizarea-ca-municipii-a-oraselor-resedinta-de-judet"),
     "282/1979": ("Decretul Consiliului de Stat nr. 282/1979, Buletinul Oficial nr. 69 din 1 august 1979", "https://lege5.ro/Gratuit/he3dmojr/decretul-nr-282-1979-privind-organizarea-ca-municipiu-a-orasului-fagaras-din-judetul-brasov"),
@@ -160,6 +162,7 @@ def decrees(out, lists):
             if (above, STATE) not in later and (above, STATE) in since: end((above, STATE), day, number)
         attested = {} if old else {"fromAttested": True}          # without its unit before, only that it was so on the day
         for v in sorted(villages): say(v, unit, **attested)
+        if (unit, county) in since: continue            # villages joined a commune that was there already
         say(unit, county, **attested)
         if not any(c["child"] == county for c in claims): claims.append({"child": county, "parent": STATE, "from": day, **({} if (county, STATE) not in up else {"fromAttested": True}), "until": None})
 

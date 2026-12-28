@@ -1,0 +1,14 @@
+{"format":1,
+"sources":{"decree233_1977":{"title":"Decretul Consiliului de Stat nr. 233/1977, Buletinul Oficial, partea I, nr. 75 din 26 iulie 1977","url":"https://lege5.ro/Gratuit/he3danbr/legea-nr-48-1977-pentru-aprobarea-decretului-consiliului-de-stat-nr-233-1977-pentru-modificarea-anexei-la-legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romani","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Only which village was in which commune, town and county was transcribed; misread letters corrected; places matched to today's by name and position."}},
+"entities":[
+{"id":"h:comuna-fundulea-judet-ilfov","level":"commune","type":"comună","names":[{"name":"Fundulea","lang":"ro","src":["decree233_1977"]}],"skips":["district"]},
+{"id":"h:comuna-sarulesti-judet-ilfov","level":"commune","type":"comună","names":[{"name":"Sărulești","lang":"ro","src":["decree233_1977"]}],"skips":["district"]},
+{"id":"h:comuna-sinesti-judet-ilfov","level":"commune","type":"comună","names":[{"name":"Sinești","lang":"ro","src":["decree233_1977"]}],"skips":["district"]},
+{"id":"h:sat-varbilau-comuna-hagiesti-raion-branesti","level":"village","type":"sat","names":[{"name":"Vărbilău","lang":"ro","src":["decree233_1977"]}]},
+{"id":"rohgis:001872","level":"village","type":"sat","names":[{"name":"Săruleștii de Jos","lang":"ro","src":["decree233_1977"]}]}
+],
+"claims":[
+{"child":["rohgis:001762"],"parent":"h:comuna-fundulea-judet-ilfov","from":"1977-07-25","fromAttested":true,"to":"1977-07-26","src":["decree233_1977"]},
+{"child":["rohgis:001872"],"parent":"h:comuna-sarulesti-judet-ilfov","from":"1977-07-25","fromAttested":true,"to":"1977-07-26","src":["decree233_1977"]},
+{"child":["h:sat-varbilau-comuna-hagiesti-raion-branesti"],"parent":"h:comuna-sinesti-judet-ilfov","from":"1977-07-25","fromAttested":true,"to":"1977-07-26","src":["decree233_1977"]}
+]}

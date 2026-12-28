@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T14:48:49Z",
+ "generated_at": "2026-12-28T16:54:45Z",
  "links": "links.json",
  "periods": [
   {
@@ -282,7 +282,7 @@
   {
    "path": "catagrafie/1831.json",
    "what": "units",
-   "bytes": 369554,
+   "bytes": 369652,
    "sources": [
     "catagrafie1831"
    ]
@@ -290,7 +290,7 @@
   {
    "path": "census/1956.json",
    "what": "units",
-   "bytes": 1939778,
+   "bytes": 1941758,
    "sources": [
     "census1956"
    ]
@@ -314,7 +314,7 @@
   {
    "path": "law/1968.json",
    "what": "units",
-   "bytes": 1489855,
+   "bytes": 1490481,
    "sources": [
     "law1968"
    ]
@@ -322,7 +322,7 @@
   {
    "path": "law/1981.json",
    "what": "units",
-   "bytes": 1450761,
+   "bytes": 1450726,
    "sources": [
     "law1981"
    ]
@@ -400,6 +400,22 @@
    ]
   },
   {
+   "path": "law/decree-233-1977.json",
+   "what": "units",
+   "bytes": 1943,
+   "sources": [
+    "decree233_1977"
+   ]
+  },
+  {
+   "path": "law/decree-287-1977.json",
+   "what": "units",
+   "bytes": 1967,
+   "sources": [
+    "decree287_1977"
+   ]
+  },
+  {
    "path": "law/decree-393-1977.json",
    "what": "units",
    "bytes": 11354,
@@ -426,7 +442,7 @@
   {
    "path": "law/decree-15-1981.json",
    "what": "units",
-   "bytes": 81387,
+   "bytes": 81151,
    "sources": [
     "decree15_1981"
    ]
