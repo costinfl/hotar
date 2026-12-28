@@ -5,7 +5,7 @@
 {"id":"h:municipiu-cluj-napoca-judet-cluj","level":"commune","type":"municipiu","names":[{"name":"Cluj-Napoca","lang":"ro","src":["decree194_1974"]}],"skips":["district"]}
 ],
 "claims":[
-{"child":["siruta:54984"],"parent":"h:municipiu-cluj-napoca-judet-cluj","from":"1974-10-18","to":"1974-10-19..1981-07-27","note":"The list of 27 July 1981 has the same; changes in between are not known.","src":["decree194_1974"]},
-{"child":["h:municipiu-cluj-napoca-judet-cluj"],"parent":"h:judet-cluj","from":"1974-10-18","to":"1974-10-19..1981-07-27","note":"The list of 27 July 1981 has the same; changes in between are not known.","src":["decree194_1974"]},
-{"child":["h:judet-cluj"],"parent":"h:rsr","from":"1974-10-18","fromAttested":true,"to":"1974-10-19..1981-07-27","note":"The list of 27 July 1981 has the same; changes in between are not known.","src":["decree194_1974"]}
+{"child":["siruta:54984"],"parent":"h:municipiu-cluj-napoca-judet-cluj","from":"1974-10-18","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1974-10-19..1981-07-27","src":["decree194_1974"]},
+{"child":["h:municipiu-cluj-napoca-judet-cluj"],"parent":"h:judet-cluj","from":"1974-10-18","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1974-10-19..1981-07-27","src":["decree194_1974"]},
+{"child":["h:judet-cluj"],"parent":"h:rsr","from":"1974-10-18","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1974-10-19..1981-07-27","src":["decree194_1974"]}
 ]}

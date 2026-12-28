@@ -1,0 +1,11 @@
+{"format":1,
+"sources":{"decree60_1981":{"title":"Decretul Consiliului de Stat nr. 60/1981, Buletinul Oficial nr. 16 din 24 martie 1981","url":"https://lege5.ro/Gratuit/g44dmojs/decretul-nr-60-1981-privind-schimbarea-denumirii-unei-comune-din-judetul-calarasi","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Only which village was in which commune, town and county was transcribed; misread letters corrected; places matched to today's by name and position."}},
+"entities":[
+{"id":"h:comuna-alexandru-odobescu-judet-calarasi","level":"commune","type":"comună","names":[{"name":"Alexandru Odobescu","lang":"ro","src":["decree60_1981"]}],"skips":["district"]},
+{"id":"h:judet-calarasi","level":"county","type":"județ","names":[{"name":"Călărași","lang":"ro","src":["decree60_1981"]}]}
+],
+"claims":[
+{"child":["siruta:94134","siruta:94143","siruta:94152"],"parent":"h:comuna-alexandru-odobescu-judet-calarasi","from":"1981-03-24","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1981-03-25..1981-07-27","src":["decree60_1981"]},
+{"child":["h:comuna-alexandru-odobescu-judet-calarasi"],"parent":"h:judet-calarasi","from":"1981-03-24","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1981-03-25..1981-07-27","src":["decree60_1981"]},
+{"child":["h:judet-calarasi"],"parent":"h:rsr","from":"1981-03-24","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1981-03-25..1981-07-27","src":["decree60_1981"]}
+]}

@@ -1,0 +1,11 @@
+{"format":1,
+"sources":{"decree519_1973":{"title":"Decretul Consiliului de Stat nr. 519/1973, Buletinul Oficial nr. 145 din 27 septembrie 1973","url":"https://lege5.ro/Gratuit/gm2dknjxgaza/decretul-nr-519-1973-privind-atribuirea-numelui-constantin-daicoviciu-comunei-cavaran-din-judetul-caras-severin","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Only which village was in which commune, town and county was transcribed; misread letters corrected; places matched to today's by name and position."}},
+"entities":[
+{"id":"h:comuna-constantin-daicoviciu-judet-caras-severin","level":"commune","type":"comună","names":[{"name":"Constantin Daicoviciu","lang":"ro","src":["decree519_1973"]}],"skips":["district"]},
+{"id":"h:judet-caras-severin","level":"county","type":"județ","names":[{"name":"Caraș-Severin","lang":"ro","src":["decree519_1973"]}]}
+],
+"claims":[
+{"child":["siruta:51886","siruta:51895","siruta:51902","siruta:51911","siruta:51920","siruta:51939"],"parent":"h:comuna-constantin-daicoviciu-judet-caras-severin","from":"1973-09-27","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1973-09-28..1981-07-27","src":["decree519_1973"]},
+{"child":["h:comuna-constantin-daicoviciu-judet-caras-severin"],"parent":"h:judet-caras-severin","from":"1973-09-27","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1973-09-28..1981-07-27","src":["decree519_1973"]},
+{"child":["h:judet-caras-severin"],"parent":"h:rsr","from":"1973-09-27","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1973-09-28..1981-07-27","src":["decree519_1973"]}
+]}

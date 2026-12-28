@@ -1,0 +1,11 @@
+{"format":1,
+"sources":{"decree310_1976":{"title":"Decretul Consiliului de Stat nr. 310/1976, Buletinul Oficial nr. 81 din 9 septembrie 1976","url":"https://lege5.ro/Gratuit/he2tenzu/decretul-nr-310-1976-privind-atribuirea-numelui-emil-botnaras-ca-denumire-comunei-badauti-judetul-suceava-si-a-altor-strazi-din-municipiile-suceava-timisoara-si-bucuresti-liceului-pedagogic-din-munici","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Only which village was in which commune, town and county was transcribed; misread letters corrected; places matched to today's by name and position."}},
+"entities":[
+{"id":"h:comuna-emil-bodnaras-judet-suceava","level":"commune","type":"comună","names":[{"name":"Emil Bodnaraș","lang":"ro","src":["decree310_1976"]}],"skips":["district"]},
+{"id":"h:judet-suceava","level":"county","type":"județ","names":[{"name":"Suceava","lang":"ro","src":["decree310_1976"]}]}
+],
+"claims":[
+{"child":["siruta:146940","siruta:146959","siruta:146968","siruta:146977","siruta:146986"],"parent":"h:comuna-emil-bodnaras-judet-suceava","from":"1976-09-09","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1976-09-10..1981-07-27","src":["decree310_1976"]},
+{"child":["h:comuna-emil-bodnaras-judet-suceava"],"parent":"h:judet-suceava","from":"1976-09-09","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1976-09-10..1981-07-27","src":["decree310_1976"]},
+{"child":["h:judet-suceava"],"parent":"h:rsr","from":"1976-09-09","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1976-09-10..1981-07-27","src":["decree310_1976"]}
+]}

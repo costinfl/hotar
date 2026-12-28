@@ -1,0 +1,10 @@
+{"format":1,
+"sources":{"decree706_1973":{"title":"Decretul Consiliului de Stat nr. 706/1973, Buletinul Oficial nr. 210 din 30 decembrie 1973","url":"https://lege5.ro/Gratuit/gm2dknrqha3q/decretul-nr-706-1973-pentru-modificarea-anexei-la-legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romania","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Only which village was in which commune, town and county was transcribed; misread letters corrected; places matched to today's by name and position."}},
+"entities":[
+{"id":"h:comuna-soimus-judet-hunedoara","level":"commune","type":"comună","names":[{"name":"Șoimuș","lang":"ro","src":["decree706_1973"]}],"skips":["district"]},
+{"id":"h:comuna-vetel-judet-hunedoara","level":"commune","type":"comună","names":[{"name":"Vețel","lang":"ro","src":["decree706_1973"]}],"skips":["district"]},
+{"id":"h:judet-hunedoara","level":"county","type":"județ","names":[{"name":"Hunedoara","lang":"ro","src":["decree706_1973"]}]}
+],
+"claims":[
+{"child":["h:comuna-soimus-judet-hunedoara","h:comuna-vetel-judet-hunedoara"],"parent":"h:judet-hunedoara","from":"1973-12-30","note":"Suburban commune of Deva. The list of 27 July 1981 has the same; changes in between are not known.","to":"1973-12-31..1981-07-27","src":["decree706_1973"]}
+]}

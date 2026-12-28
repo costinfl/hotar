@@ -1,0 +1,11 @@
+{"format":1,
+"sources":{"decree249_1970":{"title":"Decretul Consiliului de Stat nr. 249/1970, Buletinul Oficial nr. 48 din 19 mai 1970","url":"https://lege5.ro/Gratuit/gu4temrr/decretul-nr-249-1970-privind-atribuirea-numelui-eftimie-murgu-comunei-rudaria-si-liceului-din-comuna-bozovici-judetul-caras-severin","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Only which village was in which commune, town and county was transcribed; misread letters corrected; places matched to today's by name and position."}},
+"entities":[
+{"id":"h:comuna-eftimie-murgu-judet-caras-severin","level":"commune","type":"comună","names":[{"name":"Eftimie Murgu","lang":"ro","src":["decree249_1970"]}],"skips":["district"]},
+{"id":"h:judet-caras-severin","level":"county","type":"județ","names":[{"name":"Caraș-Severin","lang":"ro","src":["decree249_1970"]}]}
+],
+"claims":[
+{"child":["siruta:53719"],"parent":"h:comuna-eftimie-murgu-judet-caras-severin","from":"1970-05-19","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1970-05-20..1981-07-27","src":["decree249_1970"]},
+{"child":["h:comuna-eftimie-murgu-judet-caras-severin"],"parent":"h:judet-caras-severin","from":"1970-05-19","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1970-05-20..1981-07-27","src":["decree249_1970"]},
+{"child":["h:judet-caras-severin"],"parent":"h:rsr","from":"1970-05-19","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1970-05-20..1981-07-27","src":["decree249_1970"]}
+]}

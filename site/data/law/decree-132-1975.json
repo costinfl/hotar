@@ -1,0 +1,11 @@
+{"format":1,
+"sources":{"decree132_1975":{"title":"Decretul Consiliului de Stat nr. 132/1975, Buletinul Oficial nr. 118 din 11 noiembrie 1975","url":"https://lege5.ro/Gratuit/he2dsmjy/decretul-nr-132-1975-privind-atribuirea-denumirii-basarabi-comunei-murfatlar-din-judetul-constanta","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Only which village was in which commune, town and county was transcribed; misread letters corrected; places matched to today's by name and position."}},
+"entities":[
+{"id":"h:comuna-basarabi-judet-constanta","level":"commune","type":"comună","names":[{"name":"Basarabi","lang":"ro","src":["decree132_1975"]}],"skips":["district"]},
+{"id":"h:judet-constanta","level":"county","type":"județ","names":[{"name":"Constanța","lang":"ro","src":["decree132_1975"]}]}
+],
+"claims":[
+{"child":["siruta:62379","siruta:62388"],"parent":"h:comuna-basarabi-judet-constanta","from":"1975-11-11","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1975-11-12..1981-07-27","src":["decree132_1975"]},
+{"child":["h:comuna-basarabi-judet-constanta"],"parent":"h:judet-constanta","from":"1975-11-11","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1975-11-12..1981-07-27","src":["decree132_1975"]},
+{"child":["h:judet-constanta"],"parent":"h:rsr","from":"1975-11-11","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1975-11-12..1981-07-27","src":["decree132_1975"]}
+]}

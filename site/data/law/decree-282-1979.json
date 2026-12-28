@@ -1,0 +1,11 @@
+{"format":1,
+"sources":{"decree282_1979":{"title":"Decretul Consiliului de Stat nr. 282/1979, Buletinul Oficial nr. 69 din 1 august 1979","url":"https://lege5.ro/Gratuit/he3dmojr/decretul-nr-282-1979-privind-organizarea-ca-municipiu-a-orasului-fagaras-din-judetul-brasov","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Only which village was in which commune, town and county was transcribed; misread letters corrected; places matched to today's by name and position."}},
+"entities":[
+{"id":"h:judet-brasov","level":"county","type":"județ","names":[{"name":"Brașov","lang":"ro","src":["decree282_1979"]}]},
+{"id":"h:municipiu-fagaras-judet-brasov","level":"commune","type":"municipiu","names":[{"name":"Făgăraș","lang":"ro","src":["decree282_1979"]}],"skips":["district"]}
+],
+"claims":[
+{"child":["siruta:40287"],"parent":"h:municipiu-fagaras-judet-brasov","from":"1979-07-01","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1979-07-02..1981-07-27","src":["decree282_1979"]},
+{"child":["h:municipiu-fagaras-judet-brasov"],"parent":"h:judet-brasov","from":"1979-07-01","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1979-07-02..1981-07-27","src":["decree282_1979"]},
+{"child":["h:judet-brasov"],"parent":"h:rsr","from":"1979-07-01","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1979-07-02..1981-07-27","src":["decree282_1979"]}
+]}

@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T13:03:10Z",
+ "generated_at": "2026-12-28T14:48:49Z",
  "links": "links.json",
  "periods": [
   {
@@ -314,7 +314,7 @@
   {
    "path": "law/1968.json",
    "what": "units",
-   "bytes": 1485848,
+   "bytes": 1489855,
    "sources": [
     "law1968"
    ]
@@ -328,6 +328,54 @@
    ]
   },
   {
+   "path": "law/decree-249-1970.json",
+   "what": "units",
+   "bytes": 1626,
+   "sources": [
+    "decree249_1970"
+   ]
+  },
+  {
+   "path": "law/decree-377-1970.json",
+   "what": "units",
+   "bytes": 1741,
+   "sources": [
+    "decree377_1970"
+   ]
+  },
+  {
+   "path": "law/decree-197-1972.json",
+   "what": "units",
+   "bytes": 1947,
+   "sources": [
+    "decree197_1972"
+   ]
+  },
+  {
+   "path": "law/decree-519-1973.json",
+   "what": "units",
+   "bytes": 1725,
+   "sources": [
+    "decree519_1973"
+   ]
+  },
+  {
+   "path": "law/decree-706-1973.json",
+   "what": "units",
+   "bytes": 1362,
+   "sources": [
+    "decree706_1973"
+   ]
+  },
+  {
+   "path": "law/decree-99-1974.json",
+   "what": "units",
+   "bytes": 1621,
+   "sources": [
+    "decree99_1974"
+   ]
+  },
+  {
    "path": "law/decree-194-1974.json",
    "what": "units",
    "bytes": 1520,
@@ -336,11 +384,59 @@
    ]
   },
   {
+   "path": "law/decree-132-1975.json",
+   "what": "units",
+   "bytes": 1567,
+   "sources": [
+    "decree132_1975"
+   ]
+  },
+  {
+   "path": "law/decree-310-1976.json",
+   "what": "units",
+   "bytes": 1724,
+   "sources": [
+    "decree310_1976"
+   ]
+  },
+  {
+   "path": "law/decree-393-1977.json",
+   "what": "units",
+   "bytes": 11354,
+   "sources": [
+    "decree393_1977"
+   ]
+  },
+  {
+   "path": "law/decree-281-1979.json",
+   "what": "units",
+   "bytes": 7363,
+   "sources": [
+    "decree281_1979"
+   ]
+  },
+  {
+   "path": "law/decree-282-1979.json",
+   "what": "units",
+   "bytes": 1529,
+   "sources": [
+    "decree282_1979"
+   ]
+  },
+  {
    "path": "law/decree-15-1981.json",
    "what": "units",
-   "bytes": 113517,
+   "bytes": 81387,
    "sources": [
     "decree15_1981"
+   ]
+  },
+  {
+   "path": "law/decree-60-1981.json",
+   "what": "units",
+   "bytes": 1569,
+   "sources": [
+    "decree60_1981"
    ]
   },
   {

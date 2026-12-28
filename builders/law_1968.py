@@ -12,7 +12,8 @@ A list speaks about its day. Where the next list (for 1981: today's register) ha
 county, the claim ends at an unknown moment before that list, so the site says "possible" in between. Where they differ, nothing is said,
 unless a decree gives the day: builders/tables/decrees.csv → law/decree-<number>-<year>.json has one row for each commune or town that a decree of the
 Council of State renamed or gave to another county (its unit in the list of 1968, the unit in the list of 1981, and `called`, when its name
-on the day of the decree was still another one). The old unit is then "possible" until that day and the new one certain on it."""
+on the day of the decree was still another one). The old unit is then "possible" until that day and the new one certain on it.
+builders/tables/decrees_abolished.csv has the villages that a decree abolished without joining them to another."""
 import csv, re
 from collections import Counter, defaultdict
 from articles import key, renamed
@@ -28,6 +29,18 @@ EDITIONS = {  # year: (first day, day after, title, address)
     "1981": ("1981-07-27", "1981-07-28", "Legea nr. 2/1968, Buletinul Oficial nr. 54-55 din 27 iulie 1981", "https://lege5.ro/gratuit/g43tmnjv/legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romania"),
 }
 DECREES = {  # number: (title, address)
+    "377/1970": ("Decretul Consiliului de Stat nr. 377/1970, Buletinul Oficial nr. 98 din 6 august 1970", "https://lege5.ro/Gratuit/gu4tgmzz/decretul-nr-377-1970-pentru-modificarea-anexei-la-legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romania"),
+    "132/1975": ("Decretul Consiliului de Stat nr. 132/1975, Buletinul Oficial nr. 118 din 11 noiembrie 1975", "https://lege5.ro/Gratuit/he2dsmjy/decretul-nr-132-1975-privind-atribuirea-denumirii-basarabi-comunei-murfatlar-din-judetul-constanta"),
+    "310/1976": ("Decretul Consiliului de Stat nr. 310/1976, Buletinul Oficial nr. 81 din 9 septembrie 1976", "https://lege5.ro/Gratuit/he2tenzu/decretul-nr-310-1976-privind-atribuirea-numelui-emil-botnaras-ca-denumire-comunei-badauti-judetul-suceava-si-a-altor-strazi-din-municipiile-suceava-timisoara-si-bucuresti-liceului-pedagogic-din-munici"),
+    "249/1970": ("Decretul Consiliului de Stat nr. 249/1970, Buletinul Oficial nr. 48 din 19 mai 1970", "https://lege5.ro/Gratuit/gu4temrr/decretul-nr-249-1970-privind-atribuirea-numelui-eftimie-murgu-comunei-rudaria-si-liceului-din-comuna-bozovici-judetul-caras-severin"),
+    "197/1972": ("Decretul Consiliului de Stat nr. 197/1972, Buletinul Oficial nr. 59 din 23 mai 1972", "https://lege5.ro/Gratuit/gyydinrw/decretul-nr-197-1972-privind-atribuirea-denumirii-drobeta-turnu-severin-municipiului-turnu-severin"),
+    "519/1973": ("Decretul Consiliului de Stat nr. 519/1973, Buletinul Oficial nr. 145 din 27 septembrie 1973", "https://lege5.ro/Gratuit/gm2dknjxgaza/decretul-nr-519-1973-privind-atribuirea-numelui-constantin-daicoviciu-comunei-cavaran-din-judetul-caras-severin"),
+    "706/1973": ("Decretul Consiliului de Stat nr. 706/1973, Buletinul Oficial nr. 210 din 30 decembrie 1973", "https://lege5.ro/Gratuit/gm2dknrqha3q/decretul-nr-706-1973-pentru-modificarea-anexei-la-legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romania"),
+    "99/1974": ("Decretul Consiliului de Stat nr. 99/1974, Buletinul Oficial nr. 39 din 23 martie 1974", "https://lege5.ro/Gratuit/he2dmnrr/decretul-nr-99-1974-privind-atribuirea-numelui-dimitrie-cantemir-comunei-hurdugi-din-judetul-vaslui"),
+    "393/1977": ("Decretul Consiliului de Stat nr. 393/1977, Buletinul Oficial nr. 113 din 29 octombrie 1977", "https://lege5.ro/Gratuit/he2tqmju/decretul-nr-393-1977-pentru-modificarea-anexei-la-legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romania"),
+    "281/1979": ("Decretul Consiliului de Stat nr. 281/1979, Buletinul Oficial nr. 69 din 1 august 1979", "https://lege5.ro/Gratuit/he3dmojq/decretul-nr-281-1979-pentru-organizarea-ca-municipii-a-oraselor-resedinta-de-judet"),
+    "282/1979": ("Decretul Consiliului de Stat nr. 282/1979, Buletinul Oficial nr. 69 din 1 august 1979", "https://lege5.ro/Gratuit/he3dmojr/decretul-nr-282-1979-privind-organizarea-ca-municipiu-a-orasului-fagaras-din-judetul-brasov"),
+    "60/1981": ("Decretul Consiliului de Stat nr. 60/1981, Buletinul Oficial nr. 16 din 24 martie 1981", "https://lege5.ro/Gratuit/g44dmojs/decretul-nr-60-1981-privind-schimbarea-denumirii-unei-comune-din-judetul-calarasi"),
     "194/1974": ("Decretul Consiliului de Stat nr. 194/1974, Buletinul Oficial nr. 125 din 18 octombrie 1974", "https://lege5.ro/Gratuit/he2dmmjt/decretul-nr-194-1974-privind-atribuirea-denumirii-cluj-napoca-municipiului-cluj"),
     "15/1981": ("Decretul Consiliului de Stat nr. 15/1981, Buletinul Oficial nr. 3 din 23 ianuarie 1981", "https://lege5.ro/Gratuit/g44dmojz/decretul-nr-15-1981-privind-unele-masuri-pentru-imbunatatirea-organizarii-administrative-a-teritoriului-republicii-socialiste-romania"),
 }
@@ -91,34 +104,80 @@ def now(items):
 
 
 def decrees(out, lists):
-    """Writes one file for each decree; returns {(child, parent): (day, decree)} for the claims of 1968 that a decree ended."""
-    (_, up, _, units), (entities, later, _, new_units) = lists["1968"], lists["1981"]
-    files, ended = defaultdict(lambda: ({}, [])), {}
+    """Writes one file for each decree; returns {(child, parent): (day, decree)} for the claims of 1968 that a decree ended.
+
+    The rows are read in the order of their days, so a unit that one decree made can be ended by the next one."""
+    (first, up, _, units), (entities, later, _, new_units) = lists["1968"], lists["1981"]
+    table = lambda name: list(csv.DictReader(open(ROOT / f"builders/tables/{name}.csv", encoding="utf-8")))
+    since = {pair: None for pair in up}                 # what is in force, and the claim that says so (None: the list of 1968)
+    files, ended, twins, today = defaultdict(lambda: ({}, [])), {}, {}, None
     kids = lambda who, unit: {k for k, p in who if p == unit}
-    for r in csv.DictReader(open(ROOT / "builders/tables/decrees.csv", encoding="utf-8")):
-        day, number, src = r["date"], r["decree"], "decree" + r["decree"].replace("/", "_")
+    named = lambda e, src: {**e, "names": [{**n, "src": [src]} for n in e["names"]]}
+    changes = [(r["date"], "unit", r) for r in table("decrees")] + [(r["date"], "abolished", r) for r in table("decrees_abolished")]
+    gone = {r["village"]: r["date"] for _, kind, r in changes if kind == "abolished"}
+
+    def end(pair, day, number):
+        claim = since.pop(pair)
+        if claim is None: ended[pair] = (day, number)
+        else: claim["until"] = (day, number)
+
+    for day, kind, r in sorted(changes, key=lambda c: c[0]):
+        if day != today: today, before_it, units = day, units, dict(units)         # two Grădiștea changed county on one day: names are those before it
+        number, src = r["decree"], "decree" + r["decree"].replace("/", "_")
         new, claims = files[number]
+        def say(child, parent, **more):
+            claims.append({"child": child, "parent": parent, "from": day, **more, "until": None})
+            since[child, parent] = claims[-1]
+        old = before_it[r["county"], r["commune"]] if r["commune"] else None
+        if kind == "unit" and old in twins:                # for two months, Călărași had two communes Nicolae Bălcescu
+            old = next(u for u in twins[old] if kids(since, u) & kids(later, new_units[r["new_county"], r["new_commune"]]))
+        if kind == "abolished":                         # it was there until that day; the decree names its commune or town
+            village, before = r["village"], (date.fromisoformat(day) - timedelta(1)).isoformat()
+            if (village, old) not in since: raise SystemExit(f"decree {number}: {village} is not in {r['commune']}")
+            end((village, old), day, number)
+            claims.append({"child": village, "parent": old, "from": before, "fromAttested": True, "to": day})
+            for i in (village, old):
+                if i in first or i in entities: new.setdefault(i, named(first.get(i) or entities[i], src))
+            continue
         unit, listed = new_units[r["new_county"], r["new_commune"]], None
-        old = units[r["county"], r["commune"]] if r["commune"] else None
-        villages = kids(later, unit) & (kids(up, old) if old else kids(later, unit))
+        villages = kids(since, old) & (kids(later, unit) | {v for v in gone if gone[v] > day}) if old else kids(later, unit)
         if not villages: raise SystemExit(f"decree {number}: no village of {r['commune']} is in {r['new_commune']}")
         county = next(p for k, p in later if k == unit and p != STATE)
         if r["called"]: listed, unit = unit, f"{unit}-{slug(r['called'])}"
-        name = {"names": [{"name": r["called"], "lang": "ro", "src": [src]}]} if r["called"] else {"names": [{**n, "src": [src]} for n in entities[unit]["names"]]}
-        for id_, e in ((unit, {**entities[listed or unit], "id": unit, **name}), (county, {**entities[county], "names": [{**n, "src": [src]} for n in entities[county]["names"]]}), (STATE, None)):
-            if e: new[id_] = e
-        after = (date.fromisoformat(day) + timedelta(1)).isoformat()
-        end = {"to": after, "toAttested": True} if listed else {"to": f"{after}..{EDITIONS['1981'][0]}", "note": NEXT["1968"]}
-        start = {"from": day} if old else {"from": day, "fromAttested": True}          # without its unit before, only that it was so on the day
-        lasting = {"to": f"{after}..{EDITIONS['1981'][0]}", "note": NEXT["1968"]}
-        claims += [{"child": sorted(villages), "parent": unit, **start, **end, "src": [src]}, {"child": [unit], "parent": county, **start, **end, "src": [src]}]
-        if not any(c["child"] == [county] for c in claims): claims.append({"child": [county], "parent": STATE, "from": day, **({} if (county, STATE) not in up else {"fromAttested": True}), **lasting, "src": [src]})
+        place = r["new_county"], r["called"] or r["new_commune"]
+        if r["called"] or units.get(place, unit) not in (unit, before_it.get(place)): twins[units.get(place)] = twins[unit] = {unit, units.get(place, unit)}
+        units[place] = unit
+        name = {"names": [{"name": r["called"], "lang": "ro", "src": [src]}]} if r["called"] else {}
+        new[unit] = {**named(entities[listed or unit], src), "id": unit, **name}
+        new[county] = named(entities[county], src)
+        if old == unit:                                 # the same commune, now suburban to a town
+            end((unit, county), day, number)
+            say(unit, county, note=later[unit, county])
+            continue
         if old:
-            above = next(p for k, p in up if k == old and p != STATE)
-            for pair in {(v, old) for v in villages} | {(old, above)}: ended[pair] = (day, number)
-            if (above, STATE) not in later: ended[above, STATE] = (day, number)
+            above = next(p for k, p in since if k == old and p != STATE)
+            for pair in {(v, old) for v in villages} | {(old, above)}: end(pair, day, number)
+            if (above, STATE) not in later and (above, STATE) in since: end((above, STATE), day, number)
+        attested = {} if old else {"fromAttested": True}          # without its unit before, only that it was so on the day
+        for v in sorted(villages): say(v, unit, **attested)
+        say(unit, county, **attested)
+        if not any(c["child"] == county for c in claims): claims.append({"child": county, "parent": STATE, "from": day, **({} if (county, STATE) not in up else {"fromAttested": True}), "until": None})
+
+    def lasts(c):
+        """How long a claim of a decree is known to hold: until the next decree, possibly until the list of 1981, or only on its day."""
+        if "to" in c: return {"to": c["to"]}
+        after = (date.fromisoformat(c["from"]) + timedelta(1)).isoformat()
+        if c["until"]:
+            day, number = c["until"]
+            return {"to": f"{after}..{(date.fromisoformat(day) - timedelta(1)).isoformat()}", "note": f"{c.get('note', '')} Changed by decree {number}; changes before it are not known.".strip()}
+        if (c["child"], c["parent"]) in later: return {"to": f"{after}..{EDITIONS['1981'][0]}", "note": f"{c.get('note', '')} {NEXT['1968']}".strip()}
+        return {"to": after, "toAttested": True}
+
     for number, (new, claims) in files.items():
-        source = {"decree" + number.replace("/", "_"): {"title": DECREES[number][0], "url": DECREES[number][1], **LICENCE}}
+        src, groups = "decree" + number.replace("/", "_"), defaultdict(list)
+        for c in claims: groups[c["parent"], c["from"], c.get("fromAttested", False), tuple(sorted(lasts(c).items()))].append(c["child"])
+        claims = [{"child": sorted(set(children)), "parent": p, "from": day, **({"fromAttested": True} if attested else {}), **dict(until), "src": [src]} for (p, day, attested, until), children in groups.items()]
+        source = {src: {"title": DECREES[number][0], "url": DECREES[number][1], **LICENCE}}
         write(out / f"law/decree-{number.replace('/', '-')}.json", {"format": 1, "sources": source}, entities=[new[i] for i in sorted(new)], claims=claims)
         print(f"decree {number}: {sum(e['level'] == 'commune' for e in new.values())} communes and towns")
     return ended
@@ -135,7 +194,7 @@ def build(out, items, settlements):
         later, until = after[year]
         as_later = lambda u: same.get(u, u) if year == "1981" else u
         groups = defaultdict(list)
-        for (child, parent), note in up.items(): groups[parent, note, (as_later(child), as_later(parent)) in later or (year == "1968" and ended.get((child, parent)))].append(child)
+        for (child, parent), note in up.items(): groups[parent, note, (year == "1968" and ended.get((child, parent))) or (as_later(child), as_later(parent)) in later].append(child)
         claims = [{"child": sorted(kids), "parent": p, "from": day, "to": f"{end}..{until if lasts is True else date.fromisoformat(lasts[0]) - timedelta(1)}" if lasts else end, "fromAttested": True, **({} if lasts else {"toAttested": True}), "src": ["law" + year],
                    **({"note": n} if (n := " ".join(x for x in (note, NEXT[year] if lasts is True else f"Changed by decree {lasts[1]}; changes before it are not known." if lasts else "") if x)) else {})} for (p, note, lasts), kids in sorted(groups.items(), key=str)]
         size = write(out / f"law/{year}.json", {"format": 1, "sources": {"law" + year: {"title": title, "url": url, **LICENCE}}}, entities=[entities[i] for i in sorted(entities)], claims=claims)

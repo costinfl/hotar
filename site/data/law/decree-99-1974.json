@@ -1,0 +1,11 @@
+{"format":1,
+"sources":{"decree99_1974":{"title":"Decretul Consiliului de Stat nr. 99/1974, Buletinul Oficial nr. 39 din 23 martie 1974","url":"https://lege5.ro/Gratuit/he2dmnrr/decretul-nr-99-1974-privind-atribuirea-numelui-dimitrie-cantemir-comunei-hurdugi-din-judetul-vaslui","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Only which village was in which commune, town and county was transcribed; misread letters corrected; places matched to today's by name and position."}},
+"entities":[
+{"id":"h:comuna-dimitrie-cantemir-judet-vaslui","level":"commune","type":"comună","names":[{"name":"Dimitrie Cantemir","lang":"ro","src":["decree99_1974"]}],"skips":["district"]},
+{"id":"h:judet-vaslui","level":"county","type":"județ","names":[{"name":"Vaslui","lang":"ro","src":["decree99_1974"]}]}
+],
+"claims":[
+{"child":["siruta:164286","siruta:164295","siruta:164302","siruta:164311","siruta:164320"],"parent":"h:comuna-dimitrie-cantemir-judet-vaslui","from":"1974-03-23","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1974-03-24..1981-07-27","src":["decree99_1974"]},
+{"child":["h:comuna-dimitrie-cantemir-judet-vaslui"],"parent":"h:judet-vaslui","from":"1974-03-23","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1974-03-24..1981-07-27","src":["decree99_1974"]},
+{"child":["h:judet-vaslui"],"parent":"h:rsr","from":"1974-03-23","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1974-03-24..1981-07-27","src":["decree99_1974"]}
+]}

@@ -1,0 +1,11 @@
+{"format":1,
+"sources":{"decree377_1970":{"title":"Decretul Consiliului de Stat nr. 377/1970, Buletinul Oficial nr. 98 din 6 august 1970","url":"https://lege5.ro/Gratuit/gu4tgmzz/decretul-nr-377-1970-pentru-modificarea-anexei-la-legea-nr-2-1968-privind-organizarea-administrativa-a-teritoriului-republicii-socialiste-romania","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Only which village was in which commune, town and county was transcribed; misread letters corrected; places matched to today's by name and position."}},
+"entities":[
+{"id":"h:comuna-gura-calitei-judet-vrancea","level":"commune","type":"comună","names":[{"name":"Gura Caliței","lang":"ro","src":["decree377_1970"]}],"skips":["district"]},
+{"id":"h:judet-vrancea","level":"county","type":"județ","names":[{"name":"Vrancea","lang":"ro","src":["decree377_1970"]}]}
+],
+"claims":[
+{"child":["siruta:176347","siruta:176356","siruta:176365","siruta:176374","siruta:176383","siruta:176392","siruta:176409","siruta:176418","siruta:176427","siruta:176436"],"parent":"h:comuna-gura-calitei-judet-vrancea","from":"1970-08-06","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1970-08-07..1981-07-27","src":["decree377_1970"]},
+{"child":["h:comuna-gura-calitei-judet-vrancea"],"parent":"h:judet-vrancea","from":"1970-08-06","note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1970-08-07..1981-07-27","src":["decree377_1970"]},
+{"child":["h:judet-vrancea"],"parent":"h:rsr","from":"1970-08-06","fromAttested":true,"note":"The list of 27 July 1981 has the same; changes in between are not known.","to":"1970-08-07..1981-07-27","src":["decree377_1970"]}
+]}
