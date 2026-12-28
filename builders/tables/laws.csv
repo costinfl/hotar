@@ -1,0 +1,433 @@
+date,act,county,commune,new_county,new_commune,kind,villages
+1981-09-03,263/1981,Ialomița,Grădiștea,Sectorul agricol Ilfov,Grădiștea,commune,*
+1981-09-03,263/1981,Ialomița,Nuci,Sectorul agricol Ilfov,Nuci,commune,*
+1981-09-03,263/1981,Ialomița,Petrăchioaia,Sectorul agricol Ilfov,Petrăchioaia,commune,*
+1981-10-28,320/1981,Neamț,Icușești,Neamț,Valea Ursului,commune,Chilii
+1981-12-09,366/1981,Gorj,Bâlteni,Gorj,Rovinari,town,
+1982-03-29,115/1982,Ialomița,Ileana,Călărași,Ileana,commune,*
+1982-11-03,408/1982,Constanța,Cumpăna,Constanța,Mereni,commune,Bărăganu
+1982-11-03,408/1982,Constanța,Cumpăna,Constanța,Topraisar,commune,Potârnichea
+1985-12-02,368/1985,Giurgiu,Ciorogârla,Sectorul agricol Ilfov,Ciorogârla,commune,*
+1985-12-02,368/1985,Giurgiu,Clinceni,Sectorul agricol Ilfov,Clinceni,commune,*
+1985-12-02,368/1985,Giurgiu,Cornetu,Sectorul agricol Ilfov,Cornetu,commune,*
+1985-12-02,368/1985,Giurgiu,Dărăști-Ilfov,Sectorul agricol Ilfov,Dărăști-Ilfov,commune,*
+1985-12-02,368/1985,Giurgiu,Domnești,Sectorul agricol Ilfov,Domnești,commune,*
+1985-12-02,368/1985,Giurgiu,Dragomirești-Vale,Sectorul agricol Ilfov,Dragomirești-Vale,commune,*
+1986-06-19,209/1986,Giurgiu,30 Decembrie,Sectorul agricol Ilfov,30 Decembrie,commune,*
+1986-06-19,209/1986,Giurgiu,Berceni,Sectorul agricol Ilfov,Berceni,commune,*
+1986-06-19,209/1986,Giurgiu,Vidra,Sectorul agricol Ilfov,Vidra,commune,*
+1988-09-27,279/1988,Sălaj,Agrij,Sălaj,Treznea-Agrij,commune,*
+1989-04-25,2/1989,Bacău,Dărmănești,Bacău,Dărmănești,town,*
+1989-04-25,2/1989,Bihor,Valea lui Mihai,Bihor,Valea lui Mihai,town,*
+1989-04-25,2/1989,Brăila,Ianca,Brăila,Ianca,town,*
+1989-04-25,2/1989,Brăila,Însurăței,Brăila,Însurăței,town,*
+1989-04-25,2/1989,Buzău,Nehoiu,Buzău,Nehoiu,town,*
+1989-04-25,2/1989,Buzău,Pogoanele,Buzău,Pogoanele,town,*
+1989-04-25,2/1989,Călărași,Budești,Călărași,Budești,town,*
+1989-04-25,2/1989,Călărași,Fundulea,Călărași,Fundulea,town,*
+1989-04-25,2/1989,Călărași,Lehliu Gară,Călărași,Lehliu Gară,town,*
+1989-04-25,2/1989,Constanța,Ovidiu,Constanța,Ovidiu,town,*
+1989-04-25,2/1989,Constanța,Negru Vodă,Constanța,Negru Vodă,town,*
+1989-04-25,2/1989,Giurgiu,Bolintin-Vale,Giurgiu,Bolintin-Vale,town,*
+1989-04-25,2/1989,Giurgiu,Mihăilești,Giurgiu,Mihăilești,town,*
+1989-04-25,2/1989,Gorj,Bumbești-Jiu,Gorj,Bumbești-Jiu,town,*
+1989-04-25,2/1989,Hunedoara,Aninoasa,Hunedoara,Aninoasa,town,*
+1989-04-25,2/1989,Maramureș,Seini,Maramureș,Seini,town,*
+1989-04-25,2/1989,Mureș,Iernut,Mureș,Iernut,town,*
+1989-04-25,2/1989,Olt,Piatra-Olt,Olt,Piatra-Olt,town,*
+1989-04-25,2/1989,Olt,Scornicești,Olt,Scornicești,town,*
+1989-04-25,2/1989,Sibiu,Avrig,Sibiu,Avrig,town,*
+1989-04-25,2/1989,Sibiu,Tălmaciu,Sibiu,Tălmaciu,town,*
+1989-04-25,2/1989,Argeș,Colibași,Argeș,Colibași,town,*
+1989-04-25,2/1989,Constanța,Basarabi,Constanța,Basarabi,town,*
+1989-04-25,2/1989,Tulcea,Murighiol,Tulcea,Independența,commune,*
+1989-04-25,2/1989,Tulcea,Jurilovca,Tulcea,Unirea,commune,*
+1989-04-25,2/1989,Tulcea,Pardina,Tulcea,1 Mai,commune,*
+1993-05-15,24/1993,Alba,Blaj,Alba,Blaj,municipality,*
+1994-07-22,66/1994,Alba,Teiuș,Alba,Teiuș,town,*
+1994-07-22,67/1994,Timiș,Făget,Timiș,Făget,town,*
+1994-11-28,104/1994,Alba,Aiud,Alba,Aiud,municipality,*
+1994-11-28,104/1994,Argeș,Câmpulung,Argeș,Câmpulung,municipality,*
+1994-11-28,104/1994,Botoșani,Dorohoi,Botoșani,Dorohoi,municipality,*
+1994-11-28,104/1994,Buzău,Râmnicu Sărat,Buzău,Râmnicu Sărat,municipality,*
+1994-11-28,104/1994,Constanța,Medgidia,Constanța,Medgidia,municipality,*
+1994-11-28,104/1994,Mureș,Reghin,Mureș,Reghin,municipality,*
+1994-11-28,104/1994,Olt,Caracal,Olt,Caracal,municipality,*
+1994-11-28,104/1994,Prahova,Câmpina,Prahova,Câmpina,municipality,*
+1994-11-28,104/1994,Suceava,Fălticeni,Suceava,Fălticeni,municipality,*
+1994-11-28,104/1994,Suceava,Rădăuți,Suceava,Rădăuți,municipality,*
+1995-01-24,11/1995,Argeș,Curtea de Argeș,Argeș,Curtea de Argeș,municipality,*
+1995-01-24,11/1995,Caraș-Severin,Caransebeș,Caraș-Severin,Caransebeș,municipality,*
+1995-01-24,11/1995,Constanța,Mangalia,Constanța,Mangalia,municipality,*
+1995-01-24,11/1995,Hunedoara,Orăștie,Hunedoara,Orăștie,municipality,*
+1995-01-24,11/1995,Ialomița,Urziceni,Ialomița,Urziceni,municipality,*
+1995-01-24,11/1995,Ialomița,Fetești,Ialomița,Fetești,municipality,*
+1995-01-24,11/1995,Iași,Pașcani,Iași,Pașcani,municipality,*
+1995-01-24,11/1995,Satu Mare,Carei,Satu Mare,Carei,municipality,*
+1995-01-24,11/1995,Suceava,Câmpulung Moldovenesc,Suceava,Câmpulung Moldovenesc,municipality,*
+1995-01-24,11/1995,Teleorman,Roșiori de Vede,Teleorman,Roșiori de Vede,municipality,*
+1995-01-24,11/1995,Vaslui,Huși,Vaslui,Huși,municipality,*
+1995-04-10,24/1995,Maramureș,Botiza,Maramureș,Poienile Izei,commune,
+1995-07-06,72/1995,Vâlcea,Drăgășani,Vâlcea,Drăgășani,municipality,*
+1995-07-12,76/1995,Sălaj,Treznea-Agrij,Sălaj,Treznea,commune,Treznea
+1995-09-20,86/1995,Hunedoara,Brad,Hunedoara,Brad,municipality,*
+1995-12-08,116/1995,Sălaj,Treznea-Agrij,Sălaj,Treznea,commune,Bozna
+1995-12-08,116/1995,Sălaj,Treznea-Agrij,Sălaj,Agrij,commune,*
+1996-05-20,35/1996,Bacău,Gheorghe Gheorghiu-Dej,Bacău,Onești,municipality,*
+1996-05-20,35/1996,Argeș,Colibași,Argeș,Mioveni,town,*
+1996-05-20,35/1996,Bihor,Dr. Petru Groza,Bihor,Ștei,town,*
+1996-05-20,35/1996,Caraș-Severin,Pescari,Caraș-Severin,Coronini,commune,*
+1996-05-20,35/1996,Constanța,Horia,Constanța,Ghindărești,commune,*
+1996-05-20,35/1996,Iași,Bosia,Iași,Ungheni,commune,*
+1996-05-20,35/1996,Mehedinți,Ieșelnița,Mehedinți,Eșelnița,commune,*
+1996-05-20,35/1996,Suceava,Emil Bodnaraș,Suceava,Milișăuți,commune,*
+1996-05-20,35/1996,Teleorman,Purani,Teleorman,Vitănești,commune,*
+1996-05-20,35/1996,Teleorman,Siliștea Nouă,Teleorman,Siliștea Gumești,commune,*
+1996-05-20,35/1996,Tulcea,Independența,Tulcea,Murighiol,commune,*
+1996-05-20,35/1996,Tulcea,Unirea,Tulcea,Jurilovca,commune,*
+1996-05-20,35/1996,Tulcea,1 Mai,Tulcea,Pardina,commune,*
+1996-05-20,35/1996,Tulcea,23 August,Tulcea,I.C. Brătianu,commune,*
+1996-05-20,35/1996,Sectorul agricol Ilfov,30 Decembrie,Sectorul agricol Ilfov,1 Decembrie,commune,*
+1996-05-20,35/1996,Dolj,Cernele,Dolj,Craiova,municipality,*
+1996-05-20,35/1996,Vâlcea,Goranu,Vâlcea,Râmnicu Vâlcea,municipality,*
+1997-04-10,50/1997,Sectorul agricol Ilfov,,Ilfov,,county,*
+1997-10-24,167/1997,Maramureș,Băița de sub Codru,Maramureș,Băsești,commune,Odești
+1997-10-24,165/1997,Călărași,Oltenița,Călărași,Oltenița,municipality,*
+1997-10-24,160/1997,Dolj,Calafat,Dolj,Calafat,municipality,*
+1998-01-16,18/1998,Alba,Baia de Arieș,Alba,Baia de Arieș,town,*
+1998-11-12,204/1998,Cluj,Câmpia Turzii,Cluj,Câmpia Turzii,municipality,*
+1998-11-12,205/1998,Mureș,Târnăveni,Mureș,Târnăveni,municipality,*
+1999-05-05,72/1999,Constanța,Tuzla,Constanța,Costinești,commune,
+1999-05-05,72/1999,Constanța,Ghindărești,Constanța,Horia,commune,Horia;Cloșca;Tichilești
+1999-05-13,80/1999,Covasna,Barcani,Covasna,Valea Mare,commune,
+2000-07-11,122/2000,Brașov,Săcele,Brașov,Săcele,municipality,*
+2000-07-11,123/2000,Suceava,Vatra Dornei,Suceava,Vatra Dornei,municipality,*
+2000-10-20,172/2000,Cluj,Gherla,Cluj,Gherla,municipality,*
+2000-10-23,179/2000,Brașov,Codlea,Brașov,Codlea,municipality,*
+2000-10-23,180/2000,Gorj,Motru,Gorj,Motru,municipality,*
+2000-10-23,181/2000,Mehedinți,Orșova,Mehedinți,Orșova,municipality,*
+2000-11-03,191/2000,Covasna,Târgu Secuiesc,Covasna,Târgu Secuiesc,municipality,*
+2000-11-16,201/2000,Alba,Sebeș,Alba,Sebeș,municipality,*
+2000-11-30,221/2000,Hunedoara,Geoagiu,Hunedoara,Geoagiu,town,*
+2000-11-30,220/2000,Ilfov,Otopeni,Ilfov,Otopeni,town,*
+2000-11-30,223/2000,Vrancea,Adjud,Vrancea,Adjud,municipality,*
+2001-07-09,343/2001,Dolj,Băilești,Dolj,Băilești,municipality,*
+2001-11-05,580/2001,Bacău,Moinești,Bacău,Moinești,municipality,*
+2001-11-05,581/2001,Bihor,Salonta,Bihor,Salonta,municipality,*
+2001-11-09,614/2001,Hunedoara,Unirea,Hunedoara,General Berthelot,commune,*
+2002-01-28,25/2002,Mureș,Gănești,Mureș,Târnăveni,municipality,Cuștelnic
+2002-03-18,104/2002,Harghita,Dănești,Harghita,Mădăraș,commune,
+2002-03-18,103/2002,Harghita,Sânmartin,Harghita,Cozmeni,commune,
+2002-05-10,257/2002,Brașov,Poiana Mărului,Brașov,Șinca Nouă,commune,
+2002-06-11,331/2002,Maramureș,Rozavlea,Maramureș,Șieu,commune,
+2002-06-18,353/2002,Vâlcea,Bălcești,Vâlcea,Bălcești,town,*
+2002-07-10,431/2002,Dâmbovița,Brănești,Dâmbovița,Vulcana-Pandele,commune,
+2002-07-10,430/2002,Suceava,Iacobeni,Suceava,Ciocănești,commune,
+2002-07-10,432/2002,Suceava,Milișăuți,Suceava,Iaslovăț,commune,
+2002-07-10,429/2002,Vâlcea,Băbeni,Vâlcea,Băbeni,town,*
+2002-07-12,494/2002,Harghita,Toplița,Harghita,Toplița,municipality,*
+2002-07-18,492/2002,Cluj,Ciucea,Cluj,Negreni,commune,
+2002-07-18,497/2002,Suceava,Botoșana,Suceava,Comănești,commune,
+2002-09-27,537/2002,Bistrița-Năsăud,Cetate,Bistrița-Năsăud,Dumitrița,commune,
+2002-10-03,530/2002,Bistrița-Năsăud,Ciceu-Giurgești,Bistrița-Năsăud,Negrilești,commune,
+2002-10-03,531/2002,Sălaj,Rus,Sălaj,Șimișna,commune,
+2002-10-03,532/2002,Satu Mare,Căpleni,Satu Mare,Cămin,commune,
+2002-10-04,544/2002,Neamț,Viișoara,Neamț,Alexandru cel Bun,commune,*
+2002-11-11,605/2002,Brașov,Hălchiu,Brașov,Crizbav,commune,
+2002-12-23,676/2002,Vâlcea,Perișani,Vâlcea,Titești,commune,
+2002-12-23,674/2002,Brașov,Ghimbav,Brașov,Ghimbav,town,*
+2003-01-28,27/2003,Bihor,Biharia,Bihor,Tămășeu,commune,
+2003-01-28,28/2003,Bihor,Cetariu,Bihor,Paleu,commune,
+2003-02-01,675/2002,Constanța,Mereni,Constanța,Bărăganu,commune,
+2003-04-03,102/2003,Bihor,Cefa,Bihor,Sânnicolau Român,commune,
+2003-04-03,103/2003,Brașov,Voila,Brașov,Sâmbăta de Sus,commune,
+2003-04-22,144/2003,Ialomița,Grivița,Ialomița,Traian,commune,
+2003-04-23,140/2003,Bihor,Diosig,Bihor,Roșiori,commune,
+2003-05-08,170/2003,Dâmbovița,Dărmănești,Dâmbovița,Vlădeni,commune,
+2003-05-08,171/2003,Suceava,Calafindești,Suceava,Șerbăuți,commune,
+2003-05-13,185/2003,Argeș,Popești,Argeș,Râca,commune,
+2003-05-22,209/2003,Suceava,Horodnic,Suceava,Horodnic de Sus,commune,
+2003-05-22,205/2003,Vrancea,Bârsești,Vrancea,Negrilești,commune,
+2003-05-22,206/2003,Vrancea,Homocea,Vrancea,Ploscuțeni,commune,
+2003-05-22,207/2003,Vrancea,Urechești,Vrancea,Popești,commune,
+2003-05-22,208/2003,Vrancea,Tulnici,Vrancea,Păulești,commune,
+2003-05-22,209/2003,Suceava,Horodnic,Suceava,Horodnic de Jos,commune,*
+2003-06-19,262/2003,Bistrița-Năsăud,Măgura Ilvei,Bistrița-Năsăud,Poiana Ilvei,commune,
+2003-06-19,261/2003,Neamț,Girov,Neamț,Dochia,commune,
+2003-06-19,259/2003,Dâmbovița,Moreni,Dâmbovița,Moreni,municipality,*
+2003-06-19,263/2003,Mureș,Miercurea Nirajului,Mureș,Miercurea Nirajului,town,*
+2003-07-10,336/2003,Sibiu,Săliște,Sibiu,Săliște,town,*
+2003-07-17,341/2003,Argeș,Hârtiești,Argeș,Vulturești,commune,
+2003-07-17,342/2003,Botoșani,Dersca,Botoșani,Lozna,commune,
+2003-07-17,343/2003,Botoșani,Corlăteni,Botoșani,Dimăcheni,commune,
+2003-07-17,344/2003,Botoșani,Mihăileni,Botoșani,Cândești,commune,
+2003-07-17,340/2003,Neamț,Dulcești,Neamț,Ruginoasa,commune,
+2003-07-18,339/2003,Suceava,Vadu Moldovei,Suceava,Fântâna Mare,commune,
+2003-07-21,337/2003,Botoșani,Copălău,Botoșani,Coșula,commune,
+2003-07-21,334/2003,Maramureș,Suciu de Sus,Maramureș,Groșii Țibleșului,commune,
+2003-07-21,338/2003,Mureș,Ghindari,Mureș,Chibed,commune,
+2003-07-21,335/2003,Teleorman,Mavrodin,Teleorman,Nenciulești,commune,
+2003-10-03,376/2003,Brăila,Tudor Vladimirescu,Brăila,Cazasu,commune,
+2003-10-03,377/2003,Giurgiu,Vedea,Giurgiu,Malu,commune,
+2003-10-03,384/2003,Harghita,Cârța,Harghita,Tomești,commune,
+2003-10-06,378/2003,Suceava,Dorna Candrenilor,Suceava,Coșna,commune,
+2003-10-06,391/2003,Bihor,Beiuș,Bihor,Beiuș,municipality,*
+2003-10-06,382/2003,Mureș,Sărmașu,Mureș,Sărmașu,town,*
+2003-10-22,407/2003,Neamț,Bălțătești,Neamț,Ghindăoani,commune,
+2003-10-22,409/2003,Mureș,Sângeorgiu de Pădure,Mureș,Sângeorgiu de Pădure,town,*
+2003-10-22,408/2003,Neamț,Roznov,Neamț,Roznov,town,*
+2003-10-22,410/2003,Vâlcea,Berbești,Vâlcea,Berbești,town,*
+2003-11-27,472/2003,Suceava,Valea Moldovei,Suceava,Capu Câmpului,commune,
+2003-11-27,473/2003,Suceava,Adâncata,Suceava,Hănțești,commune,
+2003-11-27,471/2003,Tulcea,Luncavița,Tulcea,Văcăreni,commune,
+2003-12-22,546/2003,Vaslui,Alexandru Vlahuță,Vaslui,Ibănești,commune,
+2003-12-23,547/2003,Hunedoara,Lupeni,Hunedoara,Lupeni,municipality,*
+2003-12-23,548/2003,Hunedoara,Vulcan,Hunedoara,Vulcan,municipality,*
+2003-12-26,586/2003,Bihor,Cefa,Bihor,Gepiu,commune,
+2003-12-26,583/2003,Arad,Sântana,Arad,Sântana,town,*
+2003-12-26,585/2003,Bihor,Marghita,Bihor,Marghita,municipality,*
+2003-12-26,584/2003,Harghita,Gheorgheni,Harghita,Gheorgheni,municipality,*
+2003-12-26,582/2003,Vaslui,Murgeni,Vaslui,Murgeni,town,*
+2004-03-04,15/2004,Covasna,Valea Crișului,Covasna,Arcuș,commune,
+2004-03-04,16/2004,Galați,Bălăbănești,Galați,Rădești,commune,
+2004-03-04,17/2004,Vaslui,Grivița,Vaslui,Fruntișeni,commune,
+2004-03-05,18/2004,Brașov,Vulcan,Brașov,Holbav,commune,
+2004-03-05,10/2004,Covasna,Lemnia,Covasna,Mereni,commune,
+2004-03-06,12/2004,Bihor,Săcueni,Bihor,Săcueni,town,*
+2004-03-07,19/2004,Neamț,Botești,Neamț,Văleni,commune,
+2004-03-07,20/2004,Vaslui,Todirești,Vaslui,Rafaila,commune,
+2004-03-07,21/2004,Vaslui,Ivești,Vaslui,Pogonești,commune,
+2004-03-08,13/2004,Buzău,Măgura,Buzău,Unguriu,commune,
+2004-03-08,14/2004,Sibiu,Ațel,Sibiu,Alma,commune,
+2004-03-22,46/2004,Olt,Perieți,Olt,Bălteni,commune,
+2004-03-22,45/2004,Mureș,Ungheni,Mureș,Ungheni,town,*
+2004-03-25,37/2004,Tulcea,Mahmudia,Tulcea,Beștepe,commune,
+2004-04-04,78/2004,Suceava,Volovăț,Suceava,Burla,commune,
+2004-04-04,81/2004,Botoșani,Bucecea,Botoșani,Bucecea,town,*
+2004-04-04,80/2004,Botoșani,Flămânzi,Botoșani,Flămânzi,town,*
+2004-04-04,79/2004,Botoșani,Ștefănești,Botoșani,Ștefănești,town,*
+2004-04-10,84/2004,Alba,Câlnic,Alba,Cut,commune,
+2004-04-10,84/2004,Arad,Curtici,Arad,Dorobanți,commune,
+2004-04-10,84/2004,Arad,Fântânele,Arad,Frumușeni,commune,
+2004-04-10,84/2004,Arad,Felnac,Arad,Zădăreni,commune,
+2004-04-10,84/2004,Argeș,Albeștii de Muscel,Argeș,Bughea de Sus,commune,
+2004-04-10,84/2004,Bacău,Nicolae Bălcescu,Bacău,Sărata,commune,
+2004-04-10,84/2004,Botoșani,Sulița,Botoșani,Blândești,commune,
+2004-04-10,84/2004,Brașov,Viștea,Brașov,Drăguș,commune,
+2004-04-10,84/2004,Constanța,Castelu,Constanța,Cuza Vodă,commune,
+2004-04-10,84/2004,Constanța,Mircea Vodă,Constanța,Saligny,commune,
+2004-04-10,84/2004,Covasna,Malnaș,Covasna,Bixad,commune,
+2004-04-10,84/2004,Covasna,Malnaș,Covasna,Micfalău,commune,
+2004-04-10,84/2004,Dolj,Negoi,Dolj,Catane,commune,
+2004-04-10,84/2004,Dolj,Coșoveni,Dolj,Cârcea,commune,
+2004-04-10,84/2004,Dolj,Goicea,Dolj,Cârna,commune,
+2004-04-10,84/2004,Dolj,Almăj,Dolj,Coțofenii din Față,commune,
+2004-04-10,84/2004,Dolj,Amărăștii de Sus,Dolj,Dobrotești,commune,
+2004-04-10,84/2004,Dolj,Giubega,Dolj,Galiciuica,commune,
+2004-04-10,84/2004,Dolj,Piscu Vechi,Dolj,Ghidici,commune,
+2004-04-10,84/2004,Dolj,Malu Mare,Dolj,Ghindeni,commune,
+2004-04-10,84/2004,Dolj,Radovan,Dolj,Întorsura,commune,
+2004-04-10,84/2004,Dolj,Predești,Dolj,Pleșoi,commune,
+2004-04-10,84/2004,Dolj,Bratovoești,Dolj,Rojiște,commune,
+2004-04-10,84/2004,Dolj,Fărcaș,Dolj,Tălpaș,commune,
+2004-04-10,84/2004,Galați,Munteni,Galați,Negrilești,commune,
+2004-04-10,84/2004,Galați,Nicorești,Galați,Poiana,commune,
+2004-04-10,84/2004,Giurgiu,Joița,Giurgiu,Cosoba,commune,
+2004-04-10,84/2004,Giurgiu,Hotarele,Giurgiu,Herăști,commune,
+2004-04-10,84/2004,Giurgiu,Hotarele,Giurgiu,Isvoarele,commune,
+2004-04-10,84/2004,Giurgiu,Joița,Giurgiu,Săbăreni,commune,
+2004-04-10,84/2004,Harghita,Siculeni,Harghita,Ciceu,commune,
+2004-04-10,84/2004,Harghita,Sâncrăieni,Harghita,Leliceni,commune,
+2004-04-10,84/2004,Harghita,Mugeni,Harghita,Porumbeni,commune,
+2004-04-10,84/2004,Harghita,Siculeni,Harghita,Racu,commune,
+2004-04-10,84/2004,Harghita,Brădești,Harghita,Satu Mare,commune,
+2004-04-10,84/2004,Harghita,Sâncrăieni,Harghita,Sântimbru,commune,
+2004-04-10,84/2004,Ialomița,Coșereni,Ialomița,Borănești,commune,
+2004-04-10,84/2004,Ialomița,Albești,Ialomița,Buești,commune,
+2004-04-10,84/2004,Ialomița,Brazii,Ialomița,Maia,commune,
+2004-04-10,84/2004,Ialomița,Bucu,Ialomița,Ograda,commune,
+2004-04-10,84/2004,Ialomița,Movilița,Ialomița,Roșiori,commune,
+2004-04-10,84/2004,Iași,Târgu Frumos,Iași,Balș,commune,
+2004-04-10,84/2004,Iași,Târgu Frumos,Iași,Costești,commune,
+2004-04-10,84/2004,Iași,Șcheia,Iași,Drăgușeni,commune,
+2004-04-10,84/2004,Iași,Focuri,Iași,Fântânele,commune,
+2004-04-10,84/2004,Iași,Todirești,Iași,Hărmănești,commune,
+2004-04-10,84/2004,Iași,Mircești,Iași,Răchiteni,commune,
+2004-04-10,84/2004,Iași,Trifești,Iași,Roșcani,commune,
+2004-04-10,84/2004,Iași,Rediu,Iași,Valea Lupului,commune,
+2004-04-10,84/2004,Maramureș,Săcălășeni,Maramureș,Coaș,commune,
+2004-04-10,84/2004,Maramureș,Săcălășeni,Maramureș,Coltău,commune,
+2004-04-10,84/2004,Maramureș,Sălsig,Maramureș,Gârdani,commune,
+2004-04-10,84/2004,Maramureș,Bârsana,Maramureș,Oncești,commune,
+2004-04-10,84/2004,Mehedinți,Vânători,Mehedinți,Braniștea,commune,
+2004-04-10,84/2004,Mehedinți,Gârla Mare,Mehedinți,Vrata,commune,
+2004-04-10,84/2004,Mureș,Livezeni,Mureș,Corunca,commune,
+2004-04-10,84/2004,Mureș,Sovata,Mureș,Sărățeni,commune,
+2004-04-10,84/2004,Neamț,Brusturi-Drăgănești,Neamț,Drăgănești,commune,
+2004-04-10,84/2004,Neamț,Poienari,Neamț,Pâncești,commune,
+2004-04-10,84/2004,Neamț,Sagna,Neamț,Gâdinți,commune,
+2004-04-10,84/2004,Prahova,Mănești,Prahova,Cocorăștii Colț,commune,
+2004-04-10,84/2004,Prahova,Gherghița,Prahova,Olari,commune,
+2004-04-10,84/2004,Prahova,Fântânele,Prahova,Vadu Săpat,commune,
+2004-04-10,84/2004,Satu Mare,Botiz,Satu Mare,Agriș,commune,
+2004-04-10,84/2004,Satu Mare,Sanislău,Satu Mare,Ciumești,commune,
+2004-04-10,84/2004,Sibiu,Tălmaciu,Sibiu,Boița,commune,
+2004-04-10,84/2004,Suceava,Ciprian Porumbescu,Suceava,Bălăceana,commune,
+2004-04-10,84/2004,Suceava,Preutești,Suceava,Hârtop,commune,
+2004-04-10,84/2004,Suceava,Gălănești,Suceava,Voitinel,commune,
+2004-04-10,84/2004,Teleorman,Plopii-Slăvitești,Teleorman,Beciu,commune,
+2004-04-10,84/2004,Teleorman,Drăcșenei,Teleorman,Beuca,commune,
+2004-04-10,84/2004,Teleorman,Crângu,Teleorman,Dracea,commune,
+2004-04-10,84/2004,Teleorman,Suhaia,Teleorman,Fântânele,commune,
+2004-04-10,84/2004,Teleorman,Băbăița,Teleorman,Frăsinet,commune,
+2004-04-10,84/2004,Teleorman,Siliștea,Teleorman,Purani,commune,
+2004-04-10,84/2004,Teleorman,Lunca,Teleorman,Saelele,commune,
+2004-04-10,84/2004,Teleorman,Slobozia Mândra,Teleorman,Uda-Clocociov,commune,
+2004-04-10,84/2004,Timiș,Gătaia,Timiș,Birda,commune,
+2004-04-10,84/2004,Timiș,Cenei,Timiș,Checea,commune,
+2004-04-10,84/2004,Timiș,Becicherecu Mic,Timiș,Dudeștii Noi,commune,
+2004-04-10,84/2004,Timiș,Mașloc,Timiș,Fibiș,commune,
+2004-04-10,84/2004,Timiș,Ciacova,Timiș,Ghilad,commune,
+2004-04-10,84/2004,Timiș,Lovrin,Timiș,Gottlob,commune,
+2004-04-10,84/2004,Timiș,Cărpiniș,Timiș,Iecea Mare,commune,
+2004-04-10,84/2004,Timiș,Șag,Timiș,Parța,commune,
+2004-04-10,84/2004,Timiș,Jebel,Timiș,Pădureni,commune,
+2004-04-10,84/2004,Timiș,Sânpetru Mare,Timiș,Saravale,commune,
+2004-04-10,84/2004,Timiș,Biled,Timiș,Șandra,commune,
+2004-04-10,84/2004,Timiș,Lovrin,Timiș,Tomnatic,commune,
+2004-04-10,84/2004,Vâlcea,Făurești,Vâlcea,Diculești,commune,
+2004-04-10,84/2004,Vâlcea,Zătreni,Vâlcea,Lăcusteni,commune,
+2004-04-10,84/2004,Vaslui,Perieni,Vaslui,Ciocani,commune,
+2004-04-10,84/2004,Vaslui,Delești,Vaslui,Cozmești,commune,
+2004-04-10,84/2004,Vaslui,Viișoara,Vaslui,Dodești,commune,
+2004-04-10,84/2004,Vaslui,Văleni,Vaslui,Ferești,commune,
+2004-04-10,84/2004,Vaslui,Tanacu,Vaslui,Muntenii de Sus,commune,
+2004-04-10,84/2004,Vaslui,Tutova,Vaslui,Pochidia,commune,
+2004-04-10,84/2004,Vaslui,Laza,Vaslui,Pușcași,commune,
+2004-04-10,84/2004,Vrancea,Suraia,Vrancea,Biliești,commune,
+2004-04-10,84/2004,Vrancea,Milcovul,Vrancea,Gologanu,commune,
+2004-04-10,84/2004,Vrancea,Tâmboești,Vrancea,Obrejița,commune,
+2004-04-10,84/2004,Vrancea,Milcovul,Vrancea,Răstoaca,commune,
+2004-04-10,84/2004,Suceava,Ciprian Porumbescu,Suceava,Ilișești,commune,
+2004-04-10,84/2004,Harghita,Mugeni,Harghita,Cristuru Secuiesc,town,Betești
+2004-04-10,84/2004,Iași,Târgu Frumos,Iași,Ion Neculce,commune,
+2004-04-10,84/2004,Neamț,Brusturi-Drăgănești,Neamț,Brusturi,commune,
+2004-04-10,84/2004,Olt,Oboga,Olt,Călui,commune,
+2004-04-10,84/2004,Olt,Baldovinești,Olt,Găvănești,commune,
+2004-04-10,84/2004,Olt,Nicolae Titulescu,Olt,Ghimpețeni,commune,
+2004-04-10,84/2004,Olt,Studina,Olt,Grădinile,commune,
+2004-04-10,84/2004,Olt,Orlea,Olt,Gura Padinii,commune,
+2004-04-10,84/2004,Olt,Milcov,Olt,Ipotești,commune,
+2004-04-10,84/2004,Olt,Dobrun,Olt,Osica de Jos,commune,
+2004-04-10,84/2004,Olt,Optași-Măgura,Olt,Sârbii-Măgura,commune,
+2004-04-10,84/2004,Olt,Vădastra,Olt,Vișina Nouă,commune,
+2004-04-10,82/2004,Vâlcea,Sutești,Vâlcea,Mitrofani,commune,
+2004-04-10,83/2004,Arad,Pecica,Arad,Pecica,town,*
+2004-04-10,83/2004,Argeș,Ștefănești,Argeș,Ștefănești,town,*
+2004-04-10,83/2004,Dolj,Bechet,Dolj,Bechet,town,*
+2004-04-10,83/2004,Dolj,Dăbuleni,Dolj,Dăbuleni,town,*
+2004-04-10,83/2004,Gorj,Tismana,Gorj,Tismana,town,*
+2004-04-10,83/2004,Gorj,Turceni,Gorj,Turceni,town,*
+2004-04-10,83/2004,Ialomița,Fierbinți-Târg,Ialomița,Fierbinți-Târg,town,*
+2004-04-10,83/2004,Ialomița,Amara,Ialomița,Amara,town,*
+2004-04-10,83/2004,Maramureș,Tăuții-Măgherăuș,Maramureș,Tăuții-Măgherăuș,town,*
+2004-04-10,83/2004,Maramureș,Săliștea de Sus,Maramureș,Săliștea de Sus,town,*
+2004-04-10,83/2004,Maramureș,Șomcuta Mare,Maramureș,Șomcuta Mare,town,*
+2004-04-10,83/2004,Maramureș,Ulmeni,Maramureș,Ulmeni,town,*
+2004-04-10,83/2004,Olt,Potcoava,Olt,Potcoava,town,*
+2004-04-10,83/2004,Satu Mare,Ardud,Satu Mare,Ardud,town,*
+2004-04-10,83/2004,Sibiu,Miercurea Sibiului,Sibiu,Miercurea Sibiului,town,*
+2004-04-10,83/2004,Suceava,Salcea,Suceava,Salcea,town,*
+2004-04-10,83/2004,Suceava,Broșteni,Suceava,Broșteni,town,*
+2004-04-10,83/2004,Suceava,Cajvana,Suceava,Cajvana,town,*
+2004-04-10,83/2004,Suceava,Dolhasca,Suceava,Dolhasca,town,*
+2004-04-10,83/2004,Suceava,Frasin,Suceava,Frasin,town,*
+2004-04-10,83/2004,Suceava,Liteni,Suceava,Liteni,town,*
+2004-04-10,83/2004,Suceava,Vicovu de Sus,Suceava,Vicovu de Sus,town,*
+2004-04-10,83/2004,Timiș,Ciacova,Timiș,Ciacova,town,*
+2004-04-10,83/2004,Timiș,Gătaia,Timiș,Gătaia,town,*
+2004-04-10,83/2004,Timiș,Recaș,Timiș,Recaș,town,*
+2004-04-10,83/2004,Suceava,Milișăuți,Suceava,Milișăuți,town,*
+2004-04-10,83/2004,Constanța,Băneasa,Constanța,Băneasa,town,*
+2004-04-12,85/2004,Covasna,Moacșa,Covasna,Dalnic,commune,
+2004-04-12,86/2004,Ilfov,Popești-Leordeni,Ilfov,Popești-Leordeni,town,*
+2004-04-12,87/2004,Ilfov,Voluntari,Ilfov,Voluntari,town,*
+2004-05-01,139/2004,Bistrița-Năsăud,Căianu Mic,Bistrița-Năsăud,Spermezeu,commune,Dobricel;Dumbrăvița
+2004-05-01,140/2004,Mureș,Band,Mureș,Mădăraș,commune,Mădăraș
+2004-05-02,134/2004,Ialomița,Cazanesti,Ialomița,Căzănești,town,*
+2004-05-06,135/2004,Mureș,Măgherani,Mureș,Bereni,commune,
+2004-05-06,30/2004,Bistrița-Năsăud,Coșbuc,Bistrița-Năsăud,Telciu,commune,Bichigiu
+2004-05-31,203/2004,Buzău,Patârlagele,Buzău,Pătârlagele,town,*
+2004-07-25,332/2004,Maramureș,Dragomirești,Maramureș,Dragomirești,town,*
+2005-01-01,217/2004,Buzău,Mihăilești,Buzău,Florica,commune,
+2005-01-01,438/2004,Constanța,Techirghiol,Constanța,Agigea,commune,
+2005-01-01,438/2004,Constanța,Comana,Constanța,Amzacea,commune,
+2005-01-01,438/2004,Constanța,Topraisar,Constanța,Amzacea,commune,
+2005-01-01,438/2004,Constanța,Independența,Constanța,Dumbrăveni,commune,
+2005-01-01,438/2004,Constanța,Târgușor,Constanța,Grădina,commune,
+2005-01-01,438/2004,Constanța,Mihail Kogălniceanu,Constanța,Lumina,commune,
+2005-01-01,438/2004,Constanța,Ovidiu,Constanța,Lumina,commune,
+2005-01-01,438/2004,Constanța,Nicolae Bălcescu,Constanța,Tortoman,commune,
+2005-01-01,438/2004,Constanța,Siliștea,Constanța,Tortoman,commune,
+2005-01-01,438/2004,Constanța,Pantelimon,Constanța,Vulturu,commune,
+2005-01-01,561/2004,Dâmbovița,Lucieni,Dâmbovița,Raciu,commune,
+2005-01-01,561/2004,Dâmbovița,Bărbulețu,Dâmbovița,Pietrari,commune,
+2005-01-01,561/2004,Dâmbovița,Bărbulețu,Dâmbovița,Râu Alb,commune,
+2005-01-01,561/2004,Dâmbovița,Vișina,Dâmbovița,Răscăeți,commune,
+2005-01-01,561/2004,Dâmbovița,Văcărești,Dâmbovița,Perșinari,commune,
+2005-01-01,545/2004,Iași,Miroslovești,Iași,Ciohorăni,commune,
+2005-01-01,547/2004,Olt,Pârșcoveni,Olt,Șopârlița,commune,
+2005-01-01,543/2004,Dâmbovița,Răcari,Dâmbovița,Răcari,town,*
+2005-03-06,5/2005,Arad,Dorgoș,Arad,Ususău,commune,*
+2005-03-28,67/2005,Bacău,Ștefan cel Mare,Bacău,Buciumi,commune,
+2005-03-28,67/2005,Bacău,Tamași,Bacău,Gioseni,commune,
+2005-03-28,67/2005,Bacău,Secuieni,Bacău,Odobești,commune,
+2005-03-28,67/2005,Bacău,Traian,Bacău,Prăjești,commune,
+2005-03-28,67/2005,Bistrița-Năsăud,Salva,Bistrița-Năsăud,Runcu Salvei,commune,
+2005-03-28,67/2005,Bistrița-Năsăud,Petru Rareș,Bistrița-Năsăud,Ciceu-Mihăiești,commune,
+2005-03-28,67/2005,Brașov,Ormeniș,Brașov,Augustin,commune,
+2005-03-28,67/2005,Călărași,Vasilați,Călărași,Gălbinași,commune,
+2005-03-28,67/2005,Constanța,Cogealac,Constanța,Fântânele,commune,
+2005-03-28,67/2005,Galați,Slobozia Conachi,Galați,Cuza Vodă,commune,
+2005-03-28,67/2005,Ialomița,Cocora,Ialomița,Colelia,commune,
+2005-03-28,67/2005,Ialomița,Cosâmbești,Ialomița,Mărculești,commune,
+2005-03-28,67/2005,Ialomița,Dridu,Ialomița,Moldoveni,commune,
+2005-03-28,67/2005,Ialomița,Săveni,Ialomița,Platonești,commune,
+2005-03-28,67/2005,Ialomița,Balaciu,Ialomița,Sărățeni,commune,
+2005-03-28,67/2005,Neamț,Dobreni,Neamț,Negrești,commune,
+2005-03-28,67/2005,Satu Mare,Halmeu,Satu Mare,Porumbești,commune,
+2005-03-28,67/2005,Suceava,Drăgoiești,Suceava,Berchișești,commune,
+2005-03-28,67/2005,Timiș,Dudeștii Vechi,Timiș,Vălcani,commune,
+2005-03-28,67/2005,Ilfov,1 Decembrie,Ilfov,Copăceni,commune,
+2005-05-02,4/2005,Vrancea,Paltin,Vrancea,Spulber,commune,
+2005-05-08,103/2005,Tulcea,Izvoarele,Tulcea,Valea Teilor,commune,
+2005-06-16,176/2005,Sălaj,Nușfalău,Sălaj,Boghiș,commune,
+2005-07-08,207/2005,Ilfov,Chitila,Ilfov,Chitila,town,*
+2005-07-15,214/2005,Neamț,Bâra,Neamț,Boghicea,commune,
+2005-07-17,215/2005,Bacău,Berești-Bistrița,Bacău,Itești,commune,
+2005-10-13,270/2005,Ialomița,Mihail Kogălniceanu,Ialomița,Gura Ialomiței,commune,
+2005-12-23,386/2005,Covasna,Poian,Covasna,Estelnic,commune,
+2005-12-23,385/2005,Iași,Podu Iloaiei,Iași,Podu Iloaiei,town,*
+2006-01-02,402/2005,Botoșani,Avrămeni,Botoșani,Adășeni,commune,
+2006-01-02,401/2005,Prahova,Starchiojd,Prahova,Bătrâni,commune,
+2006-01-02,415/2005,Ilfov,Bragadiru,Ilfov,Bragadiru,town,*
+2006-01-02,414/2005,Ilfov,Măgurele,Ilfov,Măgurele,town,*
+2006-01-02,413/2005,Ilfov,Pantelimon,Ilfov,Pantelimon,town,*
+2006-05-06,109/2006,Alba,Crăciunelu de Jos,Alba,Bucerdea Grânoasă,commune,
+2006-06-19,239/2006,Călărași,Budești,Călărași,Crivăț,commune,
+2006-06-30,257/2006,Ialomița,Armășești,Ialomița,Bărbulești,commune,
+2006-07-24,322/2006,Satu Mare,Livada,Satu Mare,Livada,town,*
+2006-12-16,461/2006,Timiș,Banloc,Timiș,Livezile,commune,
+2007-04-05,63/2007,Suceava,Solca,Suceava,Poieni-Solca,commune,
+2007-12-31,369/2007,Timiș,Periam,Timiș,Pesac,commune,
+2007-12-31,370/2007,Constanța,Basarabi,Constanța,Murfatlar,town,*
+2008-01-10,375/2007,Bihor,Girișu de Criș,Bihor,Toboliu,commune,
+2008-01-10,374/2007,Timiș,Remetea Mare,Timiș,Bucovăț,commune,
+2008-05-19,110/2008,Galați,Rediu,Galați,Suhurlui,commune,
+2008-05-19,108/2008,Timiș,Uivar,Timiș,Otelec,commune,
+2010-05-24,86/2010,Satu Mare,Orașu Nou,Satu Mare,Racșa,commune,
+2011-07-10,150/2011,Ialomița,Brazii,Ialomița,Rădulești,commune,*
+2011-12-01,217/2011,Mureș,Band,Mureș,Mădăraș,commune,Fânațele Mădărașului
+2012-11-22,214/2012,Bihor,Ciuhoi,Bihor,Sâniob,commune,*
+2019-01-24,37/2019,Constanța,Băneasa,Constanța,Băneasa,commune,*
+2022-12-25,374/2022,Bihor,Abrămuț,Bihor,Petreu,commune,*

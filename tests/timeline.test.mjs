@@ -27,7 +27,9 @@ test("Petreasa: Habsburg units, then single years between gaps", () => {
   const later = at("siruta:4874", "1975-01-01").units.commune[0];
   assert.ok(later.certain && later.partly, "known on two days of 1968 and 1981, only possible in between");
   assert.deepEqual(ids(at("siruta:4874", "1956-02-21").units.commune), ["h:comuna-arada-raion-campeni"]);
-  assert.equal(steps("siruta:179560").at(-1).attested, true, "Voluntari, a town since a day that no source gives: only today is known");
+  assert.equal(steps("siruta:67210").at(-1).attested, true, "Pătroaia-Vale, in no list of 1981: only today is known");
+  const town = steps("siruta:179560").find((s) => s.from === "2004-04-12");
+  assert.ok(town && town.units.commune.some((u) => u.certain && byId.get(u.id).type === "oraș"), "Voluntari, a town by law 87/2004");
 });
 test("Ghiocelu: the dictionary speaks about one time in 1898-1902", () => {
   const s = at("siruta:134461", "1900-01-01");

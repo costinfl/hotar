@@ -20,6 +20,7 @@ from articles import key, renamed
 from census_1956 import modern_names
 from common import ROOT, letters, of_1904, slug, write
 from datetime import date, timedelta
+import laws_1981
 from wikidata import id_of, today as register
 
 LICENCE = {"licence": "CC0 1.0", "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -54,6 +55,8 @@ STATE = "h:rsr"
 REUSED = {f"h:comuna-{c}": "1968" for c in ("baneasa-judet-ilfov", "campani-judet-bihor", "cornesti-judet-cluj", "daesti-judet-valcea", "galgau-judet-salaj",
           "grecesti-judet-dolj", "gruiu-judet-ilfov", "liteni-judet-suceava", "racovita-judet-valcea", "sanmartin-judet-cluj", "stoenesti-judet-ilfov", "titesti-judet-arges")}
 REUSED["h:comuna-gradistea-judet-ialomita"] = "1981"
+# Where Wikidata's register differs from the law as it is in force (10 October 2026): Bădărăi has a second commune there, Marsilieni has none.
+WRONG, CORRECT = {("siruta:38919", "siruta:95943")}, {("siruta:92827", "siruta:92783")}
 NEXT = {"1968": "The list of 27 July 1981 has the same; changes in between are not known.", "1981": "It is the same today; changes in between are not known."}
 
 
@@ -102,7 +105,7 @@ def now(items):
         for p in it["parents"]:
             if it["level"] == "village" and p in items and items[p]["level"] == "commune":
                 pairs |= {(id_of(q, it), id_of(p, items[p])), (id_of(p, items[p]), f"h:judet-{slug(county[items[p]['county']])}")}
-    return pairs | {("siruta:179132", "h:municipiul-bucuresti")}
+    return (pairs | {("siruta:179132", "h:municipiul-bucuresti")} | CORRECT) - WRONG
 
 
 def decrees(out, lists):
@@ -190,16 +193,20 @@ def build(out, items, settlements):
     """Returns the links of its communes to today's, for links.json."""
     old = of_1904(settlements)
     lists = {y: read(y, items, old) for y in EDITIONS}
-    after = {"1968": (lists["1981"][1].keys(), EDITIONS["1981"][0]), "1981": (now(items), register()["from"])}
-    links, ended = set(), decrees(out, lists)
+    entities, up, same, units = lists["1981"]
+    after = {"1968": (up.keys(), EDITIONS["1981"][0]), "1981": (now(items), register()["from"])}
+    links, ended = set(), {"1968": {pair: (day, f"decree {number}") for pair, (day, number) in decrees(out, lists).items()}}
+    alike = laws_1981.alike(items, entities, up, after["1981"][0])
+    for year in EDITIONS: lists[year][2].update({u: t for u, t in alike.items() if u in lists[year][0]})
+    ended["1981"] = laws_1981.build(out, items, entities, up, units, same, after["1981"][0], COUNTIES, STATE, register()["from"], LICENCE)
     for year, (entities, up, same, _) in lists.items():
         day, end, title, url = EDITIONS[year]
         later, until = after[year]
         as_later = lambda u: same.get(u, u) if year == "1981" else u
         groups = defaultdict(list)
-        for (child, parent), note in up.items(): groups[parent, note, (year == "1968" and ended.get((child, parent))) or (as_later(child), as_later(parent)) in later].append(child)
+        for (child, parent), note in up.items(): groups[parent, note, ended[year].get((child, parent)) or (as_later(child), as_later(parent)) in later].append(child)
         claims = [{"child": sorted(kids), "parent": p, "from": day, "to": f"{end}..{until if lasts is True else date.fromisoformat(lasts[0]) - timedelta(1)}" if lasts else end, "fromAttested": True, **({} if lasts else {"toAttested": True}), "src": ["law" + year],
-                   **({"note": n} if (n := " ".join(x for x in (note, NEXT[year] if lasts is True else f"Changed by decree {lasts[1]}; changes before it are not known." if lasts else "") if x)) else {})} for (p, note, lasts), kids in sorted(groups.items(), key=str)]
+                   **({"note": n} if (n := " ".join(x for x in (note, NEXT[year] if lasts is True else f"Changed by {lasts[1]}; changes before it are not known." if lasts else "") if x)) else {})} for (p, note, lasts), kids in sorted(groups.items(), key=str)]
         size = write(out / f"law/{year}.json", {"format": 1, "sources": {"law" + year: {"title": title, "url": url, **LICENCE}}}, entities=[entities[i] for i in sorted(entities)], claims=claims)
         links |= {(t, u) for u, t in same.items()}
         kinds = Counter(e["type"] for e in entities.values() if e["level"] == "commune")

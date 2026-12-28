@@ -26,7 +26,8 @@ test("every source has a licence, and NOTICE.md clears its folder", () => {
     const folder = f.path.split("/")[0], sources = read(f.path).sources;
     assert.ok(cleared.has(folder), `${folder}/ is not in the table of NOTICE.md`);
     if (folder === "curated") continue;      // our own claims: each cites what was read, nothing is copied
-    assert.equal(Object.keys(sources).length, 1, `${f.path}: one source per file`);
+    if (f.path === "law/since-1981.json") assert.ok(Object.keys(sources).every((s) => /^act\d+_\d{4}$/.test(s)), "only acts of the state in this file");
+    else assert.equal(Object.keys(sources).length, 1, `${f.path}: one source per file`);
     for (const s of Object.values(sources)) {
       assert.ok(s.licence && s.url && s.title, `${f.path}: no licence, link or title`);
       assert.equal(s.licence, cleared.get(folder), `${f.path}: not the licence in NOTICE.md`);

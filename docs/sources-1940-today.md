@@ -105,11 +105,27 @@ What the annex of 1981 shows besides: the commune Alexandru Odobescu was still c
 to Giurgiu with decree 15/1981: its annex has the commune under Giurgiu, and Ghinea says it was in Teleorman until that day.
 
 legislatie.just.ro and cdep.ro, which list the acts that changed law 2/1968, did not answer on 27 and 28 December 2026.
-After July 1981: decrees 263, 320 and 366/1981, 115 and 408/1982, 368/1985, 209/1986, 279/1988, decree-law 38/1990 and about 180 laws since 1993. The consolidated text on Lege5
-(a subscriber's copy, read but not kept here) names the act and its day under each table that it changed.
+## Changes since 27 July 1981
+
+**Imported** by `builders/laws_1981.py` from `builders/tables/laws.csv` (432 changes, in the order of the days) and `laws_acts.csv` (the 187 acts, 1981–2022, with title,
+place of publication and address): new communes, new names, towns and municipalities, villages and communes that went to another commune or county. The result is one file,
+`site/data/law/since-1981.json`, with one source for each act. The builder applies the changes to the list of 1981 one after the other and stops unless the result is
+exactly today's register, village by village. The new unit is certain on the day the act came into force and "possible" until the next act or today.
+
+**Sources.** The consolidated text of law 2/1968 as in force on 10 October 2026 (a subscriber's copy, read but not kept here) gives, under the table of each county, the acts that changed it and their
+days. What each act did was read in one of three ways:
+1. in its text on Lege5: 136 acts, among them the annexes of 35/1996, 83/2004, 84/2004 and 67/2005 with many towns or communes each;
+2. in its title only, with the day from the consolidated text, for 28 acts whose pages were not read;
+3. by elimination, for the 23 acts whose title in `laws_acts.csv` is only the number: the consolidated text names the act for the county, and the change is the one that no other act explains.
+   Four of these are confirmed by the published contents of the Monitorul Oficial or by an article that cites the act: 461/2006, 374/2007, 375/2007 and 108/2008.
+
+**Differences.** Wikidata's register gives Bădărăi (Santa Mare, Botoșani) a second commune, Bivolari, and gives Marsilieni (Albești, Ialomița) none; the law as in force has both in one commune each,
+so `builders/law_1968.py` corrects the two.
+
+**Not in the data.** Law 2/1989 merged many communes; decree-law 38/1990 undid that on 23 January 1990. The law gives names of communes but not their villages, so only the towns it made, which
+remained, are in. Law 223/2026 takes effect on 10 January 2027. Acts that changed only the name or status of a village are not imported.
 
 ## Not found
 - The first edition, of 17 February 1968 (Buletinul Oficial 17). Its list of abolished villages is in use already ([sources-1950-1968.md](sources-1950-1968.md)).
-- One list of the communes created after 1989. The articles of the Romanian Wikipedia give the law for some of them.
 - Communes, plăși and counties of 1940-1950.
 - legislatie.just.ro does not answer from the build machine (error 520).
