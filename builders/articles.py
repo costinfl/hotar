@@ -58,6 +58,11 @@ def key(name):
     return re.sub(r"(ului|ilor|elor|ul|ei|ii|u|a|e|i|l)$", "", word) if len(word) > 4 else word
 
 
+def renamed(name, label):
+    """Another name, not a spelling or an ending: also when only the number differs (30 Decembrie, 1 Decembrie)."""
+    return key(name) != key(label) or re.findall(r"\d+", name) != re.findall(r"\d+", label)
+
+
 @cache
 def close(a, b):
     """The same word but for one or two misread letters."""

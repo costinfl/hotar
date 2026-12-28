@@ -14,8 +14,8 @@ in docs/sources-1950-1968.md) into builders/tables/census_1956.csv, one row for 
 A place without `today` gets an id of its own and no point on the map. Nothing is said about any other day."""
 import csv, re
 from collections import Counter, defaultdict
-from articles import key
-from common import ROOT, slug, write
+from articles import key, renamed
+from common import ROOT, letters, of_1904, slug, write
 from wikidata import id_of
 
 DAY = {"from": "1956-02-21", "to": "1956-02-22", "fromAttested": True, "toAttested": True, "src": ["census1956"]}
@@ -39,14 +39,14 @@ def modern_names(items):
     return lambda name: NAMED.get(name) or spelled.get(spelling_1956(name)) or re.sub(r"(?<=\w)î(?=\w)", "â", name)
 
 
-def build(out, items):
+def build(out, items, settlements):
     """Returns the links of its communes to today's, and the places that joined another one, for links.json."""
     rows = list(csv.DictReader(open(ROOT / "builders/tables/census_1956.csv", encoding="utf-8")))
     today = {id_of(q, it): it for q, it in items.items()}
     later = {(r["raion"], r["commune"], r["village"]): r for r in csv.DictReader(open(ROOT / "builders/tables/joined_1956.csv", encoding="utf-8"))}
     lost = later.keys() - {(r["raion"], r["commune"], r["village"]) for r in rows if r["match"] == "merged" and not r["today"]} | {k for k, r in later.items() if r["today"] not in today}
     if lost: raise SystemExit(f"joined_1956.csv: not a merged place without an id, or not into a place of today: {lost}")
-    modern = modern_names(items)
+    modern, old = modern_names(items), of_1904(settlements)
     entities, up, same, gone = {}, defaultdict(set), {}, []
     def unit(id_, level, kind, name, **more):
         if entities.setdefault(id_, e := {"id": id_, "level": level, "type": kind, "names": name if isinstance(name, list) else [{"name": name, "lang": "ro"}], **more}) != e: raise SystemExit(f"two units of 1956 have one id: {id_}")
@@ -57,7 +57,10 @@ def build(out, items):
     for r in rows:
         if r["today"] in joined and r["village"]: halves[r["today"]].append(r["village"])
     # the names of 1956 are given where one is not today's (its other names there have no date); then all of them, if several villages are one today
-    called = {r["today"] for r in rows if r["today"] in today and r["match"] != "part" and key(r["village"] or r["commune"]) != key(today[r["today"]]["label"])}
+    called = {r["today"] for r in rows if r["today"] in today and r["match"] != "part" and renamed(r["village"] or r["commune"], today[r["today"]]["label"])}
+    # an "other name" that is today's but for its ending (Cîrligu, Cârlig), and the names that the map of 1904 has not (Strachina, there Stracova)
+    called |= {r["today"] for r in rows if r["match"] == "other name" and r["today"] in today and letters(r["village"] or r["commune"]) != letters(today[r["today"]]["label"])}
+    called |= {r["today"] for r in rows if r["today"] in old and r["match"] not in ("part", "merged") and letters(r["village"] or r["commune"]) not in old[r["today"]]}
     for r in rows:
         if r["region"] == CAPITAL: region = unit("h:oras-bucuresti-republican", "region", "oraș", "București")
         elif r["region"] in FULL:
@@ -75,15 +78,15 @@ def build(out, items):
             place = base = f"h:sat-{slug(name)}-{commune[2:]}"; n = 1
             while place in entities: n += 1; place = f"{base}-{n}"
             unit(place, "village", "oraș" if town else "sat", name)
-        elif place in today:
+        elif place not in today and place not in old: raise SystemExit(f"census 1956: {place} ({name}) is not in Wikidata's list or on the map of 1904")
+        if place in called and not (place in old and r["match"] == "merged"):
+            names = entities.setdefault(place, {"id": place, "level": "village", "type": "sat", "names": []})["names"]    # several old villages can be one today
+            if name not in [n["name"] for n in names]: names.append({"name": name, "lang": "ro"})
+        if place in today:
             it = today[place]
-            if place in called:
-                names = entities.setdefault(place, {"id": place, "level": "village", "type": "sat", "names": []})["names"]    # several old villages can be one today
-                if name not in [n["name"] for n in names]: names.append({"name": name, "lang": "ro"})
             if not town and key(name) == key(it["label"]) == key(r["commune"]):
                 for p in it["parents"]:
                     if p in items and "Q659103" in items[p]["classes"] and key(items[p]["label"]) == key(name): same[id_of(p, items[p])] = commune
-        elif not place.startswith("rohgis:"): raise SystemExit(f"census 1956: {place} ({name}) is not in Wikidata's list")
         several = list(dict.fromkeys(halves.get(place, [])))
         note = f"Part of it: the census lists {', '.join(several[:-1])} and {several[-1]}." if len(several) > 1 else ""
         if j := later.get((r["raion"], r["commune"], r["village"])): note = f"Later joined to {j['into']} ({j['source']})."; gone.append([place, j["today"], j["source"]])

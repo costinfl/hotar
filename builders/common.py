@@ -79,6 +79,16 @@ def plain(text):
     return "".join(c for c in unicodedata.normalize("NFD", text) if unicodedata.category(c) != "Mn")
 
 
+def letters(name):
+    """The letters and digits of a name: two spellings with the same ones are one name (Ion-Corvin, Ion Corvin)."""
+    return re.sub(r"[^a-z0-9]", "", plain(name))
+
+
+def of_1904(settlements):
+    """The names on the map of 1904, as `letters`, by id."""
+    return {r["id"]: {letters(n) for n in [r["nume"], *r["nume_alt"].split(",")]} for r in settlements}
+
+
 def slug(text):
     """For ids, in today's spelling: Cîmpul → campul."""
     text = "".join(c for c in unicodedata.normalize("NFD", text.lower()) if unicodedata.category(c) != "Mn")

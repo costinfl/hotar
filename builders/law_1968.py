@@ -15,9 +15,9 @@ Council of State renamed or gave to another county (its unit in the list of 1968
 on the day of the decree was still another one). The old unit is then "possible" until that day and the new one certain on it."""
 import csv, re
 from collections import Counter, defaultdict
-from articles import key
+from articles import key, renamed
 from census_1956 import modern_names
-from common import ROOT, slug, write
+from common import ROOT, letters, of_1904, slug, write
 from datetime import date, timedelta
 from wikidata import id_of, today as register
 
@@ -42,7 +42,7 @@ REUSED["h:comuna-gradistea-judet-ialomita"] = "1981"
 NEXT = {"1968": "The list of 27 July 1981 has the same; changes in between are not known.", "1981": "It is the same today; changes in between are not known."}
 
 
-def read(year, items):
+def read(year, items, old):
     """The units of one list, and who is in which: {(child, parent, note)}. Also which of its communes are communes today."""
     rows = list(csv.DictReader(open(ROOT / f"builders/tables/law_{year}.csv", encoding="utf-8")))
     today = {id_of(q, it): it for q, it in items.items()}
@@ -70,11 +70,11 @@ def read(year, items):
         if not place: place = unit(f"h:sat-{slug(name)}-{base[2:]}", "village", "sat", name)
         elif place in today:
             it = today[place]
-            if key(name) != key(re.sub(r", .*", "", it["label"])): unit(place, "village", "sat", name)
+            if renamed(name, re.sub(r", .*", "", it["label"])): unit(place, "village", "sat", name)
             if key(name) == key(it["label"]) == key(r["commune"]):
                 for p in it["parents"]:
                     if p in items and items[p]["level"] == "commune" and key(items[p]["label"]) == key(name) and kind == ("comună" if "Q659103" in items[p]["classes"] else "municipiu" if "Q640364" in items[p]["classes"] else "oraș"): same[commune] = id_of(p, items[p])
-        elif place.startswith("h:"): unit(place, "village", "sat", name)
+        elif place.startswith("h:") or letters(name) not in old[place]: unit(place, "village", "sat", name)
         up[place, commune] = "The list has it in two communes." if twice[place] > several[place, r["county"], r["commune"]] else ""
     return entities, up, same, units
 
@@ -124,9 +124,10 @@ def decrees(out, lists):
     return ended
 
 
-def build(out, items):
+def build(out, items, settlements):
     """Returns the links of its communes to today's, for links.json."""
-    lists = {y: read(y, items) for y in EDITIONS}
+    old = of_1904(settlements)
+    lists = {y: read(y, items, old) for y in EDITIONS}
     after = {"1968": (lists["1981"][1].keys(), EDITIONS["1981"][0]), "1981": (now(items), register()["from"])}
     links, ended = set(), decrees(out, lists)
     for year, (entities, up, same, _) in lists.items():

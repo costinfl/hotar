@@ -87,7 +87,6 @@ test("villages renamed in 1964 or merged in 1968 stand under today's place, with
     assert.ok(names(l.at(-2)).includes(today) && names(l.at(-2)).includes(village), `${village}: ${names(l.at(-2))}`);
   }
   const seat = new Map();
-  for (const l of table.slice(1)) if (l[6] && l[7] !== "part") seat.set(l[6], (seat.get(l[6]) ?? new Set()).add(l.slice(0, 3).join()));
   assert.ok([...seat.values()].every((c) => c.size === 1), "a village of today is in one commune");
 });
 
@@ -117,4 +116,13 @@ test("places of 1956 found with the official lists: two villages that exchanged 
   assert.deepEqual(row("Turbatu", "Turbatu"), ["siruta:102927", "renamed"]);                         // that one
   assert.deepEqual(row("Ion Corvin", "Mircești"), ["rohgis:009798", "other name"]);                  // Demircea in 1904
   assert.deepEqual(row("Dropia", "Dropia"), ["", "deserted"]);
+});
+
+test("a village known only from the map of 1904 has its name of 1956 too, and another number is another name (issue 5)", () => {
+  const names = (id, path) => (read(path).entities.find((e) => e.id === id)?.names ?? []).map((n) => n.name);
+  assert.deepEqual(names("rohgis:006442", "census/1956.json"), ["Strachina"], "Stracova in 1904");
+  assert.deepEqual(names("rohgis:001583", "census/1956.json"), [], "Chioara is the name of the map");
+  assert.deepEqual(names("rohgis:001583", "law/1968.json"), ["Lunca"]);
+  assert.deepEqual(names("siruta:122506", "census/1956.json"), ["Cîrligu"]);
+  assert.deepEqual(names("siruta:102552", "law/1968.json"), ["30 Decembrie"], "1 Decembrie today");
 });

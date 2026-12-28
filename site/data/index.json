@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T11:17:42Z",
+ "generated_at": "2026-12-28T13:03:10Z",
  "links": "links.json",
  "periods": [
   {
@@ -290,7 +290,7 @@
   {
    "path": "census/1956.json",
    "what": "units",
-   "bytes": 1925663,
+   "bytes": 1939778,
    "sources": [
     "census1956"
    ]
@@ -314,7 +314,7 @@
   {
    "path": "law/1968.json",
    "what": "units",
-   "bytes": 1484559,
+   "bytes": 1485848,
    "sources": [
     "law1968"
    ]
@@ -322,7 +322,7 @@
   {
    "path": "law/1981.json",
    "what": "units",
-   "bytes": 1450523,
+   "bytes": 1450761,
    "sources": [
     "law1981"
    ]
