@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T15:16:27Z",
+ "generated_at": "2026-12-29T22:18:42Z",
  "links": "links.json",
  "periods": [
   {
@@ -231,6 +231,17 @@
    ]
   },
   {
+   "area": "areaRomania",
+   "from": 1941,
+   "last": 1941,
+   "day": "1941-04-06",
+   "levels": [
+    "commune",
+    "county",
+    "state"
+   ]
+  },
+  {
    "area": "areaTransylvania",
    "from": 1941,
    "last": 1941,
@@ -438,9 +449,17 @@
   {
    "path": "tablou/1931.json",
    "what": "units",
-   "bytes": 3578255,
+   "bytes": 3578408,
    "sources": [
     "tablou1931"
+   ]
+  },
+  {
+   "path": "indicator/1941.json",
+   "what": "units",
+   "bytes": 2924002,
+   "sources": [
+    "indicator1941"
    ]
   },
   {
@@ -462,7 +481,7 @@
   {
    "path": "rowiki/counties.json",
    "what": "units",
-   "bytes": 521163,
+   "bytes": 521286,
    "sources": [
     "rowikicounties"
    ]

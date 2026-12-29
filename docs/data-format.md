@@ -11,7 +11,7 @@ Version 1. `tests/fixtures/salciile.json` is a complete example; `site/resolve.j
 - `level`: `village`, `commune`, `district`, `county`, `region`, `state`. The level is what is compared across countries.
 - `type`: the local word: `plasă`, `raion`, `járás`, `uezd`, `kaza`…
 - `names`: `{ "name", "lang", "from"?, "to"?, "src"? }`, in the original script. It is empty only for a unit that its
-  source gives as a number, which is then in `code`. The files of 1931 and 1956 name a village only where its name is
+  source gives as a number, which is then in `code`. The files of 1931, 1941 and 1956 name a village only where its name is
   not today's, or where several of their villages are one today (then all of them).
 - `skips`: levels that do not exist above this unit. A town of 1930 has `["district"]`: it was outside the plăși, so the
   missing plasă is a fact and not a gap. Bucharest today (`h:municipiul-bucuresti`) also skips `county`.
@@ -23,6 +23,7 @@ Version 1. `tests/fixtures/salciile.json` is a complete example; `site/resolve.j
   and has no `coord`; the communes and towns of 1956 are `h:comuna-<name>-raion-<raion>` and `h:oras-<name>-raion-<raion>` (or `-regiune-<region>`).
   In the table of 1931 they are `h:comuna-<name>-judet-<county>` and `h:sat-<name>-<commune>-judet-<county>`; the lists of 1968 and 1981 use the same form, with
   `h:oras-<name>-judet-<county>` and `h:municipiu-<name>-judet-<county>` for towns. In 1931 the towns have the ids of 1930, `h:oras-<name>-<county>`.
+  A commune or town of 1941 keeps its id of 1931, also where the spelling or the county is another one; the new ones have the form of 1931.
   A village that is only in the census of 1831 is `h:sat-<name>-plasa-<plasă>-<county>` (or `-plai-`).
 
 A unit that keeps its name but is abolished and founded again is one entity with two claims. Two units with one name in

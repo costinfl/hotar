@@ -103,7 +103,9 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] The same for 1839, 1850, 1857, 1863 and 1873: Austrian districts, then counties, seats and járás ([docs/sources-1850-1873.md](docs/sources-1850-1873.md))
 - [x] The same for 1880, 1890, 1900, and county and plasă of 1920 ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
 - [x] County and járás of 1910 in Transylvania, by village, from Varga ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
-- [ ] Communes and plăși of 1932-1950 in the rest of the country: a source is missing ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
+- [x] Communes of 1941 in the whole country, from the index of the *Indicatorul localităților* of 1943 ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
+- [ ] The 201 places of 1941 without a match today: by hand, in `builders/tables/communes_1941.csv`
+- [ ] Plăși of 1932-1950, and communes of its other years, in the rest of the country: a source is missing ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
 - [ ] 1990-2026 certain in the same way, after the years before 1990 are done
 - [ ] The communes merged for nine months by law 2/1989 (25 April 1989 to 23 January 1990)
 - [ ] The 50 places of 1956 without a match, 22 of them outside Suciu's area: by hand, in `builders/tables/census_1956.csv`
