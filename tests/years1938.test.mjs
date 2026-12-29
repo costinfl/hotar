@@ -54,7 +54,7 @@ test("no name has a piece of the directory's text", () => {
 });
 test("1910: the járás of a village, a town outside the járás; certain on the day of the census only", () => {
   assert.deepEqual(at("siruta:34020", "1910-12-31"), { district: "Naszódi járás", county: "Beszterce-Naszód vármegye", region: at("siruta:34020", "1900-01-01").region, state: at("siruta:34020", "1900-01-01").state });
-  assert.equal(at("siruta:34020", "1905-01-01").district, "Naszódi járás?"); assert.equal(at("siruta:34020", "1918-12-01").district, undefined);
+  assert.equal(at("siruta:34020", "1905-01-01").district, "Naszódi járás?"); assert.equal(at("siruta:34020", "1918-12-01").district, "Năsăud?");
   assert.equal(at("siruta:54984", "1910-12-31").commune, "Kolozsvár"); assert.equal(at("siruta:54984", "1910-12-31").district, undefined);
 });
 test("1910: the county is the one that OpenHistoricalMap has, but for a few villages at a limit", () => {
@@ -67,4 +67,24 @@ test("no village has the units of the next entry of the directory", () => {
   assert.equal(at("siruta:136884", "1966-03-15").commune, "Gerăușa"); assert.equal(at("siruta:136884", "1941-01-31").county, "Szatmár vármegye");
   assert.equal(at("siruta:34020", "1966-03-15").commune, "Nimigea"); assert.equal(at("siruta:158993", "1941-01-31").county, "Timiș-Torontal?");
   assert.equal(at("siruta:117792", "1941-01-31").district, "Régeni felső járás");
+});
+
+test("1880-1920: járás and vármegye, then plasă and județ, certain on one day of each year", () => {
+  const units = (id, day) => { const u = at(id, day); return [u.district ?? u.commune, u.county]; };
+  for (const day of ["1880-12-31", "1890-12-31", "1900-12-31"]) assert.deepEqual(units("siruta:34020", day), ["Naszódi járás", "Beszterce-Naszód vármegye"]);
+  assert.deepEqual(units("siruta:34020", "1920-12-31"), ["Năsăud", "Bistrița-Năsăud"]);
+  assert.deepEqual(units("siruta:54984", "1880-12-31"), ["Kolozsvár", "Kolozs vármegye"]);
+  assert.deepEqual(units("siruta:54984", "1920-12-31"), ["Cluj", "Cojocna"]);
+  assert.equal(at("siruta:50807", "1880-12-31").county, "Krassó vármegye"); assert.equal(at("siruta:50807", "1882-01-01").county, "Krassó-Szörény vármegye");
+});
+test("1880-1920: no village has two járás or plăși, and few have two counties", () => {
+  for (const [file, days] of [["varga/1880-1900.json", ["1880-12-31", "1890-12-31", "1900-12-31"]], ["varga/1920.json", ["1920-12-31"]]]) {
+    const v = read(file), units = new Set(v.entities.map((e) => e.id)), places = [...new Set(v.claims.flatMap((c) => c.child))].filter((i) => !units.has(i));
+    assert.ok(places.length > 3900);
+    for (const day of days) {
+      const found = places.map((i) => unitsOn(all, i, day));
+      assert.ok(found.every((u) => (u.district ?? []).length <= 1), day);
+      assert.ok(found.filter((u) => (u.county ?? []).length > 1).length <= (day < "1920" ? 11 : 0), day);
+    }
+  }
 });

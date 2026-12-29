@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T11:18:11Z",
+ "generated_at": "2026-12-29T12:39:09Z",
  "links": "links.json",
  "periods": [
   {
@@ -85,6 +85,18 @@
   },
   {
    "area": "areaTransylvania",
+   "from": 1876,
+   "last": 1900,
+   "day": "1890-12-31",
+   "levels": [
+    "district",
+    "county",
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaTransylvania",
    "from": 1901,
    "last": 1918,
    "day": "1910-12-31",
@@ -100,6 +112,17 @@
    "from": 1919,
    "last": 2026,
    "levels": [
+    "state"
+   ]
+  },
+  {
+   "area": "areaTransylvania",
+   "from": 1919,
+   "last": 1925,
+   "day": "1920-12-31",
+   "levels": [
+    "district",
+    "county",
     "state"
    ]
   },
@@ -288,7 +311,7 @@
   {
    "path": "ohm/provinces.json",
    "what": "units",
-   "bytes": 757952,
+   "bytes": 759330,
    "sources": [
     "ohm"
    ]
@@ -374,11 +397,27 @@
    ]
   },
   {
+   "path": "varga/1880-1900.json",
+   "what": "units",
+   "bytes": 344464,
+   "sources": [
+    "varga1880"
+   ]
+  },
+  {
    "path": "varga/1910.json",
    "what": "units",
    "bytes": 135307,
    "sources": [
     "varga1910"
+   ]
+  },
+  {
+   "path": "varga/1920.json",
+   "what": "units",
+   "bytes": 146308,
+   "sources": [
+    "varga1920"
    ]
   },
   {

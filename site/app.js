@@ -534,7 +534,7 @@ function translate() {
   $("map").setAttribute("aria-label", t("place"));
   $("by").replaceChildren(...COLOURS.map((l) => el("option", { value: l, selected: l === by }, t(l))));
   if (!data) return;
-  const credits = Object.entries(data.sources).filter(([id, s]) => s.licence && !/^act\d/.test(id))      // the acts since 1981 are named where they are cited; the law that they change is here
+  const credits = Object.entries(data.sources).filter(([id, s], i, all) => s.licence && !/^act\d/.test(id) && all.findIndex(([, o]) => o.url === s.url && o.title === s.title && o.licence === s.licence) === i)      // the acts since 1981 are named where they are cited; the law that they change is here
     .map(([, s]) => `<a href="${s.url}" rel="noopener">${s.credit ? s.credit + ", " : ""}${s.title}</a> (${s.licence_url ? `<a href="${s.licence_url}" rel="noopener">${s.licence}</a>` : s.licence})`).join("; ");
   $("footer").innerHTML = t("purpose") + " " + t("footer", { sources: credits }) + ` <a href="https://github.com/costinfl/hotar/blob/main/NOTICE.md">GitHub</a>`;
   drawPeriods(); drawTime();

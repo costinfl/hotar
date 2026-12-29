@@ -28,7 +28,7 @@ test("in 1900 every place in the Kingdom of Hungary has one county, every place 
   for (const id of places) {
     if (gaps.has(id)) { assert.equal(on(id, "1900-07-01", "district"), "", id); continue; }
     const region = on(id, "1900-07-01", "region");
-    if (region === "regatul-ungariei") assert.match(on(id, "1900-07-01", "county"), /^varmegye-[a-z-]+$/, id);
+    if (region === "regatul-ungariei") assert.equal(unitsOn(all, id, "1900-07-01").county.filter((u) => u.src.includes("ohm")).length, 1, id);
     else { assert.equal(region, "bucovina", id); assert.ok(on(id, "1900-07-01", "district") || on(id, "1900-07-01", "commune") === "stadt-czernowitz", id); }
   }
 });

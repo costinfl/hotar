@@ -45,7 +45,8 @@ CITY = [2931006]
 ROMANIAN = {"kotzmann": "Cozmeni", "dorna": "Dorna", "gurahumora": "Gura Humorului", "kimpolung": "Câmpulung", "putilla": "Putila", "radautz": "Rădăuți", "sadagura": "Sadagura", "sereth": "Siret",
             "solka": "Solca", "storoschinetz": "Storojineț", "suczawa": "Suceava", "waskoutz-am-czeremosz": "Vășcăuți", "wysznitz": "Vijnița", "zastawna": "Zastavna", "czernowitz-umgebung": "Cernăuți (rural)"}
 INSIDE = "The settlement's point is inside the border drawn by the source."
-TRIANON = " The source ends the Hungarian county with the Treaty of Trianon; Romania had administered it since 1918-1919."
+TRIANON = " The source ends the Hungarian county with the Treaty of Trianon; here it ends when Romania took over the administration, from 1 December 1918 to 1919."
+TAKEN_OVER = "1918-12-01..1919-12-31"
 
 
 def unit_of(name):
@@ -133,7 +134,7 @@ def build(out, places):
     for (unit, a, b), kids in sorted(grouped.items()):
         claim = {"child": sorted(kids), "parent": unit, "from": a, "to": b, "src": ["ohm"], "note": INSIDE}
         if unit == "h:imperiul-austriac" and a == "1805-12-26": claim |= {"from": "1804-08-11", "note": INSIDE + " The Empire was proclaimed on 11 August 1804; the source has its borders from 1805."}
-        if unit.startswith("h:varmegye") and b >= "1920": claim["note"] += TRIANON
+        if unit.startswith("h:varmegye") and b >= "1920": claim |= {"to": TAKEN_OVER, "note": INSIDE + TRIANON}
         claims.append(claim)
     entities["h:imperiul-austriac"]["names"] = [{"name": n, "lang": l} for l, n in NAMES["h:imperiul-austriac"].items()]
     used = {c["parent"] for c in claims}
@@ -155,7 +156,7 @@ def build(out, places):
         rings = lines and chain(lines)
         unit = unit_of(found[r]["tags"]["name"])[0]
         if not rings: open_.append(f"{found[r]['tags']['name']} {span[r][0]}"); continue
-        areas.append({"unit": unit, **({"county": unit} if r in COUNTIES else {}), "from": span[r][0], "to": span[r][1], "rings": rings})
+        areas.append({"unit": unit, **({"county": unit} if r in COUNTIES else {}), "from": span[r][0], "to": min(span[r][1], "1919-12-31") if unit.startswith("h:varmegye") else span[r][1], "rings": rings})
     def thin(line):
         if line[0] != line[-1]: return simplify(line, 0.0015)
         half = len(line) // 2
