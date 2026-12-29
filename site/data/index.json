@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T13:46:02Z",
+ "generated_at": "2026-12-29T13:52:01Z",
  "links": "links.json",
  "periods": [
   {
@@ -30,6 +30,18 @@
    "levels": [
     "district",
     "county",
+    "state"
+   ]
+  },
+  {
+   "area": "areaTransylvania",
+   "from": 1839,
+   "last": 1839,
+   "day": "1839-01-01",
+   "levels": [
+    "district",
+    "county",
+    "region",
     "state"
    ]
   },
@@ -453,6 +465,14 @@
    "bytes": 521148,
    "sources": [
     "rowikicounties"
+   ]
+  },
+  {
+   "path": "varga/1839.json",
+   "what": "units",
+   "bytes": 148133,
+   "sources": [
+    "varga1839"
    ]
   },
   {
