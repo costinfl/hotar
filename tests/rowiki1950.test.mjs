@@ -12,7 +12,7 @@ const rows = file.claims.map((c) => ({ ...c, title: /„(.*?)”/.exec(c.note)[1
 
 test("Lapoș: „raionul Mizil al regiunii Buzău și apoi, din 1952, al regiunii Ploiești”", () => {
   const mine = rows.filter((c) => c.title === "Comuna Lapoș, Prahova").map((c) => [c.parent, c.from, c.to]).sort();
-  assert.deepEqual(mine, [["h:raion-mizil", "1950", "1952..1968"], ["h:regiune-buzau", "1950", "1952"], ["h:regiune-ploiesti", "1952", "1952..1968"]]);
+  assert.deepEqual(mine, [["h:raion-mizil", "1950-09", "1952-09..1968-02-17"], ["h:regiune-buzau", "1950-09", "1952-09"], ["h:regiune-ploiesti", "1952-09", "1952-09..1968-02-17"]]);
   const id = rows.find((c) => c.title === "Comuna Lapoș, Prahova").child[0];
   const on = (day) => unitsOn(all, id, day);
   assert.ok(on("1951-07-01").region[0].certain && on("1951-07-01").district[0].certain);
@@ -25,7 +25,7 @@ test("Lapoș: „raionul Mizil al regiunii Buzău și apoi, din 1952, al regiuni
 test("every claim names its article and revision, and stays between 1950 and 1968", () => {
   for (const c of file.claims) {
     assert.match(c.note, /^Article „.+”, revision \d+\.$/);
-    assert.ok(c.from >= "1950" && c.to <= "1968" && c.to.slice(0, 4) >= c.from, c.note);
+    assert.ok(c.from >= "1950" && c.to <= "1968-02-17" && c.to.slice(0, 7) >= c.from.slice(0, 7), c.note);
     for (const k of c.child) assert.equal(byId.get(all.alias.get(k) ?? k)?.level, "village", k);
   }
 });
@@ -35,9 +35,9 @@ test("regions only in the years in which they existed", () => {
     barlad: [1950, 1956], pitesti: [1952, 1960], craiova: [1952, 1960], ploiesti: [1952, 1968], oltenia: [1960, 1968], dobrogea: [1960, 1968], banat: [1960, 1968], brasov: [1960, 1968] };
   let seen = 0;
   for (const c of file.claims) {
-    const y = years[c.parent.replace("h:regiune-", "")], last = +c.to.split("..").at(-1);
-    if (y) { seen++; assert.ok(+c.from >= y[0] && last <= y[1], `${c.parent} ${c.from} ${c.to} ${c.note}`); }
-    if (c.parent === "h:regiune-arges") assert.ok(last <= 1952 || +c.from >= 1960, `${c.from} ${c.to} ${c.note}`);     // in between it was regiunea Pitești
+    const y = years[c.parent.replace("h:regiune-", "")], from = +c.from.slice(0, 4), last = +c.to.split("..").at(-1).slice(0, 4);
+    if (y) { seen++; assert.ok(from >= y[0] && last <= y[1], `${c.parent} ${c.from} ${c.to} ${c.note}`); }
+    if (c.parent === "h:regiune-arges") assert.ok(last <= 1952 || from >= 1960, `${c.from} ${c.to} ${c.note}`);     // in between it was regiunea Pitești
   }
   assert.ok(seen > 1000);
 });

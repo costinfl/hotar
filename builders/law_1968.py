@@ -203,13 +203,14 @@ def build(out, items, settlements):
         as_later = lambda u: same.get(u, u) if year == "1981" else u
         groups = defaultdict(list)
         for (child, parent), note in up.items(): groups[parent, note, ended[year].get((child, parent)) or (as_later(child), as_later(parent)) in later].append(child)
-        def ends(lasts):
+        def ends(lasts, parent):
             """The end of a claim, and what the note says about it."""
             if not lasts: return {"to": end, "toAttested": True}, ""
+            if parent == STATE and lasts is not True and lasts[0] > laws_1981.STATE_END: return {"to": laws_1981.STATE_END}, "The end is that of the state."
             if lasts is not True: return {"to": laws_1981.ending(lasts[0])}, laws_1981.changed(lasts)
             return ({"to": until, "toAttested": True} if year == "1968" else {"to": f"{laws_1981.MERGED}..{until}"}), NEXT[year]
-        claims = [{"child": sorted(kids), "parent": p, "from": day, "fromAttested": True, **ends(lasts)[0], "src": ["law" + year],
-                   **({"note": n} if (n := " ".join(x for x in (note, ends(lasts)[1]) if x)) else {})} for (p, note, lasts), kids in sorted(groups.items(), key=str)]
+        claims = [{"child": sorted(kids), "parent": p, "from": day, "fromAttested": True, **ends(lasts, p)[0], "src": ["law" + year],
+                   **({"note": n} if (n := " ".join(x for x in (note, ends(lasts, p)[1]) if x)) else {})} for (p, note, lasts), kids in sorted(groups.items(), key=str)]
         size = write(out / f"law/{year}.json", {"format": 1, "sources": {"law" + year: {"title": title, "url": url, **LICENCE}}}, entities=[entities[i] for i in sorted(entities)], claims=claims)
         links |= {(t, u) for u, t in same.items()}
         kinds = Counter(e["type"] for e in entities.values() if e["level"] == "commune")

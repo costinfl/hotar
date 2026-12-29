@@ -97,6 +97,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] 20 December 1968 to 24 April 1989: every commune and county certain, not only possible
 - [x] 1950-1968: which region each raion was in, by period (1950, 1952, 1956, 1960), so also the Hungarian Autonomous Region; sources in [docs/sources-1950-1968.md](docs/sources-1950-1968.md)
 - [x] Counties of 1931-1950 (possible), ținuturi of 1938-1940; plăși and járás of 1941 and communes of 1966 in Transylvania ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
+- [x] One date for each reform of 1950-1968 in all files, and for the changes of state in Prahova and Ilfov (issues 7 and 8)
 - [x] County and járás of 1910 in Transylvania, by village, from Varga ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
 - [ ] Communes and plăși of 1932-1950 in the rest of the country: a source is missing ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
 - [ ] 1990-2026 certain in the same way, after the years before 1990 are done

@@ -11,6 +11,7 @@ The regional towns, which were in no raion, go with the raion of their name or w
 import csv, json
 from collections import defaultdict
 from common import ROOT, slug, write
+from rowiki_1950 import REFORMS
 from varga import rows as varga_rows
 
 SOURCE = {
@@ -19,8 +20,7 @@ SOURCE = {
     "changes": "Only the raions of each region and the years were taken. The days are those of the laws. The villages of a raion are those of the census of 1956.",
 }
 DAY = "1956-02-21"
-# law 5/1950, decree 331/1952, decree 12/1956, law 3/1960, law 2/1968; a month where the day it took effect is not known
-STARTS = {"1950": "1950-09", "1952": "1952-09", "1956": "1956-01-10", "1959": "1959", "1960": "1960-12", "1964": "1964", "1968": "1968-02-17"}
+STARTS = {**REFORMS, "1959": "1959", "1964": "1964"}
 FULL = {"Autonomă Maghiară": ("h:regiune-autonoma-maghiara", [("Regiunea Autonomă Maghiară", "ro"), ("Magyar Autonóm Tartomány", "hu")]),
         "Mureș-Autonomă Maghiară": ("h:regiune-mures-autonoma-maghiara", [("Regiunea Mureș-Autonomă Maghiară", "ro"), ("Maros-Magyar Autonóm Tartomány", "hu")])}
 # regional towns without a raion or region of their name in some years: the region by year

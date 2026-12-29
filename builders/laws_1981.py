@@ -17,6 +17,7 @@ from wikidata import counties, id_of
 
 KIND = {"commune": "comună", "town": "oraș", "municipality": "municipiu"}
 FILE = "law/since-1981.json"
+STATE_END = "1989-12-28"
 MERGED = "1989-04-25"                                     # law 2/1989; until this day every change is known
 
 
@@ -88,7 +89,7 @@ def build(out, items, entities, up, units, same, inside, county_ids, state, unti
             for unit in sorted(kids(since, above)): end((unit, above), day, act); say(unit, new_above, r)
             units |= {(r["new_county"], n): u for (c, n), u in units.items() if c == r["county"]}
             end((above, state), day, act) if (above, state) in since else ended.setdefault((above, state), (day, act))
-            say(new_above, state, r)
+            if day < STATE_END: say(new_above, state, r)          # later ones are in today's state, which another source gives
             continue
         named = [(c, n) for c, n in units if c == r["county"] and n == r["commune"]] or [(c, n) for c, n in units if c == r["county"] and key(n) == key(r["commune"])]      # the list of 1981 writes î
         if len(named) != 1: raise SystemExit(f"laws.csv, {act}: no {r['commune']} in {r['county']}")

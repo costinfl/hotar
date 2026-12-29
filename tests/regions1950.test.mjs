@@ -32,3 +32,16 @@ test("no list gives a raion of the census to another region in 1956", () => {
 test("no region before the law of 1950 or after that of 1968", () => {
   for (const day of ["1950-08-31", "1968-02-17"]) assert.equal(unitsOn(all, "siruta:114328", day).region, undefined, day);
 });
+
+test("no village has two regions or states only because one file gives the year and another the day: issues 7 and 8", () => {
+  const files = JSON.parse(readFileSync(new URL("../site/data/index.json", import.meta.url), "utf8")).files.filter((f) => f.what === "units").map((f) => JSON.parse(readFileSync(new URL(`../site/data/${f.path}`, import.meta.url), "utf8")));
+  const data = join(files, JSON.parse(readFileSync(new URL("../site/data/links.json", import.meta.url), "utf8")).same), level = new Map(data.entities.map((e) => [e.id, e.level])), by = new Map();
+  for (const c of data.claims) { const l = level.get(c.parent); if (["region", "state", "district"].includes(l)) by.set(`${c.child} ${l}`, [...(by.get(`${c.child} ${l}`) ?? []), c]); }
+  const only = (year, day) => /^\d{4}$/.test(year ?? "") && /^\d{4}-\d\d(-\d\d)?$/.test(day ?? "") && day.startsWith(year), found = [];
+  for (const cs of by.values()) for (const a of cs) for (const b of cs) if (a.parent !== b.parent && (only(a.to, b.from) || only(b.from, a.to))) found.push(`${a.child}: ${a.parent} to ${a.to}, ${b.parent} from ${b.from}`);
+  assert.deepEqual(found, []);
+  const states = (id, day) => unitsOn(data, id, day).state.map((u) => u.id);
+  assert.deepEqual(states("siruta:135155", "1989-02-01"), ["h:rsr"]); assert.deepEqual(states("siruta:135155", "1990-01-01"), ["h:romania"]);
+  assert.ok(data.entities.filter((e) => e.level === "village" && e.id.startsWith("siruta:")).every((e) => (unitsOn(data, e.id, "1990-02-01").state ?? []).length <= 1));
+  assert.deepEqual(unitsOn(data, "siruta:71135", "1952-03-01").region.map((u) => u.id), ["h:regiune-gorj"]);
+});

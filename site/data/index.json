@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T23:53:03Z",
+ "generated_at": "2026-12-29T11:18:11Z",
  "links": "links.json",
  "periods": [
   {
@@ -250,7 +250,7 @@
   {
    "path": "curated/salciile.json",
    "what": "units",
-   "bytes": 9863,
+   "bytes": 9947,
    "sources": [
     "acor",
     "dictionary",
@@ -352,7 +352,7 @@
   {
    "path": "rowiki/1950.json",
    "what": "units",
-   "bytes": 775460,
+   "bytes": 812461,
    "sources": [
     "rowiki1950"
    ]
@@ -400,7 +400,7 @@
   {
    "path": "law/1981.json",
    "what": "units",
-   "bytes": 1651772,
+   "bytes": 1651708,
    "sources": [
     "law1981"
    ]
@@ -408,7 +408,7 @@
   {
    "path": "law/since-1981.json",
    "what": "units",
-   "bytes": 327627,
+   "bytes": 327445,
    "sources": [
     "act102_2003",
     "act103_2002",
