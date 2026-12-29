@@ -25,6 +25,9 @@ tables, its scan and its figures are not in this repository.
 3. The rows were checked against the printed numbering and, for the counties that have one, the table of totals per plasă.
 4. About 700 names were compared with the page image by eye: those with a word that no other source has, and those that differ
    from today's name and were read in two ways.
+5. On 2026-12-29 the end of every plasă was compared with the page image, while Ocina's table of the holders was checked (by Claude, not by a
+   person). Two rows were missing: Vulpeni, no. 8 of Oltețul de Sus, and Găița și Pietroiu de Jos, no. 18 of Stelnica. 19 other names were
+   corrected; most lacked the mark of a letter. Pietroiu de Jos has no match: the Pietroiu that is known is no. 3 of the same plasă.
 
 ## How it was matched
 
@@ -32,16 +35,16 @@ By name, among the villages of today and the settlements of 1904, at a plausible
 
 | `match` | Villages | Meaning |
 |---|---|---|
-| name | 2130 | the same name |
+| name | 2133 | the same name |
 | spelling | 421 | a spelling of the time (Vârbicioara, Verbicioara) or an ending (Calafatu, Calafat) |
 | part | 191 | a half or a repeated name: Murta de Jos and Murta de Sus are Murta |
 | nearest | 61 | two places of this name are near, this one is nearer |
 | without its kind | 14 | Cătunul Surlari, Surlari |
 | longer name | 10 | Galicea, Galicea Mare |
 | several | 64 | no `today`: which of several places is not clear |
-| far | 41 | no `today`: the only place of this name is too far away |
+| far | 40 | no `today`: the only place of this name is too far away |
 | taken | 35 | no `today`: another village of the census is that place |
-| (empty) | 658 | no `today`: not found |
+| (empty) | 659 | no `today`: not found |
 
 The matches were checked against the counties of 1904: nearly all are in the same county or in one that is known to have taken over that
 part. A random sample of 40 was looked through and none looked wrong. **They have not been checked one by one.**
