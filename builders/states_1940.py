@@ -11,6 +11,7 @@ What the source leaves open stays open:
 import json, urllib.parse
 from collections import defaultdict
 from abroad import STATES as NAMES_TODAY
+from banat_1924 import LATE, UNTIL
 from common import cached, km, write
 from habsburg import INSIDE, follows
 from ohm_states import LANGUAGES, SOURCE, pieces, simplify
@@ -122,6 +123,7 @@ def build(out, places):
             for i, (a, b) in enumerate(runs):
                 note = INSIDE if place not in moved else f"The settlement's point is rounded and falls across the border drawn by the source; the state is that of {moved[place]}, the nearest place in its country."
                 if unit == "h:regatul-romaniei":
+                    if place in UNTIL and a < "1924": a = UNTIL[place]; note += LATE
                     if b == HOLE[0] and i + 1 < len(runs) and runs[i + 1][0] == HOLE[1]: b = "..".join(HOLE); note += OPEN
                     elif a == HOLE[1] and i and runs[i - 1][1] == HOLE[0]: a = "..".join(HOLE); note += OPEN
                 if place in twice and unit in ("h:regatul-romaniei", "h:urss") and (b or "9") > "1941-08-19" and a < "1944-04-01": note += TWICE

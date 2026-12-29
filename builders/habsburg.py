@@ -9,6 +9,7 @@ import json, re, urllib.parse
 from collections import defaultdict
 from datetime import date
 from areas import chain, inside_of
+from banat_1924 import UNTIL
 from common import cached, slug, write
 from ohm_states import LANGUAGES, SOURCE, pieces, simplify
 
@@ -46,6 +47,7 @@ ROMANIAN = {"kotzmann": "Cozmeni", "dorna": "Dorna", "gurahumora": "Gura Humorul
             "solka": "Solca", "storoschinetz": "Storojineț", "suczawa": "Suceava", "waskoutz-am-czeremosz": "Vășcăuți", "wysznitz": "Vijnița", "zastawna": "Zastavna", "czernowitz-umgebung": "Cernăuți (rural)"}
 INSIDE = "The settlement's point is inside the border drawn by the source."
 TRIANON = " The source ends the Hungarian county with the Treaty of Trianon; here it ends when Romania took over the administration, from 1 December 1918 to 1919."
+SERBIAN = " The source ends the Hungarian county with the Treaty of Trianon; here it ends in 1918-1919, under Serbian administration."
 TAKEN_OVER = "1918-12-01..1919-12-31"
 
 
@@ -135,6 +137,10 @@ def build(out, places):
         claim = {"child": sorted(kids), "parent": unit, "from": a, "to": b, "src": ["ohm"], "note": INSIDE}
         if unit == "h:imperiul-austriac" and a == "1805-12-26": claim |= {"from": "1804-08-11", "note": INSIDE + " The Empire was proclaimed on 11 August 1804; the source has its borders from 1805."}
         if unit.startswith("h:varmegye") and b >= "1920": claim |= {"to": TAKEN_OVER, "note": INSIDE + TRIANON}
+        serbian = [k for k in claim["child"] if k in UNTIL] if claim.get("to") == TAKEN_OVER else []
+        if serbian:
+            claims.append({**claim, "child": serbian, "note": INSIDE + SERBIAN})
+            claim["child"] = [k for k in claim["child"] if k not in UNTIL]
         claims.append(claim)
     entities["h:imperiul-austriac"]["names"] = [{"name": n, "lang": l} for l, n in NAMES["h:imperiul-austriac"].items()]
     used = {c["parent"] for c in claims}

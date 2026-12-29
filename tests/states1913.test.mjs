@@ -37,3 +37,13 @@ test("every place is in the state of its register today, and has one on every da
 test("a state's name on the map belongs to a known state", () => {
   for (const l of read("ohm/borders-1913.json").labels) assert.equal(byId.get(l.unit)?.level, "state", l.unit);
 });
+
+test("the villages of the Banat that came to Romania in 1924", () => {
+  const Y = "regatul-sarbilor-croatilor-si-slovenilor", on = (id) => ["1918-12-05", "1920-12-31", "1924-01-01", "1924-04-11", "1930-06-01"].map((d) => state(id, d));
+  for (const id of ["siruta:155500", "siruta:155733", "siruta:155742", "siruta:51403"]) assert.deepEqual(on(id), [Y, Y, Y, K, K], id);
+  for (const id of ["siruta:156286", "siruta:159151", "siruta:159188", "siruta:156455", "siruta:155653", "siruta:157415", "siruta:157371"]) {
+    const [a, b, c, d, e] = on(id); assert.deepEqual([a, b, c.split("+").sort(), d, e], [Y, Y, [`${K}?`, `${Y}?`], K, K], id);
+  }
+  assert.deepEqual(state("siruta:54591", "1920-12-31").split("+").sort(), [K, `${Y}?`]);
+  assert.equal(state("siruta:156302", "1920-12-31"), K);      // Checea: only its Croatian half was on the other side
+});

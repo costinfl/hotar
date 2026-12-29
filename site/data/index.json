@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T12:39:09Z",
+ "generated_at": "2026-12-29T13:10:51Z",
  "links": "links.json",
  "periods": [
   {
@@ -285,6 +285,17 @@
    ]
   },
   {
+   "path": "curated/banat-1924.json",
+   "what": "units",
+   "bytes": 3002,
+   "sources": [
+    "dictionary1920",
+    "micic",
+    "protocol1923",
+    "rowikifrontiera"
+   ]
+  },
+  {
    "path": "ohm/states.json",
    "what": "units",
    "bytes": 165904,
@@ -311,7 +322,7 @@
   {
    "path": "ohm/provinces.json",
    "what": "units",
-   "bytes": 759330,
+   "bytes": 760239,
    "sources": [
     "ohm"
    ]
@@ -319,7 +330,7 @@
   {
    "path": "ohm/states-1913.json",
    "what": "units",
-   "bytes": 1618009,
+   "bytes": 1618831,
    "sources": [
     "ohm"
    ]
