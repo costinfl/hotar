@@ -1,0 +1,35 @@
+// 1850, 1857, 1863 and 1873 in Transylvania, the Banat, Crișana and Maramureș, on the published data.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { unitsOn, join } from "../site/resolve.js";
+
+const read = (path) => JSON.parse(readFileSync(new URL(`../site/data/${path}`, import.meta.url), "utf8"));
+const all = join(read("index.json").files.filter((f) => f.what === "units").map((f) => read(f.path)), read("links.json").same);
+const name = new Map(all.entities.map((e) => [e.id, e.names[0]?.name]));
+const at = (id, day) => { const u = unitsOn(all, id, day); return ["commune", "district", "county"].map((l) => (u[l] ?? []).map((x) => name.get(x.id) + (x.certain ? "" : "?")).join(" + ")); };
+
+test("Atid: from the military district to the seat of Odorhei", () => {
+  assert.deepEqual(at("siruta:83794", "1850-10-31"), ["", "Bözödi alkörzet", "Udvarhelyi katonai kerület"]);
+  assert.deepEqual(at("siruta:83794", "1857-10-31"), ["", "Makfalvi járás", "Marosvásárhelyi kerület"]);
+  assert.deepEqual(at("siruta:83794", "1863-01-01"), ["", "Közép vagy Havasalyi, Etédi járás", "Udvarhelyszék"]);
+  assert.deepEqual(at("siruta:83794", "1873-01-01"), ["", "Etédi járás", "Udvarhelyszék"]);
+  assert.deepEqual(at("siruta:83794", "1875-01-01"), ["", "Etédi járás?", "Udvarhelyszék?"]);
+});
+test("Mititei: the second Romanian regiment, then the district of Năsăud; Bozovici: the regiment of the Banat until 1873", () => {
+  assert.deepEqual(at("siruta:34020", "1850-10-31"), ["", "", "II. Román Ezred"]); assert.deepEqual(at("siruta:34020", "1873-01-01"), ["", "Zágrai járás", "Naszód vidéke"]);
+  assert.deepEqual(at("siruta:51582", "1873-01-01"), ["", "Bosovicsi járás", "Romanen-Banater Gränzregiment Nr. 13"]); assert.equal(at("siruta:51582", "1875-01-01")[2], "Szörény vármegye");
+});
+test("Cluj and Sibiu: towns outside the járás", () => {
+  assert.deepEqual(at("siruta:54984", "1873-01-01"), ["Kolozsvár", "", "Kolozs vármegye"]); assert.deepEqual(at("siruta:143469", "1863-01-01"), ["Nagyszeben", "", "Hermannstädter Stuhl"]);
+});
+test("one district for each place, and the county is that of OpenHistoricalMap for nearly all that it has", () => {
+  for (const [file, day, size, both] of [["varga/1850-1857.json", "1850-10-31", 2600, null], ["varga/1850-1857.json", "1857-10-31", 2600, 1], ["varga/1863-1873.json", "1863-01-01", 3800, 4], ["varga/1863-1873.json", "1873-01-01", 3900, 11]]) {
+    const v = read(file), units = new Set(v.entities.map((e) => e.id)), src = Object.keys(v.sources)[0];
+    const places = [...new Set(v.claims.flatMap((c) => c.child))].filter((i) => !units.has(i));
+    const found = places.map((i) => unitsOn(all, i, day)).filter((u) => u.county?.some((c) => c.certain && c.src.includes(src)));
+    assert.ok(found.length > size, `${day}: ${found.length}`);
+    assert.ok(found.filter((u) => (u.district ?? []).length > 1).length <= 1, day);      // Oarda, 1850: its two halves
+    if (both !== null) assert.ok(found.filter((u) => u.county.length > 1).length <= both, day);
+  }
+});
