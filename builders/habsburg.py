@@ -108,7 +108,7 @@ def build(out, places):
     for group, level in ((COUNTIES, "county"), (DISTRICTS, "district"), (CITY, "commune")):
         for r in sorted(group, key=lambda r: span[r][0]):
             name = found[r]["tags"]["name"]; unit, kind = unit_of(name)
-            entity(unit, level, kind, [r], "hu" if kind in ("vármegye", "vidék") else "de", full=True, **({"skips": ["district"]} if group is CITY else {}))
+            entity(unit, "county" if kind == "Grenzregiment" else level, kind, [r], "hu" if kind in ("vármegye", "vidék") else "de", full=True, **({"skips": ["district"]} if group is CITY else {}))
             short = unit.removeprefix("h:bezirk-")
             if short in ROMANIAN and not any(n["lang"] == "ro" for n in entities[unit]["names"]): entities[unit]["names"].append({"name": "Districtul " + ROMANIAN[short], "lang": "ro"})
     entity("h:imperiul-austriac", "state", "stat", AUSTRIA); entity("h:austro-ungaria", "state", "stat", AUSTRIA_HUNGARY)

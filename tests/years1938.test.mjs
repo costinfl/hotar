@@ -84,7 +84,7 @@ test("1880-1920: no village has two járás or plăși, and few have two countie
     for (const day of days) {
       const found = places.map((i) => unitsOn(all, i, day));
       assert.ok(found.every((u) => (u.district ?? []).length <= 1), day);
-      assert.ok(found.filter((u) => (u.county ?? []).length > 1).length <= (day < "1920" ? 11 : 0), day);
+      assert.ok(found.filter((u) => (u.county ?? []).length > 1).length <= (day < "1920" ? 12 : 0), day);
     }
   }
 });

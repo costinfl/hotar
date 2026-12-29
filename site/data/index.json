@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T13:10:51Z",
+ "generated_at": "2026-12-29T13:46:02Z",
  "links": "links.json",
  "periods": [
   {
@@ -80,6 +80,54 @@
    "levels": [
     "commune",
     "county",
+    "state"
+   ]
+  },
+  {
+   "area": "areaPrincipality",
+   "from": 1850,
+   "last": 1850,
+   "day": "1850-10-31",
+   "levels": [
+    "district",
+    "county",
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaPrincipality",
+   "from": 1855,
+   "last": 1860,
+   "day": "1857-10-31",
+   "levels": [
+    "district",
+    "county",
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaTransylvania",
+   "from": 1861,
+   "last": 1869,
+   "day": "1863-01-01",
+   "levels": [
+    "district",
+    "county",
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaTransylvania",
+   "from": 1870,
+   "last": 1875,
+   "day": "1873-01-01",
+   "levels": [
+    "district",
+    "county",
+    "region",
     "state"
    ]
   },
@@ -322,7 +370,7 @@
   {
    "path": "ohm/provinces.json",
    "what": "units",
-   "bytes": 760239,
+   "bytes": 760235,
    "sources": [
     "ohm"
    ]
@@ -405,6 +453,22 @@
    "bytes": 521148,
    "sources": [
     "rowikicounties"
+   ]
+  },
+  {
+   "path": "varga/1850-1857.json",
+   "what": "units",
+   "bytes": 186582,
+   "sources": [
+    "varga1850"
+   ]
+  },
+  {
+   "path": "varga/1863-1873.json",
+   "what": "units",
+   "bytes": 312184,
+   "sources": [
+    "varga1863"
    ]
   },
   {
