@@ -36,7 +36,7 @@ test("in 1900 every place in the Kingdom of Hungary has one county, every place 
 test("where both sources have the county in 1830, they agree for 97% of the places or more, and both are shown for the others", () => {
   let agree = 0, differ = 0;
   for (const id of places) {
-    const units = unitsOn(all, id, "1830-07-01").county ?? [];
+    const units = unitsOn(all, id, "1830-07-01").county?.filter((u) => u.src.includes("ohm") || u.src.includes("histogis")) ?? [];
     if (units.some((u) => u.src.includes("ohm") && u.src.includes("histogis"))) agree++;
     else if (units.length > 1) differ++;
   }

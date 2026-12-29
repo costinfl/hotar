@@ -1,4 +1,4 @@
-// 1850, 1857, 1863 and 1873 in Transylvania, the Banat, Crișana and Maramureș, on the published data.
+// 1839, 1850, 1857, 1863 and 1873 in Transylvania, the Banat, Crișana and Maramureș, on the published data.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -19,6 +19,12 @@ test("Atid: from the military district to the seat of Odorhei", () => {
 test("Mititei: the second Romanian regiment, then the district of Năsăud; Bozovici: the regiment of the Banat until 1873", () => {
   assert.deepEqual(at("siruta:34020", "1850-10-31"), ["", "", "II. Román Ezred"]); assert.deepEqual(at("siruta:34020", "1873-01-01"), ["", "Zágrai járás", "Naszód vidéke"]);
   assert.deepEqual(at("siruta:51582", "1873-01-01"), ["", "Bosovicsi járás", "Romanen-Banater Gränzregiment Nr. 13"]); assert.equal(at("siruta:51582", "1875-01-01")[2], "Szörény vármegye");
+});
+test("1839: the járás inside the counties and seats, and the regiment in 1840", () => {
+  assert.deepEqual(at("siruta:83794", "1839-01-01"), ["", "Etédi járás", "Udvarhelyszék"]); assert.deepEqual(at("siruta:83794", "1845-01-01"), ["", "Etédi járás?", "Udvarhelyszék"]);
+  assert.deepEqual(at("siruta:54984", "1839-01-01"), ["", "Gyalui járás", "Kolozs vármegye"]); assert.equal(at("siruta:51582", "1840-01-01")[2], "Romanen-Banater Gränzregiment Nr. 13");
+  const v = read("varga/1839.json"), units = new Set(v.entities.map((e) => e.id)), found = [...new Set(v.claims.flatMap((c) => c.child))].filter((i) => !units.has(i)).map((i) => unitsOn(all, i, "1839-01-01"));
+  assert.ok(found.length > 3900); assert.ok(found.every((u) => (u.district ?? []).length <= 1)); assert.ok(found.filter((u) => (u.county ?? []).length > 1).length <= 150);
 });
 test("Cluj and Sibiu: towns outside the járás", () => {
   assert.deepEqual(at("siruta:54984", "1873-01-01"), ["Kolozsvár", "", "Kolozs vármegye"]); assert.deepEqual(at("siruta:143469", "1863-01-01"), ["Nagyszeben", "", "Hermannstädter Stuhl"]);

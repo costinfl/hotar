@@ -1,7 +1,7 @@
-"""Units of the villages of Transylvania, Banat, Crișana and Maramureș from 1850 to 1873, in the censuses from 1880 to 1920, of 1941 and 1966 → site/data/varga/.
+"""Units of the villages of Transylvania, Banat, Crișana and Maramureș in 1839 and from 1850 to 1873, in the censuses from 1880 to 1920, of 1941 and 1966 → site/data/varga/.
 
 Árpád E. Varga's directory gives the units of each settlement at each census. builders/tables/varga.csv has what it says for 1941 and 1966,
-varga_1850.csv for 1850, 1857, 1863 and 1873, builders/tables/varga_1910.csv for 1910 and varga_1880.csv for 1880, 1890, 1900 and 1920, one row for each place of today (how it was read: docs/sources-1938-1950.md; before 1880: docs/sources-1850-1873.md). In 1941 the north was in Hungary (vármegye and járás,
+varga_1839.csv for 1839, varga_1850.csv for 1850, 1857, 1863 and 1873, builders/tables/varga_1910.csv for 1910 and varga_1880.csv for 1880, 1890, 1900 and 1920, one row for each place of today (how it was read: docs/sources-1938-1950.md; before 1880: docs/sources-1850-1873.md). In 1941 the north was in Hungary (vármegye and járás,
 census of 31 January), the south in Romania (county and plasă, census of 6 April). In 1966 (15 March) it also gives the commune.
 
 The units are certain on the day of the census. Before and after, until the reform on either side, they are "possible"."""
@@ -29,9 +29,11 @@ MUNICIPAL = {"Arad", "Kolozsvár", "Marosvásárhely", "Nagyvárad", "Szatmárn�
 
 
 # 1850-1873: the first possible day, the certain day, the day after it and the last possible day; the dates are in docs/sources-1850-1873.md
+DAYS_1839 = {"1839": ("1815-09-06", "1839-01-01", "1839-01-02", "1849-09-20"), "1840": ("1815-09-06", "1840-01-01", "1840-01-02", "1849-09-20")}
 DAYS_1850 = {"1850": ("1849-09-21", "1850-10-31", "1850-11-01", "1851-05-11"), "1857": ("1854-11-30", "1857-10-31", "1857-11-01", "1861-04-14")}
 DAYS_1863 = {"1863": ("1861-04-15", "1863-01-01", "1863-01-02", "1872-12-31"), "1873": ("1863-01-02", "1873-01-01", "1873-01-02", "1876-06-18")}
-NOTES_1850 = {"1850": "", "1857": "The units as in 1860; a few villages were in another járás on the day of the census.", "1863": "From a gazetteer that has the units of the beginning of 1863.",
+NOTES_1850 = {"1839": "From descriptions printed in 1839; the day is not known, 1 January stands for it.", "1840": "From a description printed in 1840, which calls it the Wallachian-Illyrian regiment; the day is not known, 1 January stands for it.",
+              "1850": "", "1857": "The units as in 1860; a few villages were in another járás on the day of the census.", "1863": "From a gazetteer that has the units of the beginning of 1863.",
               "1873": "From the official gazetteer printed in 1873; the day is not known, 1 January stands for it."}
 HUNGARY_1860 = {"Arad", "Bihar", "Csanád", "Krassó", "Máramaros", "Szabolcs", "Szatmár", "Temes", "Torontál", "Ugocsa", "Kraszna", "Közép-Szolnok", "Zaránd", "Kővár"}      # restored on 27 December 1860
 SEATS = {  # the units that HistoGIS also has, under its ids: id, type, names; the first is the one that the page shows
@@ -132,14 +134,14 @@ def build_1880(out):
 
 
 def build_1850(out):
-    """1850 and 1857: Transylvania's Austrian districts; 1863 and 1873: counties, seats and járás again. Certain on one day of each."""
-    rows = list(csv.DictReader(open(ROOT / "builders/tables/varga_1850.csv", encoding="utf-8")))
+    """1839: counties, seats and járás; 1850 and 1857: Transylvania's Austrian districts; 1863 and 1873: counties, seats and járás again. Certain on one day of each."""
+    rows = [r for year in ("1839", "1850") for r in csv.DictReader(open(ROOT / f"builders/tables/varga_{year}.csv", encoding="utf-8"))]
     stayed = {r["today"] for r in csv.DictReader(open(ROOT / "builders/tables/varga_1880.csv", encoding="utf-8")) if r["county"] == "Krassó-Szörény" and "1880" in r["years"]}
     above = defaultdict(set)      # a járás whose name was used twice in one county, in two of its parts
     for r in rows:
         for year in r["years"].split(" "):
             if r["district"]: above[year, r["type"], r["county"], r["district"].removesuffix(" +I")].add(r["within"])
-    for name, days_of, what in (("1850-1857", DAYS_1850, "the censuses of 1850 and 1857"), ("1863-1873", DAYS_1863, "the gazetteers of 1863 and 1873")):
+    for name, days_of, what in (("1839", DAYS_1839, "the descriptions of 1839 and 1840"), ("1850-1857", DAYS_1850, "the censuses of 1850 and 1857"), ("1863-1873", DAYS_1863, "the gazetteers of 1863 and 1873")):
         src, entities, claims = "varga" + name[:4], {}, defaultdict(set)
         def unit(id_, level, kind, names, **more):
             entities.setdefault(id_, {"id": id_, "level": level, "type": kind, "names": [{"name": n, "lang": l} for n, l in names], **more}); return id_
@@ -165,7 +167,7 @@ def build_1850(out):
                     around(r["today"], town); around(town, county)
                 elif r["district"]:
                     d, w = r["district"], r["within"]; both = d.endswith(" +I"); d = d.removesuffix(" +I")
-                    twice = len(above[year, kind, c, d]) > 1
+                    twice = len(above[year, kind, c, d]) > 1 or (year == "1839" and w.endswith("fiókszék") and d in ("Alsó", "Felső"))
                     sort = "alkörzet" if year == "1850" else "fiókszék" if d.endswith("fiókszék") else "szék" if d.endswith("Csikszék") else "járás"
                     full = d if sort in ("fiókszék", "szék") else (f"{w}, " if twice else "") + f"{d} {sort}"
                     base = d.removesuffix(" fiókszék") if sort == "fiókszék" else (w + " " if twice else "") + d
@@ -173,7 +175,7 @@ def build_1850(out):
                     around(r["today"], district, "A part of the village was under the First Romanian border regiment." if both else "")
                     part = "" if not w or twice else f"In the körzet of {w}." if year == "1850" else f"In the part of the county called {w}{'' if w.endswith('szék') else ' kerület'}."
                     around(district, county, part)
-                else: around(r["today"], county)
+                else: around(r["today"], county, "One of the estates of the Seven Judges (Siebenrichtergüter)." if r["within"] == "Siebenrichter" else "")
         listed = [{"child": sorted(ks), "parent": p, "from": f"{a}..{b}", "to": f"{c}..{d}", "src": [src], **({"note": note} if note else {})} for (p, (a, b, c, d), note), ks in sorted(claims.items())]
         source = {**SOURCE, "changes": SOURCE["changes"].replace("the censuses of 1941 and 1966", what).replace("in today's spelling", "as in the source, one spelling for each")}
         size = write(out / f"varga/{name}.json", {"format": 1, "sources": {src: source}}, entities=[entities[i] for i in sorted(entities)], claims=listed)
