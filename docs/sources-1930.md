@@ -180,4 +180,4 @@ communes. Volume VIII was not found.
 | Source | Why |
 |---|---|
 | *Indicatorul statistic al satelor și unităților administrative din România*, 1932 | results of the 1930 census; no scan found |
-| *Indicatorul localităților din România*, 1943 | the census of 6 April 1941; biblioteca-digitala.ro refuses automated downloads |
+| *Indicatorul localităților din România*, 1943 | the census of 6 April 1941; biblioteca-digitala.ro refuses automated downloads, [the public library of Soroca has the whole volume](https://bp-soroca.md/soroca/Indicatorul%20localitatilor%20din%20Romania%201941.pdf) (1,074 pages, with a rough text layer): see [sources-1938-1950.md](sources-1938-1950.md) |
