@@ -176,6 +176,10 @@ def build_1850(out):
                     part = "" if not w or twice else f"In the körzet of {w}." if year == "1850" else f"In the part of the county called {w}{'' if w.endswith('szék') else ' kerület'}."
                     around(district, county, part)
                 else: around(r["today"], county, "One of the estates of the Seven Judges (Siebenrichtergüter)." if r["within"] == "Siebenrichter" else "")
+        if name == "1850-1857":      # the land of the units of 1850, where the villages' own land would leave it open: issue 10
+            for u, e in entities.items():
+                if e["type"] == "katonai kerület": claims["h:transilvania", DAYS_1850["1850"], "The census of Transylvania in 1850 has the districts with the villages of the military frontier in them."].add(u)
+                if e["type"] == "határőrezred": claims["h:granita-militara-transilvania", DAYS_1850["1850"], "A border regiment; the census of 1850 has its villages by regiment."].add(u)
         listed = [{"child": sorted(ks), "parent": p, "from": f"{a}..{b}", "to": f"{c}..{d}", "src": [src], **({"note": note} if note else {})} for (p, (a, b, c, d), note), ks in sorted(claims.items())]
         source = {**SOURCE, "changes": SOURCE["changes"].replace("the censuses of 1941 and 1966", what).replace("in today's spelling", "as in the source, one spelling for each")}
         size = write(out / f"varga/{name}.json", {"format": 1, "sources": {src: source}}, entities=[entities[i] for i in sorted(entities)], claims=listed)
@@ -203,6 +207,8 @@ def census(out, name, rows, years, what, romanian=False):
             else:
                 district = unit(f"{district_id}{slug(r['district'])}-{slug(name_)}", "district", district_type, r["district"] + ("" if romanian else " járás"), **full)
                 around(r["today"], district); around(district, county)
+    if name == "1910":      # Ciugheș: OpenHistoricalMap has it in Romania, 3 km from the border
+        for land in ("h:regatul-ungariei", "h:austro-ungaria"): claims[land, YEARS_1910, "In Hungary's census of 1910."].add("siruta:24007")
     listed = [{"child": sorted(ks), "parent": p, "from": f"{a}..{b}" if a != b else a, "to": f"{c}..{d}", "src": [src], **({"note": note} if note else {})} for (p, (a, b, c, d), note), ks in sorted(claims.items())]
     source = {**SOURCE, "changes": SOURCE["changes"].replace("the censuses of 1941 and 1966", what).replace("Names of units in today's spelling.", "Romanian names in today's spelling." if romanian else "Names of units as in the source.")}
     size = write(out / f"varga/{name}.json", {"format": 1, "sources": {src: source}}, entities=[entities[i] for i in sorted(entities)], claims=listed)

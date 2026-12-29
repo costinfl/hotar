@@ -39,3 +39,15 @@ test("one district for each place, and the county is that of OpenHistoricalMap f
     if (both !== null) assert.ok(found.filter((u) => u.county.length > 1).length <= both, day);
   }
 });
+test("issue 10: the units of 1850 have their own land, and a point beside a border is on the side that the directory gives", () => {
+  const own = (id, day) => (unitsOn(all, id, day).region ?? []).map((u) => u.id), state = (id, day) => (unitsOn(all, id, day).state ?? []).map((u) => u.id);
+  for (const u of ["gyulafehervari", "kolozsvari", "nagyszebeni", "rettegi", "udvarhelyi"]) assert.deepEqual(own(`h:katonai-kerulet-${u}`, "1850-10-31"), ["h:transilvania"], u);
+  for (const u of ["h:ezred-i-roman", "h:ezred-ii-roman"]) assert.deepEqual(own(u, "1850-10-31"), ["h:granita-militara-transilvania"], u);
+  assert.deepEqual(state("siruta:57369", "1941-01-31"), ["h:ungaria-regat"]);
+  for (const id of ["siruta:58437", "siruta:56595", "siruta:31903"]) assert.deepEqual(state(id, "1941-04-06"), ["h:regatul-romaniei"], id);
+  for (const id of ["siruta:53238", "siruta:51065"]) for (const day of ["1863-01-01", "1873-01-01"]) { assert.deepEqual(own(id, day), ["h:regatul-ungariei"], id); assert.equal(at(id, day)[2], "Krassó vármegye"); }
+  assert.deepEqual(own("siruta:107635", "1863-01-01"), ["h:transilvania"]); assert.deepEqual(at("siruta:107635", "1863-01-01")[2], "Kővárvidék");
+  assert.deepEqual(state("siruta:24007", "1910-12-31").sort(), ["h:austro-ungaria", "h:regatul-romaniei"]);      // the sources disagree
+  const claim = read("ohm/states-1913.json").claims.find((c) => c.child.includes("siruta:57369") && c.parent === "h:ungaria-regat");
+  assert.deepEqual(claim.child, ["siruta:57369"]); assert.match(claim.note, /it counts as Cara/);
+});

@@ -6,6 +6,7 @@ The source's last day is still in force, so `to` is the day after."""
 import csv, json
 from collections import defaultdict
 from datetime import date, timedelta
+from across import explain
 from areas import inside_of
 from common import ROOT, cached, write
 from habsburg import unit_of
@@ -35,7 +36,7 @@ def build(out, places, ohm_areas):
         if not any(u == unit and x <= a[:4] and y[:4] >= b[:4] for u, x, y in ohm_areas): shapes.append({"unit": unit, "from": a, "to": b, "level": level, "rings": rings})
     claims = [{"child": sorted(kids), "parent": unit, "from": a, "to": b, "src": ["histogis"], "note": NOTE} for (unit, a, b), kids in sorted(grouped.items())]
     head = {"format": 1, "sources": {"histogis": SOURCE}}
-    size = write(out / "histogis/1815-1918.json", head, entities=[entities[u] for u in sorted(entities)], claims=claims)
+    size = write(out / "histogis/1815-1918.json", head, entities=[entities[u] for u in sorted(entities)], claims=explain(claims))
     arcs, rings = arcs_of(shapes)
     def thin(line):
         line = list(line)

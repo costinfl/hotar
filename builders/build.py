@@ -6,7 +6,7 @@
 Each source has its own folder and licence. To drop one, delete its line below and its folder, and build again."""
 import json, shutil, sys, time
 from datetime import datetime, timezone
-import abroad, banat_1924, base_map, catagrafie_1831, census_1956, dictionary, habsburg, histogis, law_1968, link, ohm_states, rohgis_1904, rohgis_1930, rowiki_1950, rowiki_counties, rowiki_regions, states_1940, tablou_1931, today_borders, varga, wikidata
+import abroad, across, banat_1924, base_map, catagrafie_1831, census_1956, dictionary, habsburg, histogis, law_1968, link, ohm_states, rohgis_1904, rohgis_1930, rowiki_1950, rowiki_counties, rowiki_regions, states_1940, tablou_1931, today_borders, varga, wikidata
 from common import ROOT, STORE
 
 FILES = [  # path, what it holds
@@ -79,6 +79,7 @@ def main():
     rohgis_1930.build(out, places, units, counties, finder)
     then = {r["id"]: r["coord"] for r in settlements}
     places |= {wikidata.id_of(same[r][0], (items | others)[same[r][0]]): then[r] for r in same if then.get(r)}      # nearer to the time than today's point
+    places = across.stand_in(places)
     _, drawn = habsburg.build(out, places)
     states_1940.build(out, places)
     rowiki_counties.build(out)

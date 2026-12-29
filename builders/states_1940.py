@@ -11,6 +11,7 @@ What the source leaves open stays open:
 import json, urllib.parse
 from collections import defaultdict
 from abroad import STATES as NAMES_TODAY
+from across import explain
 from banat_1924 import LATE, UNTIL
 from common import cached, km, write
 from habsburg import INSIDE, follows
@@ -130,7 +131,7 @@ def build(out, places):
                 grouped[unit, a, b or "", note].append(place)
     claims = [{"child": sorted(kids), "parent": unit, "from": a, **({"to": b} if b else {}), "src": ["ohm"], "note": note} for (unit, a, b, note), kids in sorted(grouped.items())]
     head = {"format": 1, "sources": {"ohm": SOURCE}}
-    size = write(out / "ohm/states-1913.json", head, entities=entities, claims=claims)
+    size = write(out / "ohm/states-1913.json", head, entities=entities, claims=explain(claims))
 
     lines, dates = {}, defaultdict(list)
     for unit, (level, _, relations) in UNITS.items():

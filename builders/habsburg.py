@@ -8,6 +8,7 @@ Not used, because the dates or the level are unsafe: the uezds of Bessarabia, j√
 import json, re, urllib.parse
 from collections import defaultdict
 from datetime import date
+from across import explain
 from areas import chain, inside_of
 from banat_1924 import UNTIL
 from common import cached, slug, write
@@ -145,7 +146,7 @@ def build(out, places):
     entities["h:imperiul-austriac"]["names"] = [{"name": n, "lang": l} for l, n in NAMES["h:imperiul-austriac"].items()]
     used = {c["parent"] for c in claims}
     entities = {i: e for i, e in entities.items() if i in used}
-    size = write(out / "ohm/provinces.json", {"format": 1, "sources": {"ohm": SOURCE}}, entities=list(entities.values()), claims=claims)
+    size = write(out / "ohm/provinces.json", {"format": 1, "sources": {"ohm": SOURCE}}, entities=list(entities.values()), claims=explain(claims))
 
     # areas: the ways of the source are already shared between neighbours
     number, arcs, areas, open_ = {}, [], [], []

@@ -64,7 +64,7 @@ The numbers of units are those that the law states. What is open:
 - Five villages stand in two communes in 1968 (Giungi, Sîniacob, Bughea de Sus, Oarba de Mureș, Mintia). Both are shown.
 - A few rows are missing on the page of 1968, such as Surcea (Zăbala) and three villages of Sibiu county. Nothing is added for them.
 - Viișoara (Cosîmbești) has no point: the settlement of 1904 that the census of 1956 had been matched with is in another county, 34 km away. Undone in both.
-- Two points of Wikidata look wrong, not the matches: Pielești (Cotmeana, Argeș) stands in Dolj, and Izvoarele (Cernești, Maramureș) 25 km from its commune.
+- Two points of Wikidata look wrong, not the matches: Pielești (Cotmeana, Argeș) stands in Dolj, and Izvoarele (Cernești, Maramureș) 22 km from its commune (for old borders it counts as Ciocotiș: `builders/across.py`).
 - Matched by elimination, to be checked: Ponoarele = Călugări (Cărpinet), Pădureni = Brăteni (Dobârceni), Izvoarele = Copăceanca (Călinești).
 
 ### Decrees between the two lists
