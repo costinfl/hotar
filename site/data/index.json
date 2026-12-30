@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T15:06:52Z",
+ "generated_at": "2026-12-30T15:42:20Z",
  "links": "links.json",
  "periods": [
   {
@@ -67,6 +67,28 @@
    "from": 1876,
    "last": 1918,
    "levels": [
+    "county",
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaBessarabia",
+   "from": 1812,
+   "last": 1818,
+   "levels": [
+    "county",
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaBessarabia",
+   "from": 1817,
+   "last": 1817,
+   "day": "1817-07-01",
+   "levels": [
+    "district",
     "county",
     "region",
     "state"
@@ -425,7 +447,7 @@
   {
    "path": "ohm/states-1775.json",
    "what": "units",
-   "bytes": 619911,
+   "bytes": 621531,
    "sources": [
     "ohm"
    ]
@@ -433,7 +455,7 @@
   {
    "path": "ohm/states-1913.json",
    "what": "units",
-   "bytes": 1704351,
+   "bytes": 1706021,
    "sources": [
     "ohm"
    ]
@@ -449,7 +471,7 @@
   {
    "path": "histogis/1815-1918.json",
    "what": "units",
-   "bytes": 197197,
+   "bytes": 197137,
    "sources": [
     "histogis"
    ]
@@ -468,6 +490,22 @@
    "bytes": 369985,
    "sources": [
     "catagrafie1831"
+   ]
+  },
+  {
+   "path": "trudy/1817.json",
+   "what": "units",
+   "bytes": 103298,
+   "sources": [
+    "halippa1907"
+   ]
+  },
+  {
+   "path": "tyragetia/1812.json",
+   "what": "units",
+   "bytes": 27058,
+   "sources": [
+    "postarencu2009"
    ]
   },
   {

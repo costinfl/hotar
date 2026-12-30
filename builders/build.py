@@ -6,13 +6,13 @@
 Each source has its own folder and licence. To drop one, delete its line below and its folder, and build again."""
 import json, shutil, sys, time
 from datetime import datetime, timezone
-import abroad, across, arbore_1904, banat_1924, base_map, catagrafie_1831, census_1956, dictionary, habsburg, histogis, indicator_1941, law_1968, link, ohm_states, places_1859, rohgis_1904, rohgis_1930, rowiki_1950, rowiki_counties, rowiki_regions, states_1775, states_1940, tablou_1931, today_borders, varga, wikidata
+import abroad, across, arbore_1904, banat_1924, base_map, catagrafie_1831, census_1817, census_1956, dictionary, habsburg, histogis, indicator_1941, law_1968, link, ohm_states, places_1859, rohgis_1904, rohgis_1930, rowiki_1950, rowiki_counties, rowiki_regions, states_1775, states_1940, tablou_1931, today_borders, varga, wikidata
 from common import ROOT, STORE
 
 FILES = [  # path, what it holds
     ("rohgis/1904.json", "units"), ("dictionary/c1900.json", "units"), ("wikidata/today.json", "units"), ("wikidata/abroad.json", "units"), ("curated/salciile.json", "units"), ("curated/banat-1924.json", "units"),
     ("ohm/states.json", "units"), ("rohgis/1930.json", "units"), ("rohgis/1930-areas.json", "areas"),
-    ("ohm/provinces.json", "units"), ("ohm/states-1775.json", "units"), ("ohm/states-1913.json", "units"), ("ohm/areas.json", "areas"), ("histogis/1815-1918.json", "units"), ("histogis/areas.json", "areas"), ("catagrafie/1831.json", "units"), ("spiski/1859.json", "units"), ("arbore/1904.json", "units"), ("census/1956.json", "units"), ("tablou/1931.json", "units"), ("indicator/1941.json", "units"), ("rowiki/1950.json", "units"), ("rowiki/regions.json", "units"), ("rowiki/counties.json", "units"), ("varga/1839.json", "units"), ("varga/1850-1857.json", "units"), ("varga/1863-1873.json", "units"), ("varga/1880-1900.json", "units"), ("varga/1910.json", "units"), ("varga/1920.json", "units"), ("varga/1941-1966.json", "units"), ("law/1968.json", "units"), ("law/1981.json", "units"), ("law/since-1981.json", "units"), ("law/decree-249-1970.json", "units"), ("law/decree-377-1970.json", "units"), ("law/decree-197-1972.json", "units"), ("law/decree-519-1973.json", "units"), ("law/decree-706-1973.json", "units"), ("law/decree-99-1974.json", "units"), ("law/decree-194-1974.json", "units"), ("law/decree-132-1975.json", "units"), ("law/decree-310-1976.json", "units"), ("law/decree-233-1977.json", "units"), ("law/decree-287-1977.json", "units"), ("law/decree-393-1977.json", "units"), ("law/decree-281-1979.json", "units"), ("law/decree-282-1979.json", "units"), ("law/decree-15-1981.json", "units"), ("law/decree-60-1981.json", "units"), ("ohm/borders-1775.json", "borders"), ("ohm/borders.json", "borders"), ("ohm/borders-1913.json", "borders"), ("base/water.json", "base"), ("ohm/borders-today.json", "today"), ("base/today.json", "today"),
+    ("ohm/provinces.json", "units"), ("ohm/states-1775.json", "units"), ("ohm/states-1913.json", "units"), ("ohm/areas.json", "areas"), ("histogis/1815-1918.json", "units"), ("histogis/areas.json", "areas"), ("catagrafie/1831.json", "units"), ("trudy/1817.json", "units"), ("tyragetia/1812.json", "units"), ("spiski/1859.json", "units"), ("arbore/1904.json", "units"), ("census/1956.json", "units"), ("tablou/1931.json", "units"), ("indicator/1941.json", "units"), ("rowiki/1950.json", "units"), ("rowiki/regions.json", "units"), ("rowiki/counties.json", "units"), ("varga/1839.json", "units"), ("varga/1850-1857.json", "units"), ("varga/1863-1873.json", "units"), ("varga/1880-1900.json", "units"), ("varga/1910.json", "units"), ("varga/1920.json", "units"), ("varga/1941-1966.json", "units"), ("law/1968.json", "units"), ("law/1981.json", "units"), ("law/since-1981.json", "units"), ("law/decree-249-1970.json", "units"), ("law/decree-377-1970.json", "units"), ("law/decree-197-1972.json", "units"), ("law/decree-519-1973.json", "units"), ("law/decree-706-1973.json", "units"), ("law/decree-99-1974.json", "units"), ("law/decree-194-1974.json", "units"), ("law/decree-132-1975.json", "units"), ("law/decree-310-1976.json", "units"), ("law/decree-233-1977.json", "units"), ("law/decree-287-1977.json", "units"), ("law/decree-393-1977.json", "units"), ("law/decree-281-1979.json", "units"), ("law/decree-282-1979.json", "units"), ("law/decree-15-1981.json", "units"), ("law/decree-60-1981.json", "units"), ("ohm/borders-1775.json", "borders"), ("ohm/borders.json", "borders"), ("ohm/borders-1913.json", "borders"), ("base/water.json", "base"), ("ohm/borders-today.json", "today"), ("base/today.json", "today"),
 ]
 # What the slider offers: where, first and last year, the day to show for a single year, the levels known.
 PERIODS = [
@@ -23,6 +23,8 @@ PERIODS = [
     {"area": "areaTransylvania", "from": 1839, "last": 1839, "day": "1839-01-01", "levels": ["district", "county", "region", "state"]},
     {"area": "areaHabsburg", "from": 1850, "last": 1875, "levels": ["region", "state"]},        # counties only in part
     {"area": "areaHabsburg", "from": 1876, "last": 1918, "levels": ["county", "region", "state"]},
+    {"area": "areaBessarabia", "from": 1812, "last": 1818, "levels": ["county", "region", "state"]},
+    {"area": "areaBessarabia", "from": 1817, "last": 1817, "day": "1817-07-01", "levels": ["district", "county", "region", "state"]},
     {"area": "areaBessarabia", "from": 1859, "last": 1859, "day": "1859-07-01", "levels": ["district", "county", "region", "state"]},
     {"area": "areaKingdom", "from": 1898, "last": 1902, "day": "1900-07-01", "levels": ["commune", "district", "county", "state"]},
     {"area": "areaBessarabia", "from": 1900, "last": 1904, "day": "1902-07-01", "levels": ["district", "county", "region", "state"]},
@@ -80,6 +82,7 @@ def main():
     wikidata.build_abroad(out, others, units_abroad, above)
     arbore_1904.build(out)
     places_1859.build(out)
+    census_1817.build(out)
     places = {wikidata.id_of(q, it): sorted(it["coords"])[0] for q, it in (items | others).items() if it["level"] == "village" and it["coords"]}
     places |= {r["id"]: r["coord"] for r in settlements if r["coord"] and r["id"] not in same}
     rohgis_1930.build(out, places, units, counties, finder)

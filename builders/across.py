@@ -59,6 +59,7 @@ ACROSS = {  # place: (its neighbour, the neighbour's name, why)
     "katottg:UA51040250010015619": ("katottg:UA51040250030076972", "Achmanghit", "the official list of 1859 has it in the Russian Empire, so it was not in the part given to Moldavia in 1856"),
     "katottg:UA51040270020079449": ("katottg:UA51040110090034171", "Chebabcea", "the official list of 1859 has it in the Russian Empire, so it was not in the part given to Moldavia in 1856"),
     "katottg:UA51040250090012372": ("katottg:UA51060010020099401", "Burgugi", "the official list of 1859 has it in the Russian Empire, so it was not in the part given to Moldavia in 1856"),
+    "katottg:UA73060410010023503": ("katottg:UA73060410080064009", "Marșenița", "the census of 1817 and the list of 1859 have it in Bessarabia, in Hotin"),
     "rohgis:006340": ("katottg:UA73060430050054014", "Horbova", "the map of 1904 has it in Romania, not in Bukovina"),
 }
 MISPLACED = {"siruta:107635": ("siruta:107617", "Ciocotiș", "its point in Wikidata is about 22 km from its commune")}
