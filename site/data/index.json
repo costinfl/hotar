@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T17:38:05Z",
+ "generated_at": "2026-12-30T18:16:11Z",
  "links": "links.json",
  "periods": [
   {
@@ -206,6 +206,19 @@
    "last": 1900,
    "day": "1890-12-31",
    "levels": [
+    "district",
+    "county",
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaTransylvania",
+   "from": 1907,
+   "last": 1907,
+   "day": "1907-12-31",
+   "levels": [
+    "commune",
     "district",
     "county",
     "region",
@@ -669,6 +682,14 @@
    "bytes": 135661,
    "sources": [
     "varga1910"
+   ]
+  },
+  {
+   "path": "togan/1907.json",
+   "what": "units",
+   "bytes": 1450866,
+   "sources": [
+    "togan1909"
    ]
   },
   {

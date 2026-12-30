@@ -70,6 +70,15 @@ const census = (path) => {
 };
 const line1831 = (n, r) => `| ${n} | ${r.units} | ${r.places} | ${pc(r.now, r.places)} | ${r.old || ""} | ${pc(r.gone, r.places)} |`;
 
+// 1907: every Hungarian county of the dictionary of Moldovan and Togan
+const file07 = read("togan/1907.json"), up07 = new Map(), rows07 = new Map(), row07 = () => ({ districts: 0, towns: 0, communes: 0, places: 0, gone: 0 }), sum07 = row07(), level07 = new Map(file07.entities.map((e) => [e.id, e]));
+for (const c of file07.claims) if (level07.has(c.parent)) for (const k of c.child) up07.set(k, c.parent);
+const county07 = (id) => { while (id && level07.get(id)?.level !== "county") id = up07.get(id); return rows07.get(id); };
+for (const e of file07.entities) if (e.level === "county") rows07.set(e.id, { name: e.names[0].name.replace(" vármegye", ""), ...row07() });
+for (const e of file07.entities) if (e.level === "district" || e.level === "commune") for (const r of [county07(e.id), sum07]) r[e.level === "district" ? "districts" : e.type === "oraș" ? "towns" : "communes"]++;
+for (const [k, p] of up07) if ((level07.get(k)?.level ?? "village") === "village") for (const r of [county07(p), sum07]) { r.places++; if (/^h:sat-.*-kozseg-/.test(k)) r.gone++; }
+const line07 = (n, r) => `| ${n} | ${r.districts} | ${r.towns || ""} | ${r.communes} | ${r.places} | ${r.gone || ""} |`;
+
 writeFileSync(new URL("../docs/coverage.md", import.meta.url), `# Coverage
 
 ## Old Kingdom, 1898–1904
@@ -137,6 +146,15 @@ without \`today\` are in \`builders/tables/catagrafie_1832.csv\`.
 | Ținut | Ocoale | Places | Today | 1904 only | Not found |
 |---|---|---|---|---|---|
 ${census("istrati/1832.json")}
+
+## About 1907, Transylvania, Banat, Crișana and Maramureș
+
+The communes with Romanian inhabitants in the Hungarian counties, as far as they are in Romania today ([sources-1907.md](sources-1907.md)). A place in two counties
+of the time counts in one. **Not found**: shown without a point on the map; the rows without \`today\` in \`builders/tables/togan_1907.csv\`.
+
+| County | Districts | Towns | Communes | Places | Not found |
+|---|---|---|---|---|---|
+${[...[...rows07.values()].sort((a, b) => a.name.localeCompare(b.name, "hu")).map((r) => line07(r.name, r)), line07("**All**", sum07)].join("\n")}
 
 ## 21 February 1956
 

@@ -53,7 +53,7 @@ test("no name has a piece of the directory's text", () => {
   for (const e of varga.entities) for (const n of e.names) { assert.doesNotMatch(n.name.replace("Dr. ", ""), /[.,;:•()\d]/, e.id); assert.ok(n.name.length <= 32, n.name); }
 });
 test("1910: the járás of a village, a town outside the járás; certain on the day of the census only", () => {
-  assert.deepEqual(at("siruta:34020", "1910-12-31"), { district: "Naszódi járás", county: "Beszterce-Naszód vármegye", region: at("siruta:34020", "1900-01-01").region, state: at("siruta:34020", "1900-01-01").state });
+  assert.deepEqual(at("siruta:34020", "1910-12-31"), { commune: "Mititei?", district: "Naszódi járás", county: "Beszterce-Naszód vármegye", region: at("siruta:34020", "1900-01-01").region, state: at("siruta:34020", "1900-01-01").state });
   assert.equal(at("siruta:34020", "1905-01-01").district, "Naszódi járás?"); assert.equal(at("siruta:34020", "1918-12-01").district, "Năsăud?");
   assert.equal(at("siruta:54984", "1910-12-31").commune, "Kolozsvár"); assert.equal(at("siruta:54984", "1910-12-31").district, undefined);
 });

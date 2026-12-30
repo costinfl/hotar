@@ -274,6 +274,40 @@ without `today` are in `builders/tables/catagrafie_1832.csv`.
 | Vaslui | 5 | 153 | 122 (80%) | 13 | 18 (12%) |
 | **All** | 75 | 1956 | 1370 (70%) | 274 | 312 (16%) |
 
+## About 1907, Transylvania, Banat, Crișana and Maramureș
+
+The communes with Romanian inhabitants in the Hungarian counties, as far as they are in Romania today ([sources-1907.md](sources-1907.md)). A place in two counties
+of the time counts in one. **Not found**: shown without a point on the map; the rows without `today` in `builders/tables/togan_1907.csv`.
+
+| County | Districts | Towns | Communes | Places | Not found |
+|---|---|---|---|---|---|
+| Alsó-Fehér | 8 | 4 | 172 | 195 | 1 |
+| Arad | 10 | 1 | 195 | 191 | 5 |
+| Beszterce-Naszód | 4 | 1 | 94 | 97 |  |
+| Bihar | 14 | 1 | 414 | 414 | 4 |
+| Brassó | 3 | 1 | 23 | 27 |  |
+| Csanád | 2 |  | 3 | 3 |  |
+| Csík | 4 | 2 | 41 | 43 |  |
+| Fogaras | 4 | 1 | 86 | 83 |  |
+| Háromszék | 4 | 2 | 59 | 62 | 2 |
+| Hunyad | 10 | 4 | 425 | 433 | 2 |
+| Kis-Küküllő | 4 | 1 | 115 | 114 |  |
+| Kolozs | 9 | 2 | 226 | 230 | 1 |
+| Krassó-Szörény | 14 | 2 | 319 | 324 |  |
+| Máramaros | 4 | 1 | 43 | 44 |  |
+| Maros-Torda | 5 | 2 | 145 | 146 | 3 |
+| Nagy-Küküllő | 5 | 2 | 122 | 124 |  |
+| Szatmár | 7 | 3 | 184 | 191 | 2 |
+| Szeben | 6 | 2 | 84 | 88 |  |
+| Szilágy | 6 | 2 | 234 | 237 | 4 |
+| Szolnok-Doboka | 7 | 1 | 315 | 318 | 3 |
+| Temes | 9 | 1 | 158 | 156 | 1 |
+| Torda-Aranyos | 6 | 1 | 137 | 154 | 6 |
+| Torontál | 8 |  | 33 | 32 |  |
+| Udvarhely | 3 | 1 | 39 | 39 |  |
+| Ugocsa | 1 |  | 8 | 9 |  |
+| **All** | 157 | 38 | 3674 | 3754 | 34 |
+
 ## 21 February 1956
 
 Every town and village of the census, with its commune, raion and region. It says nothing about any other day.
