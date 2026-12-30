@@ -10,7 +10,7 @@ from the scan (the method is in docs/sources-1831.md) into builders/tables/catag
 - match: how it was found: name; spelling (Vârbicioara, Verbicioara); nearest (two places of the name are near, this one is nearer);
   part (Murta de Jos and Murta de Sus are Murta); longer name; without its kind (Cătunul Surlari, Surlari).
   Without `today`: several (which one is not clear), far (the only place of the name is too far away), taken (another row is that
-  place), or empty: not found.
+  place), other state (the only place of the name was in Moldavia or Dobrogea), or empty: not found.
 
 There were no communes before 1864, so none is given. A place without `today` gets an id of its own and no point on the map."""
 import csv, json

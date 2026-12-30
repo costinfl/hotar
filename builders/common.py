@@ -6,7 +6,7 @@ from functools import cache
 from pathlib import Path
 
 # The Wikidata item of each state in its own time, checked by hand. OpenHistoricalMap tags the Kingdom of Romania as today's Romania.
-STATES = {"h:monarhia-habsburgica": "Q153136", "h:imperiul-austriac": "Q131964", "h:austro-ungaria": "Q28513", "h:tara-romaneasca": "Q389004", "h:principatele-unite": "Q958291", "h:regatul-romaniei": "Q203493",
+STATES = {"h:monarhia-habsburgica": "Q153136", "h:imperiul-austriac": "Q131964", "h:austro-ungaria": "Q28513", "h:tara-romaneasca": "Q389004", "h:tara-moldovei": "Q10957559", "h:principatele-unite": "Q958291", "h:regatul-romaniei": "Q203493",
           "h:rpr": "Q2685298", "h:rsr": "Q842794", "h:romania": "Q218", "h:moldova": "Q217", "h:ucraina": "Q212", "h:bulgaria": "Q219"}
 ROOT = Path(__file__).resolve().parent.parent
 STORE = ROOT / "store"

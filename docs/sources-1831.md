@@ -35,14 +35,15 @@ By name, among the villages of today and the settlements of 1904, at a plausible
 
 | `match` | Villages | Meaning |
 |---|---|---|
-| name | 2133 | the same name |
-| spelling | 421 | a spelling of the time (Vârbicioara, Verbicioara) or an ending (Calafatu, Calafat) |
+| name | 2129 | the same name |
+| spelling | 422 | a spelling of the time (Vârbicioara, Verbicioara) or an ending (Calafatu, Calafat) |
 | part | 191 | a half or a repeated name: Murta de Jos and Murta de Sus are Murta |
 | nearest | 61 | two places of this name are near, this one is nearer |
 | without its kind | 14 | Cătunul Surlari, Surlari |
 | longer name | 10 | Galicea, Galicea Mare |
 | several | 64 | no `today`: which of several places is not clear |
 | far | 40 | no `today`: the only place of this name is too far away |
+| other state | 3 | no `today`: the only place of this name was in Moldavia or Dobrogea |
 | taken | 35 | no `today`: another village of the census is that place |
 | (empty) | 659 | no `today`: not found |
 

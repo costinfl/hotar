@@ -40,8 +40,8 @@ must be transcribed.
 - [x] States around the Old Kingdom, 1881–1913 (OHM)
 - [x] States of the Habsburg lands 1775–1918, and Romania 1913–1940 (OHM)
 - [x] States of all territories from 1940 to today ([docs/sources-1940-today.md](docs/sources-1940-today.md))
-- [ ] States of Moldavia, Wallachia, Dobrogea and Bessarabia before 1881 (OHM, with the
-      corrections in the report)
+- [x] States of Moldavia, Wallachia, Dobrogea and Bessarabia before 1881 (OHM; [docs/sources-1775-1881.md](docs/sources-1775-1881.md))
+- [ ] Which places between the Prut and the Dniester were Moldavian before 1812
 - [x] Slice 2: RoHGIS 1930: 71 counties, 322 plăși, 172 towns, with their areas
 - [x] Slice 3: Habsburg lands 1775–1918: provinces, Hungarian counties and Bukovina's districts 1854–1867 (OHM); counties and
       seats 1815–1854 and Bukovina's districts 1868–1918 (HistoGIS)
@@ -78,9 +78,9 @@ depend on them.
 
 ### 4. Village-level depth
 Transcribed from published lists (laws, censuses, indexes of communes), one county and one year at a time.
-- [ ] Next: the states of 1775-1881 outside the Habsburg lands (Wallachia, Moldavia, Bessarabia, Dobrogea)
+- [ ] Next: Bessarabia 1812-1918, ținut and volost
 - [x] 1831, Wallachia: plasă and county from the census ([docs/sources-1831.md](docs/sources-1831.md))
-- [ ] The 798 villages of 1831 without a match: by hand, in `builders/tables/catagrafie_1831.csv`
+- [ ] The 801 villages of 1831 without a match: by hand, in `builders/tables/catagrafie_1831.csv`
 - [ ] The same for Moldavia: a census or list of villages by ținut and ocol before 1859
 - [x] 21 February 1956, all of Romania, from the census ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] 15 July 1931, all territories, from the ministry's table of communes ([docs/sources-1930.md](docs/sources-1930.md))

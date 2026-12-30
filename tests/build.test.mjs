@@ -67,8 +67,8 @@ test("no name has a space at its ends, or two in a row", () => {
   assert.ok(byId.get(all.alias.get("dict:15005") ?? "dict:15005").names.some((n) => n.name === "Băleni-Motrogani"), "the dictionary has an article of that name");
 });
 
-test("any source can be left out", () => {
-  for (const f of units) {
+for (let part = 0; part < 4; part++) test(`any source can be left out, part ${part + 1} of 4`, () => {      // four parts, so that they can run side by side
+  for (const f of units.filter((_, i) => i % 4 === part)) {
     const rest = join(units.filter((u) => u !== f).map((u) => read(u.path)), links.same);
     assert.deepEqual(check(rest).slice(0, 3), [], `without ${f.path}`);
   }

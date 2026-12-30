@@ -2584,7 +2584,7 @@ Slam Râmnic,plasă,Bălții,6,Slobozia Morile de Străini,,
 Slam Râmnic,plasă,Bălții,7,Slobozia Lacul Rizii de Străini,,
 Slam Râmnic,plasă,Bălții,8,Stanca,siruta:44104,name
 Slam Râmnic,plasă,Bălții,9,Slobozia Bandoiu de Străini,,
-Slam Râmnic,plasă,Bălții,10,Pecineaga,siruta:161160,name
+Slam Râmnic,plasă,Bălții,10,Pecineaga,,other state
 Slam Râmnic,plasă,Bălții,11,Mocoroaia,,
 Slam Râmnic,plasă,Bălții,12,Frecăței,siruta:43126,name
 Slam Râmnic,plasă,Bălții,13,Stoenești,siruta:43162,name
@@ -2605,7 +2605,7 @@ Slam Râmnic,plasă,Măxineni,4,Corbul,rohgis:000213,name
 Slam Râmnic,plasă,Măxineni,4,Cotul Siretului,,
 Slam Râmnic,plasă,Măxineni,5,Măxineni,siruta:43572,name
 Slam Râmnic,plasă,Măxineni,6,Slobozia Măxineni,,
-Slam Râmnic,plasă,Măxineni,7,Blehani,rohgis:009070,name
+Slam Râmnic,plasă,Măxineni,7,Blehani,,other state
 Slam Râmnic,plasă,Măxineni,8,Cotul Lung,,far
 Slam Râmnic,plasă,Măxineni,9,Slobozia Râmniceni,rohgis:000207,name
 Slam Râmnic,plasă,Măxineni,10,Râmniceni,siruta:176640,name
@@ -2625,7 +2625,7 @@ Slam Râmnic,plasă,Belciugata,8,Slobozia Pahărnicului Stavru,,
 Slam Râmnic,plasă,Belciugata,8,Risipiti,siruta:176757,name
 Slam Râmnic,plasă,Belciugata,9,Slobozia Lămotești,,taken
 Slam Râmnic,plasă,Belciugata,10,Lămotești,siruta:176775,name
-Slam Râmnic,plasă,Belciugata,11,Mândrești,rohgis:009046,name
+Slam Râmnic,plasă,Belciugata,11,Mândrești,rohgis:000176,spelling
 Slam Râmnic,plasă,Belciugata,12,Bahnile,,
 Slam Râmnic,plasă,Grădiștea,1,Domnița,siruta:43778,name
 Slam Râmnic,plasă,Grădiștea,2,Adunații ot Malul Buzăului și Ianca,,
@@ -3487,7 +3487,7 @@ Ialomița,plasă,Stelnica,4,Tâmburești,,
 Ialomița,plasă,Stelnica,5,Cogargeaua cu Vlahchineni,,
 Ialomița,plasă,Stelnica,6,Dudești cu Păpureni și Rosocățeni,,
 Ialomița,plasă,Stelnica,7,Fetești,siruta:92710,name
-Ialomița,plasă,Stelnica,8,Cochirleni,siruta:62814,name
+Ialomița,plasă,Stelnica,8,Cochirleni,,other state
 Ialomița,plasă,Stelnica,9,Stelnica,siruta:94508,name
 Ialomița,plasă,Stelnica,10,Maltezi,siruta:94517,name
 Ialomița,plasă,Stelnica,11,Părțani,siruta:94526,name

@@ -85,6 +85,15 @@ def follows(end, start):
     return end[:4] == start[:4]
 
 
+EARLY = {2746470, 2964455, 2747562, 2746380, 2748049, 2829140, 2878295}          # relations that start before 1804
+
+
+def crown(within):
+    """The places in the lands of the crown until 1804, with the military frontiers."""
+    lands = {r for u in ("h:transilvania", "h:bucovina", "h:galitia", "h:regatul-ungariei", "h:banatul-timisoarei") for r in PROVINCES[u][1]}
+    return set().union(*(within[r] for r in lands & EARLY | {2746839, 2983124}))
+
+
 def build(out, places):
     found = load()
     span = {i: (e["tags"]["start_date"], e["tags"].get("end_date")) for i, e in found.items()}
@@ -126,13 +135,12 @@ def build(out, places):
                 else: runs.append([a, b])
             for a, b in runs: grouped[unit, a, b].append(place)
     # Until 1804 the source shows the lands of the crown as states of their own; the Empire starts with the first relation of 1805.
-    lands = {r for u in ("h:transilvania", "h:bucovina", "h:galitia", "h:regatul-ungariei", "h:banatul-timisoarei") for r in PROVINCES[u][1] if span[r][0] < "1804"}
-    crown = set().union(*(within[r] for r in lands | {2746839, 2983124}))          # with the military frontiers
+    crown_ = crown(within)
     bukovina = within[2746380]
     entities["h:monarhia-habsburgica"] = {"id": "h:monarhia-habsburgica", "level": "state", "type": "stat", "names": [{"name": n, "lang": l} for l, n in NAMES["h:monarhia-habsburgica"].items()]}
     claims = []
     lands_note = "The source shows the lands of the Habsburg crown as separate states until 11 August 1804; they had one ruler."
-    claims.append({"child": sorted(crown - bukovina), "parent": "h:monarhia-habsburgica", "to": "1804-08-11", "src": ["ohm"], "note": lands_note})
+    claims.append({"child": sorted(crown_ - bukovina), "parent": "h:monarhia-habsburgica", "to": "1804-08-11", "src": ["ohm"], "note": lands_note})
     claims.append({"child": sorted(bukovina), "parent": "h:monarhia-habsburgica", "from": "1774", "to": "1804-08-11", "src": ["ohm"], "note": lands_note})
     for (unit, a, b), kids in sorted(grouped.items()):
         claim = {"child": sorted(kids), "parent": unit, "from": a, "to": b, "src": ["ohm"], "note": INSIDE}
@@ -169,5 +177,5 @@ def build(out, places):
         half = len(line) // 2
         return simplify(line[:half + 1], 0.0015)[:-1] + simplify(line[half:], 0.0015)
     size2 = write(out / "ohm/areas.json", {"format": 1, "sources": {"ohm": SOURCE}}, arcs=[[[round(y, 4), round(x, 4)] for y, x in thin(a)] for a in arcs], areas=areas)
-    print(f"ohm, provinces: {len(found)} relations, {len(entities)} units, {len(claims)} claims, {len(areas)} areas with {len(arcs)} arcs, not closed: {open_}; {len(crown)} places in Habsburg lands in 1804; {size/1e6:.1f} + {size2/1e6:.1f} MB")
+    print(f"ohm, provinces: {len(found)} relations, {len(entities)} units, {len(claims)} claims, {len(areas)} areas with {len(arcs)} arcs, not closed: {open_}; {len(crown_)} places in Habsburg lands in 1804; {size/1e6:.1f} + {size2/1e6:.1f} MB")
     return within, {(a["unit"], a["from"], a["to"]) for a in areas}

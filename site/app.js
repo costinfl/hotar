@@ -6,7 +6,7 @@ import { I18N } from "./i18n.js";
 const $ = (id) => document.getElementById(id);
 const L = window.L, SiteLang = window.SiteLang;
 const TODAY = new Date().toISOString().slice(0, 10), FIRST = 1775, START = "1904-07-01";
-const JULIAN_UNTIL = "1919-04-01", ROMANIA = new Set(["h:tara-romaneasca", "h:principatele-unite", "h:regatul-romaniei"]);
+const JULIAN_UNTIL = "1919-04-01", ROMANIA = new Set(["h:tara-romaneasca", "h:tara-moldovei", "h:principatele-unite", "h:regatul-romaniei"]);
 const UNITS = LEVELS.slice(1), COLOURS = ["county", "district", "commune", "region", "state"];
 const el = (tag, props = {}, ...children) => { const e = Object.assign(document.createElement(tag), props); e.append(...children.filter((c) => c != null)); return e; };
 

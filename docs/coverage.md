@@ -209,6 +209,11 @@ renamed or no longer exist; `match` says "deserted" where a source says so.
 | Vlașca | 1 | 122 | 238 | 186 |  |  |  | 47 | 5 (2%) |
 | **All** | 171 | 8027 | 16078 | 11439 | 1309 | 562 | 326 | 1794 | 648 (4%) |
 
+## States, 1775–1918, outside the Habsburg lands
+
+Every one of the 13,754 places has its state on every day from 1775 to 7 November 1917. It is open (two states are possible) for the 1,943 places of Bessarabia before 1812, for 20
+places beside the Ottoman districts of the Danube before 1829, and for 18 beside the border of 1856–1878. See [sources-1775-1881.md](sources-1775-1881.md).
+
 ## Habsburg lands, 1775–1918
 
 The share of places with a county, seat, Kreis, frontier regiment or, in Bukovina, district. The state is known for every place
@@ -235,19 +240,19 @@ shown without a point on the map; the rows without `today` in `builders/tables/c
 | Dâmbovița | 12 | 223 | 156 (70%) | 26 | 41 (18%) |
 | Dolj | 10 | 242 | 158 (65%) | 42 | 42 (17%) |
 | Gorj | 10 | 249 | 170 (68%) | 47 | 32 (13%) |
-| Ialomița | 8 | 142 | 72 (51%) | 20 | 50 (35%) |
+| Ialomița | 8 | 142 | 71 (50%) | 20 | 51 (36%) |
 | Ilfov | 12 | 348 | 148 (43%) | 60 | 140 (40%) |
 | Mehedinți | 13 | 340 | 258 (76%) | 33 | 49 (14%) |
 | Muscel | 8 | 130 | 90 (69%) | 33 | 7 (5%) |
 | Olt | 8 | 165 | 110 (67%) | 23 | 32 (19%) |
 | Prahova | 6 | 144 | 104 (72%) | 11 | 29 (20%) |
-| Râmnicu Sărat | 11 | 195 | 99 (51%) | 18 | 78 (40%) |
+| Râmnicu Sărat | 11 | 195 | 98 (50%) | 17 | 80 (41%) |
 | Romanați | 9 | 165 | 109 (66%) | 15 | 41 (25%) |
 | Săcuieni | 7 | 239 | 166 (69%) | 20 | 53 (22%) |
 | Teleorman | 10 | 185 | 133 (72%) | 13 | 39 (21%) |
 | Vâlcea | 11 | 195 | 162 (83%) | 18 | 15 (8%) |
 | Vlașca | 8 | 181 | 111 (61%) | 27 | 43 (24%) |
-| **All** | 160 | 3530 | 2298 (65%) | 434 | 798 (23%) |
+| **All** | 160 | 3530 | 2296 (65%) | 433 | 801 (23%) |
 
 ## 21 February 1956
 

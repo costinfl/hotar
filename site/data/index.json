@@ -1,8 +1,16 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T08:05:42Z",
+ "generated_at": "2026-12-30T08:43:14Z",
  "links": "links.json",
  "periods": [
+  {
+   "area": "areaAll",
+   "from": 1775,
+   "last": 1917,
+   "levels": [
+    "state"
+   ]
+  },
   {
    "area": "areaHabsburg",
    "from": 1775,
@@ -61,14 +69,6 @@
    "levels": [
     "county",
     "region",
-    "state"
-   ]
-  },
-  {
-   "area": "areaKingdom",
-   "from": 1881,
-   "last": 1913,
-   "levels": [
     "state"
    ]
   },
@@ -399,9 +399,17 @@
    ]
   },
   {
+   "path": "ohm/states-1775.json",
+   "what": "units",
+   "bytes": 606318,
+   "sources": [
+    "ohm"
+   ]
+  },
+  {
    "path": "ohm/states-1913.json",
    "what": "units",
-   "bytes": 1669566,
+   "bytes": 1681574,
    "sources": [
     "ohm"
    ]
@@ -433,7 +441,7 @@
   {
    "path": "catagrafie/1831.json",
    "what": "units",
-   "bytes": 369619,
+   "bytes": 369985,
    "sources": [
     "catagrafie1831"
    ]
@@ -878,6 +886,14 @@
    "bytes": 1614,
    "sources": [
     "decree60_1981"
+   ]
+  },
+  {
+   "path": "ohm/borders-1775.json",
+   "what": "borders",
+   "bytes": 113995,
+   "sources": [
+    "ohm"
    ]
   },
   {
