@@ -53,6 +53,15 @@ test("the totals of the index: 60 counties, 149 towns", () => {
   assert.equal(new Set(rows.map((r) => r[0])).size, 60);
   assert.equal(rows.filter((r) => r[2] === "town").length, 149);
   assert.equal(new Set(rows.filter((r) => r[3]).map((r) => r[0] + r[1])).size, 73);
-  assert.ok(rows.filter((r) => !r[6]).length <= 201, "places without a match");
+  assert.ok(rows.filter((r) => !r[6]).length <= 137, "places without a match");
   assert.equal(index.periods.find((p) => p.from === 1941 && p.levels.includes("commune")).day, APRIL);
+});
+
+test("the footnotes of the volume: renamed villages keep their place, new ones of the same name do not take it", () => {
+  const at = (county, commune, village) => rows.find((r) => r[0] === county && r[1] === commune && r[4] === village)[6];
+  assert.equal(at("Bălți", "Mălăești", "Vintilă-Brătianu"), "cuatm:4812000");                    // Camenca in 1930
+  assert.equal(at("Ismail", "Alexandrești", "Alexandrești"), "katottg:UA51060090040099377");     // Satalâc-Hagi in 1930
+  assert.deepEqual([at("Ilfov", "Fălcoianca", "Fălcoianca"), at("Ilfov", "Crețulești", "Fălcoianu")], ["siruta:103434", "siruta:102339"]);
+  assert.deepEqual([at("Cernăuți", "Iurcăuți", "Boianceni"), at("Dorohoi", "Horbova", "Bănceni")], ["katottg:UA73060650030082072", "katottg:UA73060430020086760"]);
+  assert.equal(at("Iași", "Răsboeni", "Rediu"), "");
 });

@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T07:50:26Z",
+ "generated_at": "2026-12-30T08:05:42Z",
  "links": "links.json",
  "periods": [
   {
@@ -449,7 +449,7 @@
   {
    "path": "tablou/1931.json",
    "what": "units",
-   "bytes": 3578408,
+   "bytes": 3582993,
    "sources": [
     "tablou1931"
    ]
@@ -457,7 +457,7 @@
   {
    "path": "indicator/1941.json",
    "what": "units",
-   "bytes": 2924020,
+   "bytes": 2920212,
    "sources": [
     "indicator1941"
    ]
@@ -481,7 +481,7 @@
   {
    "path": "rowiki/counties.json",
    "what": "units",
-   "bytes": 521286,
+   "bytes": 518200,
    "sources": [
     "rowikicounties"
    ]
