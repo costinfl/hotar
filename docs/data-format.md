@@ -30,6 +30,7 @@ Version 1. `tests/fixtures/salciile.json` is a complete example; `site/resolve.j
   In Moldavia in 1820 and 1832: `h:tinut-<name>-moldova` and `h:ocol-<name>-<ținut>-moldova`; a village only in one of the two censuses is `h:sat-<name>-ocol-…`.
   In Hungary about 1907: a commune is `h:kozseg-<name>-<county>`, with the district before the county if the county had two of that name; towns have the ids of
   Varga's lists, `h:varos-<name>-<county>`. A village only in that list is `h:sat-<name>-kozseg-…`.
+  In Hungary in 1893 a commune that is not in the list of 1907 has an id of the same form, with its Hungarian name.
   In Bukovina about 1896: a commune is `h:gemeinde-<name>-<district>`; the city of Cernăuți is `h:stadt-czernowitz`, as in HistoGIS. A village only in that list is `h:sat-<name>-gemeinde-…`.
   In 1818–1859 also `h:tinut-acherman`, `h:tinut-leova`, `h:uezd-cahul`, `h:uezd-comrat` and `h:administratia-ismail` (the town administration of Ismail, a county of its own). A ținut that lasted keeps its id, though its land changed in 1818.
   In 1859: `h:oblast-basarabia` and the police sections `h:uciastoc-<number>-<uezd>`; the uezds that lasted keep the id of 1904, and `h:uezd-iasi` is the later `h:uezd-balti`.

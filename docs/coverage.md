@@ -315,6 +315,37 @@ The communes and the hamlets of which the book names the commune ([sources-1896.
 | Orașul Cernăuți | 1 |  | 2 |  |
 | **All** | 24 | 280 | 357 | 6 |
 
+## 1893, Transylvania, Banat, Crișana and Maramureș
+
+Only the places for which the book of 1907 (below) names no commune ([sources-1893.md](sources-1893.md)).
+
+| County | Districts | Communes | Places |
+|---|---|---|---|
+| Alsó-Fehér | 4 | 5 | 5 |
+| Arad | 8 | 20 | 20 |
+| Beszterce-Naszód | 2 | 3 | 3 |
+| Bihar | 10 | 26 | 26 |
+| Csanád | 1 | 1 | 1 |
+| Csík | 4 | 21 | 24 |
+| Háromszék | 5 | 43 | 43 |
+| Hunyad | 1 | 1 | 1 |
+| Kis-Küküllő | 1 | 1 | 1 |
+| Kolozs | 4 | 9 | 10 |
+| Krassó-Szörény | 10 | 29 | 30 |
+| Máramaros | 6 | 13 | 14 |
+| Maros-Torda | 5 | 56 | 56 |
+| Nagy-Küküllő | 1 | 1 | 1 |
+| Szatmár | 8 | 24 | 25 |
+| Szeben | 3 | 4 | 4 |
+| Szilágy | 3 | 5 | 5 |
+| Szolnok-Doboka | 3 | 6 | 6 |
+| Temes | 8 | 18 | 18 |
+| Torda-Aranyos | 2 | 3 | 3 |
+| Torontál | 7 | 32 | 32 |
+| Udvarhely | 3 | 93 | 94 |
+| Ugocsa | 1 | 7 | 7 |
+| **All** | 100 | 421 | 429 |
+
 ## About 1907, Transylvania, Banat, Crișana and Maramureș
 
 The communes with Romanian inhabitants in the Hungarian counties, as far as they are in Romania today ([sources-1907.md](sources-1907.md)). A place in two counties
@@ -323,31 +354,31 @@ of the time counts in one. **Not found**: shown without a point on the map; the 
 | County | Districts | Towns | Communes | Places | Not found |
 |---|---|---|---|---|---|
 | Alsó-Fehér | 8 | 4 | 172 | 195 | 1 |
-| Arad | 10 | 1 | 195 | 191 | 5 |
+| Arad | 10 | 1 | 195 | 191 | 2 |
 | Beszterce-Naszód | 4 | 1 | 94 | 97 |  |
 | Bihar | 14 | 1 | 414 | 414 | 4 |
 | Brassó | 3 | 1 | 23 | 27 |  |
 | Csanád | 2 |  | 3 | 3 |  |
 | Csík | 4 | 2 | 41 | 43 |  |
 | Fogaras | 4 | 1 | 86 | 83 |  |
-| Háromszék | 4 | 2 | 59 | 62 | 2 |
-| Hunyad | 10 | 4 | 425 | 433 | 2 |
+| Háromszék | 4 | 2 | 59 | 62 | 1 |
+| Hunyad | 10 | 4 | 425 | 433 | 1 |
 | Kis-Küküllő | 4 | 1 | 115 | 114 |  |
-| Kolozs | 9 | 2 | 226 | 230 | 1 |
+| Kolozs | 9 | 2 | 226 | 230 |  |
 | Krassó-Szörény | 14 | 2 | 319 | 324 |  |
 | Máramaros | 4 | 1 | 43 | 44 |  |
 | Maros-Torda | 5 | 2 | 145 | 146 | 3 |
 | Nagy-Küküllő | 5 | 2 | 122 | 124 |  |
-| Szatmár | 7 | 3 | 184 | 191 | 2 |
+| Szatmár | 7 | 3 | 184 | 191 | 1 |
 | Szeben | 6 | 2 | 84 | 88 |  |
-| Szilágy | 6 | 2 | 234 | 237 | 4 |
-| Szolnok-Doboka | 7 | 1 | 315 | 318 | 3 |
-| Temes | 9 | 1 | 158 | 156 | 1 |
-| Torda-Aranyos | 6 | 1 | 137 | 154 | 6 |
+| Szilágy | 6 | 2 | 234 | 237 | 3 |
+| Szolnok-Doboka | 7 | 1 | 315 | 318 |  |
+| Temes | 9 | 1 | 158 | 156 |  |
+| Torda-Aranyos | 6 | 1 | 137 | 154 | 2 |
 | Torontál | 8 |  | 33 | 32 |  |
 | Udvarhely | 3 | 1 | 39 | 39 |  |
 | Ugocsa | 1 |  | 8 | 9 |  |
-| **All** | 157 | 38 | 3674 | 3754 | 34 |
+| **All** | 157 | 38 | 3674 | 3754 | 18 |
 
 ## 21 February 1956
 

@@ -79,6 +79,13 @@ for (const e of file07.entities) if (e.level === "district" || e.level === "comm
 for (const [k, p] of up07) if ((level07.get(k)?.level ?? "village") === "village") for (const r of [county07(p), sum07]) { r.places++; if (/^h:sat-.*-kozseg-/.test(k)) r.gone++; }
 const line07 = (n, r) => `| ${n} | ${r.districts} | ${r.towns || ""} | ${r.communes} | ${r.places} | ${r.gone || ""} |`;
 
+// 1893: the communes that the book of 1907 does not have
+const file93 = read("dvorzsak/1893.json"), up93 = new Map(), level93 = new Map(file93.entities.map((e) => [e.id, e])), rows93 = new Map(), row93 = () => ({ districts: 0, communes: 0, places: 0 }), sum93 = row93();
+for (const c of file93.claims) if (level93.has(c.parent)) for (const k of c.child) up93.set(k, c.parent);
+for (const e of file93.entities) if (e.level === "county") rows93.set(e.id, { name: e.names[0].name.replace(" vármegye", ""), ...row93() });
+for (const k of up93.keys()) { let top = k; while (up93.has(top)) top = up93.get(top); const l = level93.get(k)?.level ?? "village"; for (const r of [rows93.get(top), sum93]) r[{ district: "districts", commune: "communes", village: "places" }[l]]++; }
+const line93 = (n, r) => `| ${n} | ${r.districts} | ${r.communes} | ${r.places} |`;
+
 // 1896: every district of Bukovina in the dictionary of Grigorovitza
 const file96 = read("grigorovitza/1896.json"), up96 = new Map(), row96 = () => ({ towns: 0, communes: 0, places: 0, gone: 0 }), sum96 = row96(), rows96 = new Map(), level96 = new Map(file96.entities.map((e) => [e.id, e])), names96 = new Map(read("histogis/1815-1918.json").entities.map((e) => [e.id, (e.names.find((n) => n.lang === "ro") ?? e.names[0]).name]));
 for (const c of file96.claims) if (!["h:bucovina", "h:austro-ungaria"].includes(c.parent)) for (const k of c.child) up96.set(k, c.parent);
@@ -173,6 +180,14 @@ The communes and the hamlets of which the book names the commune ([sources-1896.
 | District | Towns | Communes | Places | Not found |
 |---|---|---|---|---|
 ${[...[...rows96.values()].sort((a, b) => a.name.localeCompare(b.name, "ro")).map((r) => line96(r.name, r)), line96("**All**", sum96)].join("\n")}
+
+## 1893, Transylvania, Banat, Crișana and Maramureș
+
+Only the places for which the book of 1907 (below) names no commune ([sources-1893.md](sources-1893.md)).
+
+| County | Districts | Communes | Places |
+|---|---|---|---|
+${[...[...rows93.values()].sort((a, b) => a.name.localeCompare(b.name, "hu")).map((r) => line93(r.name, r)), line93("**All**", sum93)].join("\n")}
 
 ## About 1907, Transylvania, Banat, Crișana and Maramureș
 

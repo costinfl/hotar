@@ -231,7 +231,7 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 12,Almaș,,,small,Arad,Borossebesi,,,siruta:9752,name
 19,Baltele,,,small,Arad,Borossebesi,,,,
 25,Berindia,Berindia,,small,Arad,Borossebesi,,,siruta:10319,name
-29,Bodești,,,small,Arad,Borossebesi,,,,
+29,Bodești,,,small,Arad,Borossebesi,,,siruta:9789,by hand
 31,Bontești,,,small,Arad,Borossebesi,,,siruta:10961,name
 36,Brusturescu,,,small,Arad,Borossebesi,,,,
 38,Buhani,,,small,Arad,Borossebesi,,,siruta:10667,name
@@ -340,7 +340,7 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 59,Conop,Konop,,small,Arad,Radnai,,,siruta:10462,name
 60,Corbești,,,small,Arad,Radnai,,,siruta:11682,name
 75,Dumbrăvița,,,small,Arad,Radnai,,,siruta:10140,name
-85,Gavoșdia,,,small,Arad,Radnai,,,,
+85,Gavoșdia,,,small,Arad,Radnai,,,siruta:12625,by hand
 88,Giulița,,,small,Arad,Radnai,,,siruta:12607,name
 90,Groși,,,small,Arad,Radnai,,,siruta:10159,name
 92,Halaliș,,,small,Arad,Radnai,,,siruta:11888,name
@@ -369,7 +369,7 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 10,Agriș,,,large,Arad,Ternovai,,,siruta:12527,name
 14,Arăneag,,,small,Arad,Ternovai,,,siruta:12536,name
 42,Camna,Kávna,,small,Arad,Ternovai,,,siruta:12304,name
-49,Cherestameneș,,,small,Arad,Ternovai,,,,
+49,Cherestameneș,,,small,Arad,Ternovai,,,siruta:12475,by hand
 66,Cuied,,,small,Arad,Ternovai,,,siruta:10328,name
 67,Curtacher,Kurtakér,,large,Arad,Ternovai,,,siruta:12545,name
 74,Drăuț,,,small,Arad,Ternovai,,,siruta:12554,name
@@ -1129,7 +1129,7 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 154,Rovina,,,small,Hunyad,Brádi,,,siruta:88902,name
 154,Ruda,Ruda,,small,Hunyad,Brádi,,,siruta:87335,name
 158,Săliște,Szelistye,,small,Hunyad,Brádi,,,siruta:88190,name
-167,Scroafa,,,small,Hunyad,Brádi,,,,
+167,Scroafa,,,small,Hunyad,Brádi,,,siruta:90253,by hand
 178,Șesuri,Seszur,,small,Hunyad,Brádi,,,siruta:88911,name
 173,Stânija,Sztanizsa,,small,Hunyad,Brádi,,,siruta:88840,name
 192,Țărățel,Cerecel,,small,Hunyad,Brádi,,,siruta:87344,name
@@ -1550,7 +1550,7 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 32,Boroșneul-mare,Nagyborosnyó,,small,Háromszék,Sepsi,,,siruta:63946,name
 32,Boroșneul-mic,Kisborosnyó,,small,Háromszék,Sepsi,,,siruta:63955,name
 37,Budila,Bodola,,small,Háromszék,Sepsi,,,siruta:40697,name
-39,Buzăul-ungar,,,large,Háromszék,Sepsi,,,,
+39,Buzăul-ungar,,,large,Háromszék,Sepsi,,,siruta:42192,by hand
 50,Chichiș,Kökös,,small,Háromszék,Sepsi,,,siruta:64247,name
 50,Chileni,Kilyén,,small,Háromszék,Sepsi,,,siruta:63410,name
 59,Comolău,,,small,Háromszék,Sepsi,,,siruta:64782,name
@@ -1739,7 +1739,7 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 95,Hodiș,Hodosfalva,,small,Kolozs,Bánffyhunyadi,,,siruta:59087,name
 97,Horlacea,Jákótelke,,small,Kolozs,Bánffyhunyadi,,,siruta:59489,name
 97,Huiedin,Bánffyhunyad,,large,Kolozs,Bánffyhunyadi,,,siruta:55455,name
-100,Iegeriște,,,small,Kolozs,Bánffyhunyadi,,,,
+100,Iegeriște,,,small,Kolozs,Bánffyhunyadi,,,siruta:57216,by hand
 104,Jebuc,Zsobok,,small,Kolozs,Bánffyhunyadi,,,siruta:140020,name
 116,Manășturul-român,Felsőgyerőmonostor,,small,Kolozs,Bánffyhunyadi,,,siruta:58455,name
 116,Manășturul-român,Felsőgyerőmonostor,,small,Kolozs,Bánffyhunyadi,,Rișca,siruta:59247,hamlet
@@ -2631,7 +2631,7 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 167,Satu-nou-de-jos,Alsóújfalu,,small,Szatmár,Nagybányai,,,siruta:106390,name
 167,Satu-nou-de-sus,Felsőújfalu,,small,Szatmár,Nagybányai,,,siruta:106728,name
 180,Șișești,Lacfalu,,small,Szatmár,Nagybányai,,,siruta:109103,name
-183,Surgyefalău,,,small,Szatmár,Nagybányai,,,,
+183,Surgyefalău,,,small,Szatmár,Nagybányai,,,siruta:109167,by hand
 183,Tămaia,Tomány,,small,Szatmár,Nagybányai,,,siruta:108142,name
 185,Tăuții,Giródtótfalu,,small,Szatmár,Nagybányai,,,siruta:106719,name
 185,Tăuții-de-jos,,,small,Szatmár,Nagybányai,,,siruta:106470,part
@@ -2944,7 +2944,7 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 92,Halmășd,Halmosd,,small,Szilágy,Szilágysomlyói,,,siruta:141321,name
 94,Hidig,,,small,Szilágy,Szilágysomlyói,,,siruta:142015,by hand
 94,Hidig,,,small,Szilágy,Szilágysomlyói,,Moiad,siruta:142925,hamlet
-98,Husmezău,,,small,Szilágy,Szilágysomlyói,,,,
+98,Husmezău,Hosszúmező,,small,Szilágy,Szilágysomlyói,,,siruta:140351,by hand
 102,Ilișiua,,,small,Szilágy,Szilágysomlyói,,,siruta:142907,name
 103,Ip,Ipp,,small,Szilágy,Szilágysomlyói,,,siruta:141731,name
 109,Leșmir,Lecsmér,,small,Szilágy,Szilágysomlyói,,,siruta:141964,name
@@ -3257,7 +3257,7 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 175,Sucutard,Vasasszentgothárd,,small,Szolnok-Doboka,Kékesi,,,siruta:57895,name
 192,Țaga,Cege,,small,Szolnok-Doboka,Kékesi,,,siruta:59835,name
 193,Țentea,Cente,,small,Szolnok-Doboka,Kékesi,,,siruta:33113,name
-194,Uifalăul-săsesc,,,small,Szolnok-Doboka,Kékesi,,,,
+194,Uifalăul-săsesc,,,small,Szolnok-Doboka,Kékesi,,,siruta:33685,by hand
 199,Valea-rea,Csabaújfalu,,small,Szolnok-Doboka,Kékesi,,,siruta:59933,name
 202,Vereșhaza,Mezőveresegyháza,,small,Szolnok-Doboka,Kékesi,,,siruta:33104,by hand
 205,Vița,,,small,Szolnok-Doboka,Kékesi,,,siruta:34146,name
@@ -3278,7 +3278,7 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 67,Curtuiușul-mic,Kiskörtvélyes,,small,Szolnok-Doboka,Magyarláposi,,,siruta:107797,name
 69,Dămăcușeni,Domokos,,small,Szolnok-Doboka,Magyarláposi,,,siruta:106862,name
 72,Dobric,Láposdebrek,,small,Szolnok-Doboka,Magyarláposi,,,siruta:106871,name
-72,Dobriținaș,,,small,Szolnok-Doboka,Magyarláposi,,,,
+72,Dobriținaș,,,small,Szolnok-Doboka,Magyarláposi,,,siruta:106880,by hand
 77,Fânațe,,,small,Szolnok-Doboka,Magyarláposi,,,siruta:107626,name
 78,Făurești,Kováskápolnok,,small,Szolnok-Doboka,Magyarláposi,,,siruta:107804,name
 90,Groapa,Groppa,,small,Szolnok-Doboka,Magyarláposi,,,siruta:106906,name
@@ -3375,7 +3375,7 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 100,Iclod,Nagyiklód,,small,Szolnok-Doboka,Szamosújvári,,,siruta:58151,name
 100,Iclozel,Kisiklód,,small,Szolnok-Doboka,Szamosújvári,,,siruta:58179,name
 101,Igrița,Kisigrice,,small,Szolnok-Doboka,Szamosújvári,,,siruta:57476,name
-102,Ineu,,,small,Szolnok-Doboka,Szamosújvári,,,,
+102,Ineu,,,small,Szolnok-Doboka,Szamosújvári,,,siruta:58160,by hand
 110,Lojard,Lózsárd,,small,Szolnok-Doboka,Szamosújvári,,,siruta:57485,name
 110,Lona,Kendilóna,,small,Szolnok-Doboka,Szamosújvári,,,siruta:57564,name
 121,Mintiul-Gherlei,Szamosújvárnémeti,,small,Szolnok-Doboka,Szamosújvári,,,siruta:58561,by hand
@@ -3428,7 +3428,7 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 86,Ghilad,Gilád,,large,Temes,Csákovai,,,siruta:156393,name
 104,Jebeliu,,,large,Temes,Csákovai,,,siruta:157433,name
 109,Libling,Liebling,,large,Temes,Csákovai,,,siruta:157503,name
-109,Lighet,,,large,Temes,Csákovai,,,,
+109,Lighet,,,large,Temes,Csákovai,,,siruta:157442,by hand
 130,Obad,,,small,Temes,Csákovai,,,siruta:156419,name
 140,Petromani,Petromány,,small,Temes,Csákovai,,,siruta:156428,name
 180,Șîpet,,,large,Temes,Csákovai,,,siruta:159062,name
@@ -3580,7 +3580,7 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 124,Muntele-Băișoarei,Bányahavas,,small,Torda-Aranyos,Alsójárai,,Muntele-Bicalatului,siruta:55963,hamlet
 124,Muntele-Filei-de-sus,Felsőfülehavas,,small,Torda-Aranyos,Alsójárai,,,siruta:55981,name
 131,Ocolișul-mic,Ocolișel,,small,Torda-Aranyos,Alsójárai,,,siruta:58106,name
-148,Rachișul-român,,,small,Torda-Aranyos,Alsójárai,,,,
+148,Rachișul-român,,,small,Torda-Aranyos,Alsójárai,,,siruta:59390,by hand
 157,Săcel,Havasasszonyfalva,,small,Torda-Aranyos,Alsójárai,,,siruta:56005,name
 157,Săcel,Havasasszonyfalva,,small,Torda-Aranyos,Alsójárai,,Muntele-Săcelului,siruta:55990,hamlet
 167,Săvăghisla,Tordaszentlászló,,small,Torda-Aranyos,Alsójárai,,,siruta:59336,name
@@ -3588,7 +3588,7 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 175,Surduc,,,small,Torda-Aranyos,Alsójárai,,,siruta:58115,name
 175,Surduc,,,small,Torda-Aranyos,Alsójárai,,Lungeștii-din-jos,siruta:58071,hamlet
 183,Șutii,,,small,Torda-Aranyos,Alsójárai,,,siruta:57305,by hand
-44,Cârcedea,,,small,Torda-Aranyos,Felvinczi,,,,
+44,Cârcedea,,,small,Torda-Aranyos,Felvinczi,,,siruta:58785,by hand
 53,Cicău,Csákó,,small,Torda-Aranyos,Felvinczi,,,siruta:5773,name
 56,Ciugudiul-de-jos,,,small,Torda-Aranyos,Felvinczi,,,siruta:8176,name
 56,Ciugudul-de-sus,,,small,Torda-Aranyos,Felvinczi,,,siruta:8185,name
@@ -3626,13 +3626,13 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 129,Oarba,Marosorbó,,small,Torda-Aranyos,Marosludasi,,,siruta:117872,name
 133,Oroiul-de-Câmpie,,,small,Torda-Aranyos,Marosludasi,,,siruta:115478,part
 139,Petea-de-Câmpie,Mezőpete,,small,Torda-Aranyos,Marosludasi,,,siruta:115487,name
-156,Săcal,,,small,Torda-Aranyos,Marosludasi,,,,
+156,Săcal,,,small,Torda-Aranyos,Marosludasi,,,siruta:120398,by hand
 160,Sânger,Mezőszengyel,,small,Torda-Aranyos,Marosludasi,,,siruta:119395,name
 161,Sânmărghita,Mezőszentmargita,,small,Torda-Aranyos,Marosludasi,,,siruta:119509,name
 178,Șeulia,Mezősályi,,small,Torda-Aranyos,Marosludasi,,,siruta:119769,name
 179,Șeușa-de-Câmpie,,,small,Torda-Aranyos,Marosludasi,,,,
 185,Tăureni,Mezőtóhát,,small,Torda-Aranyos,Marosludasi,,,siruta:119867,name
-193,Țicud,,,small,Torda-Aranyos,Marosludasi,,,,
+193,Țicud,,,small,Torda-Aranyos,Marosludasi,,,siruta:119983,by hand
 197,Vaidei,Mezőújfalu,,small,Torda-Aranyos,Marosludasi,,,siruta:118628,name
 202,Velcheriu,Mezővelkér,,small,Torda-Aranyos,Marosludasi,,,siruta:118432,name
 207,Zau,,,small,Torda-Aranyos,Marosludasi,,,siruta:120389,by hand

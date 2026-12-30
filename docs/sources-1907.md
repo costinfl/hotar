@@ -32,15 +32,15 @@ din Transilvania* (1966–1968).
 ## How it was matched
 
 By the Romanian and the Hungarian name together, among the villages of the same district; then the rest by hand, with Suciu's dictionary for places renamed
-or joined since. `builders/tables/togan_1907.csv` has 3,796 rows: 3,712 communes and towns, and 84 hamlets.
+or joined since. The Hungarian names in the gazetteer of 1893 settled 16 more. `builders/tables/togan_1907.csv` has 3,796 rows: 3,712 communes and towns, and 84 hamlets.
 
 | `match` | Rows | Meaning |
 |---|---|---|
 | name | 3251 | found by its names |
-| by hand | 343 | looked up: renamed, joined to another, or badly printed |
+| by hand | 359 | looked up: renamed, joined to another, or badly printed |
 | part | 84 | one of several that are one place today: Berivoiu-mare and Berivoiu-mic are Berivoi |
 | hamlet | 84 | a hamlet that the book puts under the commune, and that is a village today |
-| (empty) | 34 | no `today`: not found |
+| (empty) | 18 | no `today`: not found |
 
 150 hamlets that are no village today, or could not be told from another place, were left out.
 
@@ -51,4 +51,4 @@ only 13 places are in a district that neither list gives them, and all 13 are in
 
 | What | Where it could come from |
 |---|---|
-| the villages without Romanians, and more hamlets | Dvorzsák, *Magyarország helységnévtára*, 1893 ([vol. I](https://archive.org/details/magyarorszghel00dvor), [vol. II](https://archive.org/details/magyarorszghel01dvor)) |
+| the villages without Romanians, in 1907 itself | the gazetteer of 1907 or 1913; for 1893 they are in ([sources-1893.md](sources-1893.md)) |

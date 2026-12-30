@@ -1,0 +1,430 @@
+county,district,nr,commune,village,today,head,match
+Alsó-Fehér,Alvinczi,17,Poklos,,siruta:1062,,name
+Alsó-Fehér,Balázsfalvai,17,Oláh-Ohába,,siruta:6173,,name
+Alsó-Fehér,Magyarigeni,10,Gaurény,,siruta:5693,,name
+Alsó-Fehér,Magyarigeni,31,Zalatna,,siruta:1945,,name
+Alsó-Fehér,Verespataki,3,Kerpenyes,,siruta:6814,,name
+Arad,Aradi,5,Kürtös,Sofronya,siruta:9379,siruta:9501,by hand
+Arad,Aradi,14,Zimánd-Újfalu,,siruta:12885,,name
+Arad,Aradi,15,Zimándköz,,siruta:12901,,name
+Arad,Pécskai,2,Forray-Nagy-Iratos,,siruta:11361,,name
+Arad,Pécskai,3,Magyar-Pécska,,h:sat-rovine-comuna-rovine-raion-pecica,,by hand
+Arad,Pécskai,6,Német-Pereg,,siruta:11646,,name
+Arad,Pécskai,8,Nagy- és Kis-Varjas,,siruta:11370,,name
+Arad,Borossebesi,22,Jószás,,siruta:11003,,name
+Arad,Borossebesi,24,Kakaró,,siruta:9770,,name
+Arad,Eleki,8,Szent-Márton,,siruta:11414,,name
+Arad,Radnai,14,Kujás,,siruta:11879,,by hand
+Arad,Radnai,21,Ó-Paulis,Baraczka,siruta:11557,siruta:11548,by hand
+Arad,Nagyhalmágyi,30,Talács,,siruta:11833,,name
+Arad,Kisjenői,1,Agya,,siruta:12073,,name
+Arad,Kisjenői,4,Fekete-Gyarmat,,siruta:12867,,name
+Arad,Kisjenői,11b,Simonyifalva,,siruta:11441,,name
+Arad,Kisjenői,11c,Szapáriliget,,siruta:12082,,name
+Arad,Kisjenői,18,Bél-Zerind,,siruta:11469,,name
+Arad,Kisjenői,19,Nagy-Zerind,,siruta:12858,,name
+Arad,Ternovai,3,Dezsőháza,,siruta:12331,,name
+Beszterce-Naszód,Óradnai,10,Ó-Radna,,siruta:34342,,name
+Beszterce-Naszód,Óradnai,11,Uj-Radna,,siruta:34627,,name
+Beszterce-Naszód,Besenyői,10,Friss,,siruta:34878,,name
+Bihar,Szalárdi,1,Kis-Almás,,siruta:31146,,by hand
+Bihar,Szalárdi,15,Jákó-Hodos,,siruta:31039,,name
+Bihar,Szalárdi,21,Nyüved,,siruta:27463,,name
+Bihar,Élesdi,3,Nagy-Báród,Sarán,siruta:27613,siruta:27579,by hand
+Bihar,Élesdi,19,Gálosháza,,siruta:30112,,name
+Bihar,Élesdi,25,Keszteg,,siruta:26779,,name
+Bihar,Élesdi,39,Pestes,Sólyomkő,siruta:31388,siruta:26724,by hand
+Bihar,Mezőkeresztesi,16,Szent-János,,siruta:27677,,name
+Bihar,Margittai,6,Almaszeg-Hutta,,siruta:31397,,name
+Bihar,Margittai,23,Középes,Feketeerdő,siruta:26715,siruta:30602,by hand
+Bihar,Margittai,34,Szocset,,siruta:31404,,name
+Bihar,Margittai,40,Verzár,,siruta:30620,,by hand
+Bihar,Érmihályfalvi,4,Ér-Keserű,,siruta:28512,,name
+Bihar,Székelyhidi,2,Asszonyvására,,siruta:28521,,name
+Bihar,Székelyhidi,10,Kiskereki,,siruta:28503,,name
+Bihar,Székelyhidi,11,Köbölkút,,siruta:30951,,name
+Bihar,Nagyszalontai,1,Ant,,siruta:27301,,name
+Bihar,Tenkei,1,Bélfenyér,,siruta:31805,,name
+Bihar,Belényesi,13,Forró-Dzsoszán,,siruta:31949,,by hand
+Bihar,Belényesi,38,Petrosz,,siruta:30345,,name
+Bihar,Belényesi,41,Felső-Poény,,siruta:28040,,name
+Bihar,Belényesi,48,Solymos-Petrász,,siruta:30764,,by hand
+Bihar,Belényesi,49,Sólyom,,siruta:31431,,name
+Bihar,Belényesi,62,Tatárfalva,,siruta:31645,,name
+Bihar,Magyarcsékei,9,Drág-Cséke,,siruta:29350,,name
+Bihar,Magyarcsékei,23,Papmező-Kimpány,,siruta:30498,,by hand
+Csanád,Battonyai,5,Kis-Iratos,,siruta:9510,,name
+Csík,Kászonalcsíki,1,Altiz,,siruta:85298,,name
+Csík,Kászonalcsíki,2,Csik-Bánkfalva,,siruta:84022,,name
+Csík,Kászonalcsíki,3,Csik-Csatószeg,,siruta:85868,,name
+Csík,Kászonalcsíki,4,Csik-Csekefalva,,siruta:85804,,name
+Csík,Kászonalcsíki,5,Kászon-Feltiz,,siruta:85332,,name
+Csík,Kászonalcsíki,6,Kászon-Impér,,siruta:85323,,name
+Csík,Kászonalcsíki,7,Kászon-Jakabfalva,,siruta:85314,,name
+Csík,Felcsíki,11,Csik-Mindszent,,siruta:85733,,name
+Csík,Felcsíki,15,Csik-Szent-Lélek,,siruta:85724,,name
+Csík,Kászonalcsíki,16,Csik-Szent-Márton,Uzvölgye,siruta:85831,siruta:85797,by hand
+Csík,Kászonalcsíki,17,Csik-Szent-Simon,,siruta:85859,,name
+Csík,Gyergyótölgyesi,1,Gyergyó-Békás,,siruta:121359,,by hand
+Csík,Gyergyótölgyesi,1,Gyergyó-Békás,Zsedánpatak,siruta:121368,,by hand
+Csík,Felcsíki,1,Balánbánya,,siruta:83473,,name
+Csík,Felcsíki,2,Csik-Borzsova,,siruta:84433,,name
+Csík,Felcsíki,8,Csik-Göröcsfalva,,siruta:85671,,name
+Csík,Felcsíki,11,Gyimes-Középlok,Bükkhavaspatak,siruta:84683,siruta:84665,by hand
+Csík,Felcsíki,11,Gyimes-Középlok,Antalokpataka,siruta:84709,siruta:84665,by hand
+Csík,Felcsíki,11,Gyimes-Középlok,Kápolnapataka,siruta:84727,siruta:84665,by hand
+Csík,Felcsíki,13,Csik-Karczfalva,,siruta:84111,,name
+Csík,Felcsíki,20,Csik-Szent-Miklós,,siruta:84451,,name
+Csík,Felcsíki,24,Csik-Vacsárcsi,,siruta:85118,,name
+Csík,Gyergyószentmiklósi,3,Ditró,Orotva,siruta:84362,siruta:84353,by hand
+Csík,Gyergyószentmiklósi,4,Gyergyó-Kilyénfalva,,siruta:85948,,name
+Háromszék,Sepsi,1,Angyalos,,siruta:64363,,name
+Háromszék,Sepsi,3,Besenyő,,siruta:64595,,name
+Háromszék,Sepsi,5,Bodok,,siruta:63900,,name
+Háromszék,Sepsi,7,Bodzaforduló,,siruta:63599,,name
+Háromszék,Sepsi,14,Felső-Doboly,,siruta:63964,,name
+Háromszék,Sepsi,15,Egerpatak,,siruta:64791,,name
+Háromszék,Sepsi,18,Fotos,,siruta:64372,,name
+Háromszék,Sepsi,19,Gidófalva,,siruta:64354,,name
+Háromszék,Sepsi,21,Kálnok,,siruta:64933,,name
+Háromszék,Sepsi,25,Kőröspatak,,siruta:64915,,name
+Háromszék,Sepsi,27,Lisznyó,Lisznyópatak,siruta:64675,siruta:64666,by hand
+Háromszék,Sepsi,33,Oltszem,,siruta:63919,,name
+Háromszék,Sepsi,35,Szacsva,,siruta:64817,,name
+Háromszék,Sepsi,37,Sepsi-Szent-Király,,siruta:64452,,name
+Háromszék,Sepsi,38,Szotyor,,siruta:63429,,name
+Háromszék,Sepsi,42,Zoltán,,siruta:64381,,name
+Háromszék,Kézdi,1,Kézdi-Albis,,siruta:64210,,name
+Háromszék,Kézdi felső,2,Kézdi-Almás,,siruta:64498,,name
+Háromszék,Kézdi,3,Bélafalva,,siruta:64737,,name
+Háromszék,Kézdi,4,Bita,,siruta:64808,,name
+Háromszék,Kézdi,7,Csomortán,,siruta:64489,,name
+Háromszék,Kézdi,10,Kézdi-Futásfalva,,siruta:64899,,name
+Háromszék,Kézdi,11,Hatolyka,,siruta:64158,,name
+Háromszék,Kézdi,14,Kézdi-Kurtapatak,,siruta:64764,,name
+Háromszék,Kézdi,18,Márkosfalva,,siruta:64185,,name
+Háromszék,Kézdi,19,Martonfalva,,siruta:64176,,name
+Háromszék,Kézdi,22,Nagy- és Kis-Nyujtód,,siruta:63768,,name
+Háromszék,Kézdi,25,Peselnek,,siruta:64853,,name
+Háromszék,Kézdi,31,Kézdi-Szent-Lélek,,siruta:64835,,name
+Háromszék,Kézdi,32,Szent-Katolna,,siruta:64149,,name
+Háromszék,Orbai,1,Barátos,,siruta:64014,,name
+Háromszék,Orbai,2,Czofalva,,siruta:63982,,name
+Háromszék,Orbai,4,Haraly,,siruta:64336,,name
+Háromszék,Orbai,6,Imecsfalva,,siruta:64167,,name
+Háromszék,Orbai,8,Körös,,siruta:63544,,name
+Háromszék,Orbai,9,Páké,,siruta:64023,,name
+Háromszék,Orbai,12,Petőfalva,,siruta:65066,,name
+Háromszék,Orbai,13,Szita-Bodza,,siruta:63697,,name
+Háromszék,Orbai,14,Szörcse,,siruta:65075,,name
+Háromszék,Orbai,15,Tamásfalva,,siruta:65084,,name
+Háromszék,Orbai,16,Telek,,siruta:64032,,name
+Háromszék,Miklósvári,13,Lüget,,siruta:41408,,name
+Háromszék,Kézdi,1,Bereczk,,siruta:64103,,name
+Hunyad,Hátszegi,50,Szacsal,,siruta:91296,,name
+Kis-Küküllő,Dicsőszentmártoni,26,Sövényfalva,,siruta:115101,,name
+Kolozs,Mezőörményesi,6,Mező-Kecsed,,siruta:33854,,name
+Kolozs,Bánffyhunyadi,3,Magyar-Bikal,,siruta:55464,,name
+Kolozs,Bánffyhunyadi,17,Gyurkucza,,siruta:56050,,part
+Kolozs,Bánffyhunyadi,17,Gyurkucza,Gyurkucza,siruta:56069,,part
+Kolozs,Bánffyhunyadi,24,Ketesd,,siruta:141125,,name
+Kolozs,Bánffyhunyadi,44,Viság,,siruta:59318,,name
+Kolozs,Kolozsvári,12,Fejérd,Telekfarka,siruta:55712,siruta:57010,by hand
+Kolozs,Kolozsvári,16,Kajántó,Csonka,siruta:55892,siruta:56997,by hand
+Kolozs,Nádasmenti,4,Darócz,,siruta:55534,,name
+Kolozs,Nádasmenti,9,Jegenye,,siruta:55552,,name
+Krassó-Szörény,Bogsáni,13,Königsgnad,,siruta:52687,,name
+Krassó-Szörény,Bozovicsi,14,Ravenszka,,siruta:54216,,name
+Krassó-Szörény,Bozovicsi,18,Sumicza,,siruta:53096,,name
+Krassó-Szörény,Karánsebesi,15,Lindenfeld,,siruta:51715,,name
+Krassó-Szörény,Lugosi,1c,Daruvár,,siruta:156632,,name
+Krassó-Szörény,Lugosi,12,Vecseháza,,siruta:159302,,name
+Krassó-Szörény,Marosi,8,Bunya-Szegszárd,,siruta:156874,,name
+Krassó-Szörény,Moldovai,2,Belobreska,,siruta:53531,,name
+Krassó-Szörény,Moldovai,5,Divics,,siruta:53540,,name
+Krassó-Szörény,Moldovai,10,Macsevics,,siruta:51074,,by hand
+Krassó-Szörény,Moldovai,11,Ó-Moldova,,siruta:51083,,name
+Krassó-Szörény,Moldovai,16,Radimna,,siruta:53559,,name
+Krassó-Szörény,Moldovai,18,Schnellersruhe,,siruta:51467,,name
+Krassó-Szörény,Moldovai,19,Szent-Helena,,siruta:53504,,name
+Krassó-Szörény,Moldovai,21,Szokolovácz,,siruta:54118,,by hand
+Krassó-Szörény,Moldovai,21,Szokolovácz,Baziás,siruta:54127,,by hand
+Krassó-Szörény,Moldovai,22,Szvinyicza,,siruta:113616,,by hand
+Krassó-Szörény,Moldovai,23,Weitzenried,,siruta:52918,,name
+Krassó-Szörény,Moldovai,24,Zlaticza,,siruta:54154,,name
+Krassó-Szörény,Orsovai,3,Eibenthal,,siruta:112940,,name
+Krassó-Szörény,Orsovai,19,Tuffier,,h:sat-tufari-comuna-jupalnic-raion-orsova,,by hand
+Krassó-Szörény,Resiczai,14,Lupák,,siruta:53176,,by hand
+Krassó-Szörény,Resiczai,16,Nermet,,siruta:51831,,name
+Krassó-Szörény,Resiczai,19,Rafnik,,siruta:53194,,name
+Krassó-Szörény,Resiczai,26,Vodnik,,siruta:53201,,name
+Krassó-Szörény,Temesi,2,Ebendorf,,siruta:158813,,name
+Krassó-Szörény,Temesi,29,Zséna,,siruta:157059,,name
+Krassó-Szörény,Teregovai,16,Ó-Szadova,,siruta:54092,,name
+Krassó-Szörény,Teregovai,21,Weidenthal,,siruta:51671,,name
+Krassó-Szörény,Teregovai,22,Wolfsberg,,siruta:51680,,name
+Máramaros,Visói,5,Ruszkirva,,siruta:108605,,by hand
+Máramaros,Visói,6,Ruszkova,,siruta:108703,,name
+Máramaros,Visói,7,Ruszpolyána,,siruta:108482,,name
+Máramaros,Visói,10,Közép-Visó,,siruta:106997,,name
+Máramaros,Izavölgyi,14,Szacsal,,siruta:108883,,name
+Máramaros,Sugatagi,11,Gyulafalu,,siruta:108160,,by hand
+Máramaros,Sugatagi,11,Gyulafalu,Gyula-Monostor,siruta:108197,,by hand
+Máramaros,Sugatagi,12,Hernécs,,siruta:107993,,name
+Máramaros,Sugatagi,14,Hotinka,,siruta:108437,,name
+Máramaros,Tiszavölgyi,9,Kis-Lonka,,siruta:107387,,name
+Máramaros,Szigeti,13,Rónaszék,,siruta:108650,,name
+Máramaros,Szigeti,16,Veresmart,,siruta:107396,,name
+Máramaros,Técsői,6,Ferenczvölgy,,siruta:108570,,name
+Máramaros,Técsői,11,Remete,,siruta:108561,,name
+Maros-Torda,Marosi alsó,4,Bede,,siruta:116901,,name
+Maros-Torda,Marosi alsó,7,Cserefalva,,siruta:115049,,name
+Maros-Torda,Marosi alsó,8,Csiba,,siruta:120539,,name
+Maros-Torda,Marosi alsó,9,Csóka,,siruta:114998,,name
+Maros-Torda,Marosi alsó,12,Folyfalva,,siruta:120548,,name
+Maros-Torda,Marosi alsó,13,Göcs,,siruta:115003,,name
+Maros-Torda,Marosi alsó,14,Kis-Görgény,,siruta:115012,,name
+Maros-Torda,Marosi alsó,15,Gyalakuta,,siruta:116803,,name
+Maros-Torda,Marosi alsó,17,Havadtő,,siruta:116858,,name
+Maros-Torda,Marosi alsó,20,Ilenczfalva,,siruta:117006,,name
+Maros-Torda,Marosi alsó,21,Kakasd,,siruta:114373,,name
+Maros-Torda,Marosi alsó,23,Kelementelke,,siruta:116821,,name
+Maros-Torda,Marosi alsó,28,Lőrinczfalva,,siruta:117015,,name
+Maros-Torda,Marosi alsó,29,Lukafalva,,siruta:116992,,name
+Maros-Torda,Marosi alsó,38,Somosd,,siruta:116322,,name
+Maros-Torda,Marosi alsó,43,Szent-Gericze,,siruta:118780,,name
+Maros-Torda,Marosi alsó,44,Szent-Háromság,,siruta:116929,,name
+Maros-Torda,Marosi alsó,48,Szövérd,,siruta:115058,,name
+Maros-Torda,Marosi felső,2,Kis-Adorján,,siruta:116894,,name
+Maros-Torda,Marosi felső,3,Nagy-Adorján,,siruta:116885,,name
+Maros-Torda,Marosi felső,10,Csejd,,siruta:114435,,name
+Maros-Torda,Marosi felső,13,Nyárád-Gálfalva,,siruta:116876,,name
+Maros-Torda,Marosi felső,15,Ikland,,siruta:116698,,name
+Maros-Torda,Marosi felső,17,Kaál,,siruta:116670,,by hand
+Maros-Torda,Marosi felső,36,Székes,,siruta:116705,,name
+Maros-Torda,Régeni felső,4,Füleháza,,siruta:116572,,name
+Maros-Torda,Régeni alsó,6,Erdő-Csanád,,siruta:117239,,name
+Maros-Torda,Nyárádszeredai,7,Éhed,,siruta:117523,,name
+Maros-Torda,Nyárádszeredai,12,Hódos,,siruta:117514,,name
+Maros-Torda,Nyárádszeredai,17,Jobbágytelke,,siruta:117541,,name
+Maros-Torda,Nyárádszeredai,47,Vadad,,siruta:120110,,name
+Maros-Torda,Nyárádszeredai,2,Abod,,siruta:117060,,name
+Maros-Torda,Nyárádszeredai,4,Bere,,siruta:118110,,name
+Maros-Torda,Nyárádszeredai,5,Bő,,siruta:118307,,name
+Maros-Torda,Nyárádszeredai,6,Buzaháza,,siruta:120094,,name
+Maros-Torda,Nyárádszeredai,7,Csikfalva,,siruta:120085,,name
+Maros-Torda,Nyárádszeredai,9,Deményháza,,siruta:116634,,name
+Maros-Torda,Nyárádszeredai,10,Demeterfalva,,siruta:118316,,name
+Maros-Torda,Nyárádszeredai,11,Geges,,siruta:118539,,name
+Maros-Torda,Nyárádszeredai,12,Havad,,siruta:118520,,name
+Maros-Torda,Nyárádszeredai,15,Kendő,,siruta:118138,,name
+Maros-Torda,Nyárádszeredai,16,Bere-Keresztúr,,siruta:118129,,name
+Maros-Torda,Nyárádszeredai,18,Köszvényes-Remete,,siruta:116607,,name
+Maros-Torda,Nyárádszeredai,19,Kibéd,,siruta:117088,,name
+Maros-Torda,Nyárádszeredai,20,Magyaros,,siruta:118101,,name
+Maros-Torda,Nyárádszeredai,21,Mája,,siruta:118165,,name
+Maros-Torda,Nyárádszeredai,22,Márkod,,siruta:118174,,name
+Maros-Torda,Nyárádszeredai,25,Makfalva,,siruta:117051,,name
+Maros-Torda,Nyárádszeredai,26,Nyárád-Szereda,,siruta:118290,,name
+Maros-Torda,Nyárádszeredai,27,Rigmány,,siruta:118548,,name
+Maros-Torda,Nyárádszeredai,29,Selye,,siruta:118183,,name
+Maros-Torda,Nyárádszeredai,30,Seprőd,,siruta:118147,,name
+Maros-Torda,Nyárádszeredai,35,Nyárád-Szent-Imre,,siruta:118156,,name
+Maros-Torda,Nyárádszeredai,39,Szent-Simon,,siruta:118557,,name
+Maros-Torda,Nyárádszeredai,41,Tompa,,siruta:118352,,name
+Maros-Torda,Nyárádszeredai,42,Torboszló,,siruta:118192,,name
+Nagy-Küküllő,Szentágotai,31,Szász-Zalatna,,siruta:144296,,name
+Szatmár,Nagykárolyi,3,Csanálos,,siruta:139269,,name
+Szatmár,Nagykárolyi,9,Fény,,siruta:137737,,name
+Szatmár,Erdődi,6,Erdőd,,siruta:136857,,name
+Szatmár,Erdődi,6,Erdőd,Erdőhegy,siruta:136866,,by hand
+Szatmár,Szinérváraljai,1,Apa,,siruta:136811,,name
+Szatmár,Szinérváraljai,27,Avas-Újfalu,Lajosvölgy,siruta:137425,siruta:137416,by hand
+Szatmár,Szinyérváraljai,28,Avas-Újváros,,siruta:138360,,name
+Szatmár,Nagybányai,19,Lénárdfalu,,siruta:106416,,name
+Szatmár,Nagybányai,29,Nagy-Sikárló,,siruta:107671,,name
+Szatmár,Nagysomkúti,3,Sáros-Magyar-Berkesz,,siruta:108516,,name
+Szatmár,Nagysomkúti,23,Koltó-Katalin,,siruta:108838,,by hand
+Szatmár,Csengeri,2,Atya,,siruta:137693,,name
+Szatmár,Csengeri,8,Dara,,siruta:137700,,name
+Szatmár,Szatmári,1,Adorján,,siruta:138057,,name
+Szatmár,Szatmári,7,Egri,,siruta:137201,,name
+Szatmár,Szatmári,10,Homok,,siruta:137997,,name
+Szatmár,Szatmári,13,Józsefháza,,siruta:138119,,name
+Szatmár,Szatmári,19,Lázári,,siruta:137979,,name
+Szatmár,Szatmári,24,Mikola,,siruta:138173,,name
+Szatmár,Szatmári,33,Kis-Peleske,,siruta:138020,,name
+Szatmár,Szatmári,33,Nagy-Peleske,,siruta:138011,,name
+Szatmár,Szatmári,35,Saár,,siruta:138002,,by hand
+Szatmár,Szatmári,36,Sárköz,,siruta:138048,,name
+Szatmár,Szatmári,37,Száraz-Berek,,siruta:137988,,name
+Szatmár,Szatmári,40,Sárköz-Ujlak,,siruta:138075,,name
+Szeben,Nagyszebeni,26,Nagy-Talmács,,siruta:145836,,name
+Szeben,Nagyszebeni,27,Talmácsel,,siruta:145890,,name
+Szeben,Szerdahelyi,11,Sinna,Dobra,siruta:8050,siruta:144722,by hand
+Szeben,Szászsebesi,9,Felső-Pián,Tonea,siruta:7188,siruta:6226,by hand
+Szilágy,Zsibói,21,Paptelek,,siruta:142168,,name
+Szilágy,Zilahi,29,Nagy-Mon,,siruta:140994,,name
+Szilágy,Szilágysomlyói,12,Hármaspatak,,siruta:31413,,name
+Szilágy,Szilágysomlyói,26,Magyarpatak,,siruta:142355,,name
+Szilágy,Zilahi,31,Ököritó,,siruta:140360,,name
+Szolnok-Doboka,Csákigorbói,6,Csáka,,siruta:143085,,name
+Szolnok-Doboka,Csákigorbói,12,Csáki-Gorbó,Czukorgyár,siruta:141287,siruta:141241,by hand
+Szolnok-Doboka,Csákigorbói,23,Nagy-Lozna,Loznavölgy,siruta:141937,siruta:141893,by hand
+Szolnok-Doboka,Nagyilondai,12,Dobrocsina,,siruta:141189,,name
+Szolnok-Doboka,Nagyilondai,22,Ilondapataka,Kis-Ilonda,siruta:141651,siruta:141633,by hand
+Szolnok-Doboka,Bethleni,29,Felső-Körtvélyes,,siruta:35456,,name
+Temes,Központi,10,Kovácsi,,siruta:158680,,name
+Temes,Újaradi,12,Réthát,,siruta:9324,,name
+Temes,Vingai,10,Majláthfalva,,siruta:12661,,name
+Temes,Vingai,16,Kis-Szent-Péter,,siruta:159240,,name
+Temes,Lippai,1,Allios,,siruta:157709,,name
+Temes,Lippai,2,Altringen,,siruta:156053,,name
+Temes,Lippai,25,Traunau,,siruta:9306,,name
+Temes,Rékási,8b,Gizellafalva,,siruta:157200,,name
+Temes,Rékási,13b,Józseffalva,,siruta:159008,,name
+Temes,Rékási,15,Kralyevácz,,siruta:158984,,by hand
+Temes,Rékási,19,Petrovoszelló,,siruta:158378,,name
+Temes,Rékási,21,Stancsova,,siruta:158387,,name
+Temes,Buziási,13,Nitzkifalva,,siruta:157932,,name
+Temes,Buziási,19,Török-Szakos,Ötvösfalva,siruta:158485,siruta:158458,by hand
+Temes,Dettai,3,Brestye,,siruta:156687,,name
+Temes,Dettai,9,Móriczfeld,,siruta:53256,,name
+Temes,Verseczi,2,Ferendia,,siruta:157399,,name
+Temes,Verseczi,19,Német-Sztamora,,siruta:157825,,name
+Torda-Aranyos,Tordai,3,Mező-Bő,,siruta:56871,,name
+Torda-Aranyos,Alsójárai,2,Berkes,,siruta:58035,,name
+Torda-Aranyos,Alsójárai,14,Kisbánya,,siruta:55927,,name
+Torontál,Bánlaki,3,Dolácz,,siruta:155617,,name
+Torontál,Bánlaki,11,Offszenicza,,siruta:155635,,name
+Torontál,Bánlaki,15,Szóka,,siruta:155653,,by hand
+Torontál,Csenei,1,Aurelháza,,siruta:159197,,name
+Torontál,Csenei,4,Csatád,,siruta:157460,,name
+Torontál,Csenei,7,Gyertyámos,,siruta:156222,,name
+Torontál,Csenei,9,Kis-Jécsa,,siruta:156240,,name
+Torontál,Csenei,10,Nagy-Jécsa,,siruta:156231,,name
+Torontál,Csenei,16,Német,,siruta:158591,,by hand
+Torontál,Csenei,18,Újvár,,siruta:159151,,name
+Torontál,Módosi,3,Csávos,,siruta:157291,,name
+Torontál,Módosi,4,Fodorháza,,h:sat-fodorhaza-comuna-gad-raion-ciacova,,name
+Torontál,Módosi,6,Gyér,,siruta:157282,,name
+Torontál,Módosi,8,Keresztúr,,siruta:157022,,by hand
+Torontál,Nagyszentmiklósi,3,Bolgártelep,,siruta:156749,,name
+Torontál,Nagyszentmiklósi,8,Keglevichháza,,siruta:156730,,name
+Torontál,Nagyszentmiklósi,9,Puszta-Keresztúr,,siruta:155742,,name
+Torontál,Nagyszentmiklósi,15,Triebswetter,,siruta:157567,,name
+Torontál,Párdányi,2,Dinnyés,,siruta:158083,,name
+Torontál,Párdányi,7,Ivánda,,siruta:157344,,name
+Torontál,Párdányi,8,Jánosföld,,siruta:159160,,name
+Torontál,Párdányi,11,Magyar-Szent-Márton,,siruta:159204,,name
+Torontál,Párdányi,12,Szerb-Szent-Márton,,siruta:158092,,name
+Torontál,Párdányi,13,Ó-Telek,,siruta:159179,,name
+Torontál,Párdányi,14,Uj-Pécs,,siruta:158074,,name
+Torontál,Perjámosi,1,Bogáros,,siruta:157479,,name
+Torontál,Perjámosi,3,Gottlob,,siruta:157558,,name
+Torontál,Perjámosi,7,Sándorháza,,siruta:155939,,name
+Torontál,Perjámosi,11,Ujhely,,siruta:155948,,name
+Torontál,Zsombolyai,6,Grabácz,,siruta:157488,,name
+Torontál,Zsombolyai,9,Konstanczia,,siruta:156464,,by hand
+Torontál,Zsombolyai,13,Osztern,,siruta:156455,,by hand
+Udvarhely,Udvarhelyi,1,Agyagfalva,,siruta:85190,,name
+Udvarhely,Udvarhelyi,2,Árvátfalva,,siruta:83222,,name
+Udvarhely,Udvarhelyi,3,Atyha,,siruta:84193,,name
+Udvarhely,Udvarhelyi,4,Béta,,siruta:85154,,name
+Udvarhely,Udvarhelyi,6,Bikafalva,,siruta:83286,,name
+Udvarhely,Udvarhelyi,7,Bogárfalva,,siruta:84852,,name
+Udvarhely,Udvarhelyi,8,Felső-Boldogasszonyfalva,,siruta:83204,,name
+Udvarhely,Udvarhelyi,9,Bögöz,,siruta:85136,,name
+Udvarhely,Udvarhelyi,10,Décsfalva,,siruta:85172,,name
+Udvarhely,Udvarhelyi,11,Dobó,,siruta:85181,,name
+Udvarhely,Udvarhelyi,12,Fancsal,,siruta:84282,,name
+Udvarhely,Udvarhelyi,13,Farczád,,siruta:83240,,name
+Udvarhely,Udvarhelyi,14,Farkaslaka,,siruta:84834,,name
+Udvarhely,Udvarhelyi,15,Fenyéd,,siruta:83160,,name
+Udvarhely,Udvarhelyi,16,Hodgya,,siruta:83259,,name
+Udvarhely,Udvarhelyi,18,Kecset-Kisfalu,,siruta:84905,,name
+Udvarhely,Udvarhelyi,19,Küküllő-Keményfalva,,siruta:83179,,name
+Udvarhely,Udvarhelyi,21,Lengyelfalva,,siruta:83277,,name
+Udvarhely,Udvarhelyi,22,Magyaros,,siruta:85145,,name
+Udvarhely,Udvarhelyi,23,Malomfalva,,siruta:84870,,name
+Udvarhely,Udvarhelyi,24,Máréfalva,,siruta:83188,,name
+Udvarhely,Udvarhelyi,25,Mátisfalva,,siruta:85207,,name
+Udvarhely,Udvarhelyi,26,Oczfalva,,siruta:83268,,name
+Udvarhely,Udvarhelyi,27,Kápolnás-Oláhfalu,,siruta:83972,,name
+Udvarhely,Udvarhelyi,28,Szentegyházas-Oláhfalu,,siruta:83758,,name
+Udvarhely,Udvarhelyi,29,Oroszhegy,,siruta:84273,,name
+Udvarhely,Udvarhelyi,30,Pálfalva,,siruta:84898,,name
+Udvarhely,Udvarhelyi,32,Patakfalva,,siruta:83302,,name
+Udvarhely,Udvarhelyi,33,Alsó-Sófalva,,siruta:85387,,name
+Udvarhely,Udvarhelyi,34,Felső-Sófalva,,siruta:85396,,name
+Udvarhely,Udvarhelyi,35,Sükő,,siruta:83231,,name
+Udvarhely,Udvarhelyi,37,Szent-Lélek,,siruta:84843,,name
+Udvarhely,Udvarhelyi,38,Szent-Tamás,,siruta:84308,,name
+Udvarhely,Udvarhelyi,40,Tibód,,siruta:84317,,name
+Udvarhely,Udvarhelyi,41,Ülke,,siruta:84326,,name
+Udvarhely,Udvarhelyi,42,Vágás,,siruta:85234,,name
+Udvarhely,Udvarhelyi,43,Zetelaka,,siruta:86375,,name
+Udvarhely,Homoródi,2,Ábrahámfalva,,siruta:86286,,name
+Udvarhely,Homoródi,5,Bágy,,siruta:84950,,name
+Udvarhely,Homoródi,6,Bardócz,,siruta:64050,,name
+Udvarhely,Homoródi,8,Bibarczfalva,,siruta:63465,,name
+Udvarhely,Homoródi,9,Magyar-Dálya,,siruta:86240,,name
+Udvarhely,Homoródi,11,Derzs,,siruta:84399,,name
+Udvarhely,Homoródi,12,Ege,,siruta:86268,,name
+Udvarhely,Homoródi,16,Homoród-Jánosfalva,,siruta:40802,,name
+Udvarhely,Homoródi,17,Jásfalva,,siruta:86259,,name
+Udvarhely,Homoródi,18,Kányád,,siruta:86231,,name
+Udvarhely,Homoródi,21,Kénos,,siruta:84978,,name
+Udvarhely,Homoródi,22,Lokod,,siruta:85001,,name
+Udvarhely,Homoródi,24,Miklósfalva,,siruta:86277,,name
+Udvarhely,Homoródi,25,Muzsna,,siruta:84406,,name
+Udvarhely,Homoródi,30,Recsenyéd,,siruta:85038,,name
+Udvarhely,Homoródi,32,Sándorfalva,,siruta:83213,,by hand
+Udvarhely,Homoródi,34,Szent-László,,siruta:86302,,name
+Udvarhely,Homoródi,36,Homoród-Szent-Pál,,siruta:85047,,name
+Udvarhely,Homoródi,37,Homoród-Szent-Péter,,siruta:85029,,name
+Udvarhely,Homoródi,38,Telekfalva,,siruta:83295,,name
+Udvarhely,Homoródi,39,Homoród-Újfalu,,siruta:85270,,name
+Udvarhely,Homoródi,41,Homoród-Városfalva,,siruta:85010,,name
+Udvarhely,Székelykeresztúri,1,Magyar-Andrásfalva,,siruta:83865,,name
+Udvarhely,Székelykeresztúri,3,Benczéd,,siruta:86008,,name
+Udvarhely,Székelykeresztúri,6,Bordos,,siruta:116812,,name
+Udvarhely,Székelykeresztúri,7,Bözöd,,siruta:119359,,name
+Udvarhely,Székelykeresztúri,8,Csehétfalva,,siruta:86035,,name
+Udvarhely,Székelykeresztúri,9,Csekefalva,,siruta:83874,,name
+Udvarhely,Székelykeresztúri,10,Csöb,,siruta:116830,,name
+Udvarhely,Székelykeresztúri,11,Énlaka,,siruta:83829,,name
+Udvarhely,Székelykeresztúri,13,Etéd,,siruta:83794,,name
+Udvarhely,Székelykeresztúri,16,Gagy,,siruta:83883,,name
+Udvarhely,Székelykeresztúri,21,Nagy- és Kis-Kadács,,siruta:86017,,name
+Udvarhely,Székelykeresztúri,22,Kis-Kede,,siruta:86053,,name
+Udvarhely,Székelykeresztúri,23,Nagy-Kede,,siruta:86044,,name
+Udvarhely,Székelykeresztúri,25,Kobát-Demeterfalva,,siruta:86062,,by hand
+Udvarhely,Székelykeresztúri,26,Kőrispatak,,siruta:83801,,name
+Udvarhely,Székelykeresztúri,28,Martonos,,siruta:83892,,name
+Udvarhely,Székelykeresztúri,29,Medesér,,siruta:86071,,name
+Udvarhely,Székelykeresztúri,29,Medesér,Kis-Medesér,siruta:83927,,by hand
+Udvarhely,Székelykeresztúri,31,Rugonfalva,,siruta:86106,,name
+Udvarhely,Székelykeresztúri,32,Siklód,,siruta:83838,,name
+Udvarhely,Székelykeresztúri,33,Alsó-Siménfalva,,siruta:85993,,name
+Udvarhely,Székelykeresztúri,34,Kis-Sólymos,,siruta:85494,,name
+Udvarhely,Székelykeresztúri,35,Nagy-Sólymos,,siruta:85485,,name
+Udvarhely,Székelykeresztúri,36,Szederjes,,siruta:120290,,name
+Udvarhely,Székelykeresztúri,37,Székelyszállás,,siruta:120209,,name
+Udvarhely,Székelykeresztúri,38,Szent-Ábrahám,,siruta:83856,,name
+Udvarhely,Székelykeresztúri,39,Szent-Demeter,,siruta:115673,,name
+Udvarhely,Székelykeresztúri,41,Szent-Mihály,,siruta:86080,,name
+Udvarhely,Székelykeresztúri,42,Szent-Miklós,,siruta:86099,,name
+Udvarhely,Székelykeresztúri,43,Szolokma,,siruta:117097,,name
+Udvarhely,Székelykeresztúri,44,Tarcsafalva,,siruta:86115,,name
+Udvarhely,Székelykeresztúri,45,Tordátfalva,,siruta:86124,,name
+Udvarhely,Székelykeresztúri,48,Firtos-Váralja,,siruta:84861,,name
+Udvarhely,Székelykeresztúri,49,Véczke,,siruta:120183,,name
+Udvarhely,Székelykeresztúri,50,Magyar-Zsákod,,siruta:120192,,name
+Ugocsa,Tiszántúli,4,Bábony,,siruta:137782,,name
+Ugocsa,Tiszántúli,10,Csedreg,,siruta:137791,,name
+Ugocsa,Tiszántúli,13,Dabolcz,,siruta:137808,,name
+Ugocsa,Tiszántúli,20,Halmi,,siruta:137773,,name
+Ugocsa,Tiszántúli,25,Kökönyösd,,siruta:137835,,by hand
+Ugocsa,Tiszántúli,33,Nagy-Tárna,,siruta:139018,,name
+Ugocsa,Tiszántúli,35,Túr-Terebes,,siruta:139223,,name
