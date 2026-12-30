@@ -49,7 +49,7 @@ only when the visitor asks for them. Leaflet (BSD 2-Clause) is in `site/vendor/l
 | Source | Licence | State |
 |---|---|---|
 | A. Nacu, plăși 1938, 1943 and c. 1848 (Harvard Dataverse) | not confirmed | the author has been contacted |
-| GISta Hungarorum | not confirmed | ask permission |
+| GISta Hungarorum | county, district and Hungarian names may be published with credit; exact licence not yet confirmed | not used until the terms are recorded here |
 | Harvard Imperiia | not confirmed | check the terms |
 
 Sources that are not confirmed may be used locally, in the git-ignored `store/`, with `python builders/build.py --local`.
