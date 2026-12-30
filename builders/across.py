@@ -1,4 +1,4 @@
-"""Places whose point falls on the wrong side of a border drawn by OpenHistoricalMap or HistoGIS (issues 10 and 12).
+"""Places whose point falls on the wrong side of a border drawn by OpenHistoricalMap or HistoGIS (issues 10, 12 and 13).
 
 A directory of the time, read by Varga E. Árpád, says on which side each was. In the tests against the drawn borders such a place
 counts as a village near it on the right side; the note of the claim says so. Its point on the map is not changed.
@@ -28,6 +28,14 @@ ACROSS = {  # place: (its neighbour, the neighbour's name, why)
     "siruta:148952": ("rohgis:006437", "Meningeni", "the map of 1904 has it in Romania, not in Bukovina"),
     "siruta:150659": ("siruta:151237", "Vulturești", "the map of 1904 has it in Romania, not in Bukovina"),
     "siruta:151200": ("siruta:151237", "Vulturești", "the map of 1904 has it in Romania, not in Bukovina"),
+    "siruta:121377": ("siruta:121359", "Bicazu Ardelean", "the descriptions of 1839 and the census of 1850 have it in the seat of Csík, with Bicazu Ardelean"),
+    "siruta:86160": ("siruta:86142", "Tulgheș", "Suciu's dictionary of the places of Transylvania has it as a hamlet of Tulgheș"),
+    "siruta:41015": ("siruta:41006", "Fundata", "Suciu's dictionary of the places of Transylvania has it as a hamlet of Fundata"),
+    "siruta:124607": ("siruta:124590", "Neagra", "the map of 1904 has it in Romania, not in Transylvania"),
+    "rohgis:008537": ("siruta:23831", "Hârja", "the map of 1904 has it in Romania, not in Transylvania"),
+    "siruta:146361": ("siruta:146806", "Adâncata", "the ministry's table of communes of 1931 has it in the county of Dorohoi, which was not in Bukovina"),
+    "katottg:UA73060430090050842": ("rohgis:006338", "Mamornița", "the map of 1904 has Mamornița, 0.7 km away, in Romania, not in Bukovina"),
+    "katottg:UA73060550050080352": ("katottg:UA73060530050040211", "Tureatca", "the map of 1904 has Sinăuți, 0.8 km away, in Romania, not in Bukovina"),
     "siruta:146334": ("siruta:146806", "Adâncata", "the map of 1904 has it in Romania, not in Bukovina"),
     "siruta:150515": ("siruta:149691", "Panaci", "the map of 1904 has it in Romania, not in Bukovina"),
     "siruta:147795": ("siruta:147857", "Sasca Mică", "the map of 1904 has it in Romania, not in Bukovina"),

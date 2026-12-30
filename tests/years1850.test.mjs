@@ -64,3 +64,14 @@ test("issue 12: the units of 1839 have their own land, and no Kreis of 1851 reac
   assert.deepEqual(ids("siruta:106791", "1839-01-01", "county"), ["h:kovarvidek"]); assert.deepEqual(ids("siruta:106791", "1880-12-31", "county"), ["h:varmegye-szatmar"]);
   for (const id of ["siruta:38170", "siruta:146334", "siruta:147795", "siruta:150515"]) assert.deepEqual(ids(id, "1910-12-31", "district"), [], id);
 });
+test("issue 13: Transylvania is possible as long as the units last, and no place is in a Habsburg unit and in a state across the border", () => {
+  const ids = (id, day, level) => (unitsOn(all, id, day)[level] ?? []).map((u) => u.id + (u.certain ? "" : "?"));
+  for (const day of ["1849-09-20", "1849-09-21", "1849-12-31"]) assert.deepEqual(ids("h:varmegye-hunyad", day, "region"), ["h:transilvania?"], day);
+  const habsburg = new Set(read("histogis/1815-1918.json").claims.flatMap((c) => c.child));
+  for (const day of ["1820-07-01", "1853-07-01", "1873-07-01", "1900-07-01"]) for (const id of habsburg) {
+    if (!/^(siruta|katottg|rohgis):/.test(id) || !ids(id, day, "state").some((s) => /tara-|principatele|regatul-romaniei/.test(s))) continue;
+    assert.ok(![...ids(id, day, "county"), ...ids(id, day, "district")].some((u) => /^h:(szek|kreis|distrikt|bezirk|varmegye)-/.test(u)), `${id} ${day}`);
+  }
+  for (const id of ["siruta:121377", "siruta:86160", "siruta:41015"]) assert.deepEqual(ids(id, "1853-07-01", "state"), ["h:imperiul-austriac"], id);
+  for (const id of ["siruta:124607", "rohgis:008537", "siruta:146361", "katottg:UA73060430090050842", "katottg:UA73060550050080352"]) assert.deepEqual(ids(id, "1853-07-01", "state"), ["h:tara-moldovei"], id);
+});

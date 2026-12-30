@@ -30,6 +30,7 @@ MUNICIPAL = {"Arad", "Kolozsvár", "Marosvásárhely", "Nagyvárad", "Szatmárn�
 
 # 1850-1873: the first possible day, the certain day, the day after it and the last possible day; the dates are in docs/sources-1850-1873.md
 DAYS_1839 = {"1839": ("1815-09-06", "1839-01-01", "1839-01-02", "1849-09-20"), "1840": ("1815-09-06", "1840-01-01", "1840-01-02", "1849-09-20")}
+LAND_1839 = (*DAYS_1839["1839"][:3], "1849-12-31")      # as long as the units of HistoGIS: issue 13
 DAYS_1850 = {"1850": ("1849-09-21", "1850-10-31", "1850-11-01", "1851-05-11"), "1857": ("1854-11-30", "1857-10-31", "1857-11-01", "1861-04-14")}
 DAYS_1863 = {"1863": ("1861-04-15", "1863-01-01", "1863-01-02", "1872-12-31"), "1873": ("1863-01-02", "1873-01-01", "1873-01-02", "1876-06-18")}
 NOTES_1850 = {"1839": "From descriptions printed in 1839; the day is not known, 1 January stands for it.", "1840": "From a description printed in 1840, which calls it the Wallachian-Illyrian regiment; the day is not known, 1 January stands for it.",
@@ -183,7 +184,7 @@ def build_1850(out):
                 if e["type"] == "határőrezred": claims["h:granita-militara-transilvania", DAYS_1850["1850"], "A border regiment; the census of 1850 has its villages by regiment."].add(u)
         if name == "1839":      # the same for Transylvania's own counties, seats and districts (not the Partium): issue 12
             for u, e in entities.items():
-                if e["level"] == "county" and u in LENK: claims["h:transilvania", DAYS_1839["1839"], "Lenk's lexicon of Transylvania, of 1839, has it with its villages of the military frontier."].add(u)
+                if e["level"] == "county" and u in LENK: claims["h:transilvania", LAND_1839, "Lenk's lexicon of Transylvania, of 1839, has it with its villages of the military frontier."].add(u)
         listed = [{"child": sorted(ks), "parent": p, "from": f"{a}..{b}", "to": f"{c}..{d}", "src": [src], **({"note": note} if note else {})} for (p, (a, b, c, d), note), ks in sorted(claims.items())]
         source = {**SOURCE, "changes": SOURCE["changes"].replace("the censuses of 1941 and 1966", what).replace("in today's spelling", "as in the source, one spelling for each")}
         size = write(out / f"varga/{name}.json", {"format": 1, "sources": {src: source}}, entities=[entities[i] for i in sorted(entities)], claims=listed)
