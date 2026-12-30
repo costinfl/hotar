@@ -12,6 +12,7 @@ It is a companion of [Meridian](https://github.com/costinfl/meridian) and works 
 [Stare Civilă IDX Finder](https://github.com/costinfl/stare-civila-idx-finder): static files, no server.
 
 - [PLAN.md](PLAN.md): scope, phases, open questions
+- [Progress](https://www.costinfl.dev/hotar/status.html): how much is done, what is left, what comes next (texts in `site/status-text.js`)
 - [docs/data-format.md](docs/data-format.md): claims, dates, published files
 - [docs/coverage.md](docs/coverage.md): what is known, county by county
 - [NOTICE.md](NOTICE.md): code and data licences
@@ -22,6 +23,7 @@ Commands:
     python -m http.server -d site 8000      # preview
     python builders/build.py                # site/data/ from the sources; Python 3.12, no packages
     node tools/coverage.mjs                 # docs/coverage.md from site/data/
+    node tools/status.mjs                   # site/status.json, the numbers of the progress page; after each build that changes the data
 
 The first build downloads the sources slowly into `store/` (about 25 minutes); later builds use those copies and need no
 network. Delete a file there to fetch it again. Readings that a person checked are in `builders/tables/`.

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hotar</title>
+<script src="theme.js"></script>
+<script src="lang.js"></script>
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="page">
+<main>
+  <header>
+    <div class="top"><h1><a href="index.html">Hotar</a></h1><span class="tools"><button class="theme-toggle" type="button"></button><span id="lang-menu"></span></span></div>
+    <p><a href="index.html" data-s="back"></a></p>
+  </header>
+  <h2 data-s="title"></h2>
+  <p data-s="intro"></p>
+  <h2 data-s="overall"></h2>
+  <section id="overall"></section>
+  <h2 data-s="periods"></h2>
+  <p class="muted" data-s="how"></p>
+  <div class="scroll"><table id="grid"></table></div>
+  <p class="muted" data-s="scope"></p>
+  <h2 data-s="next"></h2>
+  <ul class="steps next"><li data-s="next1"></li></ul>
+  <h2 data-s="left"></h2>
+  <ul class="steps left" id="left"></ul>
+  <h2 data-s="waiting"></h2>
+  <ul class="steps wait" id="waiting"></ul>
+  <h2 data-s="done"></h2>
+  <ul class="steps done" id="done"></ul>
+  <footer id="updated"></footer>
+</main>
+<script type="module" src="status.js"></script>
+</body>
+</html>

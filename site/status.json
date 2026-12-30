@@ -1,0 +1,158 @@
+{
+ "format": 1,
+ "data": "2026-12-30T08:05:42Z",
+ "open": {
+  "1831": 798,
+  "1931": 403,
+  "1941": 137,
+  "1956": 42
+ },
+ "overall": {
+  "some": 82,
+  "all": 36
+ },
+ "periods": [
+  {
+   "from": 1775,
+   "to": 1863,
+   "levels": {
+    "state": {
+     "some": 49,
+     "all": 35
+    },
+    "county": {
+     "some": 49,
+     "all": 21
+    },
+    "district": {
+     "some": 40,
+     "all": 0
+    }
+   }
+  },
+  {
+   "from": 1864,
+   "to": 1918,
+   "levels": {
+    "state": {
+     "some": 88,
+     "all": 66
+    },
+    "county": {
+     "some": 73,
+     "all": 27
+    },
+    "district": {
+     "some": 58,
+     "all": 3
+    },
+    "commune": {
+     "some": 41,
+     "all": 0
+    }
+   }
+  },
+  {
+   "from": 1919,
+   "to": 1939,
+   "levels": {
+    "state": {
+     "some": 100,
+     "all": 99
+    },
+    "county": {
+     "some": 100,
+     "all": 0
+    },
+    "district": {
+     "some": 97,
+     "all": 0
+    },
+    "commune": {
+     "some": 84,
+     "all": 0
+    }
+   }
+  },
+  {
+   "from": 1940,
+   "to": 1949,
+   "levels": {
+    "state": {
+     "some": 100,
+     "all": 100
+    },
+    "county": {
+     "some": 100,
+     "all": 0
+    },
+    "district": {
+     "some": 28,
+     "all": 0
+    },
+    "commune": {
+     "some": 71,
+     "all": 0
+    }
+   }
+  },
+  {
+   "from": 1950,
+   "to": 1967,
+   "levels": {
+    "state": {
+     "some": 100,
+     "all": 100
+    },
+    "county": {
+     "some": 97,
+     "all": 8
+    },
+    "district": {
+     "some": 96,
+     "all": 8
+    },
+    "commune": {
+     "some": 96,
+     "all": 0
+    }
+   }
+  },
+  {
+   "from": 1968,
+   "to": 1989,
+   "levels": {
+    "state": {
+     "some": 100,
+     "all": 100
+    },
+    "county": {
+     "some": 99,
+     "all": 99
+    },
+    "commune": {
+     "some": 99,
+     "all": 99
+    }
+   }
+  },
+  {
+   "from": 1990,
+   "to": 2026,
+   "levels": {
+    "state": {
+     "some": 100,
+     "all": 100
+    },
+    "county": {
+     "some": 99,
+     "all": 0
+    },
+    "commune": {
+     "some": 99,
+     "all": 0
+    }
+   }
+  }
+ ]
+}

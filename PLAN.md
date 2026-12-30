@@ -67,6 +67,7 @@ Done when: all five test cases pass on built data.
 - [x] Today's borders of Romania and its neighbours on the map on every date, with the names of the states, so that the app honours them and gives
   no cause for nationalistic conflict: that is not its purpose. Solid lines; borders of the chosen date are dashed. Crimea is in Ukraine and
   Transnistria in Moldova; the line between Serbia and Kosovo is dotted (`builders/today_borders.py`)
+- [x] A page about the progress of the work (`site/status.html`), with numbers made from the data
 - [ ] The translations read by speakers
 
 ### 3. Meridian integration
@@ -77,6 +78,7 @@ depend on them.
 
 ### 4. Village-level depth
 Transcribed from published lists (laws, censuses, indexes of communes), one county and one year at a time.
+- [ ] Next: the states of 1775-1881 outside the Habsburg lands (Wallachia, Moldavia, Bessarabia, Dobrogea)
 - [x] 1831, Wallachia: plasă and county from the census ([docs/sources-1831.md](docs/sources-1831.md))
 - [ ] The 798 villages of 1831 without a match: by hand, in `builders/tables/catagrafie_1831.csv`
 - [ ] The same for Moldavia: a census or list of villages by ținut and ocol before 1859
