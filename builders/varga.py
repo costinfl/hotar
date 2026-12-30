@@ -46,6 +46,7 @@ SEATS = {  # the units that HistoGIS also has, under its ids: id, type, names; t
     "Beszterce": ("h:distrikt-bistritz", "Distrikt", "Bistritzer Distrikt", "Districtul Bistrița"), "Brassó": ("h:distrikt-kronstadt", "Distrikt", "Kronstädter Distrikt", "Districtul Brașov"),
     "Fogaras": ("h:videk-fogaras", "vidék", "Fogaras vidéke", "Districtul Făgăraș"), "Kővár": ("h:kovarvidek", "vidék", "Kővárvidék", "Țara Chioarului"), "Naszód": ("h:videk-naszod", "vidék", "Naszód vidéke", "Districtul Năsăud"),
 }
+LENK = {id_ for c, (id_, *_) in SEATS.items() if c not in ("Kővár", "Naszód")} | {f"h:varmegye-{c}" for c in ("also-feher", "felso-feher", "belso-szolnok", "doboka", "hunyad", "kolozs", "kukullo", "torda")}
 SEAT_TOWNS = {"Gyulafehérvári": "Alba Iulia", "Kolozsvári": "Cluj", "Nagyszebeni": "Sibiu", "Rettegi": "Reteag", "Udvarhelyi": "Odorhei", "Besztercei": "Bistrița", "Brassói": "Brașov", "Dési": "Dej", "Marosvásárhelyi": "Târgu Mureș",
               "Szebeni": "Sibiu", "Szilágysomlyói": "Șimleu Silvaniei", "Szászvárosi": "Orăștie", "Székelyudvarhelyi": "Odorhei"}
 REGIMENTS = {"I": ("h:ezred-i-roman", "I. Román Ezred", "Regimentul I român de graniță"), "II": ("h:ezred-ii-roman", "II. Román Ezred", "Regimentul II român de graniță")}
@@ -180,6 +181,9 @@ def build_1850(out):
             for u, e in entities.items():
                 if e["type"] == "katonai kerület": claims["h:transilvania", DAYS_1850["1850"], "The census of Transylvania in 1850 has the districts with the villages of the military frontier in them."].add(u)
                 if e["type"] == "határőrezred": claims["h:granita-militara-transilvania", DAYS_1850["1850"], "A border regiment; the census of 1850 has its villages by regiment."].add(u)
+        if name == "1839":      # the same for Transylvania's own counties, seats and districts (not the Partium): issue 12
+            for u, e in entities.items():
+                if e["level"] == "county" and u in LENK: claims["h:transilvania", DAYS_1839["1839"], "Lenk's lexicon of Transylvania, of 1839, has it with its villages of the military frontier."].add(u)
         listed = [{"child": sorted(ks), "parent": p, "from": f"{a}..{b}", "to": f"{c}..{d}", "src": [src], **({"note": note} if note else {})} for (p, (a, b, c, d), note), ks in sorted(claims.items())]
         source = {**SOURCE, "changes": SOURCE["changes"].replace("the censuses of 1941 and 1966", what).replace("in today's spelling", "as in the source, one spelling for each")}
         size = write(out / f"varga/{name}.json", {"format": 1, "sources": {src: source}}, entities=[entities[i] for i in sorted(entities)], claims=listed)

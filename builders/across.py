@@ -1,8 +1,8 @@
-"""Places whose point falls on the wrong side of a border drawn by OpenHistoricalMap or HistoGIS (issue 10).
+"""Places whose point falls on the wrong side of a border drawn by OpenHistoricalMap or HistoGIS (issues 10 and 12).
 
 A directory of the time, read by Varga E. Árpád, says on which side each was. In the tests against the drawn borders such a place
-counts as its nearest neighbour on the right side; the note of the claim says so. Its point on the map is not changed.
-Only points up to 1 km from the border are here, and one that is wrong in Wikidata. Where a source really has the place in another
+counts as a village near it on the right side; the note of the claim says so. Its point on the map is not changed.
+Only points near a border are here, and one that is wrong in Wikidata. Where a source really has the place in another
 unit, both stay: docs/sources-1850-1873.md."""
 ACROSS = {  # place: (its neighbour, the neighbour's name, why)
     "siruta:53238": ("siruta:51895", "Maciova", "the gazetteers of 1863 and 1873 and the censuses have it in Krassó, and the censuses of Transylvania of 1850 and 1857 do not have it"),
@@ -11,6 +11,30 @@ ACROSS = {  # place: (its neighbour, the neighbour's name, why)
     "siruta:58437": ("siruta:58400", "Mănăstireni", "it is in Romania's census of 6 April 1941"),
     "siruta:56595": ("siruta:56611", "Dângău Mare", "it is in Romania's census of 6 April 1941"),
     "siruta:31903": ("siruta:31896", "Hotar", "it is in Romania's census of 6 April 1941"),
+    "siruta:107029": ("siruta:107010", "Ardusat", "the descriptions of 1839 and the gazetteer of 1863 have it in the county of Szatmár"),
+    "siruta:137498": ("siruta:136740", "Mihăieni", "the descriptions of 1839 and the gazetteer of 1863 have it in the county of Közép-Szolnok"),
+    "siruta:107261": ("siruta:107243", "Bicaz", "the descriptions of 1839 and the gazetteer of 1863 have it in the county of Közép-Szolnok"),
+    "siruta:138798": ("siruta:138789", "Săcășeni", "the descriptions of 1839 and the gazetteer of 1863 have it in the county of Közép-Szolnok"),
+    "siruta:138994": ("siruta:138958", "Giorocuta", "the descriptions of 1839 and the gazetteer of 1863 have it in the county of Közép-Szolnok"),
+    "siruta:138930": ("siruta:138958", "Giorocuta", "the descriptions of 1839 and the gazetteer of 1863 have it in the county of Közép-Szolnok"),
+    "siruta:138985": ("siruta:138958", "Giorocuta", "it lies between Chegea and Supuru de Sus, which the descriptions of 1839 have in the county of Közép-Szolnok"),
+    "siruta:106791": ("siruta:108847", "Coruia", "the descriptions of 1839 and the gazetteer of 1863 have it in Kővárvidék"),
+    "siruta:31413": ("siruta:141367", "Fufez", "the census of 1850 and the gazetteer of 1863 have it in Transylvania, the latter in the county of Kraszna"),
+    "siruta:147768": ("siruta:147740", "Iedu", "it was a village of Bukovina"),
+    "siruta:38198": ("siruta:38189", "Călinești", "the map of 1904 has it in Romania, not in Bukovina"),
+    "siruta:38223": ("siruta:38189", "Călinești", "the map of 1904 has it in Romania, not in Bukovina"),
+    "siruta:38170": ("siruta:38205", "Pârâu Negru", "the map of 1904 has it in Romania, not in Bukovina"),
+    "siruta:146682": ("siruta:38205", "Pârâu Negru", "the map of 1904 has it in Romania, not in Bukovina"),
+    "siruta:148952": ("rohgis:006437", "Meningeni", "the map of 1904 has it in Romania, not in Bukovina"),
+    "siruta:150659": ("siruta:151237", "Vulturești", "the map of 1904 has it in Romania, not in Bukovina"),
+    "siruta:151200": ("siruta:151237", "Vulturești", "the map of 1904 has it in Romania, not in Bukovina"),
+    "siruta:146334": ("siruta:146806", "Adâncata", "the map of 1904 has it in Romania, not in Bukovina"),
+    "siruta:150515": ("siruta:149691", "Panaci", "the map of 1904 has it in Romania, not in Bukovina"),
+    "siruta:147795": ("siruta:147857", "Sasca Mică", "the map of 1904 has it in Romania, not in Bukovina"),
+    "rohgis:006829": ("siruta:147900", "Chiril", "the map of 1904 has it in Romania, not in Bukovina"),
+    "rohgis:006400": ("katottg:UA73060530050040211", "Tureatca", "the map of 1904 has it in Romania, not in Bukovina"),
+    "katottg:UA73060010020055327": ("katottg:UA73060430050054014", "Horbova", "the map of 1904 has it in Romania, not in Bukovina"),
+    "rohgis:006340": ("katottg:UA73060430050054014", "Horbova", "the map of 1904 has it in Romania, not in Bukovina"),
 }
 MISPLACED = {"siruta:107635": ("siruta:107617", "Ciocotiș", "its point in Wikidata is about 22 km from its commune")}
 ALL = {**ACROSS, **MISPLACED}
@@ -33,5 +57,5 @@ def explain(claims):
             _, name, why = ALL[k]
             what = "The settlement's point falls just across the border drawn by the source" if k in ACROSS else "The settlement's point is wrong"
             tail = c.get("note", "").split(".", 1)[1] if "." in c.get("note", "") else ""
-            out.append({**c, "child": [k], "note": f"{what}; it counts as {name}, its neighbour: {why}.{tail}"})
+            out.append({**c, "child": [k], "note": f"{what}; it counts as {name}, on the right side: {why}.{tail}"})
     return out

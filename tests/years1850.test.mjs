@@ -51,3 +51,16 @@ test("issue 10: the units of 1850 have their own land, and a point beside a bord
   const claim = read("ohm/states-1913.json").claims.find((c) => c.child.includes("siruta:57369") && c.parent === "h:ungaria-regat");
   assert.deepEqual(claim.child, ["siruta:57369"]); assert.match(claim.note, /it counts as Cara/);
 });
+test("issue 12: the units of 1839 have their own land, and no Kreis of 1851 reaches into the Banat", () => {
+  const ids = (id, day, level) => (unitsOn(all, id, day)[level] ?? []).map((u) => u.id + (u.certain ? "" : "?")).sort();
+  for (const u of ["varmegye-hunyad", "varmegye-also-feher", "varmegye-torda", "szek-csik", "videk-fogaras", "distrikt-bistritz", "stuhl-hermannstadt"]) {
+    assert.deepEqual(ids(`h:${u}`, "1839-01-01", "region"), ["h:transilvania"], u); assert.deepEqual(ids(`h:${u}`, "1820-01-01", "region"), ["h:transilvania?"], u);
+  }
+  assert.deepEqual(ids("h:varmegye-bihar", "1839-01-01", "region"), []);
+  const kreis = read("histogis/1815-1918.json").claims.filter((c) => c.parent === "h:kreis-karlsburg").flatMap((c) => c.child);
+  assert.ok(kreis.length > 1300); assert.ok(kreis.every((i) => !ids(i, "1853-01-01", "region").includes("h:granita-militara-banat")));
+  assert.deepEqual(ids("siruta:51564", "1853-01-01", "county"), ["h:romanen-banater-granzregiment-nr-13"]);
+  assert.deepEqual(ids("siruta:107029", "1839-01-01", "county"), ["h:varmegye-szatmar"]); assert.deepEqual(ids("siruta:138798", "1839-01-01", "county"), ["h:varmegye-kozep-szolnok"]);
+  assert.deepEqual(ids("siruta:106791", "1839-01-01", "county"), ["h:kovarvidek"]); assert.deepEqual(ids("siruta:106791", "1880-12-31", "county"), ["h:varmegye-szatmar"]);
+  for (const id of ["siruta:38170", "siruta:146334", "siruta:147795", "siruta:150515"]) assert.deepEqual(ids(id, "1910-12-31", "district"), [], id);
+});

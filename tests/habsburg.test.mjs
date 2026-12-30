@@ -24,7 +24,8 @@ test("states: one on every day, and the right one", () => {
 
 test("in 1900 every place in the Kingdom of Hungary has one county, every place in Bukovina a district or the city", () => {
   // at the edge of Bukovina: inside OpenHistoricalMap's border, outside HistoGIS's simpler one; they stay gaps
-  const gaps = new Set(["siruta:147768", "siruta:148168", "siruta:149450", "siruta:150908"]);
+  // (Țibău has its district from a village near it: builders/across.py)
+  const gaps = new Set(["siruta:148168", "siruta:149450", "siruta:150908"]);
   for (const id of places) {
     if (gaps.has(id)) { assert.equal(on(id, "1900-07-01", "district"), "", id); continue; }
     const region = on(id, "1900-07-01", "region");

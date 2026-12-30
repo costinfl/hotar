@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T22:18:42Z",
+ "generated_at": "2026-12-30T07:50:26Z",
  "links": "links.json",
  "periods": [
   {
@@ -393,7 +393,7 @@
   {
    "path": "ohm/provinces.json",
    "what": "units",
-   "bytes": 778435,
+   "bytes": 805587,
    "sources": [
     "ohm"
    ]
@@ -401,7 +401,7 @@
   {
    "path": "ohm/states-1913.json",
    "what": "units",
-   "bytes": 1629873,
+   "bytes": 1669566,
    "sources": [
     "ohm"
    ]
@@ -417,7 +417,7 @@
   {
    "path": "histogis/1815-1918.json",
    "what": "units",
-   "bytes": 192558,
+   "bytes": 195554,
    "sources": [
     "histogis"
    ]
@@ -425,7 +425,7 @@
   {
    "path": "histogis/areas.json",
    "what": "areas",
-   "bytes": 92767,
+   "bytes": 89131,
    "sources": [
     "histogis"
    ]
@@ -457,7 +457,7 @@
   {
    "path": "indicator/1941.json",
    "what": "units",
-   "bytes": 2924002,
+   "bytes": 2924020,
    "sources": [
     "indicator1941"
    ]
@@ -489,7 +489,7 @@
   {
    "path": "varga/1839.json",
    "what": "units",
-   "bytes": 148133,
+   "bytes": 148856,
    "sources": [
     "varga1839"
    ]

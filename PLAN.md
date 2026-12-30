@@ -100,6 +100,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] One date for each reform of 1950-1968 in all files, and for the changes of state in Prahova and Ilfov (issues 7 and 8)
 - [x] The villages of the Banat that came to Romania in 1924: Jimbolia, Cenei and others ([docs/sources-1918-1924.md](docs/sources-1918-1924.md))
 - [x] The land of the units of 1850, and seven points on the wrong side of a border (issue 10)
+- [x] The land of the units of 1839, 24 more such points, and a wrong outline of Kreis Karlsburg (issue 12)
 - [x] The same for 1839, 1850, 1857, 1863 and 1873: Austrian districts, then counties, seats and járás ([docs/sources-1850-1873.md](docs/sources-1850-1873.md))
 - [x] The same for 1880, 1890, 1900, and county and plasă of 1920 ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
 - [x] County and járás of 1910 in Transylvania, by village, from Varga ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
