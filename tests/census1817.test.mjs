@@ -19,7 +19,7 @@ test("each ocol of the census has all its numbers, and the ținuturi have the oc
   assert.deepEqual(Object.fromEntries(Object.entries(ocoale).map(([t, o]) => [t, o.size])), { Hotin: 8, Soroca: 7, "Iași": 6, Orheiu: 12, Bender: 4, Codru: 2, Ismail: 4, Greceni: 2 });
 });
 
-test("Echimăuți in 1817: ocol, ținut, region and state, all certain; the ținut possible from 1812, a gap after 1818", () => {
+test("Echimăuți in 1817: ocol, ținut, region and state, all certain; the ținut possible from 1812, and Orhei still after 1818", () => {
   const u = unitsOn(all, "cuatm:6714000", "1817-07-01");
   assert.deepEqual(["district", "county", "region", "state"].map((l) => ids(u, l)), [["h:ocol-nistrul-de-sus-orheiu"], ["h:tinut-orheiu"], ["h:oblast-basarabia"], ["h:imperiul-rus"]]);
   assert.ok(u.district[0].certain && u.county[0].certain);
@@ -27,7 +27,7 @@ test("Echimăuți in 1817: ocol, ținut, region and state, all certain; the țin
   assert.deepEqual(county("cuatm:6714000", "1813-01-01"), [["h:tinut-orheiu", false]]);
   assert.deepEqual(county("cuatm:6714000", "1818-05-10"), [["h:tinut-orheiu", true]]);
   assert.deepEqual(county("cuatm:6714000", "1818-07-01"), [["h:tinut-orheiu", false]]);
-  assert.deepEqual(county("cuatm:6714000", "1818-11-12"), []);
+  assert.deepEqual(county("cuatm:6714000", "1818-11-12"), [["h:tinut-orheiu", true]]);
 });
 
 test("the order of 24 July 1816 (Julian): Hotărniceni to Codru, Tomarova renamed Ismail, Chilia's ocol from Bender", () => {

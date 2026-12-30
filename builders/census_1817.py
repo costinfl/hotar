@@ -25,7 +25,7 @@ DATES = {
     "title": "Dinu Poștarencu, Organizarea administrativ-teritorială a Basarabiei în perioada țaristă, Tyragetia III [XVIII], nr. 2, 2009, p. 203–212",
     "url": "https://ibn.idsi.md/sites/default/files/imag_file/Organizarea%20administrativ%20teritoriala%20a%20Basarabiei%20in%20perioada%20tarista.pdf", "credit": "Dinu Poștarencu, 2009",
     "licence": "CC0 1.0", "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "changes": "Only facts were taken: the names of the ținuturi and the days of the changes. The licence is that of our list, not of the author's work. The villages of each ținut follow from the census of 1817.",
+    "changes": "Only facts were taken: the counties and the days of the changes. The licence is that of our list, not of the author's work. The villages of each county follow from the census of 1817, the map of 1829, the survey of 1827 and the list of 1859.",
 }
 YEAR = {"from": "1817-01-01", "to": "1818-01-01", "fromAttested": True, "toAttested": True, "src": ["halippa1907"]}
 PROVINCE = "h:oblast-basarabia"

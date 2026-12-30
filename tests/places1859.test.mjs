@@ -17,11 +17,13 @@ test("the 1,298 numbers of the list are complete, and each uezd has as many as t
   assert.deepEqual(count, { "Chișinău": 172, Acherman: 171, Bender: 119, Orheiu: 222, Soroca: 210, Hotin: 193, "Iași": 211 });
 });
 
-test("Echimăuți: second police section of Orhei, certain in 1859 and unknown the year before and after", () => {
+test("Echimăuți: second police section of Orhei, certain in 1859; the section unknown the year before, both the year after", () => {
   const u = unitsOn(all, "cuatm:6714000", DAY);
   assert.deepEqual(["district", "county", "region", "state"].map((l) => ids(u, l)), [["h:uciastoc-2-orheiu"], ["h:uezd-orheiu"], ["h:oblast-basarabia"], ["h:imperiul-rus"]]);
   assert.ok(u.district[0].certain && u.county[0].certain);
-  for (const d of ["1858-12-31", "1860-01-01"]) assert.equal(unitsOn(all, "cuatm:6714000", d).county, undefined);
+  for (const d of ["1858-12-31", "1860-01-01"]) assert.equal(unitsOn(all, "cuatm:6714000", d).district, undefined);
+  assert.deepEqual(ids(unitsOn(all, "cuatm:6714000", "1858-12-31"), "county"), ["h:uezd-orheiu"]);
+  assert.equal(unitsOn(all, "cuatm:6714000", "1860-01-01").county, undefined);
 });
 
 test("Bălți: seat of the uezd of Iași, in no police section; its uezd has its own name in 1904", () => {

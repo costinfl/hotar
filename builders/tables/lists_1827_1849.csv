@@ -1,0 +1,446 @@
+list,county,name,today,match
+survey,Acherman,Аккерман,katottg:UA51040010010048834,name
+survey,Acherman,Килия,katottg:UA51080050010036449,name
+survey,Acherman,Татар-Бунар,katottg:UA51040250010015619,name
+survey,Acherman,Акмангит,katottg:UA51040250030076972,name
+survey,Acherman,Бакчали,,
+survey,Acherman,Вилков,katottg:UA51080010010086017,name
+survey,Acherman,Галилешты,katottg:UA51080010020039193,name
+survey,Acherman,Хаджи-Ибраим или Жебрияны,katottg:UA51080010050024399,by hand
+survey,Acherman,Гура-Челегидер или Сатунов,,
+survey,Acherman,Дивизия,katottg:UA51040030010052012,name
+survey,Acherman,Дракула,katottg:UA51080050080012654,name
+survey,Acherman,Золокары,katottg:UA51040090010065285,by hand
+survey,Acherman,Нарячка,,
+survey,Acherman,Кара-Махмет,katottg:UA51080050110076291,name
+survey,Acherman,Китай,katottg:UA51080050100034664,name
+survey,Acherman,Кебакчи,katottg:UA51040110090034171,by hand
+survey,Acherman,Константиновка,katottg:UA51040070020052062,name
+survey,Acherman,Михайловка,,
+survey,Acherman,Нерушай,katottg:UA51040250070068322,name
+survey,Acherman,Николаевка,katottg:UA51040290060020389,by hand
+survey,Acherman,Ташлык,katottg:UA51060010060070745,name
+survey,Acherman,Троицкая,,
+survey,Acherman,Чишма,katottg:UA51040250100070194,name
+survey,Acherman,Шаганы,katottg:UA51040090040014883,name
+survey,Acherman,Олонешты,cuatm:8521000,name
+survey,Acherman,Александровка,h:sat-alexandrovca-volost-alexandrovca-acherman,by hand
+survey,Acherman,Ганкишло,katottg:UA51100210050024818,name
+survey,Acherman,Паланка,cuatm:8522000,name
+survey,Acherman,Гура-Роша,katottg:UA51040230080043781,by hand
+survey,Acherman,Ермоклея,cuatm:8518000,name
+survey,Acherman,Коркмазы,cuatm:8517000,name
+survey,Acherman,Киргасаны,cuatm:8513000,name
+survey,Acherman,Капланы,cuatm:8514000,name
+survey,Acherman,Копчак,cuatm:8516000,by hand
+survey,Acherman,Поповка,cuatm:8523000,name
+survey,Acherman,Слободзея-Ганешты,cuatm:8527000,name
+survey,Acherman,Талмазы,cuatm:8529000,name
+survey,Acherman,Тудорово,cuatm:8530000,name
+survey,Acherman,Фиштелица,cuatm:8519000,name
+survey,Acherman,Формушика,katottg:UA51040150060036178,by hand
+survey,Acherman,Чобурчи,cuatm:8515000,name
+survey,Acherman,Раскаецы,cuatm:8525000,name
+survey,Acherman,Пуркары,cuatm:8524000,name
+survey,Acherman,Кацбах,katottg:UA51060170080051368,name
+survey,Acherman,Красненская,katottg:UA51060170070020990,name
+survey,Acherman,Тарутинская,katottg:UA51060170010058387,name
+survey,Acherman,Кульмская,katottg:UA51060170120021493,by hand
+survey,Acherman,Малоярославецкая 1-я,katottg:UA51060170100057180,by hand
+survey,Acherman,Малоярославецкая 2-я,katottg:UA51060170090026954,by hand
+survey,Acherman,Теплицкая,katottg:UA51060190010010897,name
+survey,Acherman,Фершампенуазская 1-я,katottg:UA51060190050011966,by hand
+survey,Acherman,Фершампенуазская 2-я,katottg:UA51060010090012391,by hand
+survey,Acherman,Арцизская 1-я,katottg:UA51060010010032913,name
+survey,Acherman,Арцизская 2-я,h:sat-djalair-volost-artiz-acherman,by hand
+survey,Acherman,Березинская,katottg:UA51060170020075321,name
+survey,Acherman,Бородинская,katottg:UA51060050010081046,name
+survey,Acherman,Бриенская,h:sat-brieni-comuna-brieni-judet-cetatea-alba,by hand
+survey,Acherman,Лейпцигская,katottg:UA51060170030028026,name
+survey,Acherman,Клястицкая,katottg:UA51060050050065153,name
+survey,Acherman,Парижская,katottg:UA51060190020067816,name
+survey,Acherman,Сарата,katottg:UA51040190010067512,by hand
+survey,Acherman,Шаба,katottg:UA51040310010035609,name
+survey,Bender,Бендеры,cuatm:0501000,name
+survey,Bender,Новые Каушаны,cuatm:2701000,name
+survey,Bender,Варница,cuatm:1033000,name
+survey,Bender,Гербовцы,cuatm:1022000,name
+survey,Bender,Долка,,
+survey,Bender,Киркаешты,cuatm:2712000,name
+survey,Bender,Заим,cuatm:2737002,by hand
+survey,Bender,Кирнацены,cuatm:2716000,name
+survey,Bender,Кицканы,cuatm:2714000,name
+survey,Bender,Старые Каушаны,cuatm:2701000,name
+survey,Bender,Копанка,cuatm:2718000,name
+survey,Bender,Османешты,,
+survey,Bender,Хаджимус,cuatm:2725000,name
+survey,Bender,Санцы,cuatm:2729000,by hand
+survey,Bender,Танатары,cuatm:2732000,name
+survey,Bender,Фарладаны,cuatm:2721000,by hand
+survey,Bender,Чимишлия,cuatm:2901000,name
+survey,Bender,Абаклы-джаба,cuatm:1210000,name
+survey,Bender,Батыр,cuatm:2911000,name
+survey,Bender,Баймаклия,cuatm:2711000,by hand
+survey,Bender,Салкуца,cuatm:2730000,name
+survey,Bender,Чора-мурза,katottg:UA51060050200096079,by hand
+survey,Bender,Садыклы,cuatm:1215000,name
+survey,Bender,Селемет,cuatm:2927000,name
+survey,Bender,Таракля,cuatm:2731000,by hand
+survey,Bender,Токузы,cuatm:2734000,name
+survey,Bender,Чанак,cuatm:2912000,name
+survey,Bender,Чукур-Минжир,cuatm:2913000,name
+survey,Bender,Гура-Быкулуй,cuatm:1021000,name
+survey,Bender,Леонтьево,cuatm:2723001,name
+survey,Ismail,Измаил,katottg:UA51080030010072039,name
+survey,Ismail,Броски,katottg:UA51080090030049381,by hand
+survey,Ismail,Некрасовка,katottg:UA51080090180017072,by hand
+survey,Ismail,Рени,katottg:UA51080070010065897,name
+survey,Ismail,Хаджи-Курды,katottg:UA51080090080026756,by hand
+survey,Ismail,Гасан-Аспага,katottg:UA51080090170063829,by hand
+survey,Ismail,Кислица,katottg:UA51080090070046606,by hand
+survey,Ismail,Муравлевка,katottg:UA51080090120085873,name
+survey,Ismail,Чумачур,katottg:UA51080110050074661,by hand
+survey,Ismail,Болград,katottg:UA51060030010048411,name
+survey,Ismail,Бабель,katottg:UA51080090160066284,name
+survey,Ismail,Градина или Чийшия,katottg:UA51060090010098049,name
+survey,Ismail,Долукиой,katottg:UA51080090020052903,name
+survey,Ismail,Ердек-Бурну,katottg:UA51080090190011844,name
+survey,Ismail,Кайраклия,katottg:UA51080090100069577,by hand
+survey,Ismail,Каракурт,katottg:UA51060070050065222,name
+survey,Ismail,Кубей,katottg:UA51060130010030168,name
+survey,Ismail,Тараклия,cuatm:8701000,by hand
+survey,Ismail,Татар-Копчак,cuatm:9624000,by hand
+survey,Ismail,Ташбунар,katottg:UA51080090060023552,name
+survey,Ismail,Чишма-Варуит,katottg:UA51060110010028313,name
+survey,Ismail,Авдарма,cuatm:9610000,name
+survey,Ismail,Баурчи,cuatm:9611000,by hand
+survey,Ismail,Безгоз,cuatm:9613000,name
+survey,Ismail,Бешалма,cuatm:9612000,name
+survey,Ismail,Гайдар,cuatm:9629000,name
+survey,Ismail,Дизгинже,cuatm:9626000,name
+survey,Ismail,Джалтай,cuatm:9630000,name
+survey,Ismail,Казаяклия,cuatm:9616000,by hand
+survey,Ismail,Комрат,cuatm:9601000,name
+survey,Ismail,Кирсово,cuatm:9618000,name
+survey,Ismail,Конгаз,cuatm:9622000,name
+survey,Ismail,Томай,cuatm:9632000,by hand
+survey,Ismail,Кириет,cuatm:9617000,name
+survey,Ismail,Чадыр или Лунга,cuatm:9602000,name
+survey,Ismail,Чок-Майдан,cuatm:9619000,name
+survey,Ismail,Башкалия,cuatm:1211000,name
+survey,Ismail,Вале-Пержи,cuatm:8722000,by hand
+survey,Ismail,Банова,katottg:UA51060070020018589,by hand
+survey,Ismail,Дмитриевка,katottg:UA51060090020047311,by hand
+survey,Ismail,Еникиой,katottg:UA51080050060060338,by hand
+survey,Ismail,Задунайская,katottg:UA51060010050096931,name
+survey,Ismail,Ивановка,katottg:UA51060010080081517,by hand
+survey,Ismail,Кот-Китай,katottg:UA51080110040067271,by hand
+survey,Ismail,Новопокровская,katottg:UA51080110030054751,by hand
+survey,Ismail,Саталык-Хаджи,katottg:UA51060090040099377,by hand
+survey,Ismail,Троян,katottg:UA51080110060065329,by hand
+survey,Ismail,Шикирлы-Китай,katottg:UA51080110010083652,name
+survey,Ismail,Гасан-Батыр,katottg:UA51060130020096095,name
+survey,Ismail,Фонтына-Дзинилор,katottg:UA51080110020033387,name
+survey,Ismail,Барта,katottg:UA51080070080080669,name
+survey,Ismail,Бульбока,katottg:UA51080070030036279,by hand
+survey,Ismail,Этулия,cuatm:9627000,by hand
+survey,Ismail,Карагач,katottg:UA51080070050016624,name
+survey,Ismail,Картал,katottg:UA51080070070079164,by hand
+survey,Ismail,Курчи,katottg:UA51060030020013301,name
+survey,Ismail,Импуцита,katottg:UA51060030030046755,name
+survey,Ismail,Сатунова или Еникиой,katottg:UA51080070060054274,by hand
+survey,Ismail,Хаджи-Абдул,cuatm:1711000,name
+survey,Ismail,Анадолка,katottg:UA51080070020029115,name
+survey,Ismail,Бринза,cuatm:1715200,name
+survey,Ismail,Валены,cuatm:1743000,name
+survey,Ismail,Волканешты,cuatm:9603000,by hand
+survey,Ismail,Джурджулешты,cuatm:1727000,name
+survey,Ismail,Колибаши,cuatm:1722000,name
+survey,Ismail,Кислица,cuatm:1721000,by hand
+survey,Ismail,Слободзея-Маре,cuatm:1738000,name
+survey,Ismail,Фрикацея,katottg:UA51080070040049319,name
+survey,Ismail,Чишмекиой,cuatm:9620000,name
+survey,,Мусаид,cuatm:8719000,name
+survey,,Гаджикей,cuatm:8710001,by hand
+survey,,Чумай,cuatm:8723002,name
+survey,,Картал,,
+survey,,Козданголы,,
+survey,,Казаяклы,,
+survey,,Акбота,,
+survey,,Борогани,cuatm:5712000,name
+survey,,Садык,cuatm:2130000,name
+survey,,Еникей,cuatm:2122000,by hand
+survey,,Баймаклы,cuatm:2111000,by hand
+survey,,Татар-Баурчи,cuatm:1715000,by hand
+survey,,Малые Кисели,cuatm:9616100,name
+survey,,Большие Кисели,cuatm:1720000,name
+survey,,Кят,,
+survey,,Чакур-Мишень,,
+survey,,Шамайлы,cuatm:2132000,name
+survey,,Чабалакчи,cuatm:2115000,name
+survey,,Тартаул,cuatm:2133000,by hand
+army,Acherman,Гор. Аккерман,katottg:UA51040010010048834,name
+army,Acherman,Александровка,h:sat-alexandrovca-volost-alexandrovca-acherman,by hand
+army,Acherman,Березинская,katottg:UA51060170020075321,by hand
+army,Acherman,Бриенская,h:sat-brieni-comuna-brieni-judet-cetatea-alba,by hand
+army,Acherman,Ганкишло,katottg:UA51100210050024818,name
+army,Acherman,Дивизия,katottg:UA51040030010052012,name
+army,Acherman,Капланы,cuatm:8514000,name
+army,Acherman,Лейпцигская,katottg:UA51060170030028026,by hand
+army,Acherman,Олонешты,cuatm:8521000,name
+army,Acherman,Посад Папушойский,katottg:UA51040310070039705,by hand
+army,Acherman,Парижская,katottg:UA51060190020067816,by hand
+army,Acherman,Плехтеевка,katottg:UA51040170010098605,by hand
+army,Acherman,Раилянка,katottg:UA51040290080034632,name
+army,Acherman,Селиоглу,katottg:UA51060010120050172,name
+army,Acherman,Тарутинская,katottg:UA51060170010058387,by hand
+army,Acherman,Татар-Бунар,katottg:UA51040250010015619,name
+army,Acherman,Толмазы,cuatm:8529000,name
+army,Acherman,Турлакский посад,katottg:UA51040130040010371,by hand
+army,Acherman,Чишма,katottg:UA51040250100070194,by hand
+army,Acherman,Шабский посад,katottg:UA51040310010035609,by hand
+army,Acherman,Каир,katottg:UA51040290040087341,name
+army,Acherman,Константиновка,katottg:UA51040070020052062,name
+army,Acherman,Михайловка,,
+army,Acherman,Николаевка,katottg:UA51040290060020389,by hand
+army,Acherman,Новотроицкая,,
+army,Acherman,Петровка,,
+army,Acherman,Староказачий,katottg:UA51040230010038726,name
+army,Acherman,Фараоновка,katottg:UA51040150070017487,name
+army,Bender,Бендеры,cuatm:0501000,name
+army,Bender,Кайнары,cuatm:2702000,name
+army,Bender,Каушаны,cuatm:2701000,name
+army,Bender,Салкуцы,cuatm:2730000,name
+army,Bender,Чимишлия,cuatm:2901000,name
+army,Cahul,Авдарма,cuatm:9610000,name
+army,Cahul,Болбока,katottg:UA51080070030036279,name
+army,Cahul,Болград,katottg:UA51060030010048411,name
+army,Cahul,Вале-Пержей,cuatm:8722000,by hand
+army,Cahul,Волканешты,cuatm:9603000,name
+army,Cahul,Гасан-Батыр,katottg:UA51060130020096095,by hand
+army,Cahul,Девлет-Агач,katottg:UA51060010040032113,name
+army,Cahul,Дезгинже,cuatm:9626000,name
+army,Cahul,Дмитриевка,katottg:UA51060090020047311,by hand
+army,Cahul,Кангаз,cuatm:9622000,by hand
+army,Cahul,Каракурт,katottg:UA51060070050065222,name
+army,Cahul,Карпешты,cuatm:2117000,name
+army,Cahul,Комрат,cuatm:9601000,name
+army,Cahul,Тигеч,cuatm:5728000,name
+army,Cahul,Тараклия,cuatm:8701000,by hand
+army,Cahul,Анадолка,katottg:UA51080070020029115,name
+army,Cahul,Бринза,cuatm:1715200,name
+army,Cahul,Броскошешты,,
+army,Cahul,Вадул-Исаки,cuatm:1742000,by hand
+army,Cahul,Валены,cuatm:1743000,name
+army,Cahul,Витриса,,
+army,Cahul,Готешты,cuatm:2123000,name
+army,Cahul,Джурджулешты,cuatm:1727000,name
+army,Cahul,Еникиой или Сатунов,katottg:UA51080070060054274,by hand
+army,Cahul,Кагул,cuatm:1701000,name
+army,Cahul,Кислица,cuatm:1721000,by hand
+army,Cahul,Калибаши,cuatm:1722000,by hand
+army,Cahul,Картал,katottg:UA51080070070079164,by hand
+army,Cahul,Лека,cuatm:2110001,name
+army,Cahul,Леово,cuatm:5701000,name
+army,Cahul,Манта,cuatm:1734000,name
+army,Cahul,Маре слобода,cuatm:1738000,by hand
+army,Cahul,Пасок,,
+army,Cahul,Поганешты,cuatm:5341000,name
+army,Cahul,Рени,katottg:UA51080070010065897,name
+army,Cahul,Сарата,cuatm:5724000,by hand
+army,Cahul,Токиля,cuatm:5729000,by hand
+army,Cahul,Точены,cuatm:2134000,name
+army,Cahul,Ханасены новые,cuatm:5720000,by hand
+army,Cahul,Цыганка,cuatm:2135000,name
+army,Cahul,Чабров,,
+army,Ismail,Измаил,katottg:UA51080030010072039,name
+army,Chișinău,Варзарешты,cuatm:6029000,name
+army,Chișinău,Васиены,cuatm:5532000,name
+army,Chișinău,Ганчешты,cuatm:5301000,name
+army,Chișinău,Кишинев,cuatm:0101000,name
+army,Chișinău,Кожушна,cuatm:8013000,name
+army,Chișinău,Костешты,cuatm:5513000,name
+army,Chișinău,Лапушна,cuatm:5329000,name
+army,Chișinău,Лозово,cuatm:8018000,name
+army,Chișinău,Резены,cuatm:5525000,name
+army,Chișinău,Синотены,cuatm:2530000,by hand
+army,Chișinău,Сирец,cuatm:8029000,name
+army,Chișinău,Чучулены,cuatm:5321000,name
+army,Chișinău,Чорешты,cuatm:6018000,name
+army,Chișinău,Балаурешты,cuatm:6011000,name
+army,Chișinău,Барбаены,cuatm:6012000,spelling
+army,Chișinău,Грозешты,cuatm:6021000,name
+army,Chișinău,Калмацуй,cuatm:5317000,name
+army,Chișinău,Кацелены,cuatm:5319000,name
+army,Chișinău,Костулены,cuatm:9222000,name
+army,Chișinău,Котомары,cuatm:5322000,spelling
+army,Chișinău,Леушены,cuatm:5330000,name
+army,Chișinău,Макарешты,cuatm:9225000,name
+army,Chișinău,Немцены,cuatm:5336000,name
+army,Chișinău,Фросинешты,cuatm:9225001,spelling
+army,Orheiu,Бравича,cuatm:2511000,name
+army,Orheiu,Гертоп большой,cuatm:3120000,by hand
+army,Orheiu,Годинешты,,
+army,Orheiu,Деренеу,cuatm:2514000,name
+army,Orheiu,Дишков,cuatm:6434001,name
+army,Orheiu,Калараши,cuatm:2501000,by hand
+army,Orheiu,Кипирчены,cuatm:6415000,spelling
+army,Orheiu,Кистельница,cuatm:8915000,name
+army,Orheiu,Кобылка,cuatm:8012000,name
+army,Orheiu,Куйзовка,cuatm:6713000,name
+army,Orheiu,Машкауцы,cuatm:3125000,name
+army,Orheiu,Оргеев,cuatm:6401000,name
+army,Orheiu,Паулешты,cuatm:2523000,name
+army,Orheiu,Пересечина,cuatm:6430000,name
+army,Orheiu,Роспопены,cuatm:8325000,spelling
+army,Orheiu,Суслены,cuatm:6438000,name
+army,Orheiu,Теленешты,cuatm:8901000,name
+army,Orheiu,Чинишиуцы,cuatm:6711000,spelling
+army,Soroca,Атаки,cuatm:6203000,name
+army,Soroca,Гасношены большие,cuatm:3618000,spelling
+army,Soroca,Драгонешты,cuatm:7422000,name
+army,Soroca,Кетросы,cuatm:3612000,name
+army,Soroca,Котюжаны большие,cuatm:8314000,name
+army,Soroca,Русены,cuatm:4133000,name
+army,Soroca,Сороки,cuatm:7801000,name
+army,Soroca,Чернолевка,cuatm:3413000,name
+army,Iași,Бельцы,cuatm:0301000,name
+army,Iași,Гечу-ноу,cuatm:7425000,spelling
+army,Iași,Загайканы,cuatm:7136000,name
+army,Iași,Кирпицы,,
+army,Iași,Кишкарены,cuatm:7415000,name
+army,Iași,Корнешты,cuatm:9202000,name
+army,Iași,Мустяца,cuatm:4326000,name
+army,Iași,Обрежа,h:sat-obreja-volost-falesti-balti,name
+army,Iași,Синешты,cuatm:9235000,name
+army,Iași,Фалешты,cuatm:4301000,name
+army,Iași,Бесериканы,cuatm:4815001,spelling
+army,Iași,Блиндешты,cuatm:9234001,name
+army,Iași,Богданешты,,
+army,Iași,Болотина,cuatm:4810000,name
+army,Iași,Бранешты,cuatm:4812002,name
+army,Iași,Бутешты слобода,cuatm:4812002,name
+army,Iași,Вале-Русулуй,cuatm:4334003,spelling
+army,Iași,Василеуцы,cuatm:7134000,name
+army,Iași,Вранешты,cuatm:4339002,name
+army,Iași,Герман,cuatm:9234003,name
+army,Iași,Горешты,cuatm:4320000,name
+army,Iași,Дануцены,cuatm:9201000,by hand
+army,Iași,Дружулены,cuatm:4334002,spelling
+army,Iași,Друитор,cuatm:7102002,by hand
+army,Iași,Думены,cuatm:7115001,name
+army,Iași,Загаранча,cuatm:9240000,name
+army,Iași,Задуряны,,
+army,Iași,Кабаны,cuatm:4814000,spelling
+army,Iași,Калинешты,cuatm:4313000,name
+army,Iași,Карпач,cuatm:4120000,spelling
+army,Iași,Китриш,cuatm:4314100,by hand
+army,Iași,Костешты,cuatm:7102000,name
+army,Iași,Коючены,cuatm:4334000,name
+army,Iași,Кухунешты,cuatm:4815000,spelling
+army,Iași,Меклаушены,,
+army,Iași,Моделены,cuatm:9231001,spelling
+army,Iași,Мунтяны,h:sat-munteni-volost-bolotina-balti,name
+army,Iași,Мынзатешты-Веки,,
+army,Iași,Негринцы,,
+army,Iași,Нюрканы или Хончешты,,
+army,Iași,Онтены,cuatm:4320002,spelling
+army,Iași,Петрешты,cuatm:9231000,name
+army,Iași,Резолей,,
+army,Iași,Симены,cuatm:9240002,spelling
+army,Iași,Скуляны,cuatm:9234000,name
+army,Iași,Токсобены,cuatm:4339000,name
+army,Iași,Томешты старые,cuatm:4810004,name
+army,Iași,Унгены,cuatm:9201000,name
+army,Iași,Шарбака,h:sat-sarbaca-volost-zabriceni-balti,name
+army,Iași,Юганы и Александрены,cuatm:4101001,by hand
+army,Hotin,Бричаны,cuatm:1401000,name
+army,Hotin,Диноуцы,katottg:UA73060410030043685,name
+army,Hotin,Единцы,cuatm:4101000,name
+army,Hotin,Кельминцы,katottg:UA73040030010052462,spelling
+army,Hotin,Клишковцы,katottg:UA73040050010040433,name
+army,Hotin,Кобольчин,katottg:UA73040170100096521,name
+army,Hotin,Коржеуцы,cuatm:1418000,name
+army,Hotin,Котюжаны,cuatm:1420000,name
+army,Hotin,Круглик,katottg:UA73040190080041773,name
+army,Hotin,Липканы,cuatm:1402000,name
+army,Hotin,Раманкауцы,katottg:UA73040170220083791,spelling
+army,Hotin,Секуряны,katottg:UA73040170010044151,name
+army,Hotin,Селишты,katottg:UA73040170230019897,name
+army,Hotin,Стеленешты,katottg:UA73040090080028450,by hand
+army,Hotin,Тырново,cuatm:4137000,name
+army,Hotin,Ходороуцы,cuatm:6218000,name
+army,Hotin,Хотин,katottg:UA73040190010054219,name
+army,Hotin,Широуцы,katottg:UA73040110070046115,by hand
+army,Hotin,Бадраже,cuatm:4113000,by hand
+army,Hotin,Баламутовка,katottg:UA73060650020064703,name
+army,Hotin,Бошкауцы,katottg:UA73060570020060822,by hand
+army,Hotin,Ванчикауцы,katottg:UA73060030060081163,name
+army,Hotin,Витора,cuatm:4140000,spelling
+army,Hotin,Гремешты,cuatm:1414002,name
+army,Hotin,Грозенцы,katottg:UA73060570030060530,spelling
+army,Hotin,Дребкауцы,cuatm:1422000,spelling
+army,Hotin,Залучи,,
+army,Hotin,Збироя,,
+army,Hotin,Колинкауцы,katottg:UA73060570040078285,name
+army,Hotin,Костечаны,katottg:UA73060030050082393,spelling
+army,Hotin,Крива,cuatm:1421000,name
+army,Hotin,Мамалыга,katottg:UA73040090010045589,name
+army,Hotin,Маршинцы,katottg:UA73060410080064009,name
+army,Hotin,Млинки,katottg:UA73040050070035082,name
+army,Hotin,Новоселица,katottg:UA73060410010023503,by hand
+army,Hotin,Перебейковцы,katottg:UA73040050080089036,spelling
+army,Hotin,Перерыта,cuatm:1430000,name
+army,Hotin,Ракитна,katottg:UA73060410110047308,name
+army,Hotin,Ревкауцы,katottg:UA73060410090063917,name
+army,Hotin,Ржавинцы,katottg:UA73060650070017042,name
+army,Hotin,Рынгач,katottg:UA73060410100063213,name
+army,Hotin,Санкауцы,katottg:UA73040050110014830,name
+army,Hotin,Строинцы,katottg:UA73060410130074461,name
+army,Hotin,Тицканы,cuatm:1434000,name
+army,Hotin,Шендрены,katottg:UA73040090030034170,name
+army,Hotin,Широуцы слобода,,
+army,Hotin,Кошуляны,katottg:UA73040090040027466,name
+army,Hotin,Думены,katottg:UA73060030030068352,name
+parish,Cahul,Baimaclia,cuatm:2111000,name
+parish,Cahul,Baurci-Moldoveni,cuatm:1715000,name
+parish,Cahul,Borceag,cuatm:1715100,name
+parish,Cahul,Borogani,cuatm:5712000,name
+parish,Cahul,Cania,cuatm:2112000,name
+parish,Cahul,Capaclia,cuatm:2113000,name
+parish,Cahul,Caracui,cuatm:5316000,name
+parish,Cahul,Cazangic,cuatm:5713000,name
+parish,Cahul,Ceadîr,cuatm:5714000,name
+parish,Cahul,Cenac,cuatm:2912000,name
+parish,Cahul,Chioselia Mică,cuatm:9616100,name
+parish,Cahul,Chircani,cuatm:1724001,name
+parish,Cahul,Ciucur-Mingir,cuatm:2913000,name
+parish,Cahul,Cociulia,cuatm:2119000,name
+parish,Cahul,Covurlui,cuatm:5717000,name
+parish,Cahul,Coștangalia,cuatm:2120000,name
+parish,Cahul,Cupcui,cuatm:5718000,name
+parish,Cahul,Enichioi,cuatm:2122000,name
+parish,Cahul,Gotești,cuatm:2123000,name
+parish,Cahul,Hagichioi,cuatm:8710001,name
+parish,Cahul,Hănăsenii Noi,cuatm:5720000,name
+parish,Cahul,Hănăsenii Vechi,cuatm:2127001,name
+parish,Cahul,Ialpugeni,cuatm:2919000,name
+parish,Cahul,Javgur,cuatm:2921000,name
+parish,Cahul,Larga,cuatm:1730000,name
+parish,Cahul,Leca,cuatm:2110001,name
+parish,Cahul,Lărguța,cuatm:2125000,name
+parish,Cahul,Manta,cuatm:1734000,name
+parish,Cahul,Mingir,cuatm:5333000,name
+parish,Cahul,Musaitu,cuatm:8719000,name
+parish,Cahul,Măcrești,,
+parish,Cahul,Orac,cuatm:5721000,name
+parish,Cahul,Pelinei,cuatm:1736000,name
+parish,Cahul,Pleșeni,cuatm:2127000,name
+parish,Cahul,Pogănești,cuatm:5341000,name
+parish,Cahul,Sărata-Răzeși,cuatm:5724000,name
+parish,Cahul,Sărățica Veche,cuatm:5731001,name
+parish,Cahul,Tartaul de Salcie,cuatm:2133000,name
+parish,Cahul,Tigheci,cuatm:5728000,name
+parish,Cahul,Toceni,cuatm:2134000,name
+parish,Cahul,Tomai,cuatm:5730000,name
+parish,Cahul,Vadul lui Isac,cuatm:1742000,name

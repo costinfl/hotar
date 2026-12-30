@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T15:42:20Z",
+ "generated_at": "2026-12-30T16:28:49Z",
  "links": "links.json",
  "periods": [
   {
@@ -75,7 +75,7 @@
   {
    "area": "areaBessarabia",
    "from": 1812,
-   "last": 1818,
+   "last": 1858,
    "levels": [
     "county",
     "region",
@@ -503,9 +503,49 @@
   {
    "path": "tyragetia/1812.json",
    "what": "units",
-   "bytes": 27058,
+   "bytes": 27102,
    "sources": [
     "postarencu2009"
+   ]
+  },
+  {
+   "path": "tyragetia/1818.json",
+   "what": "units",
+   "bytes": 50159,
+   "sources": [
+    "postarencu2009"
+   ]
+  },
+  {
+   "path": "piadyshev/1829.json",
+   "what": "units",
+   "bytes": 8202,
+   "sources": [
+    "piadyshev1829"
+   ]
+  },
+  {
+   "path": "budjak/1827.json",
+   "what": "units",
+   "bytes": 10673,
+   "sources": [
+    "budjak1827"
+   ]
+  },
+  {
+   "path": "vsori/1849.json",
+   "what": "units",
+   "bytes": 8141,
+   "sources": [
+    "vsori1849"
+   ]
+  },
+  {
+   "path": "anrm/1833.json",
+   "what": "units",
+   "bytes": 1765,
+   "sources": [
+    "anrm211"
    ]
   },
   {
