@@ -78,7 +78,8 @@ depend on them.
 
 ### 4. Village-level depth
 Transcribed from published lists (laws, censuses, indexes of communes), one county and one year at a time.
-- [ ] Next: Bessarabia 1812-1918, ținut and volost
+- [x] Bessarabia about 1902: volost and județ from Arbore's dictionary ([docs/sources-1812-1918.md](docs/sources-1812-1918.md))
+- [ ] Next: Bessarabia in 1859, by uezd; then the ținuturi of 1812-1818 and the dates between
 - [x] 1831, Wallachia: plasă and county from the census ([docs/sources-1831.md](docs/sources-1831.md))
 - [ ] The 801 villages of 1831 without a match: by hand, in `builders/tables/catagrafie_1831.csv`
 - [ ] The same for Moldavia: a census or list of villages by ținut and ocol before 1859

@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T08:43:14Z",
+ "generated_at": "2026-12-30T11:59:35Z",
  "links": "links.json",
  "periods": [
   {
@@ -81,6 +81,18 @@
     "commune",
     "district",
     "county",
+    "state"
+   ]
+  },
+  {
+   "area": "areaBessarabia",
+   "from": 1900,
+   "last": 1904,
+   "day": "1902-07-01",
+   "levels": [
+    "district",
+    "county",
+    "region",
     "state"
    ]
   },
@@ -444,6 +456,14 @@
    "bytes": 369985,
    "sources": [
     "catagrafie1831"
+   ]
+  },
+  {
+   "path": "arbore/1904.json",
+   "what": "units",
+   "bytes": 139775,
+   "sources": [
+    "arbore1904"
    ]
   },
   {
