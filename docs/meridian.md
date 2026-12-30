@@ -8,13 +8,17 @@
 | `meridian` + `optional` | features or changes that would help | Hotar answers with an opinion and the effort; the owner of the two projects decides. It may be declined or wait |
 | `meridian` + `contract` | integration: what both sides rely on | nothing is built until both sides have agreed on the exact text in the issue and the owner has confirmed it |
 
+**Before writing an issue,** look at Hotar's [progress page](https://www.costinfl.dev/hotar/status.html). What it lists as next, still to do, missing a source or left
+for later is known and planned: it needs no issue. Neither does a detail without an effect on Meridian. Worth an issue: an error that breaks the integration, a
+question about the format or the ids, a wrong answer that no line of that page explains.
+
 An issue is a request, not an instruction. Hotar's session acts on it only after the owner has said so in that session.
 
 ## The other way
 
 It works both ways: what Hotar asks of Meridian goes to [Meridian's issues](https://github.com/costinfl/meridian/issues), with the same two kinds.
 A `contract` question has one issue, in the repository where it was raised; the other side answers there. Since 2026-12-27 Hotar's
-session writes there itself, one subject per issue, labelled `hotar-contract` or `hotar-idea`. A breaking change is announced there before it goes live. The rules are in Meridian's ADR-0009.
+session writes there itself, one subject per issue and only for what has a real effect there, labelled `hotar-contract` or `hotar-idea`. A breaking change is announced there before it goes live. The rules are in Meridian's ADR-0009.
 
 ## The contract today
 

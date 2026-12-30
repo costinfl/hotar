@@ -25,7 +25,7 @@ function draw() {
     el("tbody", {}, ...status.periods.map((p) => el("tr", {}, el("th", { scope: "row" }, el("bdi", {}, `${p.from}–${p.to >= now - 1 ? names.todayShort : p.to}`)),
       ...LEVELS.map((l) => { const v = p.levels[l]; return v ? el("td", { title: `${s("some")}: ${percent(v.some)}; ${s("all")}: ${percent(v.all)}` }, bar(v), el("span", { class: "n" }, percent(v.some)), el("span", { class: "n muted" }, percent(v.all))) : el("td", { class: "none" }, "–"); })))));
   const list = (key) => Object.keys(TEXT[lang]).filter((k) => new RegExp(`^${key}\\d+$`).test(k)).map((k) => el("li", {}, s(k, Object.fromEntries(Object.entries(status.open).map(([y, n]) => [`n${y}`, number.format(n)])))));
-  for (const key of ["left", "waiting", "done"]) $(key).replaceChildren(...list(key));
+  for (const key of ["left", "waiting", "later", "done"]) $(key).replaceChildren(...list(key));
   $("updated").textContent = s("updated", { date: new Date(status.data).toLocaleDateString(locale, { dateStyle: "long", timeZone: "UTC" }) });
 }
 
