@@ -137,6 +137,15 @@ and year, the province for nearly all. Transylvania is taken with its borders of
 |---|---|${years.map(() => "---").join("|")}|
 ${[...lands].map(([n, list]) => `| ${n} | ${list.length} | ${years.map((y) => share(list, y)).join(" | ")} |`).join("\n")}
 
+## 1820, Moldavia
+
+The places of the census of 1820 west of the Prut; the registers of Tecuci, Covurlui and Tutova are lost ([sources-1820.md](sources-1820.md)). The
+columns are as for 1831, below. **Not found** also counts the places that only the census of 1832 has too.
+
+| Ținut | Ocoale | Places | Today | 1904 only | Not found |
+|---|---|---|---|---|---|
+${census("istrati/1820.json")}
+
 ## 1831, Wallachia
 
 The villages of the census, with their plasă or plai and county. The year is known, not the day. Several villages of 1831 that are one

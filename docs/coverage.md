@@ -221,6 +221,28 @@ and year, the province for nearly all. Transylvania is taken with its borders of
 | Banat | 684 | 28% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
 | Bukovina | 486 | – | 100% | 100% | 100% | – | 100% | 100% | 99% | 99% | 99% | 100% | 100% |
 
+## 1820, Moldavia
+
+The places of the census of 1820 west of the Prut; the registers of Tecuci, Covurlui and Tutova are lost ([sources-1820.md](sources-1820.md)). The
+columns are as for 1831, below. **Not found** also counts the places that only the census of 1832 has too.
+
+| Ținut | Ocoale | Places | Today | 1904 only | Not found |
+|---|---|---|---|---|---|
+| Bacău | 6 | 103 | 83 (81%) | 15 | 5 (5%) |
+| Botoșani | 3 | 67 | 45 (67%) | 11 | 11 (16%) |
+| Cârligătura | 2 | 55 | 38 (69%) | 5 | 12 (22%) |
+| Dorohoi | 5 | 89 | 57 (64%) | 14 | 18 (20%) |
+| Fălciu | 5 | 112 | 85 (76%) | 12 | 15 (13%) |
+| Hârlău | 4 | 65 | 48 (74%) | 10 | 7 (11%) |
+| Herța | 0 | 24 | 14 (58%) | 6 | 4 (17%) |
+| Iași | 5 | 165 | 115 (70%) | 24 | 26 (16%) |
+| Neamț | 6 | 153 | 108 (71%) | 24 | 21 (14%) |
+| Putna | 9 | 139 | 92 (66%) | 26 | 21 (15%) |
+| Roman | 3 | 96 | 72 (75%) | 8 | 16 (17%) |
+| Suceava | 6 | 128 | 98 (77%) | 12 | 18 (14%) |
+| Vaslui | 5 | 129 | 110 (85%) | 7 | 12 (9%) |
+| **All** | 59 | 1325 | 965 (73%) | 174 | 186 (14%) |
+
 ## 1831, Wallachia
 
 The villages of the census, with their plasă or plai and county. The year is known, not the day. Several villages of 1831 that are one
@@ -271,8 +293,8 @@ without `today` are in `builders/tables/catagrafie_1832.csv`.
 | Suceava | 6 | 151 | 117 (77%) | 14 | 20 (13%) |
 | Tecuci | 6 | 131 | 94 (72%) | 14 | 23 (18%) |
 | Tutova | 6 | 175 | 135 (77%) | 14 | 26 (15%) |
-| Vaslui | 5 | 153 | 122 (80%) | 13 | 18 (12%) |
-| **All** | 75 | 1956 | 1370 (70%) | 274 | 312 (16%) |
+| Vaslui | 5 | 154 | 123 (80%) | 13 | 18 (12%) |
+| **All** | 75 | 1957 | 1371 (70%) | 274 | 312 (16%) |
 
 ## About 1896, Bukovina
 

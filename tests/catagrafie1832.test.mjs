@@ -14,7 +14,7 @@ test("16 ținuturi and 75 ocoale; no commune", () => {
   assert.equal(count((e) => e.type === "ținut" && e.level === "county"), 16);
   assert.equal(count((e) => e.type === "ocol" && e.level === "district"), 75);
   assert.equal(count((e) => e.level === "commune" || e.level === "region"), 0);
-  assert.equal(index.periods.find((p) => p.area === "areaMoldavia").day, DAY);
+  assert.equal(index.periods.find((p) => p.area === "areaMoldavia" && p.from === 1832).day, DAY);
 });
 
 test("a village, a town, Herța in Ukraine today, and a place with another name today", () => {
@@ -26,7 +26,7 @@ test("a village, a town, Herța in Ukraine today, and a place with another name 
 });
 
 test("Iași, Bessarabia's ținut of that name, and Suceava of 1938 are other units", () => {
-  const used = new Set(index.files.filter((f) => f.what === "units" && f.path !== "istrati/1832.json").flatMap((f) => read(f.path).entities.map((e) => e.id)));
+  const used = new Set(index.files.filter((f) => f.what === "units" && !f.path.startsWith("istrati/")).flatMap((f) => read(f.path).entities.map((e) => e.id)));
   for (const e of file.entities) if (e.level === "county" || e.level === "district") assert.ok(e.id.endsWith("-moldova") && !used.has(e.id), e.id);
 });
 

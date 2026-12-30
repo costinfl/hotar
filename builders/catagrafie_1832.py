@@ -23,14 +23,15 @@ SOURCE = {
 STATE = "h:tara-moldovei"
 
 
-def build(out):
-    rows = list(csv.DictReader(open(ROOT / "builders/tables/catagrafie_1832.csv", encoding="utf-8")))
+def build(out, year=1832, folder="istrati", day=DAY, source=SOURCE, others=()):
+    """Also for the census of 1820: catagrafie_1820.py. `others`: files whose places without a point the list has too."""
+    rows = list(csv.DictReader(open(ROOT / f"builders/tables/catagrafie_{year}.csv", encoding="utf-8")))
     names = defaultdict(set)
-    for path in ("rohgis/1904.json", "wikidata/today.json", "wikidata/abroad.json"):
+    for path in ("rohgis/1904.json", "wikidata/today.json", "wikidata/abroad.json", *others):
         for e in json.loads((out / path).read_text(encoding="utf-8"))["entities"]:
             if e["level"] == "village": names[e["id"]] |= {plain(n["name"]) for n in e["names"] if n["lang"] == "ro"}
     lost = [r["today"] for r in rows if r["today"] and r["today"] not in names]
-    if lost: raise SystemExit(f"catagrafie_1832.csv: not in the other files: {lost}")
+    if lost: raise SystemExit(f"catagrafie_{year}.csv: not in the other files: {lost}")
     entities, up, here = {}, defaultdict(set), defaultdict(list)
     def unit(id_, level, kind, *called):
         entities.setdefault(id_, {"id": id_, "level": level, "type": kind, "names": [{"name": n, "lang": "ro"} for n in called]}); return id_
@@ -55,7 +56,7 @@ def build(out):
             elif len(here[place]) > 1: note = f"Part of it: the census lists {name} {len(here[place])} times."
             elif r["match"] in ("part", "longer name", "without its kind"): note = f"The census lists {name}."
         up[parent, note].add(place)
-    claims = [{"child": sorted(kids), "parent": p, **DAY, **({"note": note} if note else {})} for (p, note), kids in up.items()]
-    size = write(out / "istrati/1832.json", {"format": 1, "sources": {"catagrafie1832": SOURCE}}, entities=[entities[i] for i in sorted(entities)], claims=claims)
+    claims = [{"child": sorted(kids), "parent": p, **day, **({"note": note} if note else {})} for (p, note), kids in up.items()]
+    size = write(out / f"{folder}/{year}.json", {"format": 1, "sources": {day["src"][0]: source}}, entities=[entities[i] for i in sorted(entities)], claims=claims)
     kinds = Counter(e["type"] for e in entities.values() if e["level"] != "village")
-    print(f"census 1832: {len(rows)} places, {dict(kinds)}, {sum(not r['today'] for r in rows)} not found, {size/1e6:.1f} MB")
+    print(f"census {year}: {len(rows)} places, {dict(kinds)}, {sum(not r['today'] for r in rows)} not found, {size/1e6:.1f} MB")

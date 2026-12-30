@@ -27,7 +27,7 @@ Version 1. `tests/fixtures/salciile.json` is a complete example; `site/resolve.j
   A village that is only in the census of 1831 is `h:sat-<name>-plasa-<plasă>-<county>` (or `-plai-`). In Russian Bessarabia the units are
   `h:gubernia-basarabia`, `h:uezd-<name>` and `h:volost-<name>-<uezd>`; a village only in the dictionary of 1904 is `h:sat-<name>-volost-<volost>-<uezd>` or `h:sat-<name>-uezd-<uezd>`.
   In 1812–1818: `h:tinut-<name>` and `h:ocol-<name>-<ținut>`; a village only in the census of 1817 is `h:sat-<name>-tinut-<ținut>`.
-  In Moldavia in 1832: `h:tinut-<name>-moldova` and `h:ocol-<name>-<ținut>-moldova`; a village only in that census is `h:sat-<name>-ocol-…`.
+  In Moldavia in 1820 and 1832: `h:tinut-<name>-moldova` and `h:ocol-<name>-<ținut>-moldova`; a village only in one of the two censuses is `h:sat-<name>-ocol-…`.
   In Hungary about 1907: a commune is `h:kozseg-<name>-<county>`, with the district before the county if the county had two of that name; towns have the ids of
   Varga's lists, `h:varos-<name>-<county>`. A village only in that list is `h:sat-<name>-kozseg-…`.
   In Bukovina about 1896: a commune is `h:gemeinde-<name>-<district>`; the city of Cernăuți is `h:stadt-czernowitz`, as in HistoGIS. A village only in that list is `h:sat-<name>-gemeinde-…`.

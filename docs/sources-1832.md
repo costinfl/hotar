@@ -34,9 +34,9 @@ this did not find were compared by eye with the places near by.
 
 | `match` | Places | Meaning |
 |---|---|---|
-| name | 1101 | the same name, with or without the article |
+| name | 1102 | the same name, with or without the article |
 | spelling | 405 | a spelling of the time (Grimeștii, Grămești; Șâvița, Șivița) |
-| part | 140 | a part named after its owner or its place: Brăieștii Cavacului and Brăieștii Emandioaiei are Brăești |
+| part | 139 | a part named after its owner or its place: Brăieștii Cavacului and Brăieștii Emandioaiei are Brăești |
 | without its kind | 79 | Odaia Balinții, Balinți; Slobozia Fundeanu, Fundeanu |
 | longer name | 15 | Tecucelul, Tecucelu Sec |
 | several | 39 | no `today`: which of several places is not clear |

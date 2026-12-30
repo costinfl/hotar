@@ -87,13 +87,13 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [ ] The 801 villages of 1831 without a match: by hand, in `builders/tables/catagrafie_1831.csv`
 - [x] 1832, Moldavia: ținut and ocol from the fiscal census ([docs/sources-1832.md](docs/sources-1832.md))
 - [ ] The places of 1832 without a match: by hand, in `builders/tables/catagrafie_1832.csv`
-- [ ] Moldavia in 1820, from the sister edition of the census of that year (Tecuci, Covurlui and Tutova are lost)
+- [x] 1820, Moldavia: ținut and ocol from the census of that year, without Tecuci, Covurlui and Tutova ([docs/sources-1820.md](docs/sources-1820.md))
+- [ ] The places of 1820 without a match: by hand, in `builders/tables/catagrafie_1820.csv`
 - [x] About 1907: the communes of Transylvania, Banat, Crișana and Maramureș with Romanian inhabitants ([docs/sources-1907.md](docs/sources-1907.md))
 - [ ] The 34 communes of 1907 without a match: by hand, in `builders/tables/togan_1907.csv`
 - [x] About 1896: the communes of Bukovina ([docs/sources-1896.md](docs/sources-1896.md))
 - [ ] The villages of Bukovina for which that book names no commune
-- [ ] Next: Moldavia in 1820
-- [ ] The communes of 1907 without Romanian inhabitants, from the gazetteer of 1893
+- [ ] Next: the communes of 1907 without Romanian inhabitants, from the gazetteer of 1893
 - [x] 21 February 1956, all of Romania, from the census ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] 15 July 1931, all territories, from the ministry's table of communes ([docs/sources-1930.md](docs/sources-1930.md))
 - [x] Caliacra and Durostor 1931: the villages renamed in 1942 ([docs/sources-1930.md](docs/sources-1930.md))
