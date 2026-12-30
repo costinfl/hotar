@@ -54,6 +54,11 @@ ACROSS = {  # place: (its neighbour, the neighbour's name, why)
     "ekatte:61875": ("ekatte:30689", "Zebil", "the ministry's table of communes of 1931 has it in Romania"),
     "ekatte:72337": ("ekatte:06389", "Brenița", "the ministry's table of communes of 1931 has it in Romania"),
     "katottg:UA73060010020055327": ("katottg:UA73060430050054014", "Horbova", "the map of 1904 has it in Romania, not in Bukovina"),
+    "cuatm:5318000": ("cuatm:5335000", "Negrea", "the official list of 1859 has it in the Russian Empire, so it was not in the part given to Moldavia in 1856"),
+    "katottg:UA51040030020014178": ("katottg:UA51040250030076972", "Achmanghit", "the official list of 1859 has it in the Russian Empire, so it was not in the part given to Moldavia in 1856"),
+    "katottg:UA51040250010015619": ("katottg:UA51040250030076972", "Achmanghit", "the official list of 1859 has it in the Russian Empire, so it was not in the part given to Moldavia in 1856"),
+    "katottg:UA51040270020079449": ("katottg:UA51040110090034171", "Chebabcea", "the official list of 1859 has it in the Russian Empire, so it was not in the part given to Moldavia in 1856"),
+    "katottg:UA51040250090012372": ("katottg:UA51060010020099401", "Burgugi", "the official list of 1859 has it in the Russian Empire, so it was not in the part given to Moldavia in 1856"),
     "rohgis:006340": ("katottg:UA73060430050054014", "Horbova", "the map of 1904 has it in Romania, not in Bukovina"),
 }
 MISPLACED = {"siruta:107635": ("siruta:107617", "Ciocotiș", "its point in Wikidata is about 22 km from its commune")}

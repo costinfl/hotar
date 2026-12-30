@@ -47,7 +47,7 @@ function nameOf(e, own = false) {
 }
 // a state or province (exonyms) is named in the language of the page; a unit with its full name, as in its own time
 const unitName = (e) => (e.level === "state" || e.exonyms ? nameOf(e) : e.full ? e.names[0].name : nameOf(e, true));
-const ARTICLED = { comună: "comuna", plasă: "plasa", plai: "plaiul", volost: "volostea", uezd: "județul", gubernie: "gubernia", județ: "județul", raion: "raionul", regiune: "regiunea", ținut: "ținutul", oraș: "orașul", municipiu: "municipiul", sector: "sectorul agricol" };
+const ARTICLED = { comună: "comuna", plasă: "plasa", plai: "plaiul", volost: "volostea", uezd: "județul", uciastoc: "sectorul de poliție", gubernie: "gubernia", județ: "județul", raion: "raionul", regiune: "regiunea", ținut: "ținutul", oraș: "orașul", municipiu: "municipiul", sector: "sectorul agricol" };
 const withType = (e) => (e.level === "state" || e.exonyms || e.full || e.type === "oblast" || !e.names.length ? unitName(e) : `${ARTICLED[e.type] ?? e.type} ${unitName(e)}`);
 function longDate(iso) {
   const [y, m, d] = iso.split("-").map(Number);

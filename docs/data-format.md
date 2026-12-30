@@ -26,6 +26,7 @@ Version 1. `tests/fixtures/salciile.json` is a complete example; `site/resolve.j
   A commune or town of 1941 keeps its id of 1931, also where the spelling or the county is another one; the new ones have the form of 1931.
   A village that is only in the census of 1831 is `h:sat-<name>-plasa-<plasă>-<county>` (or `-plai-`). In Russian Bessarabia the units are
   `h:gubernia-basarabia`, `h:uezd-<name>` and `h:volost-<name>-<uezd>`; a village only in the dictionary of 1904 is `h:sat-<name>-volost-<volost>-<uezd>` or `h:sat-<name>-uezd-<uezd>`.
+  In 1859: `h:oblast-basarabia` and the police sections `h:uciastoc-<number>-<uezd>`; the uezds that lasted keep the id of 1904, and `h:uezd-iasi` is the later `h:uezd-balti`.
 
 A unit that keeps its name but is abolished and founded again is one entity with two claims. Two units with one name in
 different counties are two entities (plasa Câmpu in Ialomița, plasa Câmpu in Prahova).

@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T13:52:53Z",
+ "generated_at": "2026-12-30T15:06:52Z",
  "links": "links.json",
  "periods": [
   {
@@ -67,6 +67,18 @@
    "from": 1876,
    "last": 1918,
    "levels": [
+    "county",
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaBessarabia",
+   "from": 1859,
+   "last": 1859,
+   "day": "1859-07-01",
+   "levels": [
+    "district",
     "county",
     "region",
     "state"
@@ -413,7 +425,7 @@
   {
    "path": "ohm/states-1775.json",
    "what": "units",
-   "bytes": 611551,
+   "bytes": 619911,
    "sources": [
     "ohm"
    ]
@@ -421,7 +433,7 @@
   {
    "path": "ohm/states-1913.json",
    "what": "units",
-   "bytes": 1695169,
+   "bytes": 1704351,
    "sources": [
     "ohm"
    ]
@@ -459,9 +471,17 @@
    ]
   },
   {
+   "path": "spiski/1859.json",
+   "what": "units",
+   "bytes": 131299,
+   "sources": [
+    "spiski1859"
+   ]
+  },
+  {
    "path": "arbore/1904.json",
    "what": "units",
-   "bytes": 139775,
+   "bytes": 139401,
    "sources": [
     "arbore1904"
    ]

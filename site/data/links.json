@@ -27633,7 +27633,16 @@
 ["h:sat-udrestii-vechi-comuna-udresti-judet-ramnicu-sarat","rohgis:000244","by hand"],
 ["h:sat-valea-traisteni-comuna-bolduresti-judet-lapusna","cuatm:6028000","by hand"],
 ["h:sat-vintila-bratianu-comuna-malaesti-judet-balti","cuatm:4812000","by hand"],
-["h:sat-zatreni-biserica-comuna-zatreni-judet-valcea","siruta:174307","by hand"]
+["h:sat-zatreni-biserica-comuna-zatreni-judet-valcea","siruta:174307","by hand"],
+["h:sat-borsthal-volost-malo-iaroslavet-acherman","katottg:UA51060170090026954","by hand"],
+["h:sat-ceresnouti-volost-ocolina-soroca","cuatm:7827000","by hand"],
+["h:sat-ciumlechioi-volost-ivanovca-bulgara-acherman","katottg:UA51060170040060489","by hand"],
+["h:sat-cuparan-volost-ivanovca-bulgara-acherman","katottg:UA51060170130024113","by hand"],
+["h:sat-devlet-agaci-volost-ivanovca-bulgara-acherman","katottg:UA51060010040032113","by hand"],
+["h:sat-dumitreuca-volost-ivanovca-bulgara-acherman","katottg:UA51060090020047311","by hand"],
+["h:sat-feresampenuaz-i-volost-teplit-acherman","katottg:UA51060190050011966","by hand"],
+["h:sat-feresampenuaz-ii-volost-teplit-acherman","katottg:UA51060010090012391","by hand"],
+["h:sat-ivanovca-volost-ivanovca-bulgara-acherman","katottg:UA51060010080081517","by hand"]
 ],
 "absorbed":[
 ["h:sat-6-martie-comuna-iana-raion-barlad","siruta:164357","merged into it"],
