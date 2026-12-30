@@ -193,7 +193,7 @@ renamed or no longer exist; `match` says "deserted" where a source says so.
 | Someș | 2 | 261 | 263 | 261 |  |  |  |  | 2 (1%) |
 | Soroca | 1 | 56 | 226 |  | 217 |  |  |  | 9 (4%) |
 | Storojineț | 3 | 64 | 68 |  |  | 63 |  |  | 5 (7%) |
-| Suceava | 2 | 63 | 65 | 59 |  |  |  |  | 6 (9%) |
+| Suceava | 2 | 63 | 65 | 60 |  |  |  |  | 5 (8%) |
 | Târnava Mare | 2 | 109 | 111 | 110 |  |  |  |  | 1 (1%) |
 | Târnava Mică | 3 | 132 | 134 | 130 |  |  |  | 2 | 2 (1%) |
 | Tecuci | 1 | 46 | 259 | 191 |  |  |  | 56 | 12 (5%) |
@@ -207,7 +207,7 @@ renamed or no longer exist; `match` says "deserted" where a source says so.
 | Vaslui | 1 | 52 | 236 | 186 |  |  |  | 45 | 5 (2%) |
 | Vâlcea | 5 | 115 | 509 | 418 |  |  |  | 66 | 25 (5%) |
 | Vlașca | 1 | 122 | 238 | 186 |  |  |  | 47 | 5 (2%) |
-| **All** | 171 | 8027 | 16023 | 11441 | 1310 | 563 | 326 | 1795 | 588 (4%) |
+| **All** | 171 | 8027 | 16023 | 11442 | 1310 | 563 | 326 | 1795 | 587 (4%) |
 
 ## Habsburg lands, 1775–1918
 
@@ -219,7 +219,7 @@ and year, the province for nearly all. Transylvania is taken with its borders of
 | Transylvania | 3690 | 12% | 12% | 12% | 100% | 100% | 70% | 72% | 72% | 72% | 100% | 100% | 100% |
 | Crișana, Sătmar, Maramureș | 951 | 47% | 50% | 50% | 100% | 31% | 50% | 94% | 94% | 93% | 100% | 100% | 100% |
 | Banat | 684 | 28% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
-| Bukovina | 486 | – | 100% | 100% | 100% | – | 100% | 100% | 99% | 99% | 99% | 99% | 99% |
+| Bukovina | 486 | – | 100% | 100% | 100% | – | 100% | 100% | 99% | 99% | 99% | 100% | 100% |
 
 ## 1831, Wallachia
 
@@ -273,6 +273,25 @@ without `today` are in `builders/tables/catagrafie_1832.csv`.
 | Tutova | 6 | 175 | 135 (77%) | 14 | 26 (15%) |
 | Vaslui | 5 | 153 | 122 (80%) | 13 | 18 (12%) |
 | **All** | 75 | 1956 | 1370 (70%) | 274 | 312 (16%) |
+
+## About 1896, Bukovina
+
+The communes and the hamlets of which the book names the commune ([sources-1896.md](sources-1896.md)). **Not found**: the rows without `today` in
+`builders/tables/grigorovitza_1896.csv`.
+
+| District | Towns | Communes | Places | Not found |
+|---|---|---|---|---|
+| Districtul Câmpulung | 3 | 20 | 36 |  |
+| Districtul Cernăuți (rural) | 2 | 39 | 43 | 4 |
+| Districtul Cozmeni | 2 | 51 | 55 |  |
+| Districtul Gura Humorului | 3 | 24 | 29 |  |
+| Districtul Rădăuți | 3 | 24 | 36 |  |
+| Districtul Siret | 2 | 30 | 32 |  |
+| Districtul Storojineț | 4 | 31 | 37 | 1 |
+| Districtul Suceava | 1 | 32 | 36 |  |
+| Districtul Vijnița | 3 | 29 | 51 | 1 |
+| Orașul Cernăuți | 1 |  | 2 |  |
+| **All** | 24 | 280 | 357 | 6 |
 
 ## About 1907, Transylvania, Banat, Crișana and Maramureș
 

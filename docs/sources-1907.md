@@ -52,4 +52,3 @@ only 13 places are in a district that neither list gives them, and all 13 are in
 | What | Where it could come from |
 |---|---|
 | the villages without Romanians, and more hamlets | Dvorzsák, *Magyarország helységnévtára*, 1893 ([vol. I](https://archive.org/details/magyarorszghel00dvor), [vol. II](https://archive.org/details/magyarorszghel01dvor)) |
-| the communes of Bukovina | Grigorovitza, *Dicționarul geografic al Bucovinei*, 1908 ([scan](https://archive.org/details/dictionarul-geografic-al-bucovinei-grigorovitza-emanuil-bucuresti-1908)) |

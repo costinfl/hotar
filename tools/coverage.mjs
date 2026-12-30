@@ -79,6 +79,15 @@ for (const e of file07.entities) if (e.level === "district" || e.level === "comm
 for (const [k, p] of up07) if ((level07.get(k)?.level ?? "village") === "village") for (const r of [county07(p), sum07]) { r.places++; if (/^h:sat-.*-kozseg-/.test(k)) r.gone++; }
 const line07 = (n, r) => `| ${n} | ${r.districts} | ${r.towns || ""} | ${r.communes} | ${r.places} | ${r.gone || ""} |`;
 
+// 1896: every district of Bukovina in the dictionary of Grigorovitza
+const file96 = read("grigorovitza/1896.json"), up96 = new Map(), row96 = () => ({ towns: 0, communes: 0, places: 0, gone: 0 }), sum96 = row96(), rows96 = new Map(), level96 = new Map(file96.entities.map((e) => [e.id, e])), names96 = new Map(read("histogis/1815-1918.json").entities.map((e) => [e.id, (e.names.find((n) => n.lang === "ro") ?? e.names[0]).name]));
+for (const c of file96.claims) if (!["h:bucovina", "h:austro-ungaria"].includes(c.parent)) for (const k of c.child) up96.set(k, c.parent);
+const in96 = (id) => { while (up96.has(id)) id = up96.get(id); if (!rows96.has(id)) rows96.set(id, { name: names96.get(id), ...row96() }); return rows96.get(id); };
+for (const e of file96.entities) if (e.level === "commune") for (const r of [in96(e.id), sum96]) r[e.type === "comună rurală" ? "communes" : "towns"]++;
+for (const r of [in96("h:stadt-czernowitz"), sum96]) r.towns++;      // its entity is in HistoGIS
+for (const k of up96.keys()) if (level96.get(k)?.level !== "commune") for (const r of [in96(k), sum96]) { r.places++; if (/-gemeinde-/.test(k)) r.gone++; }
+const line96 = (n, r) => `| ${n} | ${r.towns || ""} | ${r.communes || ""} | ${r.places} | ${r.gone || ""} |`;
+
 writeFileSync(new URL("../docs/coverage.md", import.meta.url), `# Coverage
 
 ## Old Kingdom, 1898–1904
@@ -146,6 +155,15 @@ without \`today\` are in \`builders/tables/catagrafie_1832.csv\`.
 | Ținut | Ocoale | Places | Today | 1904 only | Not found |
 |---|---|---|---|---|---|
 ${census("istrati/1832.json")}
+
+## About 1896, Bukovina
+
+The communes and the hamlets of which the book names the commune ([sources-1896.md](sources-1896.md)). **Not found**: the rows without \`today\` in
+\`builders/tables/grigorovitza_1896.csv\`.
+
+| District | Towns | Communes | Places | Not found |
+|---|---|---|---|---|
+${[...[...rows96.values()].sort((a, b) => a.name.localeCompare(b.name, "ro")).map((r) => line96(r.name, r)), line96("**All**", sum96)].join("\n")}
 
 ## About 1907, Transylvania, Banat, Crișana and Maramureș
 

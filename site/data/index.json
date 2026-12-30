@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T18:16:11Z",
+ "generated_at": "2026-12-30T18:34:43Z",
  "links": "links.json",
  "periods": [
   {
@@ -208,6 +208,18 @@
    "levels": [
     "district",
     "county",
+    "region",
+    "state"
+   ]
+  },
+  {
+   "area": "areaBukovina",
+   "from": 1896,
+   "last": 1896,
+   "day": "1896-12-31",
+   "levels": [
+    "commune",
+    "district",
     "region",
     "state"
    ]
@@ -607,7 +619,7 @@
   {
    "path": "tablou/1931.json",
    "what": "units",
-   "bytes": 3582993,
+   "bytes": 3582903,
    "sources": [
     "tablou1931"
    ]
@@ -639,7 +651,7 @@
   {
    "path": "rowiki/counties.json",
    "what": "units",
-   "bytes": 518747,
+   "bytes": 518686,
    "sources": [
     "rowikicounties"
    ]
@@ -690,6 +702,14 @@
    "bytes": 1450866,
    "sources": [
     "togan1909"
+   ]
+  },
+  {
+   "path": "grigorovitza/1896.json",
+   "what": "units",
+   "bytes": 129049,
+   "sources": [
+    "grigorovitza1908"
    ]
   },
   {
