@@ -79,6 +79,9 @@ footer { margin-top:auto; padding-top:18px; color:var(--muted); font-size:12.5px
 #band { position:relative; height:7px; margin:0 8px; background:var(--tab); border-radius:3px; overflow:hidden; }
 #band i { position:absolute; top:0; bottom:0; background:var(--blue); min-width:3px; }
 #periods button { border:1px solid var(--line); background:var(--paper); color:var(--ink); border-radius:12px; font:inherit; font-size:12.5px; padding:1px 9px; margin:2px 6px 2px 0; cursor:pointer; }
+#datafor { margin-top:4px; }
+#datafor summary { cursor:pointer; width:fit-content; }
+#periods { max-height:30vh; overflow:auto; margin-top:4px; }
 #periods button:hover { border-color:var(--blue); }
 .check { display:inline-flex; gap:5px; align-items:center; font-weight:400; font-size:12.5px; }
 .key { display:inline-flex; gap:5px; align-items:center; }

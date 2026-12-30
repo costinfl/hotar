@@ -480,6 +480,7 @@ function drawTime() {
 function drawPeriods() {
   const span = +TODAY.slice(0, 4) - FIRST, weight = (p) => 0.1 + 0.2 * p.levels.length;
   $("band").replaceChildren(...periods.map((p) => { const a = p.from ?? 0, b = p.last ?? 0; const i = el("i"); i.style.cssText = `left:${(a - FIRST) / span * 100}%;width:${Math.max(0, b - a) / span * 100}%;opacity:${Math.min(1, weight(p))};${p.now ? "left:auto;right:0" : ""}`; return i; }));
+  $("span").textContent = `${FIRST}–${TODAY.slice(0, 4)} (${periods.length})`;
   $("periods").replaceChildren(...periods.map((p) => el("button", { type: "button", onclick: () => setDay(p.now ? TODAY : p.day ?? `${Math.max(p.from + 1, Math.min(p.last - 1, +day.slice(0, 4)))}-07-01`) },
     `${p.now ? t("todayShort") : p.from === p.last ? p.from : `${p.from}–${p.last}`} · ${t(p.area)}: ${p.levels.map((l) => (lang === "de" ? t(l) : t(l).toLocaleLowerCase(SiteLang.locale(lang)))).join(", ")}`)));
 }
