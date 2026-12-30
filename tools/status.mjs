@@ -46,7 +46,7 @@ const rows = PERIODS.map((p) => {
 });
 const mean = (pick) => Math.round(rows.reduce((n, r) => { const v = Object.values(r.levels); return n + v.reduce((m, x) => m + x[pick], 0) / v.length; }, 0) / rows.length);
 // Places of the lists that have neither a match today nor an explanation: the last columns but `unit` are today, match
-const open = Object.fromEntries([[1817, "census_1817"], [1831, "catagrafie_1831"], [1859, "places_1859"], [1904, "arbore_1904"], [1931, "communes_1931"], [1941, "communes_1941"], [1956, "census_1956"]].map(([year, file]) => {
+const open = Object.fromEntries([[1817, "census_1817"], [1831, "catagrafie_1831"], [1832, "catagrafie_1832"], [1859, "places_1859"], [1904, "arbore_1904"], [1931, "communes_1931"], [1941, "communes_1941"], [1956, "census_1956"]].map(([year, file]) => {
   const [head, ...lines] = readFileSync(new URL(`../builders/tables/${file}.csv`, import.meta.url), "utf8").trimEnd().split("\n").map((l) => l.split(","));
   const at = head.indexOf("today") - head.length;
   return [year, lines.filter((l) => !l.at(at) && !["merged", "deserted", "left out"].includes(l.at(at + 1))).length];

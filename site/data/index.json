@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T16:28:49Z",
+ "generated_at": "2026-12-30T17:38:05Z",
  "links": "links.json",
  "periods": [
   {
@@ -35,6 +35,17 @@
    "from": 1831,
    "last": 1831,
    "day": "1831-07-01",
+   "levels": [
+    "district",
+    "county",
+    "state"
+   ]
+  },
+  {
+   "area": "areaMoldavia",
+   "from": 1832,
+   "last": 1832,
+   "day": "1832-07-01",
    "levels": [
     "district",
     "county",
@@ -490,6 +501,14 @@
    "bytes": 369985,
    "sources": [
     "catagrafie1831"
+   ]
+  },
+  {
+   "path": "istrati/1832.json",
+   "what": "units",
+   "bytes": 273684,
+   "sources": [
+    "catagrafie1832"
    ]
   },
   {

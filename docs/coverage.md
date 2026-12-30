@@ -249,6 +249,31 @@ shown without a point on the map; the rows without `today` in `builders/tables/c
 | Vlașca | 8 | 181 | 111 (61%) | 27 | 43 (24%) |
 | **All** | 160 | 3530 | 2296 (65%) | 433 | 801 (23%) |
 
+## 1832, Moldavia
+
+The places of the census west of the Prut, with their ocol and ținut; towns have no ocol, and Herța had none. The columns are as above; the rows
+without `today` are in `builders/tables/catagrafie_1832.csv`.
+
+| Ținut | Ocoale | Places | Today | 1904 only | Not found |
+|---|---|---|---|---|---|
+| Bacău | 6 | 123 | 94 (76%) | 22 | 7 (6%) |
+| Botoșani | 3 | 89 | 54 (61%) | 13 | 22 (25%) |
+| Cârligătura | 2 | 56 | 43 (77%) | 5 | 8 (14%) |
+| Covurlui | 4 | 93 | 62 (67%) | 14 | 17 (18%) |
+| Dorohoi | 5 | 112 | 69 (62%) | 19 | 24 (21%) |
+| Fălciu | 5 | 139 | 95 (68%) | 19 | 25 (18%) |
+| Hârlău | 4 | 91 | 56 (62%) | 15 | 20 (22%) |
+| Herța | 0 | 27 | 15 (56%) | 7 | 5 (19%) |
+| Iași | 5 | 175 | 120 (69%) | 28 | 27 (15%) |
+| Neamț | 6 | 191 | 124 (65%) | 35 | 32 (17%) |
+| Putna | 9 | 150 | 98 (65%) | 28 | 24 (16%) |
+| Roman | 3 | 100 | 72 (72%) | 14 | 14 (14%) |
+| Suceava | 6 | 151 | 117 (77%) | 14 | 20 (13%) |
+| Tecuci | 6 | 131 | 94 (72%) | 14 | 23 (18%) |
+| Tutova | 6 | 175 | 135 (77%) | 14 | 26 (15%) |
+| Vaslui | 5 | 153 | 122 (80%) | 13 | 18 (12%) |
+| **All** | 75 | 1956 | 1370 (70%) | 274 | 312 (16%) |
+
 ## 21 February 1956
 
 Every town and village of the census, with its commune, raion and region. It says nothing about any other day.

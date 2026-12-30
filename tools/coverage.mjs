@@ -58,12 +58,16 @@ for (const e of file31.entities) if (e.level === "commune") for (const r of [row
 for (const [k, p] of up31) if (/^h:(comuna|oras)-/.test(p)) for (const r of [rows31.get(up31.get(p)), sum31]) { r.places++; r[{ ...today, rohgis: "old", h: /-raion-/.test(k) ? "old" : "gone" }[k.split(":")[0]]]++; }
 const line31 = (n, r) => `| ${n} | ${r.towns} | ${r.communes} | ${r.places} | ${r.ro || ""} | ${r.md || ""} | ${r.ua || ""} | ${r.bg || ""} | ${r.old || ""} | ${r.gone ? pc(r.gone, r.places) : ""} |`;
 
-// 1831: every county of the census of Wallachia
-const file1831 = read("catagrafie/1831.json"), up1831 = new Map(), rows1831 = new Map(), row1831 = () => ({ units: 0, places: 0, now: 0, old: 0, gone: 0 }), sum1831 = row1831();
-for (const c of file1831.claims) for (const k of c.child) up1831.set(k, c.parent);
-for (const e of file1831.entities) if (e.level === "county") rows1831.set(e.id, { name: e.names[0].name, ...row1831() });
-for (const e of file1831.entities) if (e.level === "district") for (const r of [rows1831.get(up1831.get(e.id)), sum1831]) r.units++;
-for (const [k, p] of up1831) if (/^h:pla/.test(p)) for (const r of [rows1831.get(up1831.get(p)), sum1831]) { r.places++; r[k.startsWith("h:") ? "gone" : k.startsWith("rohgis:") ? "old" : "now"]++; }
+// 1831 and 1832: every county of the censuses of Wallachia and Moldavia
+const census = (path) => {
+  const file = read(path), up = new Map(), rows = new Map(), row = () => ({ units: 0, places: 0, now: 0, old: 0, gone: 0 }), sum = row();
+  for (const c of file.claims) for (const k of c.child) up.set(k, c.parent);
+  const level = new Map(file.entities.map((e) => [e.id, e.level]));
+  for (const e of file.entities) if (e.level === "county") rows.set(e.id, { name: e.names[0].name, ...row() });
+  for (const e of file.entities) if (e.level === "district") for (const r of [rows.get(up.get(e.id)), sum]) r.units++;
+  for (const [k, p] of up) if ((level.get(k) ?? "village") === "village") for (const r of [rows.get(p) ?? rows.get(up.get(p)), sum]) { r.places++; r[k.startsWith("h:") ? "gone" : k.startsWith("rohgis:") ? "old" : "now"]++; }
+  return [...[...rows.values()].sort((a, b) => a.name.localeCompare(b.name, "ro")).map((r) => line1831(r.name, r)), line1831("**All**", sum)].join("\n");
+};
 const line1831 = (n, r) => `| ${n} | ${r.units} | ${r.places} | ${pc(r.now, r.places)} | ${r.old || ""} | ${pc(r.gone, r.places)} |`;
 
 writeFileSync(new URL("../docs/coverage.md", import.meta.url), `# Coverage
@@ -123,8 +127,16 @@ shown without a point on the map; the rows without \`today\` in \`builders/table
 
 | County | Plăși and plaiuri | Places | Today | 1904 only | Not found |
 |---|---|---|---|---|---|
-${[...rows1831.values()].sort((a, b) => a.name.localeCompare(b.name, "ro")).map((r) => line1831(r.name, r)).join("\n")}
-${line1831("**All**", sum1831)}
+${census("catagrafie/1831.json")}
+
+## 1832, Moldavia
+
+The places of the census west of the Prut, with their ocol and ținut; towns have no ocol, and Herța had none. The columns are as above; the rows
+without \`today\` are in \`builders/tables/catagrafie_1832.csv\`.
+
+| Ținut | Ocoale | Places | Today | 1904 only | Not found |
+|---|---|---|---|---|---|
+${census("istrati/1832.json")}
 
 ## 21 February 1956
 
