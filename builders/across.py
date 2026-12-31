@@ -27,6 +27,8 @@ ACROSS = {  # place: (its neighbour, the neighbour's name, why)
     "siruta:146682": ("siruta:38205", "Pârâu Negru", "the map of 1904 has it in Romania, not in Bukovina"),
     "siruta:148952": ("rohgis:006437", "Meningeni", "the map of 1904 has it in Romania, not in Bukovina"),
     "siruta:150659": ("siruta:151237", "Vulturești", "the map of 1904 has it in Romania, not in Bukovina"),
+    "siruta:147474": ("siruta:147492", "Podeni", "the census of 1941 calls it Bunești-Bucovina; the other Bunești, on the Romanian side, is Șes today"),
+    "siruta:147508": ("siruta:147517", "Uncești", "it is Bunești of the Romanian side: the map of 1904 and the census of 1832 have it in Moldavia, not in Bukovina"),
     "siruta:151200": ("siruta:151237", "Vulturești", "the map of 1904 has it in Romania, not in Bukovina"),
     "siruta:121377": ("siruta:121359", "Bicazu Ardelean", "the descriptions of 1839 and the census of 1850 have it in the seat of Csík, with Bicazu Ardelean"),
     "siruta:86160": ("siruta:86142", "Tulgheș", "Suciu's dictionary of the places of Transylvania has it as a hamlet of Tulgheș"),

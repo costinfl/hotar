@@ -44,3 +44,16 @@ test("every place has one parent and is in Moldavia in every source; it is in no
 test("parts of one place are named in the note", () => {
   assert.ok(file.claims.some((c) => c.note === "Part of it: the census lists Brăieștii Emandioaiei and Brăieștii Cavacului."));
 });
+
+test("places matched by hand: another name by the dictionary, and Bunești on the Moldavian side of the border with Bukovina", () => {
+  const links = read("links.json"), file = read("istrati/1832.json"), note = (id) => file.claims.find((c) => c.child.includes(id))?.note;
+  assert.equal(links.moved.find((m) => m[0] === "h:sat-lazarenii-ocol-copoul-iasi-moldova")?.[1], "siruta:97125");
+  assert.match(note("siruta:97125"), /^The census lists Lăzărenii: another name of it/);
+  assert.equal(links.absorbed.find((m) => m[0] === "h:sat-brandestii-tautului-ocol-campul-botosani-moldova")?.[1], "siruta:39079");
+  assert.ok(links.same.some(([a, b]) => a === "siruta:147508" && b === "rohgis:006864") && !links.same.some(([a, b]) => a === "siruta:147474" && b === "rohgis:006864"));
+  const state = (id, day) => unitsOn(all, id, day).state.map((u) => u.id);
+  for (const day of ["1881-03-26", "1900-07-01", "1913-01-01"]) {
+    assert.deepEqual(state("siruta:147508", day), ["h:regatul-romaniei"], day);
+    assert.deepEqual(state("siruta:147474", day), ["h:austro-ungaria"], day);
+  }
+});

@@ -87,7 +87,8 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] 273 of the 801 villages of 1831 that had no match: by hand, with two dictionaries of 1892–1902 ([docs/sources-1831.md](docs/sources-1831.md))
 - [ ] The other 529 (one older match was taken back): only with a new source, in `builders/tables/catagrafie_1831.csv`
 - [x] 1832, Moldavia: ținut and ocol from the fiscal census ([docs/sources-1832.md](docs/sources-1832.md))
-- [ ] Next: the 312 places of 1832 without a match: by hand, in `builders/tables/catagrafie_1832.csv`
+- [x] 69 of the 312 places of 1832 that had no match, and 8 of 1820: by hand, with the dictionary of 1898–1902 ([docs/sources-1832.md](docs/sources-1832.md))
+- [ ] The other 243: only with a new source, in `builders/tables/catagrafie_1832.csv`
 - [x] 1820, Moldavia: ținut and ocol from the census of that year, without Tecuci, Covurlui and Tutova ([docs/sources-1820.md](docs/sources-1820.md))
 - [ ] The places of 1820 without a match: by hand, in `builders/tables/catagrafie_1820.csv`
 - [x] About 1907: the communes of Transylvania, Banat, Crișana and Maramureș with Romanian inhabitants ([docs/sources-1907.md](docs/sources-1907.md))
@@ -103,7 +104,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] 1931, the rest of Romania: misprints, and villages renamed or merged later ([docs/sources-1930.md](docs/sources-1930.md))
 - [x] 1931: suburbs that joined a town, and Transylvania with Suciu's dictionary ([docs/sources-1930.md](docs/sources-1930.md))
 - [x] Large cities: Bucharest's municipality, towns shown as towns, their names on the map, old suburbs linked to their town
-- [ ] The 588 places of 1931 not found today (45 of them deserted, 140 merged, mostly into another commune; every county has had a second reading): by hand, in `builders/tables/communes_1931.csv`
+- [ ] Next: the 588 places of 1931 not found today (45 of them deserted, 140 merged, mostly into another commune; every county has had a second reading): by hand, in `builders/tables/communes_1931.csv`
 - [x] The villages of 1956 renamed in 1964 or merged in 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] 1956: Transylvania, Banat, Crișana and Maramureș with Suciu's dictionary ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] Communes, towns and counties of 20 December 1968 and 27 July 1981 ([docs/sources-1940-today.md](docs/sources-1940-today.md))

@@ -83,6 +83,9 @@ def period(e):
     return a, b
 
 
+ACROSS = {"rohgis:006864": ("Bunești (today Șes)", "Uncești")}      # on the map of 1904, in Romania; the drawn border runs just past its point
+
+
 def build(out, settlements):
     found = load()
     entities, spans = {}, defaultdict(list)
@@ -120,6 +123,10 @@ def build(out, settlements):
     a, b = period(found[ROMANIA])
     claims = [{"child": [r["id"] for r in within], "parent": "h:regatul-romaniei", "from": a, "to": b, "fromAsWritten": FROM[ROMANIA][1], "toAttested": True, "src": ["ohm"],
                "note": "The settlement's point is inside the border drawn by the source. " + FROM[ROMANIA][2]}]
+    for place, (name, neighbour) in ACROSS.items():
+        if place in ids: raise SystemExit(f"{place} {name} is inside the border now: take it out of ACROSS")
+        claims.append({**claims[0], "child": [place], "note": f"The settlement's point falls just across the border drawn by the source; it counts as {neighbour}, on the right side: the map of 1904 has it in Romania. {FROM[ROMANIA][2]}"})
+        ids.add(place)
     head = {"format": 1, "sources": {"ohm": SOURCE}}
     size = write(out / "ohm/states.json", head, entities=list(entities.values()), claims=claims)
     size += write(out / "ohm/borders.json", head, lines=borders)

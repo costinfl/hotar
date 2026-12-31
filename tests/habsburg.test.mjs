@@ -48,5 +48,5 @@ test("where both sources have the county in 1830, they agree for 97% of the plac
 
 test("no place of the Old Kingdom commune list is in Austria-Hungary", () => {
   const old = new Set(read("rohgis/1904.json").claims.filter((c) => c.parent.startsWith("rohgis:c")).flatMap((c) => c.child).map((id) => all.alias.get(id) ?? id));
-  assert.deepEqual(places.filter((id) => old.has(id)), ["siruta:147474"]);       // Bunești: OpenHistoricalMap draws the border east of it
+  assert.deepEqual(places.filter((id) => old.has(id)), []);
 });

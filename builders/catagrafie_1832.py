@@ -54,7 +54,9 @@ def build(out, year=1832, folder="istrati", day=DAY, source=SOURCE, others=()):
                 if name not in [n["name"] for n in old]: old.append({"name": name, "lang": "ro"})
             if len(several) > 1: note = f"Part of it: the census lists {', '.join(several[:-1])} and {several[-1]}."
             elif len(here[place]) > 1: note = f"Part of it: the census lists {name} {len(here[place])} times."
-            elif r["match"] in ("part", "longer name", "without its kind"): note = f"The census lists {name}."
+            elif r["match"] in ("part", "longer name", "without its kind", "other name"): note = f"The census lists {name}."
+            elif r["match"] == "dictionary": note = f"The census lists {name}: another name of it, or of a part of it, by a dictionary of 1898–1902."
+            elif r["match"] == "nearest": note = "Matched by name; another place of this name is not much farther away."
         up[parent, note].add(place)
     claims = [{"child": sorted(kids), "parent": p, **day, **({"note": note} if note else {})} for (p, note), kids in up.items()]
     size = write(out / f"{folder}/{year}.json", {"format": 1, "sources": {day["src"][0]: source}}, entities=[entities[i] for i in sorted(entities)], claims=claims)

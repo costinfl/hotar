@@ -36,16 +36,18 @@ First with the list of 1832: the same name in the same ținut is the same place.
 | `match` | Places | Meaning |
 |---|---|---|
 | name | 995 | the same name, with or without the article |
-| spelling | 134 | a spelling of the time (Bilieștii, Biliești; Târzâia, Tîrzia) |
-| part | 31 | a part named after its owner or its place: Pleșăștii Hermeziului and Pleșăștii Sineascăi are Pleșești |
-| without its kind | 23 | Slobozia Bou, Bou; Târgușorul Moinești, Moinești |
-| longer name | 4 | Cornii Unguri; Teșcurenii lui Timuș |
-| 1832 | 85 | `today` is a place that only the census of 1832 has, in the same ocol, so both lists show one place |
-| several | 5 | no `today`: which of several places is not clear |
+| spelling | 143 | a spelling of the time (Bilieștii, Biliești; Târzâia, Tîrzia) |
+| part | 37 | a part named after its owner or its place: Pleșăștii Hermeziului and Pleșăștii Sineascăi are Pleșești |
+| without its kind | 25 | Slobozia Bou, Bou; Târgușorul Moinești, Moinești |
+| longer name | 8 | Cornii Unguri; Teșcurenii lui Timuș |
+| dictionary | 6 | another name, by the dictionary of 1898–1902, as for 1832 |
+| other name | 1 | Bunești, today Șes |
+| 1832 | 65 | `today` is a place that only the census of 1832 has, in the same ocol, so both lists show one place |
+| several | 3 | no `today`: which of several places is not clear |
 | taken | 9 | no `today`: another village of the census is that place |
 | far | 4 | no `today`: the only place of this name is too far away |
 | other state | 2 | no `today`: Novosulița of Herța, and Zagarancea; the places of these names lie across the Prut |
-| (empty) | 81 | no `today`: not found |
+| (empty) | 75 | no `today`: not found |
 
 Of the places of today or of 1904 that both censuses have, about 1100 were in the same ocol in 1820 and in 1832, and 13 were not: for example Orțăști went
 from Neamț to Suceava, and Iacobeni from Hârlău to Iași. **The matches have not been checked one by one.**
