@@ -8,7 +8,9 @@ from the scan (the method is in docs/sources-1831.md) into builders/tables/catag
 - village: as printed, in today's letters (ș, ț); a row with two villages is two rows with one number, if one of them was found;
 - today: the same place in the other files: a village today, or a settlement of 1904;
 - match: how it was found: name; spelling (Vârbicioara, Verbicioara); nearest (two places of the name are near, this one is nearer);
-  part (Murta de Jos and Murta de Sus are Murta); longer name; without its kind (Cătunul Surlari, Surlari).
+  part (Murta de Jos and Murta de Sus are Murta); longer name; without its kind (Cătunul Surlari, Surlari); dictionary (a dictionary of
+  1892–1902 says that it is another name of the place); joined (a dictionary says that it has become a part of the place); owner (the
+  census adds the owner: Cațichea Mitropoliei, Cațichea).
   Without `today`: several (which one is not clear), far (the only place of the name is too far away), taken (another row is that
   place), other state (the only place of the name was in Moldavia or Dobrogea), or empty: not found.
 
@@ -65,7 +67,9 @@ def build(out):
                 if name not in [n["name"] for n in old]: old.append({"name": name, "lang": "ro"})
             if len(several) > 1: note = f"Part of it: the census lists {', '.join(several[:-1])} and {several[-1]}."
             elif len(here[place]) > 1: note = f"Part of it: the census lists {name} {len(here[place])} times."
-            elif r["match"] in ("part", "longer name", "without its kind"): note = f"The census lists {name}."
+            elif r["match"] in ("part", "longer name", "without its kind", "owner"): note = f"The census lists {name}."
+            elif r["match"] == "dictionary": note = f"The census lists {name}: another name of it, by a dictionary of 1892–1902."
+            elif r["match"] == "joined": note = f"The census lists {name}, which later became a part of it, by a dictionary of 1892–1902."
             elif r["match"] == "nearest": note = "Matched by name; another place of this name is not much farther away."
         up[district, note].add(place)
     claims = [{"child": sorted(kids), "parent": p, **DAY, **({"note": note} if note else {})} for (p, note), kids in up.items()]

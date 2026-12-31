@@ -35,20 +35,35 @@ By name, among the villages of today and the settlements of 1904, at a plausible
 
 | `match` | Villages | Meaning |
 |---|---|---|
-| name | 2129 | the same name |
-| spelling | 422 | a spelling of the time (Vârbicioara, Verbicioara) or an ending (Calafatu, Calafat) |
-| part | 191 | a half or a repeated name: Murta de Jos and Murta de Sus are Murta |
-| nearest | 61 | two places of this name are near, this one is nearer |
-| without its kind | 14 | Cătunul Surlari, Surlari |
-| longer name | 10 | Galicea, Galicea Mare |
-| several | 64 | no `today`: which of several places is not clear |
-| far | 40 | no `today`: the only place of this name is too far away |
+| name | 2131 | the same name |
+| spelling | 518 | a spelling of the time (Vârbicioara, Verbicioara) or an ending (Calafatu, Calafat) |
+| part | 296 | a half or a repeated name: Murta de Jos and Murta de Sus are Murta |
+| nearest | 69 | two places of this name are near, this one is nearer |
+| dictionary | 24 | another name of the place, by one of the two dictionaries below (Căciulații Banului, Pașcani) |
+| without its kind | 21 | Cătunul Surlari, Surlari |
+| longer name | 35 | Galicea, Galicea Mare; or the census adds a word (Oltenii de Știubei, Olteni) |
+| joined | 2 | later a part of the place, by a dictionary (Giurești, Coșereni) |
+| owner | 2 | the census adds the owner (Cațichea Mitropoliei, Cațichea) |
+| other name | 1 | another name that the other files give |
+| several | 46 | no `today`: which of several places is not clear |
+| far | 28 | no `today`: the only place of this name is too far away |
 | other state | 3 | no `today`: the only place of this name was in Moldavia or Dobrogea |
-| taken | 35 | no `today`: another village of the census is that place |
-| (empty) | 659 | no `today`: not found |
+| taken | 20 | no `today`: another village of the census is that place |
+| (empty) | 432 | no `today`: not found |
 
 The matches were checked against the counties of 1904: nearly all are in the same county or in one that is known to have taken over that
 part. A random sample of 40 was looked through and none looked wrong. **They have not been checked one by one.**
+
+On 2026-12-31 the 801 villages that had no match were gone through one by one (by Claude, not by a person) and 273 got one. For each, the
+places with a like name were compared by their distance to the villages of the same plasă and to those with the nearest numbers, and looked
+up in two dictionaries, which give old names, joined villages and owners:
+
+- *Marele dicționar geografic al României*, 1898–1902, the dictionary that Hotar already uses;
+- C. Alessandrescu, *Dicționar geografic al județului Ilfov*, 1892 ([scan](https://archive.org/details/dictionar-geografic-al-judetului-ilfov)).
+
+A village that the census divides by owner (Orăștii Clucerului, Orăștii Lămotescului) is a part of the one that is known. A doubtful place stays a gap,
+and so does one that would put a place in two plăși. Two older matches were corrected: Butimanul of Dâmbovița is the settlement of that county in 1904, not the one in
+Ilfov, and Albești in plasa Râfovului is a gap, because Albeștii de Mur is another row.
 
 Hamlets named after another village (*Adunații ot X*, *Osebiții ot X*, *Sârbii ot X*: people from X, or gathered at it) are not matched to X.
 Most of the villages without a match are such hamlets, or estates' villages in Ilfov, Râmnicu Sărat and Brăila that moved, merged or

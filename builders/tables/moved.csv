@@ -2016,3 +2016,276 @@ h:sat-rachisul-roman-kozseg-rachisul-roman-torda-aranyos,siruta:59390,same,by ha
 h:sat-carcedea-kozseg-carcedea-torda-aranyos,siruta:58785,same,by hand
 h:sat-sacal-kozseg-sacal-torda-aranyos,siruta:120398,same,by hand
 h:sat-ticud-kozseg-ticud-torda-aranyos,siruta:119983,same,by hand
+h:sat-valea-lui-marco-plasa-dumbrava-de-sus-mehedinti,siruta:111667,same,by hand
+h:sat-busul-plasa-dumbrava-de-sus-mehedinti,siruta:72846,same,by hand
+h:sat-salistea-pavat-plasa-dumbrava-de-sus-mehedinti,siruta:113812,same,by hand
+h:sat-sacu-plasa-dumbrava-de-sus-mehedinti,siruta:74180,same,by hand
+h:sat-paia-plasa-dumbrava-de-jos-mehedinti,siruta:70977,absorbed,part
+h:sat-poroina-erghevitii-plasa-ocolul-de-jos-mehedinti,siruta:109899,same,by hand
+h:sat-ghelmejoaia-plasa-ocolul-de-jos-mehedinti,siruta:113313,same,by hand
+h:sat-garnita-cotofeanului-plasa-ocolul-de-jos-mehedinti,siruta:113322,absorbed,part
+h:sat-garnita-ghelmegioii-plasa-ocolul-de-jos-mehedinti,siruta:113322,absorbed,part
+h:sat-garbovatu-plasa-motrului-mehedinti,siruta:111337,same,by hand
+h:sat-silistea-tarnita-plasa-baia-mehedinti,rohgis:005843,same,by hand
+h:sat-calcestii-de-jos-plasa-baia-mehedinti,siruta:80463,absorbed,part
+h:sat-brebinarii-plasa-baia-mehedinti,siruta:111694,absorbed,part
+h:sat-stroiesti-plasa-baia-mehedinti,siruta:111765,same,by hand
+h:sat-baia-plasa-baia-mehedinti,siruta:109933,same,by hand
+h:sat-presna-plasa-closani-mehedinti,siruta:110517,same,by hand
+h:sat-ursatai-plasa-jiului-de-sus-gorj,rohgis:005736,same,by hand
+h:sat-corbeni-plasa-jiului-de-sus-gorj,siruta:77830,same,by hand
+h:sat-izvoarele-plasa-jiului-de-jos-gorj,siruta:81335,same,by hand
+h:sat-pesciana-de-sus-plasa-jiului-de-jos-gorj,siruta:79040,same,by hand
+h:sat-pesciana-de-jos-plasa-jiului-de-jos-gorj,siruta:80310,same,by hand
+h:sat-petrestii-birnici-plasa-jiului-de-jos-gorj,rohgis:005764,absorbed,part
+h:sat-petrestii-mosneni-plasa-jiului-de-jos-gorj,rohgis:005764,absorbed,part
+h:sat-jupanestii-cu-mahalaua-bozieni-plasa-gilortului-de-jos-gorj,siruta:80622,same,by hand
+h:sat-purcelenii-cu-mah-bobu-plasa-gilortului-de-sus-gorj,siruta:78347,same,by hand
+h:sat-balacestii-de-sus-si-bilutestii-plasa-tismanii-de-sus-gorj,rohgis:005835,absorbed,part
+h:sat-ciaurul-plasa-tismanii-de-sus-gorj,siruta:77938,same,by hand
+h:sat-cocimanesti-plasa-tismanii-de-jos-gorj,siruta:82065,same,by hand
+h:sat-balta-plasa-valcanului-gorj,siruta:81594,same,by hand
+h:sat-barlesti-plasa-novaci-gorj,rohgis:005404,same,by hand
+h:sat-bumbesti-plasa-novaci-gorj,siruta:79317,same,by hand
+h:sat-tereuja-plasa-oltetului-de-sus-valcea,rohgis:005618,same,by hand
+h:sat-mahalaua-horezu-plasa-horezului-valcea,siruta:168050,same,by hand
+h:sat-pausesti-plasa-ramnic-valcea,siruta:172091,same,by hand
+h:sat-salcuta-plasa-jiului-de-sus-dolj,siruta:74037,same,by hand
+h:sat-magaretu-plasa-jiului-de-jos-dolj,siruta:70165,absorbed,merged into it
+h:sat-ciulnita-plasa-jiului-de-jos-dolj,siruta:73077,same,by hand
+h:sat-horezu-plasa-jiului-de-jos-dolj,siruta:74607,same,by hand
+h:sat-giormanu-de-jos-plasa-dumbravii-de-sus-dolj,siruta:71215,absorbed,part
+h:sat-giormanu-de-sus-plasa-dumbravii-de-sus-dolj,siruta:71215,absorbed,part
+h:sat-seaca-de-jos-plasa-baltii-de-sus-dolj,siruta:74117,absorbed,part
+h:sat-seaca-de-sus-plasa-baltii-de-sus-dolj,siruta:74117,absorbed,part
+h:sat-coveilu-de-jos-plasa-baltii-de-sus-dolj,siruta:70557,absorbed,part
+h:sat-cioroiasu-plasa-amarazii-de-jos-dolj,siruta:70218,same,by hand
+h:sat-cotofenii-de-mijloc-plasa-amarazii-de-jos-dolj,siruta:70600,absorbed,part
+h:sat-mahalaua-odoleni-plasa-amarazii-de-sus-dolj,siruta:73175,same,by hand
+h:sat-sipotele-de-jos-plasa-gilortului-dolj,siruta:82608,absorbed,part
+h:sat-silistea-corabia-plasa-baltii-de-jos-romanati,siruta:125551,same,by hand
+h:sat-catunu-piatra-plasa-oltului-de-sus-romanati,siruta:128169,absorbed,part
+h:sat-catunul-plesoiu-plasa-oltului-de-sus-romanati,siruta:128230,absorbed,part
+h:sat-farcasul-de-mijloc-plasa-oltului-de-jos-romanati,siruta:127028,absorbed,part
+h:sat-catunu-preajba-plasa-oltului-de-jos-romanati,rohgis:004289,same,by hand
+h:sat-silistea-langa-plasa-oltetului-de-sus-romanati,siruta:73656,same,by hand
+h:sat-oboga-de-sus-si-de-jos-plasa-oltetului-de-sus-romanati,siruta:127821,same,by hand
+h:sat-balosul-plasa-oltetului-de-sus-romanati,siruta:125427,absorbed,part
+h:sat-balosul-plasa-oltetului-de-sus-romanati-2,siruta:125427,absorbed,part
+h:sat-balosul-plasa-oltetului-de-sus-romanati-3,siruta:125427,absorbed,part
+h:sat-balosul-plasa-oltetului-de-sus-romanati-4,siruta:125427,absorbed,part
+h:sat-balosul-plasa-oltetului-de-sus-romanati-5,siruta:125427,absorbed,part
+h:sat-balosul-plasa-oltetului-de-sus-romanati-6,siruta:125427,absorbed,part
+h:sat-balosul-plasa-oltetului-de-sus-romanati-7,siruta:125427,absorbed,part
+h:sat-balosul-plasa-oltetului-de-sus-romanati-8,siruta:125427,absorbed,part
+h:sat-balosul-plasa-oltetului-de-sus-romanati-9,siruta:125427,absorbed,part
+h:sat-balosul-plasa-oltetului-de-sus-romanati-10,siruta:125427,absorbed,part
+h:sat-cioroiul-plasa-oltetului-de-jos-romanati,siruta:127000,same,by hand
+h:sat-rumana-plasa-tesluiului-romanati,rohgis:004311,same,by hand
+h:sat-silistea-boanta-plasa-tesluiului-romanati,rohgis:004307,same,by hand
+h:sat-silistea-loloesti-plasa-tesluiului-romanati,rohgis:004404,same,by hand
+h:sat-silistea-stramba-plasa-tesluiului-romanati,siruta:74448,same,by hand
+h:sat-leul-plasa-tesluiului-romanati,siruta:72935,same,by hand
+h:sat-ghizdavestii-de-sus-si-de-jos-plasa-campului-romanati,siruta:71652,same,by hand
+h:sat-tiia-plasa-marginii-olt,siruta:129479,same,by hand
+h:sat-plopi-plasa-marginii-olt,siruta:153632,absorbed,part
+h:sat-slavitesti-plasa-marginii-olt,siruta:153632,absorbed,part
+h:sat-teiusu-plasa-plapcii-olt,siruta:128855,same,by hand
+h:sat-costandinestii-de-sus-plasa-plapcii-olt,siruta:128766,absorbed,part
+h:sat-costandinestii-de-jos-plasa-plapcii-olt,siruta:128766,absorbed,part
+h:sat-valeni-plasa-serbanesti-olt,siruta:129772,same,by hand
+h:sat-izvoarale-de-jos-plasa-serbanesti-olt,siruta:127395,absorbed,part
+h:sat-tiutiulesti-plasa-serbanesti-olt,siruta:127723,same,by hand
+h:sat-crampoaia-plasa-serbanesti-olt,siruta:126415,same,by hand
+h:sat-izvoarale-de-sus-plasa-serbanesti-olt,siruta:127395,absorbed,part
+h:sat-fiscalia-plasa-oltului-de-jos-olt,rohgis:004071,absorbed,part
+h:sat-uriia-plasa-oltului-de-jos-olt,siruta:129086,same,by hand
+h:sat-galesesti-plasa-pitestilor-arges,siruta:14897,same,by hand
+h:sat-badenii-danicei-plasa-oltului-de-jos-arges,siruta:169422,same,by hand
+h:sat-corbii-plasa-cremenarilor-arges,siruta:171655,same,by hand
+h:sat-razletu-govorii-plasa-sapata-arges,siruta:19533,same,by hand
+h:sat-uda-de-jos-plasa-sapata-arges,siruta:19409,absorbed,part
+h:sat-richitelile-de-jos-plasa-sapata-arges,siruta:15661,same,by hand
+h:sat-richitelile-de-sus-plasa-sapata-arges,siruta:15732,same,by hand
+h:sat-uda-de-sus-plasa-sapata-arges,siruta:19409,absorbed,part
+h:sat-cocul-plasa-sapata-arges,siruta:15689,same,by hand
+h:sat-ceparii-urluesti-plasa-topologului-arges,siruta:15377,absorbed,part
+h:sat-suici-carpinis-plasa-topologului-arges,siruta:19150,absorbed,part
+h:sat-valea-iasilor-plasa-argesului-arges,siruta:19702,same,by hand
+h:sat-bratasesti-plasa-argesului-arges,siruta:13846,same,by hand
+h:sat-ciulnita-mica-plasa-carcinovului-muscel,siruta:16828,absorbed,part
+h:sat-draghiciul-plasa-bratia-bughea-muscel,siruta:17272,same,by hand
+h:sat-dieconesti-plai-dambovitei-muscel,rohgis:003110,same,by hand
+h:sat-albesti-plai-nucsoarei-muscel,siruta:13917,same,by hand
+h:sat-gura-valcanii-plasa-dealului-de-sus-dambovita,siruta:66027,same,by hand
+h:sat-ulmii-curii-plasa-vacarestilor-dambovita,siruta:65510,absorbed,part
+h:sat-carpenisu-de-jos-plasa-bolintinului-dambovita,siruta:103103,absorbed,part
+h:sat-slobozia-moara-brailoiului-plasa-bolintinului-dambovita,siruta:105151,absorbed,part
+h:sat-poiana-lunga-de-jos-plasa-bolintinului-dambovita,rohgis:002476,absorbed,part
+h:sat-poiana-lunga-de-sus-plasa-bolintinului-dambovita,siruta:68440,absorbed,part
+h:sat-gemenile-plasa-dambovita-dambovita,siruta:69544,same,by hand
+h:sat-finta-plasa-ialomita-dambovita,siruta:67489,same,by hand
+h:sat-valcana-de-jos-plai-dambovita-dambovita,siruta:69624,same,by hand
+h:sat-catunul-cocosai-plasa-campului-prahova,rohgis:001039,same,by hand
+h:sat-slobozia-bratasanca-plasa-filipestilor-prahova,rohgis:001138,absorbed,part
+h:sat-catunul-dupa-mosia-ghighiu-plasa-rafovului-prahova,siruta:130570,same,by hand
+h:sat-stancestii-de-jos-plasa-tarsor-prahova,siruta:130918,absorbed,part
+h:sat-crangu-strejnic-plasa-tarsor-prahova,siruta:130909,same,by hand
+h:sat-tarsor-plasa-tarsor-prahova,siruta:130927,same,by hand
+h:sat-cocorastii-de-grinda-plasa-tarsor-prahova,siruta:134256,same,by hand
+h:sat-albestii-de-mur-plasa-campului-sacuieni,siruta:131951,same,by hand
+h:sat-vespesti-plasa-tohani-sacuieni,siruta:45664,same,by hand
+h:sat-pietroasa-cu-doua-catune-plasa-tohani-sacuieni,siruta:48496,absorbed,part
+h:sat-malu-rosu-cu-doua-catune-ce-se-numesc-rotari-si-suditi-plasa-tohani-sacuieni,siruta:132547,same,by hand
+h:sat-istrita-de-sus-plasa-tohani-sacuieni,siruta:49180,absorbed,part
+h:sat-gornetul-plasa-cricov-sacuieni,siruta:133624,same,by hand
+h:sat-valea-orlii-plasa-podgoriei-sacuieni,siruta:130838,same,by hand
+h:sat-bucovul-ce-sa-numeste-adunati-plasa-podgoriei-sacuieni,siruta:130794,same,by hand
+h:sat-oltenii-de-stiubei-plai-teleajenului-sacuieni,siruta:135752,same,by hand
+h:sat-livadea-haimanalele-plai-teleajenului-sacuieni,siruta:136161,same,by hand
+h:sat-tiparestii-risipiti-plai-teleajenului-sacuieni,siruta:132743,absorbed,part
+h:sat-poiana-de-varbilau-plai-teleajenului-sacuieni,siruta:136189,same,by hand
+h:sat-strambenii-barcanescului-plai-teleajenului-sacuieni,siruta:132002,absorbed,part
+h:sat-catunu-muscelul-plai-despre-buzau-sacuieni,siruta:46475,absorbed,part
+h:sat-caraimanesti-plai-despre-buzau-sacuieni,siruta:46475,absorbed,part
+h:sat-catunu-alunisului-plai-despre-buzau-sacuieni,siruta:46457,same,by hand
+h:sat-valea-anii-pamanteni-plai-despre-buzau-sacuieni,siruta:135388,absorbed,part
+h:sat-valea-anii-ungureni-plai-despre-buzau-sacuieni,siruta:135388,absorbed,part
+h:sat-patarlagile-de-sus-plai-despre-buzau-sacuieni,siruta:48334,absorbed,part
+h:sat-valea-muscelului-plai-despre-buzau-sacuieni,siruta:48414,same,by hand
+h:sat-valea-viii-ungureni-plai-despre-buzau-sacuieni,siruta:48478,absorbed,part
+h:sat-valea-viii-pamanteni-plai-despre-buzau-sacuieni,siruta:48478,absorbed,part
+h:sat-basca-rusile-plai-despre-buzau-sacuieni,siruta:47934,same,by hand
+h:sat-laposu-vechiu-plai-despre-buzau-sacuieni,siruta:133928,same,by hand
+h:sat-gura-darii-de-sus-plasa-saratii-buzau,siruta:49947,same,by hand
+h:sat-gura-darii-de-jos-plasa-saratii-buzau,siruta:49901,same,by hand
+h:sat-scheii-plasa-slanic-buzau,rohgis:000732,same,by hand
+h:sat-zarnestii-ot-slanic-plasa-de-peste-buzau-buzau,siruta:46091,same,by hand
+h:sat-zarnestii-de-calnau-plasa-de-peste-buzau-buzau,siruta:50460,same,by hand
+h:sat-maracinenii-mehedinti-plasa-de-peste-buzau-buzau,siruta:47382,absorbed,part
+h:sat-slobozia-codresti-plasa-mijlocului-ramnicu-sarat,siruta:175616,absorbed,part
+h:sat-slobozia-babenilor-plasa-ramnicului-de-sus-ramnicu-sarat,siruta:49787,absorbed,part
+h:sat-carstienesti-plasa-ramnicului-de-sus-ramnicu-sarat,rohgis:000051,same,by hand
+h:sat-slobozia-costieni-plasa-ramnicului-de-jos-ramnicu-sarat,siruta:50497,absorbed,part
+h:sat-gherghiasa-plasa-ramnicului-de-jos-ramnicu-sarat,siruta:46849,same,by hand
+h:sat-slobozia-dudescu-de-straini-plasa-baltii-ramnicu-sarat,siruta:44550,same,by hand
+h:sat-slobozia-caragica-de-straini-plasa-baltii-ramnicu-sarat,rohgis:000296,same,by hand
+h:sat-slobozia-lacul-rizii-de-straini-plasa-baltii-ramnicu-sarat,siruta:43439,same,by hand
+h:sat-slobozia-bandoiu-de-straini-plasa-baltii-ramnicu-sarat,siruta:43518,same,by hand
+h:sat-vadul-seicii-plasa-baltii-ramnicu-sarat,siruta:44097,same,by hand
+h:sat-slobozia-coltei-de-straini-plasa-baltii-ramnicu-sarat,siruta:43830,same,by hand
+h:sat-slobozia-chichinetu-de-straini-plasa-baltii-ramnicu-sarat,siruta:43000,same,by hand
+h:sat-chioibasestii-de-straini-plasa-baltii-ramnicu-sarat,siruta:42986,same,by hand
+h:sat-slobozia-maxineni-plasa-maxineni-ramnicu-sarat,siruta:43572,absorbed,part
+h:sat-cotul-lung-plasa-maxineni-ramnicu-sarat,siruta:44015,same,by hand
+h:sat-paraschiveni-plasa-belciugata-ramnicu-sarat,siruta:176766,absorbed,part
+h:sat-slobozia-lamotesti-plasa-belciugata-ramnicu-sarat,siruta:176775,absorbed,part
+h:sat-cotu-jirlau-plasa-gradistea-ramnicu-sarat,siruta:43475,same,by hand
+h:sat-colacul-de-piatra-plasa-gradistea-ramnicu-sarat,siruta:44970,same,by hand
+h:sat-slobozia-dediulesti-plasa-gradistea-ramnicu-sarat,siruta:43643,same,by hand
+h:sat-odobeasca-plasa-muntele-ramnicu-sarat,rohgis:000121,same,by hand
+h:sat-gura-oreavului-plasa-muntele-ramnicu-sarat,siruta:176329,same,by hand
+h:sat-slobozia-tamboesti-plasa-ramna-ramnicu-sarat,siruta:178055,absorbed,part
+h:sat-targu-candesti-plasa-ramna-ramnicu-sarat,siruta:175965,absorbed,part
+h:sat-slobozia-ot-panticesti-plasa-milcovului-ramnicu-sarat,siruta:174806,absorbed,part
+h:sat-mutii-plasa-targului-teleorman,siruta:152859,same,by hand
+h:sat-afumati-ot-tigania-plasa-targului-teleorman,siruta:152403,same,by hand
+h:sat-fantanelile-plasa-marginii-de-sus-teleorman,siruta:154488,same,by hand
+h:sat-slobozia-cervenia-de-sus-plasa-marginii-de-jos-teleorman,siruta:152519,absorbed,part
+h:sat-slobozia-cervenia-de-jos-plasa-marginii-de-jos-teleorman,siruta:152519,absorbed,part
+h:sat-silistea-plasa-mijlocului-de-sus-teleorman,siruta:154291,same,by hand
+h:sat-capul-luncii-plasa-mijlocului-de-jos-teleorman,siruta:153455,same,by hand
+h:sat-oarjale-plasa-teleormanului-de-sus-teleorman,siruta:17833,same,by hand
+h:sat-podul-de-brosteni-plasa-teleormanului-de-sus-teleorman,siruta:13711,same,by hand
+h:sat-cornatelul-plasa-teleormanului-de-mijloc-teleorman,siruta:14986,same,by hand
+h:sat-umele-plasa-teleormanului-de-mijloc-teleorman,siruta:19613,same,by hand
+h:sat-raiosii-plasa-teleorman-teleorman,rohgis:002978,same,by hand
+h:sat-blejasti-plasa-izvorului-vlasca,siruta:152092,same,by hand
+h:sat-ciocanu-domnesc-plasa-ograzeni-vlasca,rohgis:002041,absorbed,part
+h:sat-ciocanu-canelii-plasa-ograzeni-vlasca,rohgis:002041,absorbed,part
+h:sat-gastestii-rumani-plasa-ograzeni-vlasca,rohgis:002699,same,by hand
+h:sat-catunu-din-malu-spart-plasa-ograzeni-vlasca,siruta:101225,absorbed,part
+h:sat-crevedia-plasa-ograzeni-vlasca,siruta:102357,same,by hand
+h:sat-tufa-plasa-baltii-vlasca,siruta:104145,same,by hand
+h:sat-malu-de-jos-plasa-marginii-vlasca,siruta:105927,absorbed,part
+h:sat-malu-de-sus-plasa-marginii-vlasca,siruta:105927,absorbed,part
+h:sat-bolintinul-sf-spiridon-plasa-sabarul-de-sus-ilfov,rohgis:001998,same,by hand
+h:sat-bolintinul-cotrocenilor-plasa-sabarul-de-sus-ilfov,rohgis:001987,same,by hand
+h:sat-poenarii-lui-enuta-plasa-sabarul-de-sus-ilfov,siruta:105696,same,by hand
+h:sat-tantava-dvornecului-plasa-sabarul-de-sus-ilfov,siruta:103425,absorbed,part
+h:sat-ornestii-lamotescului-plasa-sabarul-de-sus-ilfov,rohgis:001997,absorbed,part
+h:sat-ornestii-lui-enuta-plasa-sabarul-de-sus-ilfov,rohgis:001997,absorbed,part
+h:sat-ornestii-mosteni-plasa-sabarul-de-sus-ilfov,rohgis:001997,absorbed,part
+h:sat-buda-clucerului-plasa-sabarul-de-sus-ilfov,siruta:102231,absorbed,part
+h:sat-darastii-mitropoliei-plasa-sabarul-de-sus-ilfov,siruta:102534,absorbed,part
+h:sat-darastii-filipescului-plasa-sabarul-de-sus-ilfov,siruta:102534,absorbed,part
+h:sat-darastii-lui-asan-plasa-sabarul-de-sus-ilfov,siruta:102534,absorbed,part
+h:sat-ciorogarla-lui-varlaam-si-samurcasesti-plasa-sabarul-de-sus-ilfov,siruta:101966,same,by hand
+h:sat-catichea-mitropoliei-plasa-sabarul-de-sus-ilfov,rohgis:002007,same,by hand
+h:sat-santestii-vistierului-andronache-vascu-plasa-sabarul-de-jos-ilfov,siruta:105963,absorbed,part
+h:sat-santestii-balaceanului-plasa-sabarul-de-jos-ilfov,siruta:105963,absorbed,part
+h:sat-copacenii-lui-varlam-plasa-sabarul-de-jos-ilfov,siruta:100825,same,by hand
+h:sat-inghimpati-plasa-sabarul-de-jos-ilfov,rohgis:001904,same,by hand
+h:sat-obedenii-dobreni-plasa-sabarul-de-jos-ilfov,rohgis:001933,absorbed,part
+h:sat-giulesti-plasa-sabarul-de-jos-ilfov,siruta:102561,absorbed,part
+h:sat-orastii-clucerului-plasa-sabarul-de-jos-ilfov,siruta:102963,absorbed,part
+h:sat-orastii-stolnicesii-plasa-sabarul-de-jos-ilfov,siruta:102963,absorbed,part
+h:sat-orastii-platarasti-plasa-sabarul-de-jos-ilfov,siruta:102963,absorbed,part
+h:sat-orastii-lamotescului-plasa-sabarul-de-jos-ilfov,siruta:102963,absorbed,part
+h:sat-margineanca-plasa-ciocanestilor-ilfov,rohgis:001507,same,by hand
+h:sat-nenciulestii-plasa-ciocanestilor-ilfov,siruta:94624,same,by hand
+h:sat-tiganestii-desliului-plasa-znagov-ilfov,rohgis:002125,absorbed,part
+h:sat-tiganestii-ot-schit-plasa-znagov-ilfov,rohgis:002126,same,by hand
+h:sat-caciulatii-banului-plasa-znagov-ilfov,rohgis:001783,same,by hand
+h:sat-caciulatii-episcopului-plasa-znagov-ilfov,siruta:104261,same,by hand
+h:sat-saracineasca-plasa-znagov-ilfov,rohgis:002124,same,by hand
+h:sat-lipovetii-plasa-dambovitei-de-sus-ilfov,siruta:105437,same,by hand
+h:sat-podul-pitarului-ot-plataresti-plasa-dambovitei-de-jos-ilfov,siruta:104671,absorbed,part
+h:sat-podul-pitarului-ot-comana-plasa-dambovitei-de-jos-ilfov,siruta:104671,absorbed,part
+h:sat-glina-filipescului-plasa-dambovitei-de-jos-ilfov,siruta:179356,same,by hand
+h:sat-moara-paroaia-plasa-dambovitei-de-jos-ilfov,rohgis:001924,same,by hand
+h:sat-tartasestii-paharnicului-ruset-plasa-gherghitei-de-sus-ilfov,siruta:105543,absorbed,part
+h:sat-tartasestii-episcopiei-plasa-gherghitei-de-sus-ilfov,siruta:105543,absorbed,part
+h:sat-cocanii-polcovnicesii-plasa-gherghitei-de-sus-ilfov,siruta:102302,absorbed,part
+h:sat-butimanu-plasa-gherghitei-de-sus-ilfov,siruta:101573,same,by hand
+h:sat-poenarii-lui-polizache-plasa-gherghitei-de-sus-ilfov,rohgis:002154,same,by hand
+h:sat-movila-niculescului-plasa-gherghitei-de-sus-ilfov,siruta:104412,absorbed,part
+h:sat-movila-lui-cantacuzino-plasa-gherghitei-de-sus-ilfov,siruta:104412,absorbed,part
+h:sat-movila-radului-voda-plasa-gherghitei-de-sus-ilfov,siruta:104412,absorbed,part
+h:sat-pasculeanca-plasa-gherghitei-de-sus-ilfov,rohgis:002149,same,by hand
+h:sat-tigania-sarindarului-plasa-gherghitei-de-sus-ilfov,rohgis:002110,same,by hand
+h:sat-maia-vacarescului-plasa-gherghitei-de-jos-ilfov,siruta:101261,absorbed,part
+h:sat-maia-filipescului-plasa-gherghitei-de-jos-ilfov,siruta:101261,absorbed,part
+h:sat-macsineni-plasa-gherghitei-de-jos-ilfov,rohgis:001825,same,by hand
+h:sat-priazna-veche-plasa-obilestilor-ilfov,siruta:103611,same,by hand
+h:sat-ileana-trasnii-plasa-obilestilor-ilfov,siruta:103773,absorbed,part
+h:sat-ileana-tocilescului-plasa-obilestilor-ilfov,siruta:103773,absorbed,part
+h:sat-hotaru-herasti-plasa-negoestilor-ilfov,siruta:103648,absorbed,part
+h:sat-prosenichiu-plasa-negoestilor-ilfov,rohgis:001886,same,by hand
+h:sat-hotaru-mitropoliei-plasa-negoestilor-ilfov,siruta:103648,absorbed,part
+h:sat-chirnogi-bajanarii-turtucaeni-si-carcabateni-plasa-oltenita-ilfov,siruta:101813,same,by hand
+h:sat-cascioarele-si-calmocenii-streini-plasa-oltenita-ilfov,siruta:101733,same,by hand
+h:sat-manucul-plasa-lichiresti-ialomita,siruta:93673,same,by hand
+h:sat-noeni-plasa-lichiresti-ialomita,siruta:93361,same,by hand
+h:sat-oltina-ot-gura-balii-plasa-lichiresti-ialomita,siruta:94679,same,by hand
+h:sat-tamburesti-plasa-stelnica-ialomita,siruta:92970,absorbed,part
+h:sat-cogargeaua-cu-vlahchineni-plasa-stelnica-ialomita,siruta:92970,absorbed,part
+h:sat-dudesti-cu-papureni-si-rosocateni-plasa-stelnica-ialomita,rohgis:001524,same,by hand
+h:sat-burdusanii-mari-plasa-stelnica-ialomita,siruta:92998,absorbed,part
+h:sat-burdusanii-mici-plasa-stelnica-ialomita,siruta:92998,absorbed,part
+h:sat-pietroiu-de-jos-plasa-stelnica-ialomita,rohgis:001492,absorbed,part
+h:sat-ghizdavesti-plasa-hagieni-ialomita,rohgis:001610,same,by hand
+h:sat-badeni-plasa-hagieni-ialomita,siruta:94394,absorbed,part
+h:sat-sarateni-cu-posta-zmeul-plasa-orasului-ialomita,rohgis:001536,same,by hand
+h:sat-ograda-cu-coconul-plasa-orasului-ialomita,siruta:93058,same,by hand
+h:sat-tandarei-cu-colceagul-si-carareni-plasa-orasului-ialomita,siruta:92774,same,by hand
+h:sat-brailita-cu-surugii-ot-posta-cotu-lui-epure-plasa-orasului-ialomita,rohgis:001590,same,by hand
+h:sat-piua-pietrii-si-posta-ot-tam-plasa-orasului-ialomita,rohgis:001589,same,by hand
+h:sat-gura-ialomitii-plasa-orasului-ialomita,siruta:94018,same,by hand
+h:sat-luciul-mare-si-mic-plasa-orasului-ialomita,siruta:94036,same,by hand
+h:sat-andrasesti-cu-sarbii-ot-chelesoae-plasa-slobozia-ialomita,siruta:92881,same,by hand
+h:sat-grindul-fagarasului-plasa-garbovi-ialomita,siruta:93726,same,by hand
+h:sat-malul-cu-osebitii-ot-slujitori-plasa-garbovi-ialomita,siruta:94483,same,by hand
+h:sat-barbulesti-cu-surugii-ot-posta-urziceni-plasa-jilava-ialomita,siruta:100898,same,by hand
+h:sat-giuresti-plasa-dridu-ialomita,siruta:102259,absorbed,merged into it
+h:sat-scortaru-plasa-vadenilor-braila,siruta:44293,absorbed,part

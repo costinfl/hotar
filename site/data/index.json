@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T07:16:50Z",
+ "generated_at": "2026-12-31T08:42:29Z",
  "links": "links.json",
  "periods": [
   {
@@ -547,7 +547,7 @@
   {
    "path": "catagrafie/1831.json",
    "what": "units",
-   "bytes": 369985,
+   "bytes": 371706,
    "sources": [
     "catagrafie1831"
    ]

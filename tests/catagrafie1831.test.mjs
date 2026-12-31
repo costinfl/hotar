@@ -47,7 +47,7 @@ test("every place has a plasă, a county and the state, and nothing is said abou
 
 test("the rows that were missing are there, and the three ids made from a misreading lead to the new ones", () => {
   const links = read("links.json"), up = (id) => file.claims.filter((c) => c.child.includes(id)).map((c) => c.parent);
-  for (const [id, parent] of [["siruta:130133", "h:plasa-oltetului-de-sus-romanati"], ["rohgis:001580", "h:plasa-stelnica-ialomita"], ["h:sat-pietroiu-de-jos-plasa-stelnica-ialomita", "h:plasa-stelnica-ialomita"]]) assert.deepEqual(up(id), [parent], id);
+  for (const [id, parent] of [["siruta:130133", "h:plasa-oltetului-de-sus-romanati"], ["rohgis:001580", "h:plasa-stelnica-ialomita"], ["rohgis:001492", "h:plasa-stelnica-ialomita"]]) assert.deepEqual(up(id), [parent], id);
   for (const [old, now] of [["h:sat-ralesti-plasa-gherghitei-de-jos-ilfov", "h:sat-ratesti-plasa-gherghitei-de-jos-ilfov"], ["h:sat-sarata-plasa-baltii-de-jos-dolj", "siruta:73004"],
     ["h:sat-adunatii-ot-malul-buzaului-si-lanca-plasa-gradistea-ramnicu-sarat", "h:sat-adunatii-ot-malul-buzaului-si-ianca-plasa-gradistea-ramnicu-sarat"]]) {
     assert.deepEqual(up(old), [], old); assert.equal(up(now).length, 1, now); assert.equal(links.moved.find((m) => m[0] === old)?.[1], now);
@@ -57,4 +57,15 @@ test("the rows that were missing are there, and the three ids made from a misrea
 test("a place without a match has a name and no point; several villages that are one today are named in the note", () => {
   for (const e of file.entities) if (e.id.startsWith("h:sat-")) assert.ok(e.names[0].name.length > 2 && !e.coord, e.id);
   assert.ok(file.claims.some((c) => c.note === "Part of it: the census lists Murta de Jos and Murta de Sus."));
+});
+
+test("the villages matched by hand: both Căciulații of Ilfov, a village with another name and one that was joined to another", () => {
+  const links = read("links.json"), to = (list, id) => links[list].find((l) => l[0] === id)?.[1];
+  const note = (id) => file.claims.find((c) => c.child.includes(id))?.note;
+  assert.equal(to("moved", "h:sat-caciulatii-banului-plasa-znagov-ilfov"), "rohgis:001783");
+  assert.equal(to("moved", "h:sat-caciulatii-episcopului-plasa-znagov-ilfov"), "siruta:104261");
+  assert.equal(note("rohgis:001783"), "The census lists Căciulații Banului: another name of it, by a dictionary of 1892–1902.");
+  assert.ok(byId.get("siruta:73077").names.some((n) => n.name === "Ciulnița"));
+  assert.equal(to("absorbed", "h:sat-giuresti-plasa-dridu-ialomita"), "siruta:102259");
+  assert.match(note("siruta:102259"), /Giurești, which later became a part of it/);
 });
