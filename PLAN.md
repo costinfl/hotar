@@ -104,7 +104,9 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] 1931, the rest of Romania: misprints, and villages renamed or merged later ([docs/sources-1930.md](docs/sources-1930.md))
 - [x] 1931: suburbs that joined a town, and Transylvania with Suciu's dictionary ([docs/sources-1930.md](docs/sources-1930.md))
 - [x] Large cities: Bucharest's municipality, towns shown as towns, their names on the map, old suburbs linked to their town
-- [ ] Next: the 588 places of 1931 not found today (45 of them deserted, 140 merged, mostly into another commune; every county has had a second reading): by hand, in `builders/tables/communes_1931.csv`
+- [x] 1931, third reading: 48 of the 402 places still open ([docs/sources-1930.md](docs/sources-1930.md))
+- [ ] The other 354 of 1931: only with a new source, in `builders/tables/communes_1931.csv` (193 more have no place of today: 50 deserted, 143 merged, mostly into another commune)
+- [ ] Next: the 232 places of the dictionary of Bessarabia of 1904 without a match: by hand, in `builders/tables/arbore_1904.csv`
 - [x] The villages of 1956 renamed in 1964 or merged in 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] 1956: Transylvania, Banat, Crișana and Maramureș with Suciu's dictionary ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] Communes, towns and counties of 20 December 1968 and 27 July 1981 ([docs/sources-1940-today.md](docs/sources-1940-today.md))
@@ -121,7 +123,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] The same for 1880, 1890, 1900, and county and plasă of 1920 ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
 - [x] County and járás of 1910 in Transylvania, by village, from Varga ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
 - [x] Communes of 1941 in the whole country, from the index of the *Indicatorul localităților* of 1943 ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
-- [ ] The 137 places of 1941 without a match (403 more are known only from the table of 1931): by hand, in `builders/tables/communes_1941.csv`
+- [ ] The 136 places of 1941 without a match (381 more are known only from the table of 1931): by hand, in `builders/tables/communes_1941.csv`
 - [ ] Plăși of 1932-1950, and communes of its other years, in the rest of the country: a source is missing ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
 - [ ] 1990-2026 certain in the same way, after the years before 1990 are done
 - [ ] The communes merged for nine months by law 2/1989 (25 April 1989 to 23 January 1990)

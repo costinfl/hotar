@@ -93,7 +93,7 @@ and ten were wrong: *Bairamcea* stood on Paris, *Sărata* on Bairamcea, *Frieden
 another village; *Brieni*, *Hofnungstal*, *Aprodul Purice* and *Cuhuriui* have no match now. All 42 places linked or moved lie in the county of 1931 on the map of 1930.
 
 54 places of Cetatea Albă and Ismail and 67 of Tighina stay open. About 20 of them are renamed in the decree (*Neufeld*, Нове Поле; *Frumușica-Nouă*, Краснянка; *Halle*, Алісівка) but
-no village of that name is there today; what became of them was not found, so they are not marked as deserted.
+no village of that name is there today; what became of them was not found then; the third reading below has some of them.
 
 ### The rest of Romania: misprints, and villages merged later
 830 places of the other counties were open, and 292 stood only on a place of the census of 1956 that has no village today. Both were gone through (2026-12-27):
@@ -157,7 +157,19 @@ of Lisa, *Brusturi* (Bihor) that of a hamlet of Finiș first listed in 1956 (Suc
 The footnotes of the [volume of 1941](sources-1938-1950.md) say which places were renamed or part of another village by then (*Indicatorul 1943, notes*). A place
 that joined a village of its own commune has that village's id; for the others `joined_1931.csv` says where they went.
 
-588 places have no match now. 185 of them are explained (140 merged, mostly into another commune, 45 deserted). Most of the others are hamlets, estates and stations, many of them in Bessarabia.
+547 places have no match now. 193 of them are explained (143 merged, mostly into another commune, 50 deserted). Most of the other 354 are hamlets, estates and stations, many of them in Bessarabia.
+
+**Third reading** (2026-12-31), of the 402 places still open, one by one, by Claude and not by a person: 48 are settled. A doubtful place stays a gap.
+- **Renamed**, by the Romanian Wikipedia or Wikidata's older names: *Neculai Fleva* is Socariciu, *Regina Maria* (Tulcea) Horia, *Carol I* (Tutova) 1 Decembrie, *Principele Mihai* (Satu Mare) Traian,
+  *Iuliu Maniu* (Brăila) Vameșu, *Cuza-Vodă* (Ismail) Alexandru Ioan Cuza. *Ion Lahovari* (Ialomița) is Tudor Vladimirescu, which the volume of 1941 lists as Ion-Lahovary.
+- **Spellings and shorter names**: *Pâlma* is Pâhna, *Dănrăi* Dăncăi, *Tafu* Țifu, *Gâgânul* Găgîi; *Rădoeștii-de-Jos* is Rădoiești-Vale (dictionary of 1898–1902).
+- **Two villages on one line**: *Biserica-Slănicel* (Bacău), *Ardeluța-Brateș* (Neamț), *Florești-Slobozia* (Putna).
+- **Corrected**: *Șușița* near Grozești (Mehedinți) is the village of that name; the *Sușița* of Ionești (Gorj), which stood on it, is Gura Șușiței.
+- **German colonies of Bessarabia**, with the [pages of the Bessarabiendeutscher Verein](https://www.bessarabien.de/geschichte/heimatgemeinden-in-bessarabien/), which give the later name: *Râileni* (Reulingen) is Iuriivka;
+  *Benkendorf*, *Camciatca*, *Lunga*, *Blumental* and *Arsa Germană* are part of a village of their commune; *Parușeni*, *Fundul-Sărățichei* and *Șabolat* joined one of another commune (`joined_1931.csv`).
+  *Inculțenii-Noui* stays open: the village those pages name is 22 km from its commune.
+- **Deserted**: *Frumușica-Nouă*, *Hofnungstal* and *Cantemir*, emptied in 1946 for the Tarutino training ground ([Bessarabia Inform](https://bessarabiainform.com/2019/05/tsentr-etnograficheskogo-turizma-frumushika-nova-v-tarutinskom-rajone-selo-vozrozhdennoe-lyudmi-zabytoe-vlastyami/)); *Halle* and *Catlabug*, by the pages of the Verein.
+- Left open: estates (*Conac …*), monasteries, stations, colonies named after the royal family, and names with several candidates.
 
 ### Checked against the printed totals
 For 60 of the 71 counties the communes and villages equal the "Recapitulație". For the others the rows were counted again on the scan, and they

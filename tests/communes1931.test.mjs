@@ -128,7 +128,7 @@ test("a suburb that joined a town keeps its own place, and the note names the to
   const note = (village) => file.claims.find((c) => c.child.some((id) => id.startsWith(`h:sat-${village}-comuna-`)) && /^Later joined/.test(c.note ?? ""))?.note;
   assert.equal(note("gusterita"), "Later joined to Sibiu (Suciu I, p. 276).");
   assert.equal(note("burdujeni"), "Later joined to Suceava (Romanian Wikipedia, Suceava).");
-  assert.equal(file.claims.filter((c) => /^Later joined/.test(c.note ?? "")).length, 130);
+  assert.equal(file.claims.filter((c) => /^Later joined/.test(c.note ?? "")).length, 133);
   assert.equal(note("comolau"), "Later joined to Reci (Law 2/1968).");
 });
 
@@ -179,4 +179,14 @@ test("a village keeps its own name of 1931 when others merged into it: issue 4",
     ["cuatm:2727001", "Constantinești"], ["cuatm:8901000", "Telenești-Sat"], ["cuatm:6203000", "Otaci-Sat"], ["siruta:24436", "Plopana-Sat"], ["siruta:165023", "Sărățenii-de-Jos"]]) {
     assert.ok(names(id).includes(name), `${id}: ${name} is missing from ${names(id)}`);
   }
+});
+
+test("third reading: renamed, joined and deserted places, and the two called Șușița", () => {
+  const links = read("links.json"), row = (county, village) => table.find((l) => l[0] === county && l[4] === village)?.slice(-2);
+  assert.deepEqual(row("Tighina", "Râileni"), ["katottg:UA51060050340053969", "renamed"]);
+  assert.deepEqual(row("Cetatea Albă", "Halle"), ["", "deserted"]);
+  assert.deepEqual([row("Mehedinți", "Șușița")[0], row("Gorj", "Sușița")[0]], ["siruta:112021", "siruta:80588"]);
+  assert.equal(on("siruta:112021").county[0].id, "h:judet-mehedinti");
+  assert.equal(links.moved.find((m) => m[0] === "h:sat-ion-lahovari-comuna-ghimbasani-judet-ialomita")?.[1], "siruta:94250");
+  assert.ok(file.claims.some((c) => c.child.includes("h:sat-sabolat-comuna-saba-colonie-judet-cetatea-alba") && /^Later joined to Bilenke/.test(c.note ?? "")));
 });
