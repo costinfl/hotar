@@ -12,7 +12,7 @@ Only facts were taken from it: the commune, its district and its county. The sca
 
 - **The date.** The preface, of 2 April 1893, says that the book gives the communes of the last census, with the changes that the counties reported since. So the preface's day stands
   for it. Before it, from 1891, and after it, the units are only "possible": a commune's district until the census of 1900, a village's commune until 1918.
-- **Only the places without a commune in 1907** were taken, and only those in today's Romania. The other communes of 1893 are not in Hotar yet.
+- **Only the places without a commune in 1907** were taken, with Bodzavám, which was a part of Magyarbodza by then, and only those in today's Romania. The other communes of 1893 are not in Hotar yet.
 - **Names.** The commune has the book's Hungarian name, with the distinguishing word put first: *Borzsova (Csik-)* is Csik-Borzsova. Districts and counties are named as in the lists of
   Árpád E. Varga for 1890 and 1900, so that they are the same units.
 - **Not taken:** whether a commune was large or small. The book does not say it in a way that could be read with certainty.
@@ -21,15 +21,15 @@ Only facts were taken from it: the commune, its district and its county. The sca
 ## How it was matched
 
 The recognised text of the scan was searched for each place's Hungarian names in the district that Varga gives it, and the rest was looked up by hand. The names were then read again,
-because the recognition had spoiled many. `builders/tables/dvorzsak_1893.csv` has 429 rows: 403 communes and 26 hamlets.
+because the recognition had spoiled many. `builders/tables/dvorzsak_1893.csv` has 430 rows: 404 communes and 26 hamlets.
 
 | `match` | Rows | Meaning |
 |---|---|---|
-| name | 375 | found by its name |
+| name | 376 | found by its name |
 | by hand | 52 | looked up: another name, or a hamlet |
 | part | 2 | the book has one commune, today they are two villages: Giurcuța de Jos and Giurcuța de Sus |
 
-**Check.** Of the 429 places, 407 are also in Varga's lists of 1890 or 1900, all in the same district. **The matches have not been checked one by one against the scan.** The least certain are the hamlets
+**Check.** Of the 430 places, 408 are also in Varga's lists of 1890 or 1900, all in the same district. **The matches have not been checked one by one against the scan.** The least certain are the hamlets
 Tonea (under Felső-Pián) and Dobra (under Sinna).
 
 ## Not found

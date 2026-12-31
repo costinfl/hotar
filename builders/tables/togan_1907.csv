@@ -1551,6 +1551,8 @@ page,commune,hu,de,kind,county,district,town,village,today,match
 32,Boroșneul-mic,Kisborosnyó,,small,Háromszék,Sepsi,,,siruta:63955,name
 37,Budila,Bodola,,small,Háromszék,Sepsi,,,siruta:40697,name
 39,Buzăul-ungar,,,large,Háromszék,Sepsi,,,siruta:42192,by hand
+39,Buzăul-ungar,,,large,Háromszék,Sepsi,,Buzăul-ungar,siruta:63599,part
+39,Buzăul-ungar,,,large,Háromszék,Sepsi,,Buzăul-ungar,siruta:63697,part
 50,Chichiș,Kökös,,small,Háromszék,Sepsi,,,siruta:64247,name
 50,Chileni,Kilyén,,small,Háromszék,Sepsi,,,siruta:63410,name
 59,Comolău,,,small,Háromszék,Sepsi,,,siruta:64782,name

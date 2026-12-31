@@ -32,17 +32,19 @@ din Transilvania* (1966–1968).
 ## How it was matched
 
 By the Romanian and the Hungarian name together, among the villages of the same district; then the rest by hand, with Suciu's dictionary for places renamed
-or joined since. The Hungarian names in the gazetteer of 1893 settled 16 more. `builders/tables/togan_1907.csv` has 3,796 rows: 3,712 communes and towns, and 84 hamlets.
+or joined since. The Hungarian names in the gazetteer of 1893 settled 16 more. `builders/tables/togan_1907.csv` has 3,798 rows: 3,712 communes and towns, 84 hamlets, and two more villages of Buzăul-ungar.
 
 | `match` | Rows | Meaning |
 |---|---|---|
 | name | 3251 | found by its names |
 | by hand | 359 | looked up: renamed, joined to another, or badly printed |
-| part | 84 | one of several that are one place today: Berivoiu-mare and Berivoiu-mic are Berivoi |
+| part | 86 | one of several that are one place today: Berivoiu-mare and Berivoiu-mic are Berivoi |
 | hamlet | 84 | a hamlet that the book puts under the commune, and that is a village today |
 | (empty) | 18 | no `today`: not found |
 
 150 hamlets that are no village today, or could not be told from another place, were left out.
+
+Buzăul-ungar (*Magyarbodza*) stands for three villages: Varga's lists say that Întorsura Buzăului, Sita Buzăului and Vama Buzăului were joined into it by 1910, and that a hamlet beside them was a part of it in 1902.
 
 **Check.** Varga's lists have the same places by district in 1900 and 1910, from another source. Leaving out the rows marked part,
 only 13 places are in a district that neither list gives them, and all 13 are in one whose name is spelled in two ways there (Szinérváraljai, Szinyérváraljai). **The matches have not been checked one by one.**

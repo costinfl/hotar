@@ -327,7 +327,7 @@ Only the places for which the book of 1907 (below) names no commune ([sources-18
 | Bihar | 10 | 26 | 26 |
 | Csanád | 1 | 1 | 1 |
 | Csík | 4 | 21 | 24 |
-| Háromszék | 5 | 43 | 43 |
+| Háromszék | 5 | 44 | 44 |
 | Hunyad | 1 | 1 | 1 |
 | Kis-Küküllő | 1 | 1 | 1 |
 | Kolozs | 4 | 9 | 10 |
@@ -344,7 +344,7 @@ Only the places for which the book of 1907 (below) names no commune ([sources-18
 | Torontál | 7 | 32 | 32 |
 | Udvarhely | 3 | 93 | 94 |
 | Ugocsa | 1 | 7 | 7 |
-| **All** | 100 | 421 | 429 |
+| **All** | 100 | 422 | 430 |
 
 ## About 1907, Transylvania, Banat, Crișana and Maramureș
 
@@ -361,7 +361,7 @@ of the time counts in one. **Not found**: shown without a point on the map; the 
 | Csanád | 2 |  | 3 | 3 |  |
 | Csík | 4 | 2 | 41 | 43 |  |
 | Fogaras | 4 | 1 | 86 | 83 |  |
-| Háromszék | 4 | 2 | 59 | 62 | 1 |
+| Háromszék | 4 | 2 | 59 | 64 | 1 |
 | Hunyad | 10 | 4 | 425 | 433 | 1 |
 | Kis-Küküllő | 4 | 1 | 115 | 114 |  |
 | Kolozs | 9 | 2 | 226 | 230 |  |
@@ -378,7 +378,7 @@ of the time counts in one. **Not found**: shown without a point on the map; the 
 | Torontál | 8 |  | 33 | 32 |  |
 | Udvarhely | 3 | 1 | 39 | 39 |  |
 | Ugocsa | 1 |  | 8 | 9 |  |
-| **All** | 157 | 38 | 3674 | 3754 | 18 |
+| **All** | 157 | 38 | 3674 | 3756 | 18 |
 
 ## 21 February 1956
 

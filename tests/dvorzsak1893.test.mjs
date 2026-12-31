@@ -24,8 +24,14 @@ test("certain on one day, possible until 1918, unknown before 1891", () => {
   assert.deepEqual([commune("1890-12-31"), commune("1892-01-01"), commune(DAY), commune("1907-12-31"), commune("1918-12-31")], [[], [false], [true], [false], []]);
 });
 
+test("three villages that were one commune by 1907", () => {
+  const three = ["siruta:63599", "siruta:42192", "siruta:63697"];
+  assert.equal(new Set(three.map((id) => sure(id, "commune")[0])).size, 3);
+  for (const id of three) assert.deepEqual((unitsOn(all, id, "1907-12-31").commune ?? []).map((u) => u.id), ["h:kozseg-buzaul-ungar-haromszek"], id);
+});
+
 test("every place has one commune, district and county, and no second commune in 1907", () => {
-  assert.equal(places.length, 429); assert.equal(file.entities.filter((e) => e.type === "comună").length, 403);
+  assert.equal(places.length, 430); assert.equal(file.entities.filter((e) => e.type === "comună").length, 404);
   for (const id of places) {
     for (const l of ["commune", "district", "county"]) assert.equal(sure(id, l).length, 1, `${id} ${l}`);
     assert.deepEqual(sure(id, "state"), ["h:austro-ungaria"], id);

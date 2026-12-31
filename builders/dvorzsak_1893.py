@@ -21,6 +21,8 @@ SOURCE = {
     "licence": "CC0 1.0", "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "changes": "Only the communes that the book of 1907 does not have, with their district and county, were read; places matched to today's by name and position. Names of districts and counties as in Varga's lists. 2 April 1893, the date of the preface, stands for the book.",
 }
+# Bodzaforduló, Bodzavám and Szita-Bodza were joined after 1900 into one commune, Magyarbodza (Buzăul-ungar in the book of 1907)
+JOINED = {"siruta:63599", "siruta:42192", "siruta:63697"}
 LANDS = ("h:regatul-ungariei", "h:austro-ungaria")
 
 
@@ -38,7 +40,7 @@ def build(out):
     of = {k: c["parent"] for c in togan["claims"] if c["parent"] in kinds for k in c["child"]}
     units = {e["id"] for e in read("varga/1880-1900.json")["entities"]}
     here = {r["today"] for r in rows if not r["village"]}
-    if here & set(of): raise SystemExit(f"dvorzsak_1893.csv: has a commune in 1907: {sorted(here & set(of))}")
+    if here & set(of) != JOINED: raise SystemExit(f"dvorzsak_1893.csv: has a commune in 1907: {sorted(here & set(of) ^ JOINED)}")
 
     entities, up = {}, defaultdict(set)
     def unit(id_, level, kind, name, **more):
@@ -63,5 +65,6 @@ def build(out):
     for place in sorted({r["today"] for r in rows if r["today"].startswith("h:")}):      # no point, so no drawn border says it
         for land in LANDS: up[land, "", True].add(place)
     claims = [{"child": sorted(kids), "parent": p, **(VILLAGE if low else UNIT), **({"note": note} if note else {})} for (p, note, low), kids in up.items()]
+    for c in [c for c in claims if JOINED & set(c["child"])]: c["to"] = "1893-04-03..1907-12-30"
     size = write(out / "dvorzsak/1893.json", {"format": 1, "sources": {"dvorzsak1893": SOURCE}}, entities=[entities[i] for i in sorted(entities)], claims=claims)
     print(f"communes 1893: {len(communes)}, {sum(bool(r['village']) for r in rows)} hamlets, {size/1e6:.2f} MB")
