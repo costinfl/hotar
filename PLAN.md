@@ -25,7 +25,7 @@ Areas: Prahova, Cluj, Cernăuți, Cahul, Durostor.
 - [x] Load RoHGIS counties and plăși; check them against known villages
 - [x] RoHGIS licence: CC BY 4.0 (rohgis.ro)
 - [ ] Ask about licences: Nacu 1938 and 1943, Imperiia (none of them blocks phase 1)
-- [ ] GISta Hungarorum (Gábor Demeter): the county, district and Hungarian names of 1910 may be published with credit and link; record the terms in NOTICE.md, then import them
+- [ ] GISta Hungarorum (Gábor Demeter): import the county, district and Hungarian names of 1910, under CC BY 4.0 (terms in NOTICE.md)
 - [x] Austrian Bukovina: HistoGIS, CC BY 4.0
 - [ ] Find a source for Ottoman Dobrogea
 
