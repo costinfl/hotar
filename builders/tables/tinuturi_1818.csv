@@ -472,7 +472,7 @@ cuatm:4337000,Sărata Veche,Iași,Iași,1859
 cuatm:4315004,Șoltoaia,Iași,Iași,1859
 cuatm:6438000,Susleni,Orheiu,Orheiu,map
 cuatm:6410000,Berezlogi,Orheiu,Orheiu,map
-h:sat-godoroja-uezd-orheiu,Годорожа*,Orheiu,,
+cuatm:6411002,Годорожа*,Orheiu,,
 cuatm:6411001,Cihoreni,Orheiu,Orheiu,map
 cuatm:6411000,Biești,Orheiu,Orheiu,map
 cuatm:6415000,Chiperceni,Orheiu,Orheiu,map
@@ -682,7 +682,7 @@ cuatm:2528000,Sadova,Orheiu,Orheiu,1859
 cuatm:2525000,Pîrjolteni,Orheiu,Orheiu,1859
 cuatm:2512000,Buda,Orheiu,Orheiu,1859
 cuatm:6018000,Ciorești,Orheiu,Orheiu,map
-h:sat-petricani-uezd-chisinau,Петриканы*,Orheiu,,
+h:sat-petricani-volost-siret-chisinau,Петриканы*,Orheiu,,
 h:sat-visterniceni-uezd-chisinau,Вистерничены*,Orheiu,,
 cuatm:2513000,Căbăiești,Orheiu,Orheiu,1859
 cuatm:2531000,Temeleuți,Orheiu,Orheiu,1859

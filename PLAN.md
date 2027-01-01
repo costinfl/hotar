@@ -94,9 +94,10 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [ ] The other 43 of 1820: only with a new source, in `builders/tables/catagrafie_1820.csv`
 - [x] The places of Bessarabia in 1817, second reading: 21 of the 60 that had no match ([docs/sources-1812-1918.md](docs/sources-1812-1918.md))
 - [ ] The other 39 of 1817: only with a new source, in `builders/tables/census_1817.csv`
-- [ ] Next: the 35 places of Bessarabia in 1859 without a match: by hand, in `builders/tables/places_1859.csv`
+- [x] The places of Bessarabia in 1859, second reading: 13 of the 35 that had no match ([docs/sources-1812-1918.md](docs/sources-1812-1918.md))
+- [ ] The other 22 of 1859: only with a new source, in `builders/tables/places_1859.csv`
 - [x] About 1907: the communes of Transylvania, Banat, Crișana and Maramureș with Romanian inhabitants ([docs/sources-1907.md](docs/sources-1907.md))
-- [ ] The 18 communes of 1907 without a match: by hand, in `builders/tables/togan_1907.csv`
+- [ ] Next: the 18 communes of 1907 without a match: by hand, in `builders/tables/togan_1907.csv`
 - [x] About 1896: the communes of Bukovina ([docs/sources-1896.md](docs/sources-1896.md))
 - [ ] The villages of Bukovina for which that book names no commune
 - [x] 1893: the communes of Transylvania, Banat, Crișana and Maramureș that the book of 1907 does not have, mostly without Romanian inhabitants ([docs/sources-1893.md](docs/sources-1893.md))
@@ -111,7 +112,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] 1931, third reading: 48 of the 402 places still open ([docs/sources-1930.md](docs/sources-1930.md))
 - [ ] The other 354 of 1931: only with a new source, in `builders/tables/communes_1931.csv` (193 more have no place of today: 50 deserted, 143 merged, mostly into another commune)
 - [x] The dictionary of Bessarabia of 1904, second reading: 127 of the 232 places still open ([docs/sources-1812-1918.md](docs/sources-1812-1918.md))
-- [ ] The other 105 of 1904: only with a new source, in `builders/tables/arbore_1904.csv`
+- [ ] The other 107 of 1904 (Berești and Petricani were added on 2027-01-01): only with a new source, in `builders/tables/arbore_1904.csv`
 - [x] The villages of 1956 renamed in 1964 or merged in 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] 1956: Transylvania, Banat, Crișana and Maramureș with Suciu's dictionary ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] Communes, towns and counties of 20 December 1968 and 27 July 1981 ([docs/sources-1940-today.md](docs/sources-1940-today.md))

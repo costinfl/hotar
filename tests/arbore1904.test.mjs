@@ -38,7 +38,7 @@ test("every settlement has one județ, at most one volost of the dictionary, and
 
 test("a settlement without a match has a name and no point", () => {
   const own = file.entities.filter((e) => /^h:sat-.*-(volost|uezd)-/.test(e.id));
-  assert.ok(own.length > 50 && own.length <= 105, String(own.length));
+  assert.ok(own.length > 50 && own.length <= 107, String(own.length));
   for (const e of own) assert.ok(e.names[0].name.length > 2 && !e.coord, e.id);
   assert.ok(index.periods.some((p) => p.area === "areaBessarabia" && p.day === DAY));
 });

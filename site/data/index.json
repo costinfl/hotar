@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2027-01-01T18:35:16Z",
+ "generated_at": "2027-01-01T18:58:41Z",
  "links": "links.json",
  "periods": [
   {
@@ -571,7 +571,7 @@
   {
    "path": "trudy/1817.json",
    "what": "units",
-   "bytes": 103571,
+   "bytes": 103561,
    "sources": [
     "halippa1907"
    ]
@@ -579,7 +579,7 @@
   {
    "path": "tyragetia/1812.json",
    "what": "units",
-   "bytes": 26430,
+   "bytes": 26425,
    "sources": [
     "postarencu2009"
    ]
@@ -587,7 +587,7 @@
   {
    "path": "tyragetia/1818.json",
    "what": "units",
-   "bytes": 48941,
+   "bytes": 49280,
    "sources": [
     "postarencu2009"
    ]
@@ -627,7 +627,7 @@
   {
    "path": "spiski/1859.json",
    "what": "units",
-   "bytes": 129125,
+   "bytes": 129013,
    "sources": [
     "spiski1859"
    ]
@@ -635,7 +635,7 @@
   {
    "path": "arbore/1904.json",
    "what": "units",
-   "bytes": 136061,
+   "bytes": 136331,
    "sources": [
     "arbore1904"
    ]

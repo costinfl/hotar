@@ -139,6 +139,7 @@ cuatm:2517003,Palanca,Orheiu,Orheiu,yes
 cuatm:2518000,Hoginești,Orheiu,Orheiu,yes
 cuatm:2519000,Horodiște,Chișinău,Chișinău,yes
 cuatm:2520000,Meleșeni,Orheiu,Orheiu,yes
+cuatm:2521000,Nișcani,Orheiu,Orheiu,yes
 cuatm:2522000,Onișcani,Orheiu,Orheiu,yes
 cuatm:2522001,Hîrbovăț,Orheiu,Orheiu,yes
 cuatm:2523000,Păulești,Orheiu,Orheiu,yes
@@ -153,6 +154,7 @@ cuatm:2530000,Sipoteni,Chișinău,Chișinău,yes
 cuatm:2531000,Temeleuți,Chișinău,Chișinău,yes
 cuatm:2532000,Tuzara,Orheiu,Orheiu,yes
 cuatm:2532001,Novaci,Chișinău,Chișinău,yes
+cuatm:2532002,Seliștea-Nouă,Chișinău,Chișinău,possible
 cuatm:2534000,Țibirica,Orheiu,Orheiu,yes
 cuatm:2535000,Vălcineț,Chișinău,Chișinău,yes
 cuatm:2536000,Vărzăreștii Noi,Orheiu,Orheiu,yes
@@ -191,6 +193,7 @@ cuatm:2930000,Troițcoe,Bender,Bender,possible
 cuatm:3101000,Criuleni,Orheiu,Orheiu,yes
 cuatm:3101001,Ohrincea,Orheiu,Orheiu,yes
 cuatm:3110000,Bălăbănești,Chișinău,Chișinău,possible
+cuatm:3110001,Mălăești,Chișinău,Chișinău,yes
 cuatm:3112000,Boșcana,Orheiu,Orheiu,yes
 cuatm:3113000,Cimișeni,Chișinău,Chișinău,possible
 cuatm:3114000,Corjova,Bender,Bender,yes
@@ -250,8 +253,11 @@ cuatm:3620000,Maramonovca,Soroca,Soroca,possible
 cuatm:3622000,Mîndîc,Soroca,Soroca,yes
 cuatm:3624000,Nicoreni,Iași,Iași,possible
 cuatm:3625000,Ochiul Alb,Iași,Iași,yes
+cuatm:3627000,Pelinia,Iași,Iași,possible
 cuatm:3630000,Popeștii de Jos,Soroca,Soroca,possible
 cuatm:3631000,Popeștii de Sus,Soroca,Soroca,possible
+cuatm:3632000,Sofia,Soroca,Soroca,possible
+cuatm:3633000,Șalvirii-Vechi,Soroca,Soroca,yes
 cuatm:3634000,Șuri,Soroca,Soroca,yes
 cuatm:3635000,Țarigrad,Soroca,Soroca,possible
 cuatm:3636000,Zgurița,Soroca,Soroca,yes
@@ -267,6 +273,7 @@ cuatm:4102001,Chetroșica Veche,Iași,Iași,yes
 cuatm:4102002,Chiurt,Iași,Iași,yes
 cuatm:4112000,Bădragii Noi,Hotin,Hotin,possible
 cuatm:4113000,Bădragii Vechi,Hotin,Hotin,yes
+cuatm:4114000,Bleșteni,Iași,Iași,yes
 cuatm:4114001,Volodeni,Iași,Iași,possible
 cuatm:4115000,Brătușeni,Iași,Iași,yes
 cuatm:4116000,Brînzeni,Iași,Iași,yes
@@ -275,7 +282,9 @@ cuatm:4117001,Buzdugeni,Hotin,Hotin,possible
 cuatm:4118000,Cepeleuți,Hotin,Hotin,yes
 cuatm:4119000,Chetroșica Nouă,Iași,Iași,possible
 cuatm:4120000,Corpaci,Iași,Iași,yes
+cuatm:4121001,Cuconeștii-Vechi,Iași,Iași,yes
 cuatm:4122000,Fetești,Hotin,Hotin,yes
+cuatm:4123000,Gașpar,Iași,Iași,possible
 cuatm:4124000,Goleni,Soroca,Soroca,yes
 cuatm:4125000,Gordinești,Hotin,Hotin,yes
 cuatm:4127000,Hancăuți,Iași,Iași,possible
@@ -296,10 +305,12 @@ cuatm:4141000,Zăbriceni,Iași,Iași,yes
 cuatm:4141001,Onești,Iași,Iași,yes
 cuatm:4301000,Fălești,Iași,Iași,yes
 cuatm:4310000,Albinețul Vechi,Iași,Iași,yes
+cuatm:4311000,Bocanii,Iași,Iași,possible
 cuatm:4312000,Catranîc,Iași,Iași,yes
 cuatm:4313000,Călinești,Iași,Iași,yes
 cuatm:4314000,Călugăr,Iași,Iași,possible
 cuatm:4314100,Chetriș,Iași,Iași,yes
+cuatm:4315001,Ciolacu Vechi,Iași,Iași,possible
 cuatm:4315004,Șoltoaia,Iași,Iași,yes
 cuatm:4318000,Glinjeni,Iași,Iași,yes
 cuatm:4320000,Horești,Iași,Iași,yes
@@ -312,6 +323,7 @@ cuatm:4325000,Mărăndeni,Iași,Iași,possible
 cuatm:4326000,Musteața,Iași,Iași,yes
 cuatm:4327004,Popovca,Iași,Iași,yes
 cuatm:4328000,Năvîrneț,Iași,Iași,yes
+cuatm:4329000,Obreja-Veche,Iași,Iași,yes
 cuatm:4330000,Pietrosu,Iași,Iași,yes
 cuatm:4330001,Măgura,Iași,Iași,yes
 cuatm:4331000,Pînzăreni,Iași,Iași,yes
@@ -330,6 +342,7 @@ cuatm:4339002,Vrănești,Iași,Iași,yes
 cuatm:4501000,Florești,Soroca,Soroca,yes
 cuatm:4502000,Ghindești,Soroca,Soroca,yes
 cuatm:4503000,Mărculești,Soroca,Soroca,possible
+cuatm:4510002,Dumitrești,Soroca,Soroca,possible
 cuatm:4511000,Băhrinești,Soroca,Soroca,yes
 cuatm:4514000,Cernița,Soroca,Soroca,yes
 cuatm:4515000,Ciripcău,Soroca,Soroca,yes
@@ -344,6 +357,7 @@ cuatm:4520000,Cunicea,Soroca,Soroca,yes
 cuatm:4521000,Domulgeni,Soroca,Soroca,yes
 cuatm:4522000,Frumușica,Soroca,Soroca,yes
 cuatm:4523001,Hîrtop,Soroca,Soroca,yes
+cuatm:4523003,Târa,Soroca,Soroca,possible
 cuatm:4524000,Gura Camencii,Soroca,Soroca,yes
 cuatm:4524001,Bobulești,Soroca,Soroca,yes
 cuatm:4524002,Gvozdova,Soroca,Soroca,yes
@@ -365,6 +379,7 @@ cuatm:4538001,Cenușa,Soroca,Soroca,yes
 cuatm:4539000,Sănătăuca,Soroca,Soroca,yes
 cuatm:4540000,Sevirova,Soroca,Soroca,yes
 cuatm:4541000,Ștefănești,Soroca,Soroca,possible
+cuatm:4542000,Temeleuți,Soroca,Soroca,yes
 cuatm:4544000,Trifănești,Soroca,Soroca,yes
 cuatm:4545000,Vărvăreuca,Soroca,Soroca,possible
 cuatm:4545001,Stîrceni,Soroca,Soroca,yes
@@ -396,6 +411,7 @@ cuatm:5311000,Bobeica,Chișinău,Chișinău,possible
 cuatm:5311001,Dahnovici,Chișinău,Chișinău,possible
 cuatm:5311002,Drăgușeni,Chișinău,Chișinău,yes
 cuatm:5312000,Boghiceni,Chișinău,Chișinău,yes
+cuatm:5313000,Bozieni,Chișinău,Chișinău,possible
 cuatm:5314000,Bujor,Chișinău,Chișinău,yes
 cuatm:5315000,Buțeni,Chișinău,Chișinău,yes
 cuatm:5316000,Caracui,Cahul,Bender,yes
@@ -415,6 +431,7 @@ cuatm:5333000,Mingir,Cahul,Moldavia,yes
 cuatm:5334000,Mirești,Chișinău,Chișinău,possible
 cuatm:5335000,Negrea,Chișinău,Chișinău,possible
 cuatm:5336000,Nemțeni,Chișinău,Chișinău,yes
+cuatm:5337000,Obileni,Chișinău,Chișinău,possible
 cuatm:5339000,Pașcani,Chișinău,Chișinău,yes
 cuatm:5339001,Pereni,Chișinău,Chișinău,yes
 cuatm:5341000,Pogănești,Cahul,Moldavia,yes
@@ -518,6 +535,7 @@ cuatm:6410000,Berezlogi,Orheiu,Orheiu,yes
 cuatm:6410001,Hîjdieni,Orheiu,Orheiu,possible
 cuatm:6411000,Biești,Orheiu,Orheiu,yes
 cuatm:6411001,Cihoreni,Orheiu,Orheiu,yes
+cuatm:6411002,Slobozia-Hodorogea,Orheiu,Orheiu,yes
 cuatm:6412000,Bolohan,Orheiu,Orheiu,possible
 cuatm:6413000,Brăviceni,Orheiu,Orheiu,yes
 cuatm:6414000,Bulăiești,Orheiu,Orheiu,yes
@@ -527,6 +545,7 @@ cuatm:6416000,Ciocîlteni,Orheiu,Orheiu,yes
 cuatm:6417000,Clișova,Orheiu,Orheiu,yes
 cuatm:6418002,Sirota,Orheiu,Orheiu,yes
 cuatm:6419000,Cucuruzeni,Orheiu,Orheiu,yes
+cuatm:6419001,Ocnița-Răzeși,Orheiu,Orheiu,possible
 cuatm:6420000,Donici,Orheiu,Orheiu,yes
 cuatm:6420001,Camencea,Orheiu,Orheiu,yes
 cuatm:6420002,Pocșești,Orheiu,Orheiu,yes
@@ -629,7 +648,9 @@ cuatm:7123000,Petrușeni,Iași,Iași,yes
 cuatm:7125000,Pîrjota,Iași,Iași,yes
 cuatm:7126000,Pociumbăuți,Iași,Iași,yes
 cuatm:7127000,Pociumbeni,Iași,Iași,yes
+cuatm:7127001,Druța,Iași,Iași,yes
 cuatm:7128000,Răcăria,Iași,Iași,possible
+cuatm:7130000,Recea,Iași,Iași,possible
 cuatm:7131000,Singureni,Iași,Iași,yes
 cuatm:7132000,Sturzeni,Iași,Iași,yes
 cuatm:7134004,Moșeni,Iași,Iași,possible
@@ -673,6 +694,7 @@ cuatm:7815002,Sobari,Soroca,Soroca,possible
 cuatm:7816000,Dărcăuți,Soroca,Soroca,yes
 cuatm:7816002,Mălcăuți,Soroca,Soroca,yes
 cuatm:7817000,Dubna,Soroca,Soroca,yes
+cuatm:7818000,Egoreni,Soroca,Soroca,possible
 cuatm:7819000,Holoșnița,Soroca,Soroca,yes
 cuatm:7819001,Cureșnița,Soroca,Soroca,yes
 cuatm:7820000,Hristici,Soroca,Soroca,yes
@@ -730,6 +752,7 @@ cuatm:8022000,Onești,Orheiu,Orheiu,yes
 cuatm:8023000,Pănășești,Chișinău,Chișinău,yes
 cuatm:8023001,Ciobanca,Chișinău,Chișinău,possible
 cuatm:8024000,Rădeni,Chișinău,Chișinău,yes
+cuatm:8024001,Beliești,Chișinău,Chișinău,yes
 cuatm:8024002,Zamcioji,Chișinău,Chișinău,yes
 cuatm:8025000,Recea,Chișinău,Chișinău,yes
 cuatm:8027000,Roșcani,Chișinău,Chișinău,yes
@@ -803,6 +826,7 @@ cuatm:8914000,Căzănești,Orheiu,Orheiu,yes
 cuatm:8914001,Vadul-Leca,Orheiu,Orheiu,yes
 cuatm:8915000,Chiștelnița,Orheiu,Orheiu,yes
 cuatm:8916100,Ciulucani,Iași,Iași,yes
+cuatm:8917000,Cîșla,Iași,Iași,possible
 cuatm:8919000,Coropceni,Orheiu,Orheiu,yes
 cuatm:8920000,Crăsnășeni,Orheiu,Orheiu,yes
 cuatm:8921000,Ghiliceni,Iași,Iași,yes
@@ -815,6 +839,8 @@ cuatm:8926000,Negureni,Orheiu,Orheiu,yes
 cuatm:8927000,Nucăreni,Orheiu,Orheiu,yes
 cuatm:8928000,Ordășei,Orheiu,Orheiu,yes
 cuatm:8929000,Pistruieni,Orheiu,Orheiu,yes
+cuatm:8930003,Zahaicanii-Vechi,Orheiu,Orheiu,yes
+cuatm:8931000,Sărățenii-Vechi,Orheiu,Orheiu,yes
 cuatm:8932000,Scorțeni,Orheiu,Orheiu,yes
 cuatm:8933000,Suhuluceni,Orheiu,Orheiu,possible
 cuatm:8933001,Ghermănești,Orheiu,Orheiu,yes
@@ -838,16 +864,19 @@ cuatm:9218002,Stolniceni,Iași,Iași,yes
 cuatm:9219000,Condrătești,Iași,Iași,yes
 cuatm:9221000,Cornova,Orheiu,Orheiu,yes
 cuatm:9222000,Costuleni,Chișinău,Chișinău,yes
+cuatm:9223000,Florițoaia-Veche,Iași,Iași,yes
 cuatm:9224000,Hîrcești,Iași,Iași,yes
 cuatm:9224003,Mînzătești,Iași,Iași,yes
 cuatm:9225000,Măcărești,Chișinău,Chișinău,yes
 cuatm:9225001,Frăsinești,Chișinău,Chișinău,yes
 cuatm:9226000,Măgurele,Iași,Iași,yes
 cuatm:9227000,Mănoilești,Iași,Iași,yes
+cuatm:9227002,Rezina,Iași,Iași,possible
 cuatm:9227003,Vulpești,Iași,Iași,yes
 cuatm:9229000,Năpădeni,Iași,Iași,yes
 cuatm:9230000,Negurenii Vechi,Iași,Iași,possible
 cuatm:9230001,Coșeni,Iași,Iași,yes
+cuatm:9230003,Zăzulenii-Vechi,Iași,Iași,possible
 cuatm:9231000,Petrești,Iași,Iași,yes
 cuatm:9231001,Medeleni,Iași,Iași,yes
 cuatm:9232000,Pîrlița,Iași,Iași,yes
@@ -861,6 +890,7 @@ cuatm:9237000,Todirești,Iași,Iași,yes
 cuatm:9237001,Grăseni,Iași,Iași,yes
 cuatm:9238000,Unțești,Iași,Iași,yes
 cuatm:9239000,Valea Mare,Iași,Iași,possible
+cuatm:9239003,Morenii-Vechi,Iași,Iași,possible
 cuatm:9240000,Zagarancea,Iași,Iași,yes
 cuatm:9240002,Semeni,Iași,Iași,yes
 cuatm:9601000,Comrat,Cahul,Bender,yes
@@ -885,34 +915,21 @@ cuatm:9629000,Gaidar,Cahul,Bender,yes
 cuatm:9630000,Joltai,Cahul,Bender,yes
 cuatm:9632000,Tomai,Cahul,Bender,yes
 h:sat-alexandreni-comuna-coiuceni-judet-balti,Alexandreni,Iași,Iași,yes
-katottg:UA51040150030084920,Alexandreni,Acherman,Acherman,yes
-cuatm:3632000,Sofia,Soroca,Soroca,possible
 h:sat-arsa-bulgara-comuna-vozneseni-judet-tighina,Arsa*,Bender,Bender,possible
-katottg:UA51040170030071069,Bălăcelu-Mare,Acherman,Acherman,possible
-katottg:UA73040190040095379,Belăuți,Hotin,Hotin,yes
-cuatm:8024001,Beliești,Chișinău,Chișinău,yes
-cuatm:4114000,Bleșteni,Iași,Iași,yes
-cuatm:4311000,Bocanii,Iași,Iași,possible
+h:sat-beresti-volost-ungheni-balti,Berești*,Iași,Iași,possible
 h:sat-boroseni-comuna-plopi-judet-soroca,Boroseni,Soroca,Soroca,yes
 h:sat-brieni-comuna-brieni-judet-cetatea-alba,Brieni,Acherman,Acherman,yes
 h:sat-brinzeni-volost-cazanesti-orheiu,Brînzeni*,Orheiu,Orheiu,yes
 h:sat-bujareuca-volost-ocolina-soroca,Bujăreuca*,Soroca,Soroca,yes
-katottg:UA51040230070070538,Cornești,Acherman,Acherman,possible
 h:sat-cartusa-comuna-durlesti-judet-lapusna,Cărtîșa*,Chișinău,Chișinău,possible
 h:sat-casovca-uezd-soroca,Casovca*,Soroca,Soroca,possible
 h:sat-chitcani-volost-cazanesti-orheiu,Chițcani*,Orheiu,Orheiu,yes
 h:sat-cirpita-volost-glodeni-balti,Cîrpița*,Iași,Iași,yes
-katottg:UA73040070020088469,Zelena,Hotin,Hotin,possible
 h:sat-cotelnici-volost-hirtop-orheiu,Cotelnici*,Orheiu,Orheiu,possible
 h:sat-cucioia-volost-chiscareni-balti,Cucioia*,Iași,Iași,yes
-cuatm:4121001,Cuconeștii-Vechi,Iași,Iași,yes
 h:sat-cucueti-volost-floresti-soroca,Cucueți*,Soroca,Soroca,yes
 h:sat-dementauca-volost-nadusita-soroca,Dementăuca*,Soroca,Soroca,possible
-katottg:UA51060150030057274,Arcizul-Nou,Acherman,Acherman,yes
-cuatm:4510002,Dumitrești,Soroca,Soroca,possible
-cuatm:7818000,Egoreni,Soroca,Soroca,possible
 h:sat-floceni-volost-cornesti-balti,Floceni*,Iași,Iași,possible
-cuatm:9223000,Florițoaia-Veche,Iași,Iași,yes
 h:sat-fratesti-comuna-pepeni-judet-balti,Frătești,Soroca,Soroca,yes
 h:sat-gancesti-volost-bolotina-balti,Găncești*,Iași,Iași,yes
 h:sat-gavrilovca-comuna-curleni-judet-orhei,Gavrilovca,Orheiu,Orheiu,possible
@@ -920,46 +937,27 @@ h:sat-glinoia-volost-briceni-hotin,Glinoia*,Hotin,Hotin,possible
 h:sat-grumesti-comuna-balamutca-judet-hotin,Grumești,Hotin,Hotin,possible
 h:sat-grumezeni-comuna-bilavati-judet-hotin,Grumezeni,Hotin,Hotin,possible
 h:sat-hasnaseni-mici-uezd-balti,Hăsnășeni-Mici*,Iași,Iași,yes
+h:sat-heredeuca-comuna-badragii-vechi-judet-hotin,Heredeuca*,Hotin,Hotin,possible
 h:sat-izereni-volost-chiscareni-balti,Izereni*,Iași,Iași,yes
 h:sat-leascova-volost-plahteevca-acherman,Leașcova*,Acherman,Acherman,possible
-cuatm:3110001,Mălăești,Chișinău,Chișinău,yes
 h:sat-manoilesti-comuna-manoilesti-judet-lapusna,Manoilești,Chișinău,Chișinău,possible
-katottg:UA73040170150099112,Mihăileanca,Hotin,Hotin,yes
-katottg:UA73040170030025542,Moldova,Hotin,Hotin,yes
-cuatm:9239003,Morenii-Vechi,Iași,Iași,possible
 h:sat-munteni-volost-bolotina-balti,Munteni*,Iași,Iași,yes
 h:sat-navrotchi-volost-plahteevca-acherman,Navroțchi*,Acherman,Acherman,possible
-katottg:UA73040090050072192,Negreni,Hotin,Hotin,possible
-katottg:UA51040170060032496,Neagra,Acherman,Acherman,possible
 h:sat-nicolaevca-blagodati-volost-ciocilteni-orheiu,Nicolaevca-Blagodati*,Orheiu,Orheiu,possible
-cuatm:4329000,Obreja-Veche,Iași,Iași,yes
-cuatm:6419001,Ocnița-Răzeși,Orheiu,Orheiu,possible
 h:sat-onutul-mic-comuna-balamutca-judet-hotin,Onutul-Mic,Hotin,Hotin,yes
-cuatm:3627000,Pelinia,Iași,Iași,possible
-katottg:UA51060050270025628,Ceaga,Bender,Bender,possible
+h:sat-petricani-volost-siret-chisinau,Petricani*,Chișinău,Chișinău,yes
 h:sat-poiana-comuna-cusmirca-judet-soroca,Poiana,Soroca,Soroca,yes
 h:sat-pripiceni-comuna-trifesti-judet-orhei,Pripiceni,Orheiu,Orheiu,yes
-cuatm:7130000,Recea,Iași,Iași,possible
 h:sat-raduleni-volost-floresti-soroca,Răduleni*,Soroca,Soroca,yes
-cuatm:9227002,Rezina,Iași,Iași,possible
 h:sat-razoaia-comuna-petresti-judet-balti,Răzoaia,Iași,Iași,possible
 h:sat-risca-volost-susleni-orheiu,Rîșca*,Orheiu,Orheiu,yes
-katottg:UA51060050250037067,Oleksiivka,Bender,Bender,possible
-cuatm:3633000,Șalvirii-Vechi,Soroca,Soroca,yes
-cuatm:8931000,Sărățenii-Vechi,Orheiu,Orheiu,yes
 h:sat-sarbaca-volost-zabriceni-balti,Șarbaca*,Iași,Iași,yes
 h:sat-schinoasa-grup-de-case-comuna-sangera-judet-lapusna,Schinoasa*,Chișinău,Chișinău,possible
-katottg:UA51060050320055087,Skrîvanivka,Bender,Bender,possible
 h:sat-selistea-tuzoara-volost-pirjolteni-chisinau,Seliștea-Tuzoara*,Chișinău,Chișinău,possible
-cuatm:2532002,Seliștea-Nouă,Chișinău,Chișinău,possible
+h:sat-slobozia-balti-comuna-slobozia-balti-judet-balti,Slobozia-Bălți*,Iași,Iași,yes
 h:sat-sperieti-comuna-dahnovici-judet-lapusna,Sperieți,Chișinău,Chișinău,yes
-cuatm:7127001,Druța,Iași,Iași,yes
-cuatm:4542000,Temeleuți,Soroca,Soroca,yes
-cuatm:4523003,Târa,Soroca,Soroca,possible
+h:sat-tumaneuca-volost-climauti-soroca,Tumaneuca*,Soroca,Soroca,possible
 h:sat-varaticul-volost-ivanovca-ruseasca-acherman,Văraticul*,Acherman,Acherman,possible
-katottg:UA51060150040012748,Vozneșeni,Acherman,Acherman,possible
-cuatm:8930003,Zahaicanii-Vechi,Orheiu,Orheiu,yes
-cuatm:9230003,Zăzulenii-Vechi,Iași,Iași,possible
 katottg:UA51040010010048834,Cetatea Albă,Acherman,Acherman,yes
 katottg:UA51040030010052012,Divizia,Acherman,Acherman,yes
 katottg:UA51040030020014178,Balabanca,Acherman,Acherman,possible
@@ -975,11 +973,14 @@ katottg:UA51040130030040436,Bâcoza,Acherman,Acherman,possible
 katottg:UA51040130040010371,Turlaki,Acherman,Acherman,yes
 katottg:UA51040150010078698,Păuleni,Acherman,Acherman,possible
 katottg:UA51040150020036270,Manja,Acherman,Acherman,possible
+katottg:UA51040150030084920,Alexandreni,Acherman,Acherman,yes
 katottg:UA51040150040062792,Moruzeni,Acherman,Acherman,possible
 katottg:UA51040150060036178,Frumușica-Veche,Acherman,Acherman,yes
 katottg:UA51040150070017487,Faraoani,Acherman,Acherman,yes
 katottg:UA51040170010098605,Plahteevca,Acherman,Acherman,yes
+katottg:UA51040170030071069,Bălăcelu-Mare,Acherman,Acherman,possible
 katottg:UA51040170050021582,Надія,Acherman,Acherman,possible
+katottg:UA51040170060032496,Neagra,Acherman,Acherman,possible
 katottg:UA51040170070021382,Iaroslava,Acherman,Acherman,possible
 katottg:UA51040190010067512,Sărata,Acherman,Acherman,yes
 katottg:UA51040190020061976,Vădeni,Acherman,Acherman,possible
@@ -990,6 +991,7 @@ katottg:UA51040210020019956,Catorga,Acherman,Acherman,possible
 katottg:UA51040210070036282,Budachi,Acherman,Acherman,possible
 katottg:UA51040230010038726,Cazaci,Acherman,Acherman,yes
 katottg:UA51040230040028304,Celmeccia,Acherman,Acherman,possible
+katottg:UA51040230070070538,Cornești,Acherman,Acherman,possible
 katottg:UA51040230080043781,Gura-Roșie,Acherman,Acherman,yes
 katottg:UA51040230100010091,Moldova,Acherman,Acherman,possible
 katottg:UA51040230110062465,Tăriceanca-Nouă,Acherman,Acherman,possible
@@ -1038,6 +1040,9 @@ katottg:UA51060050180096027,Sărățica,Bender,Bender,possible
 katottg:UA51060050190042939,Nicolăeni,Acherman,Acherman,possible
 katottg:UA51060050200096079,Cioara Murza,Bender,Bender,yes
 katottg:UA51060050240025176,Novoukrainka,Bender,Bender,possible
+katottg:UA51060050250037067,Oleksiivka,Bender,Bender,possible
+katottg:UA51060050270025628,Ceaga,Bender,Bender,possible
+katottg:UA51060050320055087,Skrîvanivka,Bender,Bender,possible
 katottg:UA51060070020018589,Băneasa,Cahul,Moldavia,yes
 katottg:UA51060070050065222,Caracurt,Cahul,Moldavia,yes
 katottg:UA51060090010098049,Ciișia,Cahul,Acherman,yes
@@ -1047,6 +1052,8 @@ katottg:UA51060110010028313,Cișmeaua-Văruită,Cahul,Moldavia,yes
 katottg:UA51060130010030168,Cubei,Cahul,Acherman,yes
 katottg:UA51060130020096095,Hasan-Batâr,Cahul,Acherman,yes
 katottg:UA51060150010018466,Pavlivka,Acherman,Acherman,possible
+katottg:UA51060150030057274,Arcizul-Nou,Acherman,Acherman,yes
+katottg:UA51060150040012748,Vozneșeni,Acherman,Acherman,possible
 katottg:UA51060150050010818,Dolînivka,Acherman,Acherman,possible
 katottg:UA51060170010058387,Tarutino,Acherman,Acherman,yes
 katottg:UA51060170020075321,Berezina,Acherman,Acherman,yes
@@ -1124,6 +1131,7 @@ katottg:UA73040050100016801,Ruhotin,Hotin,Hotin,yes
 katottg:UA73040050110014830,Săncăuți,Hotin,Hotin,yes
 katottg:UA73040050120035037,Șilăuți,Hotin,Hotin,yes
 katottg:UA73040070010080006,Levinți,Hotin,Hotin,possible
+katottg:UA73040070020088469,Zelena,Hotin,Hotin,possible
 katottg:UA73040070030058525,Cozăreni,Hotin,Hotin,possible
 katottg:UA73040070050069713,Mihăileanca,Hotin,Hotin,possible
 katottg:UA73040070060039605,Chișla-Nedjimeni,Hotin,Hotin,yes
@@ -1132,6 +1140,7 @@ katottg:UA73040090010045589,Mămăliga,Hotin,Hotin,yes
 katottg:UA73040090020035657,Bălcăuți,Hotin,Hotin,yes
 katottg:UA73040090030034170,Șendreni,Hotin,Hotin,yes
 katottg:UA73040090040027466,Coșuleni,Hotin,Hotin,yes
+katottg:UA73040090050072192,Negreni,Hotin,Hotin,possible
 katottg:UA73040090060063445,Nesfoaia,Hotin,Hotin,yes
 katottg:UA73040090070074783,Chișla-Salieva,Hotin,Hotin,yes
 katottg:UA73040090080028450,Stălinești,Hotin,Hotin,yes
@@ -1150,6 +1159,7 @@ katottg:UA73040150050073072,Rașcov,Hotin,Hotin,yes
 katottg:UA73040150060052355,Ceponosa,Hotin,Hotin,yes
 katottg:UA73040170010044151,Secureni,Hotin,Hotin,yes
 katottg:UA73040170020075682,Beleusovca,Hotin,Hotin,yes
+katottg:UA73040170030025542,Moldova,Hotin,Hotin,yes
 katottg:UA73040170040026503,Vasileuți,Hotin,Hotin,yes
 katottg:UA73040170050044512,Vitreanca,Hotin,Hotin,yes
 katottg:UA73040170060047648,Voloșcova,Hotin,Hotin,yes
@@ -1159,6 +1169,7 @@ katottg:UA73040170100096521,Cobâlceni,Hotin,Hotin,yes
 katottg:UA73040170110026144,Cormani,Hotin,Hotin,yes
 katottg:UA73040170120087482,Culișcăuți,Hotin,Hotin,yes
 katottg:UA73040170130026041,Lomacineți,Hotin,Hotin,yes
+katottg:UA73040170150099112,Mihăileanca,Hotin,Hotin,yes
 katottg:UA73040170160037278,Neporotova,Hotin,Hotin,yes
 katottg:UA73040170180055422,Ojeva,Hotin,Hotin,yes
 katottg:UA73040170190029710,Mendicăuți,Hotin,Hotin,yes
@@ -1170,6 +1181,7 @@ katottg:UA73040170250041549,Șebutinți,Hotin,Hotin,possible
 katottg:UA73040190010054219,Hotin,Hotin,Hotin,yes
 katottg:UA73040190020037491,Darabani,Hotin,Hotin,yes
 katottg:UA73040190030077295,Atachi,Hotin,Hotin,yes
+katottg:UA73040190040095379,Belăuți,Hotin,Hotin,yes
 katottg:UA73040190050053445,Vorniceni,Hotin,Hotin,possible
 katottg:UA73040190060046957,Dăncăuți,Hotin,Hotin,yes
 katottg:UA73040190070094176,Capilauca,Hotin,Hotin,yes

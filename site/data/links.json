@@ -28148,7 +28148,20 @@
 ["h:sat-liteni-tinut-codru","cuatm:1032000","by hand"],
 ["h:sat-acbuta-tinut-greceni","h:sat-acbota-vechie-uezd-izmail","by hand"],
 ["h:sat-cucur-mise-tinut-greceni","h:sat-ciucur-miseni-uezd-izmail","by hand"],
-["h:sat-tatar-baurci-tinut-greceni","h:sat-tatar-baurci-uezd-izmail","name"]
+["h:sat-tatar-baurci-tinut-greceni","h:sat-tatar-baurci-uezd-izmail","name"],
+["h:sat-odaia-delariului-uezd-chisinau","cuatm:5337000","other name in the dictionary of 1904"],
+["h:sat-buzueni-uezd-chisinau","cuatm:5313000","by hand"],
+["h:sat-petricani-uezd-chisinau","h:sat-petricani-volost-siret-chisinau","name"],
+["h:sat-solti-uezd-bender","cuatm:2729000","by hand"],
+["h:sat-godoroja-uezd-orheiu","cuatm:6411002","by hand"],
+["h:sat-pescani-uezd-orheiu","cuatm:2521000","by hand"],
+["h:sat-novaia-meresevca-uezd-soroca","h:sat-tumaneuca-volost-climauti-soroca","other name"],
+["h:sat-racovet-uezd-hotin","h:sat-heredeuca-comuna-badragii-vechi-judet-hotin","other name in the dictionary of 1904"],
+["h:sat-beltcaia-slobodzeia-uezd-iasi","h:sat-slobozia-balti-comuna-slobozia-balti-judet-balti","by hand"],
+["h:sat-cislodelnita-macaresna-uezd-iasi","cuatm:8917000","by hand"],
+["h:sat-fontina-nou-uezd-iasi","cuatm:4123000","other name in the dictionary of 1904"],
+["h:sat-celacovca-uezd-iasi","cuatm:4315001","by hand"],
+["h:sat-beresti-uezd-iasi","h:sat-beresti-volost-ungheni-balti","name"]
 ],
 "absorbed":[
 ["h:sat-6-martie-comuna-iana-raion-barlad","siruta:164357","merged into it"],

@@ -50,8 +50,17 @@ test("the south that went to Moldavia in 1856 is not in the list", () => {
 
 test("a settlement without a match has a name and no point; stations, farms and monasteries are left out", () => {
   const matched = new Set(rows.map((r) => r.at(-2))), own = file.entities.filter((e) => e.level === "village" && !matched.has(e.id));
-  assert.ok(own.length > 0 && own.length <= 35, String(own.length));
+  assert.ok(own.length > 0 && own.length <= 22, String(own.length));
   for (const e of own) assert.ok(/^h:sat-[a-z0-9-]+-uezd-[a-z]+$/.test(e.id) && e.names[0].name.length > 2 && !e.coord, e.id);
   assert.ok(rows.filter((r) => r.at(-1) === "left out").every((r) => !r.at(-2) && !["г", "с", "д", "сл", "кол", "м"].includes(r[3])));
   assert.ok(index.periods.some((p) => p.area === "areaBessarabia" && p.day === DAY));
+});
+
+test("the second reading: the names of 1859 are on the places that the dictionary of 1904 gives them", () => {
+  for (const [id, name, section] of [["cuatm:5337000", "Одая-Деларюлуй", "1-chisinau"], ["cuatm:4123000", "Фонтына-Ноу", "2-iasi"], ["h:sat-heredeuca-comuna-badragii-vechi-judet-hotin", "Раковец", "3-hotin"]]) {
+    assert.deepEqual(ids(unitsOn(all, id, DAY), "district"), [`h:uciastoc-${section}`], id);
+    assert.ok(file.entities.find((e) => e.id === id).names.some((n) => n.name === name), name);
+  }
+  const petricani = "h:sat-petricani-volost-siret-chisinau";
+  for (const day of ["1817-07-01", DAY, "1902-07-01"]) assert.equal(ids(unitsOn(all, petricani, day), "county").length, 1, day);
 });
