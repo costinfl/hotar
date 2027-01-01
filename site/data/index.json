@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2027-01-01T17:23:20Z",
+ "generated_at": "2027-01-01T17:35:11Z",
  "links": "links.json",
  "periods": [
   {
@@ -643,7 +643,7 @@
   {
    "path": "census/1956.json",
    "what": "units",
-   "bytes": 1941758,
+   "bytes": 1944219,
    "sources": [
     "census1956"
    ]
@@ -651,7 +651,7 @@
   {
    "path": "tablou/1931.json",
    "what": "units",
-   "bytes": 3581911,
+   "bytes": 3581787,
    "sources": [
     "tablou1931"
    ]
@@ -659,7 +659,7 @@
   {
    "path": "indicator/1941.json",
    "what": "units",
-   "bytes": 2916530,
+   "bytes": 2916435,
    "sources": [
     "indicator1941"
    ]
@@ -675,7 +675,7 @@
   {
    "path": "rowiki/regions.json",
    "what": "units",
-   "bytes": 335967,
+   "bytes": 334935,
    "sources": [
     "rowikiregions"
    ]
@@ -683,7 +683,7 @@
   {
    "path": "rowiki/counties.json",
    "what": "units",
-   "bytes": 516603,
+   "bytes": 516509,
    "sources": [
     "rowikicounties"
    ]
@@ -747,7 +747,7 @@
   {
    "path": "togan/1907.json",
    "what": "units",
-   "bytes": 1448929,
+   "bytes": 1448893,
    "sources": [
     "togan1909"
    ]
@@ -771,7 +771,7 @@
   {
    "path": "varga/1941-1966.json",
    "what": "units",
-   "bytes": 729964,
+   "bytes": 729757,
    "sources": [
     "varga"
    ]

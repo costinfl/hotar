@@ -60,12 +60,12 @@ test("every place has a chain to the state, in one commune unless it is several 
     if (claims.length > 1) { twice++; assert.ok(claims.every((c) => /^Part of it/.test(c.note)), id); }
     for (let at = claims[0].parent, n = 0; at !== "h:rpr"; at = up.get(at)[0].parent) assert.ok(++n < 5, id);
   }
-  assert.ok(places === 14137 && twice < 5, `${places} ${twice}`);
+  assert.ok(places === 14122 && twice < 5, `${places} ${twice}`);
 });
 
 test("a place that is not found today keeps the name of the census, and can be searched", () => {
   const gone = file.entities.filter((e) => e.level === "village" && e.id.startsWith("h:sat-"));
-  assert.ok(gone.length === 119, String(gone.length));
+  assert.ok(gone.length === 96, String(gone.length));
   const find = searcher(all.entities.filter((e) => e.level === "village"));
   const one = gone.find((e) => e.names[0].name === "Gogan-Varolea");
   assert.ok(find("Gogan-Varolea", 10).some((r) => r.entity.id === one.id));
@@ -126,4 +126,15 @@ test("a village known only from the map of 1904 has its name of 1956 too, and an
   assert.deepEqual(names("rohgis:001583", "law/1968.json"), ["Lunca"]);
   assert.deepEqual(names("siruta:122506", "census/1956.json"), ["Cîrligu"]);
   assert.deepEqual(names("siruta:102552", "law/1968.json"), ["30 Decembrie"], "1 Decembrie today");
+});
+
+test("the second reading of 1956: joined to the village or town, or today's place under another name", () => {
+  const commune = (id) => on(id).commune, names = (id) => byId.get(id).names.map((n) => n.name);
+  assert.deepEqual(commune("siruta:42762"), "comuna-filimon-sarbu-raion-filimon-sarbu", "the town of Făurei");
+  assert.deepEqual(commune("siruta:42806"), commune("siruta:42780"), "Făurei-Sat is in Surdila-Greci");
+  assert.deepEqual(commune("siruta:161534"), "comuna-23-august-raion-galati", "I. C. Brătianu");
+  assert.ok(names("siruta:32492").includes("Beclenuț") && names("siruta:4231").includes("Puica"));
+  const joined = new Map(JSON.parse(readFileSync(new URL("../site/data/links.json", import.meta.url), "utf8")).joined.map(([old, now]) => [old, now]));
+  assert.equal(joined.get("h:sat-rugesti-comuna-tureni-raion-turda"), "siruta:55268");
+  assert.equal(joined.get("h:sat-gogan-varolea-comuna-gogan-raion-sighisoara"), "siruta:115352", "not Sărățeni");
 });

@@ -90,7 +90,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] 69 of the 312 places of 1832 that had no match, and 8 of 1820: by hand, with the dictionary of 1898–1902 ([docs/sources-1832.md](docs/sources-1832.md))
 - [ ] The other 243: only with a new source, in `builders/tables/catagrafie_1832.csv`
 - [x] 1820, Moldavia: ținut and ocol from the census of that year, without Tecuci, Covurlui and Tutova ([docs/sources-1820.md](docs/sources-1820.md))
-- [ ] The places of 1820 without a match: by hand, in `builders/tables/catagrafie_1820.csv`
+- [ ] Next: the 93 places of 1820 without a match: by hand, in `builders/tables/catagrafie_1820.csv`
 - [x] About 1907: the communes of Transylvania, Banat, Crișana and Maramureș with Romanian inhabitants ([docs/sources-1907.md](docs/sources-1907.md))
 - [ ] The 18 communes of 1907 without a match: by hand, in `builders/tables/togan_1907.csv`
 - [x] About 1896: the communes of Bukovina ([docs/sources-1896.md](docs/sources-1896.md))
@@ -129,7 +129,8 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [ ] Plăși of 1932-1950, and communes of its other years, in the rest of the country: a source is missing ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
 - [ ] 1990-2026 certain in the same way, after the years before 1990 are done
 - [ ] The communes merged for nine months by law 2/1989 (25 April 1989 to 23 January 1990)
-- [ ] Next: the 42 places of 1956 without a match, 22 of them outside Suciu's area: by hand, in `builders/tables/census_1956.csv`
+- [x] The places of 1956, second reading: 32 of the 42 still open ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
+- [ ] The other 10 of 1956: only with a new source, in `builders/tables/census_1956.csv`
 - [x] Villages known only from the map of 1904, whose new name is in the decree of 1964 or the law of 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] Villages known only from the map of 1904 that the law of 1968 merged under their own name: 662 name the village they joined
 - [ ] The 46 places of 1956 known only from the map of 1904 that no source here joins to a place of today (206 others are, 2026-12-28)

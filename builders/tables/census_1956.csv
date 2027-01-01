@@ -1644,7 +1644,7 @@ București,Brănești,Găneasa,village,Piteasca,79,siruta:103176,name
 București,Brănești,Găneasa,village,Șindrilița,80,siruta:103185,name
 București,Brănești,Hagiești,village,Boteni,79,siruta:105044,name
 București,Brănești,Hagiești,village,Hagiești,79,siruta:105062,spelling
-București,Brănești,Hagiești,village,Vărbilău,80,,
+București,Brănești,Hagiești,village,Vărbilău,80,,deserted
 București,Brănești,Măriuța,village,Mataraua,79,siruta:101127,name
 București,Brănești,Măriuța,village,Măriuța,79,siruta:101136,name
 București,Brănești,Pîrlita,village,Manciu,79,siruta:104957,other name
@@ -1895,7 +1895,7 @@ București,Lehliu,Frăsinet,village,Noua-Văcărească,82,siruta:102874,other na
 București,Lehliu,Gurbănești,village,Codreni,82,siruta:103586,name
 București,Lehliu,Gurbănești,village,Coțofanca,82,siruta:103595,name
 București,Lehliu,Gurbănești,village,Gurbănești,82,siruta:103577,name
-București,Lehliu,Gurbănești,village,Gurbăneștii-Noi,82,,
+București,Lehliu,Gurbănești,village,Gurbăneștii-Noi,82,siruta:103577,merged
 București,Lehliu,Gurbănești,village,Preasna,82,siruta:103602,name
 București,Lehliu,Gurbănești,village,Preasna-Veche,82,siruta:103611,name
 București,Lehliu,Gurbănești,village,Valea-Presnei,82,siruta:103620,name
@@ -2286,7 +2286,7 @@ București,Snagov,Tunari,village,Tunari,86,siruta:105589,name
 București,Snagov,Turbați,village,Coadele,85,rohgis:002134,1904
 București,Snagov,Turbați,village,Fundu,85,rohgis:002136,1904
 București,Snagov,Turbați,village,Turbați,86,siruta:103559,other name
-București,Titu,Sălcuța,village,Atîrnați-Regie,86,,
+București,Titu,Sălcuța,village,Atîrnați-Regie,86,rohgis:002486,1904
 București,Titu,Sălcuța,village,Mereni,86,siruta:66125,name
 București,Titu,Sălcuța,village,Sălcuța,86,siruta:66143,name
 București,Titu,Sălcuța,village,Titu-Gară,86,siruta:66090,part
@@ -2514,7 +2514,7 @@ București,Videle,Uești,village,Goleasca,88,siruta:101403,name
 București,Videle,Uești,village,Obedeni,88,siruta:101412,name
 București,Videle,Uești,village,Uești,88,siruta:101449,spelling
 București,Videle,Videle,village,Cîrtojanca,88,rohgis:002764,1904
-București,Videle,Videle,village,Cuza-Vodă,88,,
+București,Videle,Videle,village,Cuza-Vodă,88,rohgis:002767,1904
 București,Videle,Videle,village,Fotăchești,88,rohgis:002765,1904
 București,Videle,Videle,village,Furculești,88,rohgis:002766,1904
 București,Videle,Videle,village,Stănceasca,88,rohgis:002769,1904
@@ -2669,13 +2669,13 @@ Cluj,Aiud,Vălișoara,village,Bulz,90,siruta:5201,merged
 Cluj,Aiud,Vălișoara,village,Izvoarele,90,siruta:5185,name
 Cluj,Aiud,Vălișoara,village,Vălișoara,90,siruta:5201,spelling
 Cluj,Beclean,Beclean,village,Beclean,90,siruta:32492,name
-Cluj,Beclean,Beclean,village,Beclenuț,90,,
+Cluj,Beclean,Beclean,village,Beclenuț,90,siruta:32492,merged
 Cluj,Beclean,Beclean,village,Coldău,91,siruta:32508,name
 Cluj,Beclean,Beclean,village,Coldău-Vale,91,siruta:32508,merged
 Cluj,Beclean,Beclean,village,Figa,91,siruta:32517,name
 Cluj,Beclean,Beclean,village,Măluț,91,siruta:32697,spelling
 Cluj,Beclean,Beclean,village,Rusu-de-Jos,91,siruta:32526,name
-Cluj,Beclean,Beclean,village,Valea-Viilor,91,,
+Cluj,Beclean,Beclean,village,Valea-Viilor,91,siruta:32492,merged
 Cluj,Beclean,Bozieș,village,Băboasa,90,siruta:34146,merged
 Cluj,Beclean,Bozieș,village,Beudiu,90,siruta:34093,name
 Cluj,Beclean,Bozieș,village,Bozieș,90,siruta:33042,name
@@ -2925,7 +2925,7 @@ Cluj,Cîmpeni,Avram Iancu,village,Plai,93,siruta:2817,name
 Cluj,Cîmpeni,Avram Iancu,village,Pușelești,93,siruta:2826,name
 Cluj,Cîmpeni,Avram Iancu,village,Șoicești,94,siruta:2835,name
 Cluj,Cîmpeni,Avram Iancu,village,Ștertești,94,siruta:2844,spelling
-Cluj,Cîmpeni,Avram Iancu,village,Tămăței,94,,
+Cluj,Cîmpeni,Avram Iancu,village,Tămăței,94,siruta:2773,merged
 Cluj,Cîmpeni,Avram Iancu,village,Tîrsa,94,siruta:2853,name
 Cluj,Cîmpeni,Avram Iancu,village,Tîrsa-Plai,94,siruta:2862,name
 Cluj,Cîmpeni,Avram Iancu,village,Valea-Maciului,94,siruta:2871,spelling
@@ -2994,7 +2994,7 @@ Cluj,Cîmpeni,Bucium,village,Poiana,93,siruta:3654,name
 Cluj,Cîmpeni,Bucium,village,Stîlnișoara,94,siruta:3672,name
 Cluj,Cîmpeni,Bucium,village,Sasa,94,siruta:3468,other name
 Cluj,Cîmpeni,Bucium,village,Tomușești,94,siruta:3501,merged
-Cluj,Cîmpeni,Bucium,village,Valea,94,,
+Cluj,Cîmpeni,Bucium,village,Valea,94,siruta:3707,by hand
 Cluj,Cîmpeni,Bucium,village,Valea-Abruzel,94,siruta:3681,name
 Cluj,Cîmpeni,Bucium,village,Valea-Albă,94,siruta:3690,name
 Cluj,Cîmpeni,Bucium,village,Valea Negrilesii,94,siruta:3716,spelling
@@ -3222,7 +3222,7 @@ Cluj,Cluj,Baciu,village,Popești,95,siruta:55874,name
 Cluj,Cluj,Baciu,village,Suceagu,95,siruta:55909,name
 Cluj,Cluj,Boju,village,Bodrog,94,siruta:55703,name
 Cluj,Cluj,Boju,village,Boju,94,siruta:57387,name
-Cluj,Cluj,Boju,village,Boju-Mic,94,,
+Cluj,Cluj,Boju,village,Boju-Mic,94,siruta:57378,other name
 Cluj,Cluj,Boju,village,Pata,95,siruta:55749,name
 Cluj,Cluj,Căianu,village,Căianu,94,siruta:56363,name
 Cluj,Cluj,Căianu,village,Căianu-Mic,94,siruta:56381,name
@@ -4087,7 +4087,7 @@ Cluj,Turda,Ploscoș,village,Șerpești,102,siruta:59005,merged
 Cluj,Turda,Ploscoș,village,Valea Florilor,102,siruta:59032,spelling
 Cluj,Turda,Ploscoș,village,Valea-Întunecată,102,siruta:59005,merged
 Cluj,Turda,Ploscoș,village,Valea-Lungă-Mare,102,siruta:59005,merged
-Cluj,Turda,Ploscoș,village,Valea-Lungă-Mică,102,,
+Cluj,Turda,Ploscoș,village,Valea-Lungă-Mică,102,,merged
 Cluj,Turda,Ploscoș,village,Valea-Oprișeni,102,siruta:59005,merged
 Cluj,Turda,Ploscoș,village,Valea-Sărată,102,siruta:59032,merged
 Cluj,Turda,Ploscoș,village,Valea-Vîntului,102,siruta:59005,merged
@@ -4122,7 +4122,7 @@ Cluj,Turda,Triteni,village,Tritenii-de-Sus,102,siruta:59746,name
 Cluj,Turda,Triteni,village,Tritenii-Hotar,102,siruta:59755,name
 Cluj,Turda,Tureni,village,Ceanu-Mic,101,siruta:59782,name
 Cluj,Turda,Tureni,village,Comșești,101,siruta:59791,name
-Cluj,Turda,Tureni,village,Rugești,102,,
+Cluj,Turda,Tureni,village,Rugești,102,,merged
 Cluj,Turda,Tureni,village,Trei-Hanuri,102,,merged
 Cluj,Turda,Tureni,village,Tureni,102,siruta:59773,name
 Cluj,Turda,Valea-Ierii,village,Cerc,101,siruta:60044,spelling
@@ -5155,7 +5155,7 @@ Craiova,Cujmir,Braniștea,village,Braniștea,115,siruta:113867,name
 Craiova,Cujmir,Braniștea,village,Goanța,115,siruta:113876,name
 Craiova,Cujmir,Cetate,village,Cetate,115,siruta:71796,name
 Craiova,Cujmir,Cetate,village,Fîntîna-Banului,115,rohgis:005278,1904
-Craiova,Cujmir,Cetate,village,Fîntînița,115,,
+Craiova,Cujmir,Cetate,village,Fîntînița,115,rohgis:005280,by hand
 Craiova,Cujmir,Cetate,village,Moreni,115,siruta:71803,name
 Craiova,Cujmir,Cujmir,village,Aurora,115,siruta:111462,name
 Craiova,Cujmir,Cujmir,village,Cujmir,115,siruta:111453,name
@@ -6435,7 +6435,7 @@ Galați,Filimon Sîrbu,Cireșu,village,Scărlătești,127,siruta:43055,name
 Galați,Filimon Sîrbu,Drogu,village,Drogu,127,siruta:43206,name
 Galați,Filimon Sîrbu,Drogu,village,Zamfirești,127,siruta:43233,by hand
 Galați,Filimon Sîrbu,Filimon Sîrbu,village,Brateșu-Vechi,127,siruta:42799,name
-Galați,Filimon Sîrbu,Filimon Sîrbu,village,Filimon Sîrbu,127,,
+Galați,Filimon Sîrbu,Filimon Sîrbu,village,Filimon Sîrbu,127,siruta:42762,renamed
 Galați,Filimon Sîrbu,Filimon Sîrbu,village,Horia,127,siruta:42815,name
 Galați,Filimon Sîrbu,Filipești,village,Filipești,127,siruta:44131,name
 Galați,Filimon Sîrbu,Galbenu,village,Galbenu,127,siruta:43199,name
@@ -6465,7 +6465,7 @@ Galați,Filimon Sîrbu,Rușețu,village,Rușețu,127,siruta:49055,name
 Galați,Filimon Sîrbu,Rușețu,village,Sergent Ionel Ștefan,127,siruta:49064,name
 Galați,Filimon Sîrbu,Strîmbu,village,Strîmbu,127,siruta:45860,spelling
 Galați,Filimon Sîrbu,Surdila-Găiseanca,village,Surdila-Găiseanca,127,siruta:44122,name
-Galați,Filimon Sîrbu,Surdila-Greci,village,Făurei,127,siruta:42762,name
+Galați,Filimon Sîrbu,Surdila-Greci,village,Făurei,127,siruta:42806,longer name
 Galați,Filimon Sîrbu,Surdila-Greci,village,Surdila-Greci,127,siruta:42780,name
 Galați,Filimon Sîrbu,Surdila-Greci,village,Vizireni,127,siruta:45879,name
 Galați,Filimon Sîrbu,Șuțești,village,Mihail Kogălniceanu,127,siruta:44168,name
@@ -6619,7 +6619,7 @@ Galați,Galați,Tulucești,village,Tulucești,128,siruta:77340,name
 Galați,Galați,Vînători,village,Costi,128,siruta:75178,name
 Galați,Galați,Vînători,village,Odaia-Manolache,128,siruta:75187,name
 Galați,Galați,Vînători,village,Vînători,128,siruta:75169,name
-Galați,Galați,23 August,village,23 August,128,,
+Galați,Galați,23 August,village,23 August,128,siruta:161534,renamed
 Galați,Liești,Bucești,village,Bucești,129,siruta:76629,name
 Galați,Liești,Bucești,village,Diecheni,129,rohgis:009257,1904
 Galați,Liești,Bucești,village,Vultureni,129,rohgis:009258,1904
@@ -7196,7 +7196,7 @@ Hunedoara,Hunedoara,Simeria,town,,134,siruta:87674,name
 Hunedoara,Hunedoara,Călan,village,Batiz,134,siruta:87451,name
 Hunedoara,Hunedoara,Călan,village,Călan,134,siruta:87433,name
 Hunedoara,Hunedoara,Călan,village,Călanu-Mic,134,siruta:87460,name
-Hunedoara,Hunedoara,Călan,village,Crișeni,134,,
+Hunedoara,Hunedoara,Călan,village,Crișeni,134,,merged
 Hunedoara,Hunedoara,Călan,village,Sîncraiu,134,siruta:87512,name
 Hunedoara,Hunedoara,Călan,village,Sîntămăria-de-Piatră,134,siruta:87521,name
 Hunedoara,Hunedoara,Călan,village,Streiu,134,siruta:87530,name
@@ -7263,7 +7263,7 @@ Hunedoara,Hunedoara,Toplița,village,Curpenii-Silvașului,134,siruta:91553,name
 Hunedoara,Hunedoara,Toplița,village,Dăbîca,134,siruta:91571,spelling
 Hunedoara,Hunedoara,Toplița,village,Goleș,134,siruta:91580,name
 Hunedoara,Hunedoara,Toplița,village,Hășdău,134,siruta:91599,name
-Hunedoara,Hunedoara,Toplița,village,Moara-Ungurului,134,,
+Hunedoara,Hunedoara,Toplița,village,Moara-Ungurului,134,,deserted
 Hunedoara,Hunedoara,Toplița,village,Păroasa,134,siruta:91562,other name
 Hunedoara,Hunedoara,Toplița,village,Toplița,135,siruta:91544,name
 Hunedoara,Hunedoara,Toplița,village,Vălar,135,siruta:91615,name
@@ -8783,7 +8783,7 @@ Oradea,Gurahonț,Zimbru,village,Dulcele,150,siruta:10970,name
 Oradea,Gurahonț,Zimbru,village,Valea-Mare,150,siruta:11030,name
 Oradea,Gurahonț,Zimbru,village,Zimbru,150,siruta:11049,name
 Oradea,Ineu,Ineu,village,Ineu,150,siruta:9547,name
-Oradea,Ineu,Ineu,village,Traian,150,,
+Oradea,Ineu,Ineu,village,Traian,150,,merged
 Oradea,Ineu,Agrișu-Mare,village,Agrișu-Mare,151,siruta:12527,name
 Oradea,Ineu,Agrișu-Mic,village,Agrișu-Mic,151,siruta:11254,name
 Oradea,Ineu,Agrișu-Mic,village,Botfei,151,siruta:11263,name
@@ -9897,8 +9897,8 @@ Pitești,Găești,Vișina,village,Vișina,161,siruta:69349,name
 Pitești,Horezu,Horezu,village,Bîrzoteni,161,rohgis:004572,1904
 Pitești,Horezu,Horezu,village,Horezu,161,siruta:168050,name
 Pitești,Horezu,Horezu,village,Ifrimești,161,siruta:168069,name
-Pitești,Horezu,Horezu,village,Lunca,161,,
-Pitești,Horezu,Horezu,village,Olari,161,,
+Pitești,Horezu,Horezu,village,Lunca,161,siruta:168050,merged
+Pitești,Horezu,Horezu,village,Olari,161,siruta:168050,merged
 Pitești,Horezu,Horezu,village,Rîmești,161,siruta:168078,name
 Pitești,Horezu,Horezu,village,Romanii-de-Jos,161,siruta:168087,name
 Pitești,Horezu,Horezu,village,Romanii-de-Sus,161,siruta:168096,name
@@ -10318,7 +10318,7 @@ Pitești,Rîmnicu-Vîlcea,Brezoi,village,Golotreni,165,siruta:167847,name
 Pitești,Rîmnicu-Vîlcea,Brezoi,village,Păscoaia,165,siruta:167856,name
 Pitești,Rîmnicu-Vîlcea,Brezoi,village,Proeni,165,siruta:167865,name
 Pitești,Rîmnicu-Vîlcea,Brezoi,village,Valea-lui-Stan,165,siruta:167874,name
-Pitești,Rîmnicu-Vîlcea,Brezoi,village,Vasilatu,165,,
+Pitești,Rîmnicu-Vîlcea,Brezoi,village,Vasilatu,165,siruta:167801,merged
 Pitești,Rîmnicu-Vîlcea,Brezoi,village,Văratica,165,siruta:167883,name
 Pitești,Rîmnicu-Vîlcea,Budești,village,Barza,165,siruta:168817,name
 Pitești,Rîmnicu-Vîlcea,Budești,village,Budești,165,siruta:168808,name
@@ -10601,11 +10601,11 @@ Pitești,Topoloveni,Suseni,village,Suseni,167,siruta:14664,name
 Pitești,Topoloveni,Teiu,village,Leșile,167,siruta:19230,name
 Pitești,Topoloveni,Teiu,village,Teiu-din-Deal,167,siruta:19221,renamed
 Pitești,Topoloveni,Teiu,village,Teiu-din-Vale,167,rohgis:003477,1904
-Pitești,Topoloveni,Topoloveni,village,Dealu-Viilor,167,,
+Pitești,Topoloveni,Topoloveni,village,Dealu-Viilor,167,siruta:13766,merged
 Pitești,Topoloveni,Topoloveni,village,Goleștii-Badii,167,rohgis:003255,1904
 Pitești,Topoloveni,Topoloveni,village,Inuri,167,rohgis:003254,1904
 Pitești,Topoloveni,Topoloveni,village,Topoloveni,167,siruta:13766,name
-Pitești,Topoloveni,Topoloveni,village,Țigănești-Linie,167,,
+Pitești,Topoloveni,Topoloveni,village,Țigănești-Linie,167,siruta:13766,merged
 Pitești,Topoloveni,Topoloveni,village,Vițichești,167,rohgis:003283,1904
 Pitești,Topoloveni,Văleni-Podgoria,village,Ciocănești,167,siruta:15135,name
 Pitești,Topoloveni,Văleni-Podgoria,village,Radu Negru,167,siruta:15171,name
@@ -11423,7 +11423,7 @@ Ploești,Mizil,Vintileanca,village,Găgenii-de-Sus,175,rohgis:000809,1904
 Ploești,Mizil,Vintileanca,village,Vintileanca,175,siruta:49199,name
 Ploești,Mizil,Vintileanca,village,Voinești,175,rohgis:000812,1904
 Ploești,Ploești,Boldești,village,Boldești,175,rohgis:001265,1904
-Ploești,Ploești,Boldești,village,Colonia-Boldești,175,,
+Ploești,Ploești,Boldești,village,Colonia-Boldești,175,,merged
 Ploești,Ploești,Boldești,village,Seciu,175,siruta:131087,name
 Ploești,Ploești,Brazi,village,Bătești,175,siruta:130730,name
 Ploești,Ploești,Brazi,village,Brazii-de-Jos,175,siruta:130749,name
@@ -11799,7 +11799,7 @@ Ploești,Teleajen,Măneciu-Ungureni,village,Chiciureni,179,siruta:134121,spellin
 Ploești,Teleajen,Măneciu-Ungureni,village,Făcăeni,179,siruta:134149,name
 Ploești,Teleajen,Măneciu-Ungureni,village,Gheaba,179,siruta:134158,spelling
 Ploești,Teleajen,Măneciu-Ungureni,village,Măneciu-Ungureni,179,siruta:134103,name
-Ploești,Teleajen,Măneciu-Ungureni,village,Mînăstirea-Cheia,179,,
+Ploești,Teleajen,Măneciu-Ungureni,village,Mînăstirea-Cheia,179,siruta:134112,merged
 Ploești,Teleajen,Măneciu-Ungureni,village,Mînăstirea-Suzana,179,siruta:134167,name
 Ploești,Teleajen,Măneciu-Ungureni,village,Plăețu,179,siruta:134185,name
 Ploești,Teleajen,Ogretin,village,Cătunu,179,siruta:132912,name
@@ -12012,7 +12012,7 @@ Stalin,Codlea,Ghimbav,village,Ghimbav,182,siruta:40223,name
 Stalin,Codlea,Lunca-Cîlnicului,village,Băcel,182,siruta:64256,name
 Stalin,Codlea,Lunca-Cîlnicului,village,Lunca-Cîlnicului,182,siruta:41685,name
 Stalin,Codlea,Sînpetru,village,Sînpetru,182,siruta:41934,name
-Stalin,Codlea,Tohanul-Vechi,village,Colonia 6 Martie,182,,
+Stalin,Codlea,Tohanul-Vechi,village,Colonia 6 Martie,182,,merged
 Stalin,Codlea,Tohanul-Vechi,village,Tohanul-Nou,182,siruta:40517,name
 Stalin,Codlea,Tohanul-Vechi,village,Tohanul-Vechi,182,,merged
 Stalin,Codlea,Vulcan,village,Colonia 1 Mai,182,siruta:42414,spelling
@@ -12047,7 +12047,7 @@ Stalin,Codlea,Hărman,village,Stupini,183,siruta:41097,merged
 Stalin,Codlea,Holbav,village,Holbav,183,siruta:42423,name
 Stalin,Codlea,Întorsura-Buzăului,village,Brădet,182,siruta:63606,name
 Stalin,Codlea,Întorsura-Buzăului,village,Floroaia-Mare,183,siruta:63615,other name
-Stalin,Codlea,Întorsura-Buzăului,village,Floroaia-Mică,183,,
+Stalin,Codlea,Întorsura-Buzăului,village,Floroaia-Mică,183,siruta:63599,merged
 Stalin,Codlea,Întorsura-Buzăului,village,Întorsura-Buzăului,183,siruta:63599,name
 Stalin,Codlea,Măeruș,village,Arini,182,siruta:41408,name
 Stalin,Codlea,Măeruș,village,Măeruș,183,siruta:41391,name
@@ -12148,7 +12148,7 @@ Stalin,Făgăraș,Voila,village,Voila,183,siruta:42316,name
 Stalin,Făgăraș,Voivodeni,village,Ludișor,183,siruta:42343,name
 Stalin,Făgăraș,Voivodeni,village,Voivodeni,183,siruta:42389,name
 Stalin,Mediaș,Bazna,village,Bazna,184,siruta:144161,name
-Stalin,Mediaș,Copșa-Mică,village,Colonia-Copșa,184,,
+Stalin,Mediaș,Copșa-Mică,village,Colonia-Copșa,184,siruta:143780,merged
 Stalin,Mediaș,Copșa-Mică,village,Copșa-Mică,184,siruta:143780,name
 Stalin,Mediaș,Copșa-Mică,village,Proștea-Mică,184,,merged
 Stalin,Mediaș,Alma,village,Alma,184,siruta:144018,name
@@ -12336,7 +12336,7 @@ Stalin,Sighișoara,Daneș,village,Daneș,186,siruta:116509,name
 Stalin,Sighișoara,Daneș,village,Seleușu,186,siruta:116527,name
 Stalin,Sighișoara,Gogan,village,Cund,186,siruta:115334,name
 Stalin,Sighișoara,Gogan,village,Gogan,186,siruta:115352,name
-Stalin,Sighișoara,Gogan,village,Gogan-Varolea,186,,
+Stalin,Sighișoara,Gogan,village,Gogan-Varolea,186,,merged
 Stalin,Sighișoara,Hetiur,village,Hetiur,186,siruta:114596,name
 Stalin,Sighișoara,Hoghilag,village,Hoghilag,186,siruta:144624,name
 Stalin,Sighișoara,Hoghilag,village,Prod,186,siruta:144633,name
@@ -12379,7 +12379,7 @@ Stalin,Tîrnăveni,Biia,village,Doptău,186,siruta:7909,name
 Stalin,Tîrnăveni,Bobohalma,village,Bobohalma,186,siruta:114961,name
 Stalin,Tîrnăveni,Bucerdea-Grînoasă,village,Bucerdea-Grînoasă,186,siruta:4204,name
 Stalin,Tîrnăveni,Bucerdea-Grînoasă,village,Cornu,186,siruta:4213,name
-Stalin,Tîrnăveni,Bucerdea-Grînoasă,village,Puica,186,,
+Stalin,Tîrnăveni,Bucerdea-Grînoasă,village,Puica,186,siruta:4231,by hand
 Stalin,Tîrnăveni,Cetatea-de-Baltă,village,Cetatea-de-Baltă,186,siruta:3967,name
 Stalin,Tîrnăveni,Cetatea-de-Baltă,village,Sîntămărie,186,siruta:3985,name
 Stalin,Tîrnăveni,Cetatea-de-Baltă,village,Veseuș,186,siruta:5158,name
@@ -12430,11 +12430,11 @@ Stalin,Tîrnăveni,Șona,village,Spini,186,siruta:7918,other name
 Stalin,Tîrnăveni,Șona,village,Șona,186,siruta:7874,name
 Stalin,Tîrnăveni,Tătîrlaua,village,Crăciunelu-de-Sus,186,siruta:3976,name
 Stalin,Tîrnăveni,Tătîrlaua,village,Tătîrlaua,186,siruta:3994,name
-Stalin,Tîrnăveni,Tiur,village,Butura,186,,
+Stalin,Tîrnăveni,Tiur,village,Butura,186,siruta:1366,merged
 Stalin,Tîrnăveni,Tiur,village,Deleni-Obîrșie,186,siruta:1366,name
 Stalin,Tîrnăveni,Tiur,village,Flitești,186,siruta:1375,spelling
 Stalin,Tîrnăveni,Tiur,village,Padina,186,,
-Stalin,Tîrnăveni,Tiur,village,Sărătura,186,,
+Stalin,Tîrnăveni,Tiur,village,Sărătura,186,siruta:1375,merged
 Stalin,Tîrnăveni,Tiur,village,Tiur,186,siruta:1400,name
 Stalin,Tîrnăveni,Zagăr,village,Seleuș,186,siruta:120361,name
 Stalin,Tîrnăveni,Zagăr,village,Zagăr,186,siruta:120352,name
@@ -13411,7 +13411,7 @@ Timișoara,Ciacova,Moravița,village,Moravița,199,siruta:157790,name
 Timișoara,Ciacova,Partoș,village,Partoș,200,siruta:155644,name
 Timișoara,Ciacova,Partoș,village,Topolia,200,siruta:155644,merged
 Timișoara,Ciacova,Pădureni,village,Pădureni,200,siruta:157442,name
-Timișoara,Ciacova,Pădureni,village,Pădureniu-Mic,200,,
+Timișoara,Ciacova,Pădureni,village,Pădureniu-Mic,200,siruta:157442,merged
 Timișoara,Ciacova,Peciu-Nou,village,Peciu-Nou,200,siruta:158074,name
 Timișoara,Ciacova,Petroman,village,Petroman,200,siruta:156428,name
 Timișoara,Ciacova,Rudna,village,Crai-Nou,199,siruta:157335,name

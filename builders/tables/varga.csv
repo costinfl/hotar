@@ -1,12 +1,10 @@
 today,place,joined,state_1941,county_1941,district_1941,town_1941,region_1966,raion_1966,commune_1966,regional_town_1966
-h:sat-beclenut-comuna-beclean-raion-beclean,Beclenuţ,Beclean,,,,,Cluj,Dej,com Beclean,
 h:sat-cerna-comuna-bogoltin-raion-orsova,Cerna,Bogâltin,,,,,Banat,Orșova,com Bogâltin,
 h:sat-cerna-comuna-teliuc-raion-hunedoara,Cerna,Cinciş-Cerna,RO,Hunedoara,Hunedoara,,,,,
 h:sat-colonia-6-martie-comuna-tohanul-vechi-raion-codlea,Colonia 6 Martie,Zărneşti,,,,,Brașov,,or Zărnești,Brașov
 h:sat-coramnic-comuna-jupalnic-raion-orsova,Coramnic,Orşova,,,,,Banat,Orșova,com Jupalnic,
 h:sat-criseni-comuna-calan-raion-hunedoara,Crişeni,Călan,,,,,Hunedoara,,or Călan,Hunedoara
 h:sat-finatele-manicului-comuna-chiochis-raion-beclean,Fânaţele Manicului,Manic,,,,,Cluj,Gherla,com Buza,
-h:sat-floroaia-mica-comuna-intorsura-buzaului-raion-codlea,Floroaia Mică,Întorsura Buzăului,,,,,Brașov,Târgu Secuiesc,com Întorsura Buzăului,
 h:sat-fodorhaza-comuna-gad-raion-ciacova,Fodorhaza,Gad,,,,,Banat,Deta,com Gad,
 h:sat-gersa-iii-comuna-rebrisoara-raion-nasaud,Gersa III.,Rebrişoara,,,,,Cluj,Năsăud,com Rebrișoara,
 h:sat-gersa-iv-comuna-rebrisoara-raion-nasaud,Gersa IV.,Rebrişoara,,,,,Cluj,Năsăud,com Rebrișoara,
@@ -41,8 +39,6 @@ h:sat-valea-birzavei-comuna-tarnova-raion-resita,Valea Bârzavei,Târnova,,,,,Ba
 h:sat-valea-lunga-maghiara-comuna-hezeris-raion-lugoj,Valea Lungă Maghiară,Coşteiu,,,,,Banat,Lugoj,com Coșteiu,
 h:sat-valea-lunga-mica-comuna-ploscos-raion-turda,Valea Lungă Mică,Turda,,,,,Cluj,,or Turda,Turda
 h:sat-valea-pietrisului-comuna-dumbrava-raion-toplita,Valea Pietrişului,Pietriş,,,,,Mureș-Autonomă Maghiară,Toplița,com Dumbrava,
-h:sat-valea-viilor-comuna-beclean-raion-beclean,Valea Viilor,Beclean,,,,,Cluj,Dej,com Beclean,
-h:sat-valea-viilor-comuna-beclean-raion-beclean,Valea Viilor,Malin,,,,,Cluj,Dej,com Nușeni,
 siruta:10015,Birchiş,,RO,Severin,Birchiș,,Banat,Lipova,com Birchiș,
 siruta:10024,Căpălnaş,,RO,Severin,Birchiș,,Banat,Lipova,com Căpălnaș,
 siruta:10033,Ostrov,,RO,Severin,Birchiș,,Banat,Lipova,com Birchiș,
