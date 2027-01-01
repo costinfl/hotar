@@ -138,3 +138,15 @@ test("the second reading of 1956: joined to the village or town, or today's plac
   assert.equal(joined.get("h:sat-rugesti-comuna-tureni-raion-turda"), "siruta:55268");
   assert.equal(joined.get("h:sat-gogan-varolea-comuna-gogan-raion-sighisoara"), "siruta:115352", "not Sărățeni");
 });
+
+test("places of 1956 that had only a point of 1904: joined to a town, renamed, or told apart from one of the same name", () => {
+  const { joined, same } = JSON.parse(readFileSync(new URL("../site/data/links.json", import.meta.url), "utf8"));
+  const into = (id) => joined.filter(([a]) => a === id).map(([, b]) => b);
+  assert.deepEqual(into("rohgis:005660"), ["siruta:78463"], "Rășina, Țicleni");
+  assert.deepEqual(into("rohgis:006442"), ["siruta:39131"], "Strachina, Șendriceni");
+  for (const pair of [["siruta:72187", "rohgis:004405"], ["siruta:165657", "rohgis:007997"]]) assert.ok(same.some(([a, b]) => a === pair[0] && b === pair[1]), pair[0]);
+  const commune = (id) => unitsOn(all, id, DAY).commune.map((u) => u.id);
+  assert.deepEqual(commune("siruta:15091"), ["h:comuna-strambeni-raion-costesti"]);      // Strâmbeni of Căldăraru
+  assert.deepEqual(commune("siruta:19089"), ["siruta:19007"]);                           // Strâmbeni of Suseni
+  assert.deepEqual(commune("siruta:72187"), ["h:comuna-popanzalesti-raion-bals"]);       // Băbeni, now Bobeanu
+});
