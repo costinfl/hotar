@@ -12,9 +12,9 @@ katottg:UA73040030100043703,Grușevița,Hotin,Hotin,count
 katottg:UA73040030020044061,Babin,Hotin,Hotin,count
 katottg:UA73040030050056667,Buzovița,Hotin,Hotin,count
 katottg:UA73040030110061648,Resteu-Atachi,Hotin,Hotin,count
-h:sat-atachi-volost-romancauti-hotin,Atachi*,Hotin,Hotin,count
+h:sat-atachi-catun-comuna-resteu-atachi-judet-hotin,Atachi*,Hotin,Hotin,count
 katottg:UA73040030130086466,Comarova,Hotin,Hotin,count
-h:sat-molodova-volost-romancauti-hotin,Molodova*,Hotin,Hotin,count
+katottg:UA73040170030025542,Moldova,Hotin,Hotin,count
 katottg:UA73040030120053513,Ianăuți,Hotin,Hotin,count
 katottg:UA73040170230019897,Seliștea,Hotin,Hotin,count
 katottg:UA73040030080028189,Volcineți,Hotin,Hotin,count
@@ -23,7 +23,7 @@ katottg:UA73040170220083791,Romancăuți,Hotin,Hotin,count
 katottg:UA73040170110026144,Cormani,Hotin,Hotin,count
 katottg:UA73040170120087482,Culișcăuți,Hotin,Hotin,count
 katottg:UA73040170050044512,Vitreanca,Hotin,Hotin,count
-h:sat-mihalcovo-volost-secureni-hotin,Mihalcovo*,Hotin,Hotin,count
+katottg:UA73040170150099112,Mihăileanca,Hotin,Hotin,count
 katottg:UA73040170160037278,Neporotova,Hotin,Hotin,count
 katottg:UA73040170130026041,Lomacineți,Hotin,Hotin,count
 katottg:UA73040170180055422,Ojeva,Hotin,Hotin,count
@@ -76,7 +76,7 @@ cuatm:1416000,Caracușenii Vechi,Hotin,Hotin,count
 cuatm:4138000,Trinca,Hotin,Hotin,count
 cuatm:4137000,Tîrnova,Hotin,Hotin,count
 cuatm:4125000,Gordinești,Hotin,Hotin,count
-h:sat-blesinauti-volost-zabriceni-balti,Bleșinăuți*,Hotin,Hotin,count
+cuatm:4114000,Bleșteni,Hotin,Hotin,count
 cuatm:4101000,Edineț,Hotin,Hotin,count
 cuatm:4129000,Hlinaia,Hotin,Hotin,count
 cuatm:4132000,Rotunda,Hotin,Hotin,count
@@ -89,7 +89,7 @@ cuatm:7119000,Horodiște,Hotin,Hotin,count
 cuatm:4136000,Terebna,Hotin,Hotin,count
 cuatm:4116000,Brînzeni,Hotin,Hotin,count
 h:sat-sarbaca-volost-zabriceni-balti,Șarbaca*,Hotin,Hotin,count
-h:sat-cuconesti-volost-zabriceni-balti,Cuconești*,Hotin,Hotin,count
+cuatm:4121001,Cuconeștii-Vechi,Hotin,Hotin,count
 cuatm:4120000,Corpaci,Hotin,Hotin,count
 cuatm:4113000,Bădragii Vechi,Hotin,Hotin,count
 cuatm:4140000,Viișoara,Hotin,Hotin,count
@@ -138,7 +138,7 @@ katottg:UA73060030100072686,Șerbinți,Hotin,Hotin,count
 katottg:UA73060030080092607,Forostna,Hotin,Hotin,count
 katottg:UA73060030040020051,Sânger,Hotin,Hotin,count
 katottg:UA73040190080041773,Cruglic,Hotin,Hotin,count
-h:sat-beleuti-volost-stalinesti-hotin,Beleuți*,Hotin,Hotin,count
+katottg:UA73040190040095379,Belăuți,Hotin,Hotin,count
 katottg:UA73040190110055916,Hajdeu de Sus,Hotin,Hotin,count
 katottg:UA73040090020035657,Bălcăuți,Hotin,Hotin,count
 katottg:UA73040190090052374,Tulbureni,Hotin,Hotin,count
@@ -186,7 +186,7 @@ cuatm:8310000,Alcedar,Soroca,Orheiu,line
 cuatm:8324000,Poiana,Soroca,Orheiu,line
 cuatm:8310001,Curătura,Soroca,Orheiu,line
 cuatm:4546000,Văscăuți,Soroca,Iași,map
-h:sat-timiliuti-volost-vascauti-soroca,Timiliuți*,Soroca,Iași,map
+cuatm:4542000,Temeleuți,Soroca,Iași,map
 cuatm:4514000,Cernița,Soroca,Iași,map
 cuatm:4517000,Coșernița,Soroca,Iași,map
 cuatm:4519002,Unchitești,Soroca,Iași,map
@@ -203,8 +203,6 @@ cuatm:8318000,Găuzeni,Soroca,Orheiu,line
 cuatm:8316000,Dobrușa,Soroca,Orheiu,line
 cuatm:8316001,Recești,Soroca,Iași,line
 cuatm:8316002,Zahorna,Soroca,Iași,line
-h:sat-harsutcani-volost-cotiujeni-soroca,Harsuțcani*,Soroca,Iași,line
-h:sat-bodesti-volost-cotiujeni-soroca,Bodești*,Soroca,Iași,line
 cuatm:8323000,Pohoarna,Soroca,Iași,line
 cuatm:8314000,Cotiujenii Mari,Soroca,Iași,line
 cuatm:4520000,Cunicea,Soroca,Iași,line
@@ -306,7 +304,7 @@ cuatm:3612000,Chetrosu,Soroca,Iași,map
 cuatm:3634000,Șuri,Soroca,Iași,map
 cuatm:3615000,Drochia,Soroca,Iași,map
 cuatm:3622000,Mîndîc,Soroca,Iași,map
-h:sat-salviri-volost-tirnova-soroca,Șalviri*,Soroca,,
+cuatm:3633000,Șalvirii-Vechi,Soroca,,
 cuatm:3617001,Ghizdita,Soroca,Iași,map
 h:sat-boroseni-comuna-plopi-judet-soroca,Boroseni,Soroca,,
 cuatm:3428000,Tîrnova,Soroca,,
@@ -346,7 +344,7 @@ cuatm:7112000,Borosenii Noi,Iași,Iași,1859
 cuatm:7101000,Rîșcani,Iași,Iași,1859
 cuatm:7110002,Cucuieții Vechi,Iași,Iași,1859
 cuatm:7118000,Hiliuți,Iași,Iași,1859
-h:sat-stingaceni-volost-zabriceni-balti,Stîngăceni*,Iași,Hotin,map
+cuatm:7127001,Druța,Iași,Hotin,map
 h:sat-stincauti-uezd-iasi,Стынкауцы*,Iași,,
 cuatm:7116001,Mălăiești,Iași,Iași,1859
 cuatm:7116000,Gălășeni,Iași,Iași,1859
@@ -383,7 +381,7 @@ cuatm:7114000,Corlăteni,Iași,Iași,map
 cuatm:7111000,Aluniș,Iași,Iași,1859
 cuatm:4332000,Pîrlița,Iași,Iași,1859
 cuatm:4327004,Popovca,Iași,Iași,1859
-h:sat-obreja-volost-falesti-balti,Obreja*,Iași,Iași,1859
+cuatm:4329000,Obreja-Veche,Iași,Iași,1859
 cuatm:4823000,Limbenii Vechi,Iași,Iași,1859
 h:sat-cirpita-volost-glodeni-balti,Cîrpița*,Iași,Iași,1859
 cuatm:4821000,Iabloana,Iași,Iași,1859
@@ -437,7 +435,7 @@ cuatm:9225001,Frăsinești,Iași,Orheiu,1859
 cuatm:6013001,Băcșeni,Iași,Orheiu,1859
 cuatm:9225000,Măcărești,Iași,Orheiu,1859
 cuatm:6015000,Brătuleni,Iași,Orheiu,1859
-h:sat-floritoaia-volost-ungheni-balti,Florițoaia*,Iași,Iași,1859
+cuatm:9223000,Florițoaia-Veche,Iași,Iași,1859
 cuatm:9216000,Cetireni,Iași,Iași,1859
 cuatm:9238000,Unțești,Iași,Iași,1859
 cuatm:9227003,Vulpești,Iași,Iași,1859
@@ -532,7 +530,7 @@ cuatm:3101000,Criuleni,Orheiu,Orheiu,map
 cuatm:6413000,Brăviceni,Orheiu,Orheiu,map
 cuatm:6425001,Tîrzieni,Orheiu,Orheiu,map
 cuatm:6416000,Ciocîlteni,Orheiu,,
-h:sat-sarateni-volost-ciocilteni-orheiu,Sărățeni*,Orheiu,Orheiu,map
+cuatm:8931000,Sărățenii-Vechi,Orheiu,Orheiu,map
 cuatm:8927000,Nucăreni,Orheiu,,
 cuatm:8935000,Țînțăreni,Orheiu,,
 cuatm:8926000,Negureni,Orheiu,,
@@ -546,7 +544,7 @@ cuatm:7417000,Copăceni,Orheiu,Iași,map
 cuatm:7429000,Prepelița,Orheiu,Iași,map
 cuatm:8910000,Bănești,Orheiu,Iași,map
 cuatm:8937000,Verejeni,Orheiu,,
-h:sat-zahaicani-volost-ciocilteni-orheiu,Zăhăicani*,Orheiu,Orheiu,map
+cuatm:8930003,Zahaicanii-Vechi,Orheiu,Orheiu,map
 cuatm:8919000,Coropceni,Orheiu,,
 cuatm:6417000,Clișova,Orheiu,,
 cuatm:6427001,Breanova,Orheiu,Orheiu,map
@@ -584,7 +582,7 @@ cuatm:1027000,Puhăceni,Orheiu,Bender,1859
 cuatm:1018000,Delacău,Orheiu,Bender,1859
 cuatm:3119000,Dubăsarii Vechi,Orheiu,Bender,1859
 cuatm:3114000,Corjova,Orheiu,Bender,1859
-h:sat-malul-tohatinului-volost-mireni-chisinau,Malul-Tohatinului*,Orheiu,Orheiu,1859
+cuatm:3110001,Mălăești,Orheiu,Orheiu,1859
 cuatm:0141000,Vadul lui Vodă,Orheiu,Orheiu,1859
 cuatm:3128000,Onițcani,Orheiu,Orheiu,map
 cuatm:3131000,Slobozia-Dușca,Orheiu,Orheiu,map
@@ -700,7 +698,7 @@ cuatm:3130000,Rîșcova,Orheiu,Orheiu,map
 cuatm:3127001,Stețcani,Orheiu,Orheiu,map
 cuatm:3127000,Miclești,Orheiu,Orheiu,map
 cuatm:8024000,Rădeni,Orheiu,Orheiu,1859
-h:sat-biliesti-volost-siret-chisinau,Biliești*,Orheiu,Orheiu,1859
+cuatm:8024001,Beliești,Orheiu,Orheiu,1859
 cuatm:8017000,Greblești,Orheiu,Orheiu,map
 cuatm:8012000,Codreanca,Orheiu,Orheiu,map
 cuatm:8031000,Țigănești,Orheiu,Orheiu,map

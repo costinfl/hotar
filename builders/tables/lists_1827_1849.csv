@@ -24,7 +24,7 @@ survey,Acherman,Троицкая,,
 survey,Acherman,Чишма,katottg:UA51040250100070194,name
 survey,Acherman,Шаганы,katottg:UA51040090040014883,name
 survey,Acherman,Олонешты,cuatm:8521000,name
-survey,Acherman,Александровка,h:sat-alexandrovca-volost-alexandrovca-acherman,by hand
+survey,Acherman,Александровка,katottg:UA51040150030084920,by hand
 survey,Acherman,Ганкишло,katottg:UA51100210050024818,name
 survey,Acherman,Паланка,cuatm:8522000,name
 survey,Acherman,Гура-Роша,katottg:UA51040230080043781,by hand
@@ -52,7 +52,7 @@ survey,Acherman,Теплицкая,katottg:UA51060190010010897,name
 survey,Acherman,Фершампенуазская 1-я,katottg:UA51060190050011966,by hand
 survey,Acherman,Фершампенуазская 2-я,katottg:UA51060010090012391,by hand
 survey,Acherman,Арцизская 1-я,katottg:UA51060010010032913,name
-survey,Acherman,Арцизская 2-я,h:sat-djalair-volost-artiz-acherman,by hand
+survey,Acherman,Арцизская 2-я,katottg:UA51060150030057274,by hand
 survey,Acherman,Березинская,katottg:UA51060170020075321,name
 survey,Acherman,Бородинская,katottg:UA51060050010081046,name
 survey,Acherman,Бриенская,h:sat-brieni-comuna-brieni-judet-cetatea-alba,by hand
@@ -180,7 +180,7 @@ survey,,Шамайлы,cuatm:2132000,name
 survey,,Чабалакчи,cuatm:2115000,name
 survey,,Тартаул,cuatm:2133000,by hand
 army,Acherman,Гор. Аккерман,katottg:UA51040010010048834,name
-army,Acherman,Александровка,h:sat-alexandrovca-volost-alexandrovca-acherman,by hand
+army,Acherman,Александровка,katottg:UA51040150030084920,by hand
 army,Acherman,Березинская,katottg:UA51060170020075321,by hand
 army,Acherman,Бриенская,h:sat-brieni-comuna-brieni-judet-cetatea-alba,by hand
 army,Acherman,Ганкишло,katottg:UA51100210050024818,name
@@ -311,7 +311,7 @@ army,Iași,Кирпицы,,
 army,Iași,Кишкарены,cuatm:7415000,name
 army,Iași,Корнешты,cuatm:9202000,name
 army,Iași,Мустяца,cuatm:4326000,name
-army,Iași,Обрежа,h:sat-obreja-volost-falesti-balti,name
+army,Iași,Обрежа,cuatm:4329000,name
 army,Iași,Синешты,cuatm:9235000,name
 army,Iași,Фалешты,cuatm:4301000,name
 army,Iași,Бесериканы,cuatm:4815001,spelling

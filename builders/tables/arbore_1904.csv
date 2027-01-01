@@ -6,12 +6,12 @@ Izmail,,sat,Acbota-Vechie,6,,
 Acherman,,cătun,Achembet,6,katottg:UA51040310050080596,name
 Acherman,,cătun,Adamovca,10,,
 Acherman,Alexandrovca,cătun,Adjelar,10,h:sat-adjilar-comuna-festelita-judet-tighina,spelling
-Chișinău,Bujora,sat,Afumați,10,,
+Chișinău,Bujora,sat,Afumați,10,cuatm:6027000,part
 Bălți,Fălești,sat,Albinețul,11,cuatm:4310000,name
 Orheiu,Răzîna,sat,Alceadar,11,cuatm:8310000,spelling
 Acherman,,cătun,Alexanderthal,11,,
 Acherman,,colonie,Alexandrovca,11,,several
-Acherman,Alexandrovca,sat,Alexandrovca,11,,
+Acherman,Alexandrovca,sat,Alexandrovca,11,katottg:UA51040150030084920,by hand
 Bălți,Fălești,sat,Alexăndreni,11,h:sat-alexandreni-comuna-coiuceni-judet-balti,name
 Bălți,Slobozia-Bălți,colonie,Alexăndreni,11,cuatm:7410000,name
 Bălți,Zăbriceni,sat,Alexăndreni,11,cuatm:4101001,name
@@ -21,16 +21,16 @@ Hotin,Dăncăuți,sat,Anadola,12,katottg:UA73040190020037491,name
 Izmail,,sat,Anadolca,12,katottg:UA51080070020029115,spelling
 Acherman,Tarutino,colonie,Tarutino,12,katottg:UA51060170010058387,by hand
 Bender,Cimișlia,sat,Andriuca,12,,
-Izmail,,sat,Andrușa,12,,
+Izmail,,sat,Andrușa,12,cuatm:1713000,by hand
 Izmail,,sat,Andrușa-de-jos,13,cuatm:1712000,name
-Soroca,Nădușita,sat,Anfisouca,13,,
-Bender,Iosefsdorf,sat,Anovca,13,,
+Soroca,Nădușita,sat,Anfisouca,13,cuatm:3632000,by hand
+Bender,Iosefsdorf,sat,Anovca,13,katottg:UA51060050090026814,by hand
 Soroca,Tîrnova,sat,Antoneuca,13,cuatm:3610000,name
 Soroca,Arionești,sat,Arionești,13,cuatm:3410000,by hand
 Soroca,Nădușita,cătun,Armeni,13,,
-Bender,Iosefsdorf,colonie,Arsa,13,,
+Bender,Iosefsdorf,colonie,Arsa,13,h:sat-arsa-bulgara-comuna-vozneseni-judet-tighina,by hand
 Acherman,Arțiz,colonie,Arțiz,14,katottg:UA51060010010032913,spelling
-Hotin,Romancăuți,sat,Atachi,14,,
+Hotin,Romancăuți,sat,Atachi,14,h:sat-atachi-catun-comuna-resteu-atachi-judet-hotin,by hand
 Izmail,,cătun,Atanasieva,14,,
 Bender,Ceadîr-Lunga,colonie,Avdorma,14,cuatm:9610000,spelling
 Acherman,Eigenheim,sat,Babei,16,katottg:UA51040230140049701,name
@@ -49,20 +49,20 @@ Bălți,Cornești,sat,Bahmut,17,cuatm:2510000,name
 Acherman,Nicolaevca-Novorosiisk,tîrg,Bairamcea,17,katottg:UA51040290060020389,name
 Acherman,Divizia,sat,Balabanca-Mare,17,h:sat-balabanca-mare-comuna-nicolaeni-judet-cetatea-alba,name
 Acherman,Divizia,cătun,Balabanca-Mică,17,h:sat-balabanca-mica-comuna-nicolaeni-judet-cetatea-alba,name
-Acherman,Plahteevca,cătun,Balaccelea-Nouă,18,,
-Acherman,Plahteevca,sat,Balaccelea-Vechie,18,,
+Acherman,Plahteevca,cătun,Balaccelea-Nouă,18,katottg:UA51040170030071069,part
+Acherman,Plahteevca,sat,Balaccelea-Vechie,18,katottg:UA51040170030071069,part
 Bălți,Glodeni,sat,Balan,18,cuatm:7120000,name
 Orheiu,Telenești,sat,Balarda,18,cuatm:2514001,spelling
 Chișinău,Zberoaia,sat,Balaurești,18,cuatm:6011000,name
 Acherman,,cătun,Balcazi,18,,
 Soroca,Arionești,sat,Balinți,18,cuatm:7821001,name
-Izmail,,colonie,Banova,18,,
+Izmail,,colonie,Banova,18,katottg:UA51060070020018589,spelling
 Chișinău,Zberoaia,sat,Barboeni,19,cuatm:6012000,name
 Chișinău,Vasieni,sat,Bardari,19,cuatm:5510000,name
 Izmail,,sat,Barta,19,katottg:UA51080070080080669,name
 Bender,Comrat,colonie,Bașcalia,26,cuatm:1211000,name
-Izmail,,sat,Bașcalia,26,,
-Hotin,Grozinți,sat,Bășcăuți,26,,
+Izmail,,sat,Bașcalia,26,katottg:UA51040250020029899,by hand
+Hotin,Grozinți,sat,Bășcăuți,26,katottg:UA73060570020060822,by hand
 Bender,Taraclia,sat,Batîr,26,cuatm:2911000,name
 Bender,Ceadîr-Lunga,colonie,Baurci,26,cuatm:9611000,name
 Izmail,,sat,Baurci-Moldoveni,26,cuatm:1715000,name
@@ -81,7 +81,7 @@ Hotin,,cătun,Bălcăuți,27,cuatm:1412000,name
 Bender,,cătun,Bălțați,27,cuatm:5529001,name
 Bălți,,oraș,Bălți,29,cuatm:0301000,name
 Orheiu,Căzănești,sat,Bănești,29,cuatm:8910000,name
-Hotin,Stălinești,sat,Beleuți,31,,
+Hotin,Stălinești,sat,Beleuți,31,katottg:UA73040190040095379,spelling
 Hotin,Secureni,sat,Belousovca,31,katottg:UA73040170020075682,spelling
 Acherman,,colonie,Benchendorf,31,katottg:UA51040110020023291,part
 Hotin,Noua-Suliță,sat,Beresta,33,katottg:UA73060410020086313,name
@@ -95,25 +95,25 @@ Soroca,Nădușita,sat,Bezeni,34,cuatm:4527001,spelling
 Orheiu,Cobîlca,sat,Bezîna,34,cuatm:6420000,name
 Orheiu,Chiperceni,sat,Biești,34,cuatm:6411000,name
 Bălți,Slobozia-Bălți,sat,Biliceni,34,cuatm:7413000,name
-Chișinău,Sireț,sat,Biliești,34,,
+Chișinău,Sireț,sat,Biliești,34,cuatm:8024001,by hand
 Bălți,Bolotina,sat,Bisericani,34,cuatm:4815001,name
 Hotin,,sat,Bîrlădeni,35,cuatm:6210000,name
 Hotin,Chelmineț,sat,Bîrnova,35,katottg:UA73040030030059169,name
 Soroca,,sat,Bîrnova-de-jos,35,cuatm:6211000,part
 Chișinău,Boldurești,sat,Bîzdîca,35,cuatm:6028002,spelling
 Bender,,cătun,Blagodati,36,,
-Bălți,Zăbriceni,sat,Bleșinăuți,36,,
+Bălți,Zăbriceni,sat,Bleșinăuți,36,cuatm:4114000,by hand
 Bălți,Sculeni,sat,Blindești,36,cuatm:9234001,name
 Chișinău,Lăpușna,sat,Bobeica,36,cuatm:5311000,name
-Bălți,Cornești,sat,Bocana,36,,
+Bălți,Cornești,sat,Bocana,36,cuatm:4311000,spelling
 Bălți,Sculeni,sat,Bocșa,36,cuatm:4336001,name
-Soroca,Bădiceni,sat,Bocșani,36,,
-Soroca,Cotiujeni,sat,Bodești,36,,
+Soroca,Bădiceni,sat,Bocșani,36,cuatm:7811000,spelling
+Soroca,Cotiujeni,sat,Bodești,36,cuatm:8323000,part
 Bender,Cimișlia,sat,Bogdanovca,36,cuatm:1214001,name
 Hotin,Edineț,sat,Bogdănești,36,cuatm:1414000,name
 Bălți,Cornești,sat,Bogheni,36,cuatm:9212001,name
 Chișinău,Bujora,sat,Boghiceni,37,cuatm:5312000,name
-Acherman,Ivanovca-Rusească,sat,Bogorodicina,37,,
+Acherman,Ivanovca-Rusească,sat,Bogorodicina,37,katottg:UA51040230110062465,by hand
 Orheiu,Telenești,sat,Bogzești,37,cuatm:8911000,name
 Soroca,Nădușita,cătun,Boiani,37,,
 Chișinău,Lăpușna,sat,Bolcian,37,cuatm:5310000,spelling
@@ -152,10 +152,10 @@ Bălți,Zăbriceni,sat,Brînzeni,42,cuatm:4116000,name
 Orheiu,Căzănești,sat,Brînzeni,43,,several
 Izmail,,sat,Broasca,43,katottg:UA51080090030049381,name
 Bender,Telița,sat,Broasca-Nouă,43,,
-Chișinău,Mireni,sat,Broasca-Vechie,43,,
+Chișinău,Mireni,sat,Broasca-Vechie,43,cuatm:1019000,by hand
 Izmail,,sat,Broscosești,43,,
-Bălți,,sat,Bublitici,43,,
-Chișinău,Mireni,sat,Bubnegi,43,,
+Bălți,,sat,Bublitici,43,cuatm:7418001,spelling
+Chișinău,Mireni,sat,Bubnegi,43,cuatm:0142000,by hand
 Bălți,Sculeni,sat,Buciumeni,43,cuatm:9213000,name
 Orheiu,Izvoara,sat,Buciușca,43,cuatm:6728001,name
 Chișinău,Pîrjolteni,sat,Buda,43,cuatm:2512000,name
@@ -168,7 +168,7 @@ Chișinău,Bujora,sat,Bujoara,44,cuatm:5314000,spelling
 Orheiu,Izvoara,sat,Bulăești,45,cuatm:6414000,name
 Bender,Varnița,sat,Bulboaca,45,cuatm:1011000,name
 Hotin,Briceni,sat,Bulboaca,45,cuatm:1415000,name
-Izmail,,colonie,Bulboaca,45,,
+Izmail,,colonie,Bulboaca,45,katottg:UA51080070030036279,name
 Soroca,Nădușita,sat,Bulboci,45,cuatm:7812000,name
 Bălți,Cornești,sat,Bumbăta,45,cuatm:9214000,name
 Hotin,Chelmineț,sat,Burdiug,45,katottg:UA73040030060097673,name
@@ -208,7 +208,7 @@ Izmail,,sat,Caragaci,51,katottg:UA51080070050016624,part
 Izmail,,sat,Caramahmet,51,katottg:UA51080050110076291,name
 Izmail,,sat,Careacichi,51,katottg:UA51080010030083935,spelling
 Acherman,Postal,sat,Carlovca,51,katottg:UA51040130030040436,name
-Acherman,Postal,sat,Carnilovca,52,,
+Acherman,Postal,sat,Carnilovca,52,katottg:UA51040230070070538,spelling
 Izmail,,sat,Carpaul,52,,
 Izmail,,sat,Cârpești,52,cuatm:2117000,name
 Chișinău,Lăpușna,sat,Carpineni,52,cuatm:5318000,name
@@ -233,20 +233,20 @@ Orheiu,Răzîna,sat,Cărătura,55,cuatm:8310001,spelling
 Bender,,sat,Cărbuna,55,cuatm:5511000,name
 Bender,Căinări,cătun,Cărbuna-Nouă,55,cuatm:5511000,part
 Bălți,Zăbriceni,sat,Cârpaciul,55,cuatm:4120000,spelling
-Chișinău,Ialoveni,cătun,Cărtîșa,56,,
+Chișinău,Ialoveni,cătun,Cărtîșa,56,h:sat-cartusa-comuna-durlesti-judet-lapusna,spelling
 Chișinău,Bujora,sat,Cățăleni,56,cuatm:5319000,name
 Bender,Căușani-Noi,tîrg,Căușani-Noi,56,cuatm:2701000,name
 Bender,Căușani-Noi,sat,Căușani-Vechi,56,cuatm:2701000,name
 Orheiu,Căzănești,sat,Căzănești,56,cuatm:8914000,name
 Izmail,,sat,Ceabalacci,57,cuatm:2115000,spelling
-Izmail,,sat,Ceabalacci de Salcea,57,,
+Izmail,,sat,Ceabalacci de Salcea,57,cuatm:1717000,by hand
 Bender,Ceadîr-Lunga,colonie,Ceadîr-Lunga,57,cuatm:9602000,name
 Bender,Cimișlia,sat,Ceanac,57,cuatm:2912000,spelling
 Hotin,Rucșin,sat,Ceaponosa,57,katottg:UA73040150060052355,spelling
-Hotin,Lipcani,sat,Cebrova,57,,
+Hotin,Lipcani,sat,Cebrova,57,cuatm:1422000,part
 Acherman,Eigenheim,cătun,Celmeccia,57,katottg:UA51040230040028304,name
 Izmail,,sat,Cemașir,57,katottg:UA51080110050074661,name
-Acherman,Eigenheim,sat,Ceniceli,57,,
+Acherman,Eigenheim,sat,Ceniceli,57,katottg:UA51040290030077743,by hand
 Acherman,Postal,cătun,Cercheși,57,katottg:UA51040310130019605,name
 Soroca,Văscăuți,sat,Cerepcău,57,cuatm:4515000,spelling
 Soroca,Ocolina,sat,Cereșnouți,57,cuatm:7827000,by hand
@@ -271,24 +271,24 @@ Chișinău,Vorniceni,sat,Chiprieni,61,cuatm:8010000,by hand
 Chișinău,Mireni,sat,Chirca,61,cuatm:1014000,name
 Izmail,,sat,Chircani,61,cuatm:1724001,name
 Bender,Varnița,sat,Chircăești,61,cuatm:2712000,name
-Acherman,Ivanovca-Rusească,sat,Chirgășani,62,,
+Acherman,Ivanovca-Rusească,sat,Chirgășani,62,cuatm:8513000,spelling
 Orheiu,Cobîlca,sat,Chirianca,62,cuatm:8011000,name
 Bender,Ceadîr-Lunga,colonie,Chiriet-Lunga,62,cuatm:9617000,name
 Bălți,Sculeni,sat,Chirileni,62,cuatm:9217000,name
-Chișinău,Costești,sat,Chirileni,62,,
+Chișinău,Costești,sat,Chirileni,62,cuatm:5512000,spelling
 Bender,Comrat,colonie,Chirsova,63,cuatm:9618000,name
 Izmail,,sat,Chiseli-Mare,63,cuatm:1720000,by hand
 Izmail,,sat,Chiseli-Mici,63,cuatm:9616100,by hand
 Bălți,Chișcăreni,sat,Chișcăreni,63,cuatm:7415000,name
 Orheiu,Cinișăuți,sat,Chișcărești,63,cuatm:6729001,spelling
-Izmail,,sat,Chișlița,66,,
+Izmail,,sat,Chișlița,66,katottg:UA51080090070046606,spelling
 Orheiu,Ciocîlteni,sat,Chișțelnița,67,cuatm:8915000,name
 Izmail,,sat,Chitai,67,katottg:UA51080050100034664,by hand
 Orheiu,Tuzara,sat,Chitușca,67,cuatm:2524000,spelling
 Bender,Chițcani,sat,Chițcani,67,cuatm:2714000,name
 Orheiu,Căzănești,sat,Chițcani,68,,several
 Izmail,,sat,Ciadîr,68,cuatm:5714000,name
-Chișinău,Boldurești,sat,Ciarăști,68,,
+Chișinău,Boldurești,sat,Ciarăști,68,cuatm:6018000,spelling
 Orheiu,Chiperceni,sat,Cihoreni,68,cuatm:6411001,name
 Chișinău,Mireni,sat,Cimișeni,68,cuatm:3113000,name
 Bender,Cimișlia,sat,Cimișlia,69,cuatm:2901000,name
@@ -297,7 +297,7 @@ Chișinău,Vorniceni,sat,Ciobanca,69,cuatm:8023001,name
 Acherman,Tolmaz,sat,Cioburci,69,cuatm:8515000,by hand
 Bender,Comrat,colonie,Cioc-Maidan,69,cuatm:9619000,name
 Orheiu,Ciocîlteni,sat,Ciocolteni,69,cuatm:6416000,spelling
-Bălți,,sat,Ciolăceuca,69,,
+Bălți,,sat,Ciolăceuca,69,cuatm:4315001,by hand
 Chișinău,Mireni,sat,Ciopleni,70,cuatm:3121002,name
 Bender,Abaclîdjaba,sat,Ciora-Murza,70,katottg:UA51060050200096079,spelling
 Bălți,,sat,Ciorapcani,70,cuatm:9218000,spelling
@@ -306,12 +306,12 @@ Orheiu,Răzîna,sat,Ciorna,70,cuatm:6701002,name
 Soroca,Văscăuți,sat,Ciornița,70,cuatm:4514000,name
 Hotin,Briceni,sat,Cipiliuți,70,cuatm:4118000,name
 Orheiu,Ciocîlteni,sat,Cișmea,70,cuatm:6429001,name
-Izmail,,sat,Cișmea,70,,
-Izmail,,colonie,Cișmea,70,,
+Izmail,,sat,Cișmea,70,katottg:UA51040250100070194,by hand
+Izmail,,colonie,Cișmea,70,cuatm:9620000,by hand
 Izmail,,colonie,Cișmea-Văruită,71,katottg:UA51060110010028313,by hand
 Bălți,Chișcăreni,sat,Ciuciueni,71,cuatm:7416000,name
 Bălți,Bolotina,sat,Ciuciulea,71,cuatm:4813000,name
-Bălți,Bolotina,sat,Ciuciulea-Viișoara,71,,
+Bălți,Bolotina,sat,Ciuciulea-Viișoara,71,cuatm:4827000,by hand
 Chișinău,Vasieni,sat,Ciuciuleni,71,cuatm:5321000,name
 Bender,Cimișlia,sat,Ciucur-Minjir,71,cuatm:2913000,spelling
 Izmail,,colonie,Ciucur-Mișeni,71,,
@@ -321,7 +321,7 @@ Acherman,Ivanovca-Bulgară,colonie,Ciumlechioi,72,katottg:UA51060170040060489,by
 Chișinău,Boldurești,sat,Ciutești,73,cuatm:6019000,name
 Soroca,Pepeni,sat,Ciufulești,73,cuatm:4516000,spelling
 Orheiu,Ciocîlteni,sat,Cîcărăzeni,73,cuatm:6419000,by hand
-Izmail,,sat,Cîrlan,73,,
+Izmail,,sat,Cîrlan,73,cuatm:9625000,spelling
 Chișinău,Vasieni,sat,Cîrlani,73,cuatm:8018001,name
 Bender,Căușani-Noi,sat,Cîrnățeni,73,cuatm:2716000,name
 Bălți,Glodeni,sat,Cîrpița,73,,
@@ -329,7 +329,7 @@ Bălți,Chișcăreni,sat,Cîșla,73,cuatm:8917000,name
 Hotin,Chelmineț,sat,Cîșla-Nedjima,73,katottg:UA73040070060039605,spelling
 Hotin,Lipcani,sat,Cîșla-Salieva,73,katottg:UA73040090070074783,spelling
 Hotin,Lipcani,sat,Cîșla-Zamji,73,katottg:UA73040070070083978,name
-Hotin,Lipcani,sat,Cîșla-Zelena,74,,
+Hotin,Lipcani,sat,Cîșla-Zelena,74,katottg:UA73040070020088469,by hand
 Acherman,Cleastița,colonie,Cleastița,74,katottg:UA51060050050065153,name
 Soroca,Vad-Rașcu,sat,Climăuți,74,cuatm:8312000,part
 Soroca,Florești,sat,Climăuți,74,,
@@ -341,14 +341,14 @@ Hotin,Secureni,sat,Cobîlceni,74,katottg:UA73040170100096521,name
 Soroca,Cotiujeni,sat,Cobîlnea,75,cuatm:8313000,name
 Bender,Telița,sat,Cobușca-Nouă,75,cuatm:1016000,name
 Bender,Telița,sat,Cobușca-Vechie,75,cuatm:1017000,name
-Izmail,,sat,Cocealia,75,,
+Izmail,,sat,Cocealia,75,cuatm:2119000,spelling
 Acherman,,colonie,Cod-Chitai,75,katottg:UA51080110040067271,spelling
 Soroca,Otaci,sat,Codreni,75,cuatm:6227001,name
 Orheiu,Cinișăuți,sat,Cohîlniceni,75,cuatm:6712000,spelling
 Bălți,Sculeni,sat,Coiuceni,76,cuatm:4334000,name
 Izmail,,sat,Cojdangal,76,,
 Chișinău,Sireț,sat,Cojușna,76,cuatm:8013000,name
-Bender,Abaclîdjaba,cătun,Colaseucă,76,,
+Bender,Abaclîdjaba,cătun,Colaseucă,76,h:sat-schinoasa-sat-comuna-isirlia-noua-judet-tighina,by hand
 Hotin,Briceni,sat,Colicăuți,77,cuatm:1417000,name
 Hotin,Grozinți,sat,Colincăuți,77,katottg:UA73060570040078285,name
 Bălți,Copăceanca,cătun,Colonia,77,,
@@ -365,7 +365,7 @@ Hotin,Edineț,sat,Constantinouca,78,cuatm:4119100,name
 Bender,Căușani-Noi,sat,Copanca,78,cuatm:2718000,name
 Soroca,Pepeni,sat,Copăceni,78,cuatm:7417000,name
 Acherman,Alexandrovca,sat,Copceac,78,cuatm:8516000,name
-Bender,Ceadîr-Lunga,colonie,Copcui,79,,
+Bender,Ceadîr-Lunga,colonie,Copcui,79,cuatm:9613000,by hand
 Izmail,,sat,Copcui,79,cuatm:5718000,name
 Soroca,Climăuți,sat,Corbul,79,cuatm:3415000,name
 Acherman,Palanca,sat,Corcmaz,79,cuatm:8517000,name
@@ -399,10 +399,10 @@ Soroca,Vad-Rașcu,sat,Cotul,82,cuatm:8312001,name
 Izmail,,sat,Cotul-Morii,82,cuatm:5322000,by hand
 Hotin,Lipcani,sat,Cozărceni,82,katottg:UA73040070030058525,spelling
 Bălți,Chișcăreni,sat,Cozăști,82,cuatm:7424001,spelling
-Izmail,,sat,Cozdangalia,82,,
+Izmail,,sat,Cozdangalia,82,cuatm:2120000,spelling
 Bălți,Bolotina,sat,Cozmeni-Noui,82,,
 Bălți,Bolotina,sat,Cozmeni-Vechi,82,cuatm:4334001,name
-Acherman,Crasninsca,colonie,Crasninsca,82,,
+Acherman,Crasninsca,colonie,Crasninsca,82,katottg:UA51060170070020990,spelling
 Orheiu,Telenești,sat,Crăsnășeni,82,cuatm:8920000,name
 Soroca,Arionești,sat,Cremenciuc,82,cuatm:7815000,name
 Soroca,Ocolina,sat,Cremeni,82,cuatm:7839001,spelling
@@ -420,9 +420,9 @@ Acherman,Cubei,colonie,Cubei,84,katottg:UA51060130010030168,name
 Soroca,Nădușita,sat,Cubolta,84,cuatm:7420000,name
 Bălți,Chișcăreni,sat,Cucioia,84,,several
 Izmail,,sat,Cucoara,84,cuatm:1724000,name
-Bălți,Zăbriceni,sat,Cuconești,84,,several
+Bălți,Zăbriceni,sat,Cuconești,84,cuatm:4121001,by hand
 Soroca,Florești,cătun,Cucueți,85,,
-Izmail,,sat,Cugurlui,85,,
+Izmail,,sat,Cugurlui,85,cuatm:5717000,spelling
 Bălți,Bolotina,sat,Cuhnești,85,cuatm:4815000,name
 Soroca,Vad-Rașcu,sat,Cuhurești-de-Jos,85,cuatm:4518000,name
 Soroca,Vad-Rașcu,sat,Cuhurești-de-Sus,85,cuatm:4519000,name
@@ -457,22 +457,22 @@ Orheiu,Telenești,sat,Dereneu,91,cuatm:2514000,name
 Bălți,Bolotina,cătun,Dereni,91,,
 Bender,Comrat,sat,Deshinje,92,cuatm:9626000,spelling
 Acherman,Ivanovca-Bulgară,colonie,Devlet-Agaci,92,katottg:UA51060010040032113,by hand
-Izmail,,sat,Dimitrieuca,92,,
+Izmail,,sat,Dimitrieuca,92,katottg:UA51080050030097390,spelling
 Soroca,Climăuți,sat,Dinjeni,92,cuatm:6215000,spelling
 Acherman,Ivanovca-Bulgară,colonie,Diulmeni,92,katottg:UA51060170160019449,name
 Acherman,Divizia,sat,Diviziu,92,katottg:UA51040030010052012,spelling
 Orheiu,Isacova,sat,Dîșcova,92,cuatm:6434001,name
-Acherman,Arțiz,colonie,Djalair,92,,
+Acherman,Arțiz,colonie,Djalair,92,katottg:UA51060150030057274,by hand
 Acherman,Ivanovca-Rusească,sat,Djalar,93,,
 Acherman,Volontirovca,sat,Djalar,93,katottg:UA51040230180020938,by hand
 Orheiu,Samașcani,sat,Dobrușa,93,cuatm:8316000,name
-Izmail,,colonie,Dolechiu,93,,
+Izmail,,colonie,Dolechiu,93,katottg:UA51080090020052903,spelling
 Hotin,Dăncăuți,sat,Dolineni,94,katottg:UA73040110030026492,name
 Hotin,Grozinți,sat,Doljoc,94,katottg:UA73060410040022847,name
 Chișinău,Nisporeni,sat,Doină,94,cuatm:8014000,spelling
 Soroca,Cotiujeni,sat,Domolujeni,94,cuatm:4521000,spelling
 Soroca,Climăuți,sat,Dondășeni,94,cuatm:3417000,name
-Soroca,Florești,sat,Dmitrouca,94,,
+Soroca,Florești,sat,Dmitrouca,94,cuatm:4510002,by hand
 Izmail,,colonie,Dormindere,94,katottg:UA51080090050071179,spelling
 Izmail,,sat,Draculea,94,katottg:UA51080050080012654,name
 Soroca,Pepeni,sat,Drăgănești,95,cuatm:7422000,name
@@ -491,14 +491,14 @@ Bălți,Zăbriceni,sat,Dumeni,96,cuatm:7115001,name
 Acherman,Ivanovca-Bulgară,colonie,Dumitreuca,96,katottg:UA51060090020047311,by hand
 Chișinău,Sireț,sat,Durlești,97,cuatm:0121000,name
 Bălți,Zăbriceni,sat,Duruitoarea,97,cuatm:7102002,name
-Hotin,Stălinești,sat,Dușeni,97,,
+Hotin,Stălinești,sat,Dușeni,97,katottg:UA73060030030068352,spelling
 Bălți,Bolotina,sat,Dușmani,97,cuatm:4817000,name
 Hotin,Edineț,tîrg,Edința,98,cuatm:4101000,name
-Soroca,Ocolina,sat,Egorouca,98,,
+Soroca,Ocolina,sat,Egorouca,98,cuatm:7818000,spelling
 Acherman,Eigenheim,colonie,Eingheim,98,katottg:UA51040230060084266,spelling
 Bălți,Fălești,sat,Eleneuca,98,,
 Bălți,Slobozia-Bălți,sat,Elisavetouca,98,cuatm:0310000,spelling
-Izmail,,sat,Enichei,98,,
+Izmail,,sat,Enichei,98,cuatm:2122000,spelling
 Izmail,,sat,Enichioi,98,katottg:UA51080050060060338,name
 Izmail,,sat,Epureni,99,cuatm:2112001,name
 Izmail,,sat,Erdec-Burno,99,katottg:UA51080090190011844,name
@@ -521,7 +521,7 @@ Bălți,Chișcăreni,sat,Flâmînzeni,102,cuatm:7418002,spelling
 Bălți,Cornești,sat,Floceni,102,,
 Bălți,Sculeni,sat,Florești,102,cuatm:9213002,name
 Soroca,Florești,tîrg,Florești,102,cuatm:4501000,name
-Bălți,Ungheni,sat,Florițoaia,102,,several
+Bălți,Ungheni,sat,Florițoaia,102,cuatm:9223000,by hand
 Bălți,Fălești,tîrg,Folești,102,cuatm:4301000,name
 Hotin,Stălinești,sat,Forostna,102,katottg:UA73060030080092607,name
 Soroca,Tîrnova,sat,Frasîna,102,cuatm:3418000,name
@@ -534,9 +534,9 @@ Acherman,Alexandrovca,sat,Frumușica-Nouă,103,h:sat-frumusica-noua-comuna-frumu
 Acherman,Alexandrovca,sat,Frumușica-Vechie,103,katottg:UA51040150060036178,name
 Chișinău,Hăncești,sat,Fundul-Galbîna,103,cuatm:5327000,spelling
 Bălți,Slobozia-Bălți,sat,Funduri,103,cuatm:4819000,name
-Bender,,sat,Furceni,104,,
+Orheiu,Susleni,sat,Furceni,104,cuatm:6423002,name
 Izmail,,sat,Furmanca,104,katottg:UA51080050090036923,name
-Izmail,,sat,Furmuzachi,104,,
+Izmail,,sat,Furmuzachi,104,cuatm:5318001,by hand
 Orheiu,Cinișăuți,sat,Fuzăuca,104,cuatm:8317000,name
 Izmail,,sat,Galilești,106,katottg:UA51080010020039193,name
 Bender,Căinări,sat,Gangura,106,cuatm:5514000,name
@@ -551,7 +551,7 @@ Orheiu,Ciocîlteni,sat,Ghermănești,107,cuatm:8933001,name
 Chișinău,Sireț,sat,Ghidighiș,107,cuatm:0125000,spelling
 Orheiu,Chiperceni,sat,Ghiduleni,107,cuatm:6715000,name
 Soroca,Tîrnova,sat,Ghizdita,107,cuatm:3617001,name
-Bender,Ceadîr-Lunga,colonie,Gialtai,107,,
+Bender,Ceadîr-Lunga,colonie,Gialtai,107,cuatm:9630000,spelling
 Bender,Căinări,sat,Giamîna,108,cuatm:1020000,spelling
 Soroca,Florești,sat,Gîndești,108,cuatm:4502000,name
 Acherman,Tașlîc,colonie,Glavani,108,katottg:UA51060010030050471,name
@@ -587,24 +587,24 @@ Acherman,Palanca,sat,Gura-Roșă,111,katottg:UA51040230080043781,name
 Acherman,Plahteevca,sat,Gura-Șilighider,112,katottg:UA51040190100078800,by hand
 Hotin,Secureni,sat,Gvăzdăuți,112,katottg:UA73040170080017536,name
 Izmail,,cătun,Hadiaj,114,,
-Izmail,,sat,Hadji-Abdula,114,,
+Izmail,,sat,Hadji-Abdula,114,cuatm:1711000,by hand
 Izmail,,sat,Hadji-Chioi,114,cuatm:8710001,name
 Acherman,Nicolaevca-Novorosiisk,sat,Hadjidere,114,katottg:UA51040290070012017,name
 Bender,Varnița,sat,Hadjimus,115,cuatm:2725000,name
 Orheiu,Susleni,sat,Hagieni,115,cuatm:6410001,name
 Bender,Ceadîr-Lunga,colonie,Haidar,115,cuatm:9629000,name
-Hotin,Edineț,sat,Halahora-Nouă,115,,several
-Hotin,Edineț,sat,Halahora-Veche,115,,several
-Acherman,Alexandrovca,cătun,Halava,115,,
+Hotin,Edineț,sat,Halahora-Nouă,115,cuatm:1424002,by hand
+Hotin,Edineț,sat,Halahora-Veche,115,cuatm:1424000,by hand
+Acherman,Alexandrovca,cătun,Halava,115,cuatm:8510000,spelling
 Orheiu,Tuzara,sat,Halești,115,cuatm:8015000,spelling
-Bender,Telița,cătun,Halilești,115,,
+Bender,Telița,cătun,Halilești,115,h:sat-galilesti-comuna-bulboca-judet-tighina,spelling
 Acherman,,cătun,Hamalea,116,,
 Izmail,,sat,Hanășeni-Noi,116,cuatm:5720000,name
 Izmail,,sat,Hanășeni-Vechi,116,cuatm:2127001,part
 Acherman,Palanca,sat,Hancîșla,116,katottg:UA51100210050024818,name
 Chișinău,Costești,sat,Hansca,116,cuatm:5516000,name
 Hotin,Romancăuți,sat,Harman,116,katottg:UA73040170110026144,name
-Soroca,Cotiujeni,sat,Harsuțcani,116,,
+Soroca,Cotiujeni,sat,Harsuțcani,116,cuatm:8323000,part
 Izmail,,sat,Hasan-Aspaga,116,katottg:UA51080090170063829,by hand
 Acherman,Tașlîc,sat,Hasan-Batîr,116,katottg:UA51060130020096095,name
 Soroca,Nădușita,sat,Hasnașeni,116,cuatm:3618000,part
@@ -630,7 +630,7 @@ Bălți,Bolotina,sat,Hîjdieni,118,cuatm:4820000,name
 Izmail,,sat,Hîltoasa,118,,
 Bălți,Cornești,sat,Hîrcești,119,cuatm:9224000,name
 Orheiu,Tuzara,sat,Hîrjaucă,119,cuatm:2517000,name
-Chișinău,Costești,sat,Hîrlă,120,,
+Chișinău,Costești,sat,Hîrlă,120,cuatm:5513000,part
 Orheiu,Telenești,sat,Hîrova,120,cuatm:2516000,name
 Soroca,Văscăuți,sat,Hîrtopul,120,cuatm:4523001,name
 Orheiu,Hîrtop,sat,Hîrtopul-Mare,120,cuatm:3120000,name
@@ -652,7 +652,7 @@ Soroca,Arionești,sat,Horodiștea,121,cuatm:3419000,name
 Izmail,,sat,Hotești,122,cuatm:2123000,by hand
 Hotin,,oraș,Hotin,123,katottg:UA73040190010054219,name
 Bender,Gura-Galbenă,sat,Hradiștea,124,cuatm:2916000,name
-Bălți,Slobozia-Bălți,sat,Hrănăuți,124,,
+Bălți,Slobozia-Bălți,sat,Hrănăuți,124,cuatm:7117000,spelling
 Soroca,Climăuți,sat,Hrinouți,124,,several
 Soroca,Ocolina,sat,Hristici,124,cuatm:7820000,name
 Hotin,Lipcani,sat,Hromăzeni,125,h:sat-grumezeni-comuna-bilavati-judet-hotin,by hand
@@ -673,7 +673,7 @@ Acherman,Ivanovca-Bulgară,colonie,Iserlia,128,katottg:UA51060170050070258,name
 Bălți,Cornești,sat,Ișcalău,128,cuatm:4322000,name
 Orheiu,Hîrtop,sat,Ișnovățul,128,cuatm:3122000,name
 Chișinău,Nisporeni,sat,Iurceni,129,cuatm:6022000,name
-Bender,Iosefsdorf,cătun,Iurievca,129,,
+Bender,Iosefsdorf,cătun,Iurievca,129,katottg:UA51060050340053969,spelling
 Bender,Gura-Galbenă,sat,Ivancă,129,,several
 Orheiu,Hîrtop,sat,Ivancea,129,cuatm:6423000,name
 Acherman,Ivanovca-Bulgară,colonie,Ivanovca,129,katottg:UA51060010080081517,by hand
@@ -689,20 +689,20 @@ Chișinău,Ialoveni,sat,Jaloveni,136,cuatm:5501000,spelling
 Soroca,Vad-Rașcu,sat,Japca,137,cuatm:4528000,name
 Bender,Cimișlia,sat,Javhur,137,cuatm:2921000,spelling
 Orheiu,Criuleni,sat,Jăvreni,137,cuatm:3124000,spelling
-Hotin,Romancăuți,sat,Jenăuți,137,,
+Hotin,Romancăuți,sat,Jenăuți,137,katottg:UA73040030120053513,spelling
 Orheiu,Susleni,sat,Joloboc,137,cuatm:6431001,name
 Orheiu,Susleni,sat,Jora-de-Jos,137,cuatm:6424001,name
 Orheiu,,sat,Jora-de-Mijloc,137,cuatm:6424000,by hand
 Orheiu,Susleni,sat,Jora-de-Sus,137,cuatm:6424002,name
 Bender,Taraclia,sat,Lacul,138,katottg:UA51060050060051973,name
 Orheiu,Izvoara,sat,Lalova,138,cuatm:6719000,name
-Izmail,,sat,Lamunda,138,,
+Izmail,,sat,Lamunda,138,cuatm:2123000,part
 Hotin,Lipcani,sat,Larga,138,cuatm:1426000,name
 Izmail,,sat,Larga,138,cuatm:1730000,name
 Chișinău,Lăpușna,sat,Lăpușna,139,cuatm:5329000,name
 Izmail,,sat,Lărguța,139,cuatm:2125000,name
 Acherman,Plahteevca,cătun,Leașcova,139,,
-Izmail,,sat,Lechi,139,,
+Izmail,,sat,Lechi,139,cuatm:2110001,spelling
 Acherman,Cleastița,colonie,Leipzig,139,katottg:UA51060170030028026,name
 Bender,Căușani-Noi,sat,Leonteva,140,cuatm:2723001,spelling
 Izmail,,tîrg,Leova,140,cuatm:5701000,name
@@ -727,15 +727,15 @@ Chișinău,Vorniceni,sat,Lozova,142,cuatm:8018000,name
 Bălți,Sculeni,sat,Lucăceni,142,cuatm:4320001,name
 Hotin,Briceni,sat,Lucășeni,142,katottg:UA73040030160079388,spelling
 Orheiu,Isacova,sat,Lucășeuca,142,cuatm:6436001,name
-Izmail,,sat,Lucești-Moldoveni,142,,
-Izmail,,sat,Lucești-Ruși,142,,
+Izmail,,sat,Lucești-Moldoveni,142,cuatm:1733000,part
+Izmail,,sat,Lucești-Ruși,142,cuatm:1733000,part
 Soroca,Florești,sat,Lunga,143,cuatm:4529000,name
 Orheiu,Cobîlca,sat,Lupa-Răci,143,cuatm:8012001,spelling
 Hotin,Chelmineț,sat,Macarevca,144,katottg:UA73040030180030029,spelling
 Chișinău,Ialoveni,sat,Malcoci,144,cuatm:5519000,name
 Hotin,Grozinți,sat,Malința,144,katottg:UA73040050060043500,name
 Orheiu,Susleni,sat,Malovata,144,cuatm:3816000,by hand
-Chișinău,Mireni,sat,Malul-Tohatinului,144,,
+Chișinău,Mireni,sat,Malul-Tohatinului,144,cuatm:3110001,by hand
 Hotin,Stălinești,sat,Mămăligă,145,katottg:UA73040090010045589,name
 Orheiu,Isacova,sat,Mana,145,cuatm:6436002,by hand
 Acherman,Alexandrovca,sat,Manja,145,katottg:UA51040150020036270,name
@@ -747,7 +747,7 @@ Soroca,Tîrnova,sat,Maramonouca,145,cuatm:3620000,name
 Acherman,Postal,sat,Marazlievca,145,katottg:UA51040030070084299,spelling
 Acherman,Alexandrovca,sat,Marianca,146,cuatm:8520000,part
 Acherman,Postal,sat,Marianovca-Mare,146,katottg:UA51040110020023291,spelling
-Acherman,Postal,sat,Marianovca-Mică,146,,
+Acherman,Postal,sat,Marianovca-Mică,146,katottg:UA51040110070088210,part
 Acherman,Ivanovca-Rusească,colonie,Marienfeld,146,h:sat-marienfeld-comuna-ivanesti-vechi-judet-cetatea-alba,name
 Chișinău,Zberoaia,sat,Mariniciul,146,cuatm:6023000,spelling
 Orheiu,Cobîlca,sat,Martinești,146,cuatm:8017001,name
@@ -770,12 +770,12 @@ Orheiu,Samașcani,sat,Meșeni,148,cuatm:6722000,name
 Chișinău,Sireț,sat,Micauți,149,cuatm:8019000,name
 Orheiu,Hîrtop,sat,Miclești,149,cuatm:3127000,name
 Orheiu,Răzîna,sat,Miguleni,149,cuatm:8320000,spelling
-Hotin,Secureni,sat,Mihalcovo,149,,
+Hotin,Secureni,sat,Mihalcovo,149,katottg:UA73040170150099112,spelling
 Hotin,Stălinești,sat,Mihăilăuca,149,katottg:UA73040070050069713,spelling
 Hotin,Briceni,sat,Mihăileni,149,cuatm:1429000,name
 Bălți,Copăceanca,tîrg,Mihăileni,149,cuatm:7121000,name
 Soroca,Florești,sat,Mihăilouca,149,cuatm:4534003,name
-Acherman,Acmanghit,sat,Mihăilovca,149,,
+Acherman,Acmanghit,sat,Mihăilovca,149,katottg:UA51040190070027180,spelling
 Hotin,Secureni,sat,Mihălășani,149,cuatm:6222000,spelling
 Chișinău,Ialoveni,sat,Milești,149,cuatm:5520000,part
 Orheiu,Bravicea,sat,Milișeni,149,cuatm:2520000,by hand
@@ -792,14 +792,14 @@ Bălți,Cornești,sat,MînzăteștI,151,cuatm:9224003,name
 Orheiu,Izvoara,sat,Mîrzești,151,cuatm:6426100,name
 Orheiu,Izvoara,sat,Mîrzești,151,cuatm:6426100,name
 Chișinău,Bujora,sat,Mladinești,151,cuatm:5339000,name
-Izmail,,sat,Mocrești-Noi,151,,
-Izmail,,sat,Mocrești-Vechi,151,,
+Izmail,,sat,Mocrești-Noi,151,cuatm:2117000,part
+Izmail,,sat,Mocrești-Vechi,151,cuatm:2117000,part
 Bender,Gura-Galbenă,sat,Molești,151,cuatm:5521000,name
 Acherman,Plahteevca,sat,Molodova,151,katottg:UA51040170050021582,by hand
-Hotin,Romancăuți,sat,Molodova,152,,
+Hotin,Romancăuți,sat,Molodova,152,katottg:UA73040170030025542,spelling
 Acherman,Eigenheim,cătun,Moloha,152,katottg:UA51040130010020404,name
 Acherman,Nicolaevca-Novorosiisk,sat,Monoși,152,katottg:UA51040110050097207,spelling
-Bălți,Ungheni,sat,Moreni,152,,several
+Bălți,Ungheni,sat,Moreni,152,cuatm:9239003,by hand
 Orheiu,Criuleni,sat,Morovaia,152,cuatm:6440002,name
 Orheiu,Isacova,sat,Morozeni,152,cuatm:6427000,name
 Acherman,Ivanovca-Rusească,sat,Moruzeni,152,katottg:UA51040150040062792,name
@@ -819,8 +819,8 @@ Izmail,,sat,Necrasovca,154,katottg:UA51080090180017072,by hand
 Hotin,Rucșin,sat,Nedibăuți,154,katottg:UA73040110010068047,spelling
 Chișinău,Sireț,sat,Negrești,155,cuatm:8021000,name
 Chișinău,Lăpușna,sat,Negri,155,cuatm:5335000,spelling
-Hotin,Stălinești,sat,Negrinți,155,,
-Acherman,Plahteevca,cătun,Negrova,155,,
+Hotin,Stălinești,sat,Negrinți,155,katottg:UA73040090050072192,spelling
+Acherman,Plahteevca,cătun,Negrova,155,katottg:UA51040170060032496,spelling
 Hotin,Chelmineț,sat,Nelipăuți,155,katottg:UA73040030210089955,name
 Soroca,Văscăuți,sat,Nemirouca,155,cuatm:7821100,by hand
 Chișinău,Ialoveni,sat,Nemoreni,155,cuatm:5522000,spelling
@@ -828,15 +828,15 @@ Chișinău,Zberoaia,sat,Nemțeni,155,cuatm:5336000,name
 Hotin,Romancăuți,sat,Neporotovo,155,katottg:UA73040170160037278,spelling
 Hotin,Stălinești,sat,Nesvoia,155,katottg:UA73040090060063445,name
 Bălți,Sculeni,sat,Niclăușeni,156,cuatm:9234003,spelling
-Izmail,,sat,Nicolaevca,156,,several
-Acherman,Alexandrovca,sat,Nicolaevca,156,,
+Izmail,,sat,Nicolaevca,156,katottg:UA51080050050028466,by hand
+Acherman,Alexandrovca,sat,Nicolaevca,156,katottg:UA51060050190042939,spelling
 Orheiu,Ciocîlteni,sat,Nicolaevca-Blagodati,156,,
 Bălți,,sat,Nicoreni,156,cuatm:3624000,name
 Chișinău,Bujora,sat,Nighești,156,,
 Chișinău,Bujora,sat,Nighești,156,,
 Orheiu,Telenești,sat,Nihălași,156,cuatm:8901001,name
 Bender,Cimișlia,sat,Nihălăuca,156,cuatm:2923000,by hand
-Bălți,Cornești,sat,Nihoreni,156,,
+Bălți,Cornești,sat,Nihoreni,156,cuatm:9230000,by hand
 Bălți,Copăceanca,sat,Nihoreni,156,cuatm:7122000,name
 Hotin,Chelmineț,sat,Nihoreni,156,katottg:UA73040030200097936,by hand
 Orheiu,Căzănești,sat,Nihoreni,156,cuatm:8926000,name
@@ -851,11 +851,11 @@ Hotin,Briceni,sat,Noua-Suliță,158,katottg:UA73040030220077721,name
 Hotin,Noua-Suliță,tîrg,Noua-Suliță,159,katottg:UA73060410010023503,name
 Acherman,Ivanovca-Bulgară,colonie,Noul-Troian,159,katottg:UA51060090030086030,spelling
 Chișinău,Zberoaia,sat,Obileni,160,cuatm:5337000,name
-Bălți,Fălești,sat,Obreja,160,,
+Bălți,Fălești,sat,Obreja,160,cuatm:4329000,by hand
 Bălți,Copăceanca,sat,Ochiul-Alb,160,cuatm:3625000,name
 Soroca,Arionești,sat,Oclanda,161,cuatm:7822000,name
 Hotin,Secureni,sat,Ocnița,161,cuatm:6224000,name
-Orheiu,Ciocîlteni,sat,Ocnița,161,,
+Orheiu,Ciocîlteni,sat,Ocnița,161,cuatm:6419001,by hand
 Soroca,Otaci,tîrg,Ocnița,161,cuatm:6201000,name
 Soroca,Ocolina,sat,Ocolina,161,cuatm:7823000,name
 Orheiu,Susleni,sat,Oxenti,161,cuatm:3818000,spelling
@@ -864,7 +864,7 @@ Hotin,Secureni,sat,Ojeva,161,katottg:UA73040170180055422,name
 Acherman,Palanca,sat,Olănești,161,cuatm:8521000,name
 Acherman,Ivanovca-Rusească,colonie,Olghienthal,161,katottg:UA51040290020061252,name
 Orheiu,Samașcani,sat,Olișcani,161,cuatm:8321000,name
-Soroca,Climăuți,sat,Om-Mort,161,,
+Soroca,Climăuți,sat,Om-Mort,161,cuatm:6216000,by hand
 Orheiu,Cobîlca,sat,Onești,161,cuatm:8022000,name
 Orheiu,Criuleni,sat,Onițcani,162,cuatm:3128000,name
 Orheiu,Telenești,sat,Onițcani,162,cuatm:2522000,name
@@ -895,8 +895,8 @@ Hotin,Dăncăuți,sat,Pășcăuți,167,katottg:UA73040190100090404,name
 Orheiu,Tuzara,sat,Păulești,167,cuatm:2523000,name
 Soroca,Otaci,sat,Păustova,167,cuatm:6220001,name
 Orheiu,Samașcani,sat,Pecești,167,cuatm:6726000,spelling
-Bălți,Slobozia-Bălți,sat,Pelenei,168,,
-Izmail,,sat,Pelenei-Bolgari,168,,
+Bălți,Slobozia-Bălți,sat,Pelenei,168,cuatm:3627000,spelling
+Izmail,,sat,Pelenei-Bolgari,168,cuatm:1736000,part
 Izmail,,sat,Pelenei-Moldovani,168,cuatm:1736000,by hand
 Soroca,Pepeni,sat,Pepeni,168,cuatm:7428000,name
 Hotin,Grozinți,sat,Perebicovți,168,katottg:UA73040050080089036,spelling
@@ -909,8 +909,8 @@ Soroca,Nădușita,sat,Petreni,169,cuatm:3629000,name
 Bălți,Sculeni,sat,Petrești,169,cuatm:9231000,name
 Chișinău,Sireț,sat,Petricani,169,h:sat-petricani-comuna-cobusca-judet-tighina,name
 Acherman,Ivanovca-Rusească,sat,Petropavlovca,169,katottg:UA51040150010078698,spelling
-Acherman,Eigenheim,sat,Petrovea,169,,
-Bender,Taraclia,tîrg,Petrovca,169,,
+Acherman,Eigenheim,sat,Petrovea,169,katottg:UA51040230120041646,spelling
+Bender,Taraclia,tîrg,Petrovca,169,katottg:UA51060050270025628,spelling
 Orheiu,Susleni,sat,Piatra,169,cuatm:6431000,name
 Orheiu,Căzănești,sat,Pistureni,169,,several
 Bălți,Fălești,sat,Pînzăreni,169,cuatm:4331000,name
@@ -968,16 +968,16 @@ Acherman,,sat,Radoe,176,,
 Acherman,Ivanovca-Rusească,sat,Raileanca,176,katottg:UA51040290080034632,name
 Hotin,Rucșin,sat,Rașcov,177,katottg:UA73040150050073072,name
 Chișinău,Ialoveni,sat,Ravaca,177,cuatm:0111002,spelling
-Bălți,Slobozia-Bălți,sat,Răcea,177,,
+Bălți,Slobozia-Bălți,sat,Răcea,177,cuatm:7130000,spelling
 Chișinău,Vorniceni,sat,Răcea,177,cuatm:8025000,spelling
 Soroca,Cotiujeni,sat,Răcești,177,cuatm:8316001,name
 Hotin,Noua-Suliță,sat,Răchitna,178,katottg:UA73060410110047308,name
 Orheiu,Tuzara,sat,Răciul,178,cuatm:2526000,spelling
 Orheiu,Criuleni,sat,Răculești,178,cuatm:3129100,name
-Hotin,Rucșin,sat,Rădăuți,178,,
+Hotin,Rucșin,sat,Rădăuți,178,katottg:UA73040150030076821,by hand
 Chișinău,Sireț,sat,Rădeni,178,cuatm:8024000,name
 Orheiu,Telenești,sat,Rădeni,178,cuatm:2527000,name
-Bălți,Bolotina,sat,Rădeni,178,,
+Bălți,Bolotina,sat,Rădeni,178,cuatm:7113002,spelling
 Soroca,Climăuți,sat,Rădiul-Mare,178,cuatm:3424000,by hand
 Bălți,Slobozia-Bălți,sat,Rădoaia,179,cuatm:7430000,name
 Soroca,Florești,sat,Răduleni,179,,several
@@ -988,7 +988,7 @@ Bălți,Slobozia-Bălți,cătun,Răuțelul,180,cuatm:4335000,name
 Soroca,Pepeni,sat,Răzălia,180,cuatm:7428002,spelling
 Chișinău,Costești,sat,Răzeni,180,cuatm:5525000,name
 Orheiu,Răzîna,tîrg,Răzeni,181,cuatm:6701000,name
-Bălți,Ungheni,sat,Răzîna-Vechie,181,,
+Bălți,Ungheni,sat,Răzîna-Vechie,181,cuatm:9227002,by hand
 Bălți,Sculeni,sat,Răzoaia,181,h:sat-razoaia-comuna-petresti-judet-balti,name
 Izmail,,oraș,Reni,181,katottg:UA51080070010065897,name
 Bălți,Sculeni,sat,Risipeni,181,cuatm:4336000,name
@@ -1001,7 +1001,7 @@ Bender,Abaclîdjaba,colonie,Romanouca,182,cuatm:1201000,name
 Hotin,Romancăuți,sat,Romăncăuți,182,katottg:UA73040170220083791,name
 Acherman,Postal,colonie,Rosenfeld,182,katottg:UA51040070030022699,name
 Hotin,,sat,Rosoșeni,182,katottg:UA73040030250090891,spelling
-Izmail,,sat,Roșa,182,,
+Izmail,,sat,Roșa,182,cuatm:1737000,spelling
 Acherman,Palanca,cătun,Roșansca-Cosa,183,h:sat-rosia-cosa-comuna-gura-rosie-judet-cetatea-alba,spelling
 Bender,Telița,sat,Roșcani,183,cuatm:1028000,name
 Chișinău,Sireț,sat,Roșcani,183,cuatm:8027000,name
@@ -1010,14 +1010,14 @@ Soroca,,sat,Rublenița,183,cuatm:7829000,name
 Hotin,Rucșin,sat,Rucșin,184,katottg:UA73040150010039650,name
 Soroca,Arionești,sat,Rudi,184,cuatm:7830000,by hand
 Soroca,Arionești,sat,Rudii-de-sus,184,cuatm:7830000,part
-Bender,Iosefsdorf,cătun,Ruhlea,184,,
+Bender,Iosefsdorf,cătun,Ruhlea,184,katottg:UA51060050250037067,by hand
 Hotin,Clișcăuți,sat,Ruhotin,184,katottg:UA73040050100016801,name
 Soroca,Climăuți,sat,Rujnița,184,cuatm:6210002,name
 Soroca,Florești,cătun,Rumînda,184,,
 Chișinău,Vasieni,sat,Rusăști-Noi,184,cuatm:5526000,by hand
 Chișinău,Vasieni,sat,Rusăști-Vechi,184,cuatm:5526001,spelling
 Soroca,Tîrnova,sat,Ruseni,184,cuatm:4133000,name
-Orheiu,Cinișăuți,sat,Sacarna,186,,several
+Orheiu,Cinișăuți,sat,Sacarna,186,cuatm:6728002,spelling
 Bălți,Cornești,sat,Sacia,187,cuatm:4322001,spelling
 Bender,Abaclîdjaba,sat,Sadacli,187,cuatm:1215000,spelling
 Chișinău,Pîrjolteni,sat,Sadova,187,cuatm:2528000,name
@@ -1041,19 +1041,19 @@ Bender,Gura-Galbenă,sat,Sărata-Galbînă,191,cuatm:5342000,spelling
 Bălți,Fălești,sat,Sărata-Nouă,191,cuatm:4337002,name
 Acherman,Sărata,colonie,Sărata-Nouă,191,katottg:UA51060150050010818,by hand
 Bălți,Fălești,sat,Sărata-Vechie,191,cuatm:4337000,name
-Orheiu,Ciocîlteni,sat,Sărățeni,191,,several
+Orheiu,Ciocîlteni,sat,Sărățeni,191,cuatm:8931000,by hand
 Izmail,,sat,Sărățeni-Noi,191,cuatm:5725000,part
-Izmail,,sat,Sărățica,191,,
+Izmail,,sat,Sărățica,191,cuatm:5731001,by hand
 Bender,Iosefsdorf,colonie,Sărățîca,191,katottg:UA51060050180096027,name
 Bender,Gura-Galbenă,sat,Sărățîca-Nouă,191,cuatm:5726000,name
 Bălți,Bolotina,sat,Sărghieni,191,cuatm:4815004,spelling
 Soroca,Tîrnova,sat,Scăeni,191,cuatm:3425000,name
 Soroca,Bădiceni,sat,Schineni,192,cuatm:7831000,name
 Bender,Taraclia,sat,Schinoasa,192,cuatm:2922002,name
-Chișinău,Mireni,cătun,Schinoasa,192,,
+Chișinău,Mireni,cătun,Schinoasa,192,h:sat-schinoasa-grup-de-case-comuna-sangera-judet-lapusna,by hand
 Chișinău,Vorniceni,sat,Scoreni,192,cuatm:8028000,name
 Orheiu,Ciocîlteni,sat,Scorțeni,192,cuatm:8932000,name
-Bender,Iosefsdorf,cătun,Scrivanouca,193,,
+Bender,Iosefsdorf,cătun,Scrivanouca,193,katottg:UA51060050320055087,spelling
 Bender,Căinări,cătun,Scroafa,193,cuatm:1015003,name
 Bălți,Sculeni,tîrg,Sculeni,193,cuatm:9234000,name
 Bălți,Sculeni,sat,Scumpia,193,cuatm:4338000,name
@@ -1064,7 +1064,7 @@ Acherman,Tașlîc,colonie,Selioglo,194,katottg:UA51060010120050172,spelling
 Hotin,Romancăuți,sat,Seliștea,194,katottg:UA73040170230019897,name
 Hotin,Romancăuți,cătun,Seliștea,194,katottg:UA73040170230019897,name
 Chișinău,Boldurești,sat,Seliștea,194,cuatm:6025000,part
-Chișinău,Pîrjolteni,sat,Seliștea,194,,several
+Chișinău,Pîrjolteni,sat,Seliștea,194,cuatm:2532002,by hand
 Chișinău,Pîrjolteni,sat,Seliștea-Tuzoara,194,,
 Chișinău,Zberoaia,cătun,Selizeni,194,cuatm:6028004,spelling
 Bălți,Sculeni,sat,Semeni,194,cuatm:9240002,name
@@ -1075,7 +1075,7 @@ Acherman,Divizia,sat,Sergheevca,195,katottg:UA51040070040037737,name
 Soroca,Florești,sat,Sevirova,195,cuatm:4540000,name
 Bender,,cătun,Sicaci,195,,
 Bălți,Cornești,sat,Sinești,195,cuatm:9235000,name
-Bălți,Slobozia-Bălți,sat,Singurei,195,,
+Bălți,Slobozia-Bălți,sat,Singurei,195,cuatm:7131000,part
 Chișinău,Pîrjolteni,sat,Sipoteni,195,cuatm:2530000,name
 Chișinău,Sireț,sat,Sirețul,195,cuatm:8029000,name
 Chișinău,Ialoveni,sat,Sîngera,195,cuatm:0111000,name
@@ -1083,21 +1083,21 @@ Bălți,Chișcăreni,sat,Sîngerei,196,cuatm:7401000,name
 Hotin,Stălinești,sat,Sîngerul,196,katottg:UA73060030040020051,name
 Orheiu,Cinișăuți,sat,Sîrcova,196,cuatm:6729000,name
 Soroca,Tîrnova,sat,Slănina,196,cuatm:3622000,name
-Chișinău,,sat,Slobozia,196,,
+Chișinău,,sat,Slobozia,196,cuatm:6028000,by hand
 Bălți,Slobozia-Bălți,sat,Slobozia-Bălți,196,h:sat-slobozia-balti-comuna-slobozia-balti-judet-balti,name
-Hotin,Lipcani,sat,Slobozia-Berlinți,196,,
+Hotin,Lipcani,sat,Slobozia-Berlinți,196,cuatm:1413000,by hand
 Bălți,Chișcăreni,sat,Slobodca-Chișcăreni,196,cuatm:7415002,spelling
 Soroca,Arionești,sat,Slobozia-Cucueți,196,,
-Soroca,Văscăuți,cătun,Slobozia-Cușăleuca,196,,
+Soroca,Văscăuți,cătun,Slobozia-Cușăleuca,196,cuatm:8314002,by hand
 Orheiu,Susleni,sat,Slobozia-Doamnei,196,,
 Orheiu,Criuleni,sat,Slobozia-Dușca,196,cuatm:3131000,name
 Orheiu,Tuzara,sat,Slobozia-Godjinești,196,h:sat-slobozia-hoginesti-comuna-oniscani-judet-orhei,spelling
 Orheiu,Chiperceni,sat,Slobozia-Hodoroja,197,cuatm:6411002,name
-Acherman,Ivanovca-Rusească,sat,Slobozia-Honești,197,,
+Acherman,Ivanovca-Rusească,sat,Slobozia-Honești,197,cuatm:8527000,by hand
 Orheiu,Izvoara,sat,Slobozia-Horodiștea,197,cuatm:6717001,name
 Hotin,Romancăuți,sat,Slobozia-Janauți,197,,
 Bălți,Cornești,sat,Slobozia-Măgura,197,cuatm:7414001,name
-Soroca,Vad-Rașcu,sat,Slobozia-Țîpurdeu,197,,
+Soroca,Vad-Rașcu,sat,Slobozia-Țîpurdeu,197,cuatm:4518001,by hand
 Soroca,Văscăuți,sat,Slobozia-Voroncău,197,cuatm:7839002,spelling
 Soroca,Pepeni,sat,Sloveanca,197,cuatm:7411001,name
 Soroca,Arionești,sat,Sobari,197,cuatm:7815002,name
@@ -1113,9 +1113,9 @@ Acherman,Tatar-Bunar,sat,Spascoe,200,katottg:UA51040250090012372,spelling
 Bender,Telița,sat,Speia,200,cuatm:1029000,name
 Chișinău,Lăpușna,sat,Speriețul,200,h:sat-sperieti-comuna-dahnovici-judet-lapusna,name
 Hotin,Dăncăuți,sat,Stăuceni,201,katottg:UA73040110060026076,name
-Acherman,Ivanovca-Rusească,sat,Stepanovca,201,,
+Acherman,Ivanovca-Rusească,sat,Stepanovca,201,cuatm:8528000,by hand
 Orheiu,Hîrtop,sat,Stețcani,201,cuatm:3127001,name
-Bălți,Zăbriceni,sat,Stîngăceni,201,,
+Bălți,Zăbriceni,sat,Stîngăceni,201,cuatm:7127001,by hand
 Soroca,Florești,cătun,Stîrceni,202,cuatm:4545001,name
 Orheiu,Izvoara,sat,Stodolna,202,cuatm:6719000,name
 Orheiu,Răzîna,sat,Stohna,202,cuatm:6701003,spelling
@@ -1136,8 +1136,8 @@ Bender,,cătun,Surie,203,,
 Chișinău,Ialoveni,sat,Suruceni,204,cuatm:5528000,name
 Acherman,,sat,Șaba,206,h:sat-saba-colonie-comuna-saba-colonie-judet-cetatea-alba,by hand
 Acherman,Șabo,sat,Șabalat,206,h:sat-sabolat-comuna-saba-colonie-judet-cetatea-alba,spelling
-Soroca,Tîrnova,sat,Șalviri,206,,several
-Izmail,,sat,Șamaili,207,,
+Soroca,Tîrnova,sat,Șalviri,206,cuatm:3633000,by hand
+Izmail,,sat,Șamaili,207,cuatm:2132000,spelling
 Bălți,Zăbriceni,sat,Șarbaca,207,,
 Orheiu,Izvoara,sat,Șarcani,207,cuatm:6433002,name
 Chișinău,Nisporeni,sat,Șăndreni,207,cuatm:6029001,spelling
@@ -1156,7 +1156,7 @@ Bălți,Zăbriceni,sat,Șofrîncani,208,cuatm:4135000,name
 Soroca,Bădiceni,sat,Șolcani,208,cuatm:7834000,name
 Orheiu,Samașcani,sat,Șoldănești,209,cuatm:8301000,name
 Bălți,Cornești,colonie,Șoltoi,209,cuatm:4315004,spelling
-Soroca,Vad-Rașcu,sat,Șostaci,209,,
+Soroca,Vad-Rașcu,sat,Șostaci,209,cuatm:8329000,spelling
 Soroca,Cotiujeni,sat,Ștefănești,209,cuatm:4541000,name
 Soroca,Nădușita,sat,Șubutnița,210,,
 Hotin,Romancăuți,sat,Șubutnița,210,katottg:UA73040170250041549,spelling
@@ -1169,7 +1169,7 @@ Bender,Varnița,sat,Tanatari,212,cuatm:2732000,name
 Bender,Taraclia,sat,Taraclia,213,cuatm:2731000,name
 Izmail,,cătun,Taraclia,213,cuatm:2130001,name
 Acherman,Cubei,colonie,Taraclia,213,cuatm:8701000,name
-Izmail,,sat,Taracli,213,,
+Izmail,,sat,Taracli,213,cuatm:1739000,by hand
 Izmail,,sat,Taraghiș,213,cuatm:2124000,spelling
 Orheiu,Răzîna,sat,Tarasova,213,cuatm:6730001,name
 Izmail,,sat,Tartăul-de-Salce,213,cuatm:1740000,name
@@ -1179,7 +1179,7 @@ Izmail,,sat,Tatar-Baurci,214,,
 Acherman,Tatar-Bunar,tîrg,Tatar-Bunar,214,katottg:UA51040250010015619,name
 Acherman,Cubei,colonie,Tatar-Copciac,214,cuatm:9624000,name
 Soroca,Arionești,sat,Tatarauca-Nouă,214,cuatm:7835004,name
-Acherman,,sat,Tatareuca-Vechie,215,,
+Soroca,Arionești,sat,Tatareuca-Vechie,215,cuatm:7835000,spelling
 Izmail,,cătun,Tatavan,215,,
 Hotin,Noua-Suliță,sat,Tărăsăuți,215,katottg:UA73060030070096088,name
 Orheiu,Căzănești,sat,Tărșîței,215,cuatm:8934000,spelling
@@ -1187,7 +1187,7 @@ Izmail,,sat,Tătărășeni,215,cuatm:2127002,spelling
 Orheiu,Tuzara,sat,Tătărești,215,cuatm:8030000,name
 Orheiu,Cobîlca,sat,Teleșăul,215,cuatm:6439000,spelling
 Orheiu,Telenești,tîrg,Telești,215,cuatm:8901000,spelling
-Orheiu,Telenești,sat,Telești-Vechi,215,,
+Orheiu,Telenești,sat,Telești-Vechi,215,cuatm:8901000,part
 Bender,Telița,sat,Telița,215,cuatm:1031000,name
 Izmail,,cătun,Telpiz,216,cuatm:2116001,name
 Acherman,Tepliț,colonie,Tepliț,216,katottg:UA51060190010010897,name
@@ -1196,9 +1196,9 @@ Hotin,Lipcani,sat,Tețcani,216,cuatm:1434000,name
 Bălți,Chișcăreni,sat,Teura,216,,several
 Izmail,,sat,Tigheciul,216,cuatm:5728000,spelling
 Chișinău,Pîrjolteni,sat,Timiliuți,216,cuatm:2531000,name
-Soroca,Văscăuți,sat,Timiliuți,216,,
+Soroca,Văscăuți,sat,Timiliuți,216,cuatm:4542000,spelling
 Chișinău,Pîrjolteni,sat,Timiliuți-de-jos,216,,
-Bălți,Cornești,sat,Tișcoreni,216,,
+Bălți,Cornești,sat,Tișcoreni,216,cuatm:9236000,spelling
 Chișinău,,sat,Tișmanca,217,,
 Bălți,Zăbriceni,sat,Tiurt,217,cuatm:4102002,spelling
 Chișinău,Nisporeni,sat,Tînjalești,217,cuatm:6001000,spelling
@@ -1226,7 +1226,7 @@ Soroca,Nădușita,sat,Trifănești,219,cuatm:4544000,name
 Orheiu,Cinișăuți,sat,Trifești,219,cuatm:6731000,name
 Soroca,Ocolina,sat,Trifeuți,219,cuatm:7836000,spelling
 Hotin,Edineț,sat,Trînca,219,cuatm:4138000,name
-Izmail,,sat,Trofești,219,,
+Izmail,,sat,Trofești,219,cuatm:1735001,spelling
 Orheiu,Isacova,sat,Troisteni,219,cuatm:6434002,name
 Bender,Taraclia,sat,Troițca,219,cuatm:2930000,name
 Izmail,,sat,Troițchi,219,,
@@ -1237,7 +1237,7 @@ Izmail,,tîrg,Tuzli,220,katottg:UA51040270010077310,name
 Orheiu,Tuzara,tîrg,Tuzoara,220,cuatm:2532000,spelling
 Bender,Ceadîr-Lunga,colonie,Tvardița,221,cuatm:8702000,name
 Orheiu,Răzîna,sat,Țarevna,222,cuatm:6732000,spelling
-Acherman,Ivanovca-Rusească,sat,Țaricenca de sus,222,,
+Acherman,Ivanovca-Rusească,sat,Țaricenca de sus,222,katottg:UA51040230170052401,by hand
 Soroca,Tîrnova,sat,Țarigrad,222,cuatm:3635000,name
 Soroca,Tîrnova,sat,Țaul,222,cuatm:3429000,name
 Orheiu,Cinișăuți,sat,Țăhnăutul,222,cuatm:6732001,name
@@ -1251,7 +1251,7 @@ Bălți,Slobozia-Bălți,sat,Țiplești,223,cuatm:7410003,name
 Bălți,Slobozia-Bălți,sat,Țiplițești,223,cuatm:7410004,name
 Bender,Telița,sat,Țînțăreni,223,cuatm:1032000,name
 Orheiu,Ciocîlteni,sat,Țînțăreni,223,cuatm:8935000,name
-Soroca,Florești,sat,Țîra,223,,
+Soroca,Florești,sat,Țîra,223,cuatm:4523003,name
 Chișinău,Vasieni,sat,Ulmă,224,cuatm:5530000,spelling
 Soroca,Văscăuți,sat,Unchitești,224,cuatm:4519002,name
 Bălți,Ungheni,tîrg,Ungheni,224,cuatm:9201000,name
@@ -1275,7 +1275,7 @@ Soroca,Florești,sat,Varvarouca,229,cuatm:4545000,spelling
 Chișinău,Vasieni,sat,Vasieni,229,cuatm:5532000,name
 Orheiu,Telenești,sat,Vasieni,229,cuatm:8936000,name
 Soroca,Ocolina,sat,Vasilcăul,229,cuatm:7837000,name
-Izmail,,sat,Vasilievca,230,,
+Izmail,,sat,Vasilievca,230,katottg:UA51080050020038034,spelling
 Bălți,Bolotina,sat,Vasiliuți,230,cuatm:7134000,spelling
 Orheiu,Isacova,sat,Vaticea,230,cuatm:6441000,name
 Soroca,Ocolina,sat,Vădeni,230,cuatm:7838000,name
@@ -1307,15 +1307,15 @@ Chișinău,Pîrjolteni,sat,Volcinețul,234,cuatm:2535000,spelling
 Soroca,Otaci,sat,Volcinețul,234,cuatm:6227000,name
 Bălți,Zăbriceni,sat,Volodeni,234,cuatm:4114001,name
 Hotin,Secureni,sat,Voloșcova,234,katottg:UA73040170060047648,name
-Soroca,Bădiceni,sat,Voloșnița,234,,several
+Soroca,Bădiceni,sat,Voloșnița,234,cuatm:7819000,spelling
 Soroca,Ocolina,sat,Volova,234,cuatm:7824001,spelling
 Soroca,Ocolina,sat,Volovița,234,cuatm:7841000,name
 Chișinău,Vorniceni,sat,Vorniceni,234,cuatm:8033000,name
-Soroca,Bădiceni,cătun,Voroncovăni,234,,
+Soroca,Bădiceni,cătun,Voroncovăni,234,cuatm:7810000,part
 Hotin,Chelmineț,sat,Voronovița,234,katottg:UA73040030090053667,name
 Orheiu,Chiperceni,sat,Vorotețul,234,cuatm:6415002,name
 Soroca,Florești,sat,Vozdu,235,cuatm:4524002,name
-Acherman,Plahteevca,sat,Voznesenscoe,235,,
+Acherman,Plahteevca,sat,Voznesenscoe,235,katottg:UA51060150040012748,spelling
 Bălți,Sculeni,sat,Vrănești,235,cuatm:4339002,name
 Bălți,Ungheni,sat,Vulpești,235,cuatm:9227003,name
 Bălți,Zăbriceni,sat,Zabriceni,236,cuatm:4141000,name
@@ -1332,10 +1332,10 @@ Hotin,Clișcăuți,sat,Zarojeni,237,katottg:UA73040110040081975,spelling
 Acherman,Alexandrovca,sat,Zarum,237,,
 Soroca,Ocolina,sat,Zastînca,237,cuatm:7842000,name
 Bălți,Glodeni,sat,Zăhăicani,237,cuatm:7136000,spelling
-Orheiu,Ciocîlteni,sat,Zăhăicani,237,,several
+Orheiu,Ciocîlteni,sat,Zăhăicani,237,cuatm:8930003,by hand
 Orheiu,Hîrtop,sat,Zăhăicani,237,cuatm:3132000,name
 Izmail,,sat,Zărnești,237,cuatm:1744000,name
-Bălți,Cornești,sat,Zăzuleni,237,,several
+Bălți,Cornești,sat,Zăzuleni,237,cuatm:9230003,by hand
 Chișinău,Zberoaia,sat,Zbiroaia,237,cuatm:6031000,spelling
 Bălți,Chișcăreni,sat,Zgărdești,238,cuatm:8938000,name
 Soroca,Bădiceni,sat,Zgurița,238,cuatm:3636000,name

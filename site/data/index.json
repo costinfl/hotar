@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T20:35:13Z",
+ "generated_at": "2027-01-01T16:18:04Z",
  "links": "links.json",
  "periods": [
   {
@@ -276,7 +276,7 @@
   {
    "area": "areaAll",
    "from": 1919,
-   "last": 2026,
+   "last": 2027,
    "levels": [
     "state"
    ]
@@ -571,7 +571,7 @@
   {
    "path": "trudy/1817.json",
    "what": "units",
-   "bytes": 103298,
+   "bytes": 103007,
    "sources": [
     "halippa1907"
    ]
@@ -579,7 +579,7 @@
   {
    "path": "tyragetia/1812.json",
    "what": "units",
-   "bytes": 27102,
+   "bytes": 26726,
    "sources": [
     "postarencu2009"
    ]
@@ -587,7 +587,7 @@
   {
    "path": "tyragetia/1818.json",
    "what": "units",
-   "bytes": 50159,
+   "bytes": 48895,
    "sources": [
     "postarencu2009"
    ]
@@ -595,7 +595,7 @@
   {
    "path": "piadyshev/1829.json",
    "what": "units",
-   "bytes": 8202,
+   "bytes": 8098,
    "sources": [
     "piadyshev1829"
    ]
@@ -603,7 +603,7 @@
   {
    "path": "budjak/1827.json",
    "what": "units",
-   "bytes": 10673,
+   "bytes": 10617,
    "sources": [
     "budjak1827"
    ]
@@ -611,7 +611,7 @@
   {
    "path": "vsori/1849.json",
    "what": "units",
-   "bytes": 8141,
+   "bytes": 8101,
    "sources": [
     "vsori1849"
    ]
@@ -627,7 +627,7 @@
   {
    "path": "spiski/1859.json",
    "what": "units",
-   "bytes": 131299,
+   "bytes": 129177,
    "sources": [
     "spiski1859"
    ]
@@ -635,7 +635,7 @@
   {
    "path": "arbore/1904.json",
    "what": "units",
-   "bytes": 139518,
+   "bytes": 136113,
    "sources": [
     "arbore1904"
    ]

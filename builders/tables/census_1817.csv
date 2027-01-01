@@ -12,9 +12,9 @@ Hotin,Nistrul de Sus,10,с,Грушовецул,,katottg:UA73040030100043703,nam
 Hotin,Nistrul de Sus,11,с,Бабины,,katottg:UA73040030020044061,name
 Hotin,Nistrul de Sus,12,с,Бузовица,,katottg:UA73040030050056667,name
 Hotin,Nistrul de Sus,13,с,Рестев,,katottg:UA73040030110061648,name
-Hotin,Nistrul de Sus,14,с,Атаки,,h:sat-atachi-volost-romancauti-hotin,name
+Hotin,Nistrul de Sus,14,с,Атаки,,h:sat-atachi-catun-comuna-resteu-atachi-judet-hotin,name
 Hotin,Nistrul de Sus,15,с,Комарев,,katottg:UA73040030130086466,name
-Hotin,Nistrul de Sus,16,с,Молодова,,h:sat-molodova-volost-romancauti-hotin,name
+Hotin,Nistrul de Sus,16,с,Молодова,,katottg:UA73040170030025542,name
 Hotin,Nistrul de Sus,17,с,Яноуцы,,katottg:UA73040030120053513,name
 Hotin,Nistrul de Sus,18,с,Селищи,,katottg:UA73040170230019897,name
 Hotin,Nistrul de Sus,19,с,Волчанецы,,katottg:UA73040030080028189,name
@@ -25,7 +25,7 @@ Hotin,Nistrul de Jos,3,с,Жаботиница,,,
 Hotin,Nistrul de Jos,4,с,Кормани,,katottg:UA73040170110026144,name
 Hotin,Nistrul de Jos,5,с,Кулишевка,,katottg:UA73040170120087482,name
 Hotin,Nistrul de Jos,6,с,Витрянка,,katottg:UA73040170050044512,name
-Hotin,Nistrul de Jos,7,с,Михалкев,,h:sat-mihalcovo-volost-secureni-hotin,spelling
+Hotin,Nistrul de Jos,7,с,Михалкев,,katottg:UA73040170150099112,spelling
 Hotin,Nistrul de Jos,8,с,Нипоротова,,katottg:UA73040170160037278,name
 Hotin,Nistrul de Jos,9,с,Ломачиница,,katottg:UA73040170130026041,name
 Hotin,Nistrul de Jos,10,с,Ожовул,,katottg:UA73040170180055422,by hand
@@ -80,7 +80,7 @@ Hotin,Mijlocului,11,с,Каракушены,,cuatm:1416000,name
 Hotin,Mijlocului,12,с,Тринка,,cuatm:4138000,name
 Hotin,Mijlocului,13,с,Тирнова,,cuatm:4137000,name
 Hotin,Mijlocului,14,с,Гурпинешты,,cuatm:4125000,by hand
-Hotin,Mijlocului,15,с,Бишенеуцы,,h:sat-blesinauti-volost-zabriceni-balti,spelling
+Hotin,Mijlocului,15,с,Бишенеуцы,,cuatm:4114000,spelling
 Hotin,Mijlocului,16,с,Единица,,cuatm:4101000,name
 Hotin,Mijlocului,17,с,Глина,,cuatm:4129000,name
 Hotin,Mijlocului,18,с,Ретунда,,cuatm:4132000,name
@@ -94,7 +94,7 @@ Hotin,Prutul de Jos,4,с,Городище,,cuatm:7119000,name
 Hotin,Prutul de Jos,5,с,Теребна,,cuatm:4136000,name
 Hotin,Prutul de Jos,6,с,Бринзены,,cuatm:4116000,name
 Hotin,Prutul de Jos,7,с,Шарбака,,h:sat-sarbaca-volost-zabriceni-balti,name
-Hotin,Prutul de Jos,8,с,Куконешты,,h:sat-cuconesti-volost-zabriceni-balti,name
+Hotin,Prutul de Jos,8,с,Куконешты,,cuatm:4121001,name
 Hotin,Prutul de Jos,9,с,Корпачюл,,cuatm:4120000,name
 Hotin,Prutul de Jos,10,с,Бедражи,,cuatm:4113000,by hand
 Hotin,Prutul de Jos,11,с,Вишоара,,cuatm:4140000,name
@@ -147,7 +147,7 @@ Hotin,Ghilavăț,18,с,Ширбиница,,katottg:UA73060030100072686,spelling
 Hotin,Ghilavăț,19,с,Форосна,,katottg:UA73060030080092607,name
 Hotin,Ghilavăț,20,с,Синжерул,,katottg:UA73060030040020051,name
 Hotin,Ghilavăț,21,с,Круглик,,katottg:UA73040190080041773,name
-Hotin,Ghilavăț,22,с,Билауцы,,h:sat-beleuti-volost-stalinesti-hotin,name
+Hotin,Ghilavăț,22,с,Билауцы,,katottg:UA73040190040095379,name
 Hotin,Ghilavăț,23,с,Хиждев,,katottg:UA73040190110055916,spelling
 Hotin,Ghilavăț,24,с,Балкауцы ди-сус,,katottg:UA73040090020035657,spelling
 Hotin,Ghilavăț,25,с,Тулбурени,,katottg:UA73040190090052374,name
@@ -198,7 +198,7 @@ Soroca,Nistrul de Jos,21,с,Пояна,,cuatm:8324000,name
 Soroca,Nistrul de Jos,22,с,Куратуры,,cuatm:8310001,name
 Soroca,Nistrul de Jos,23,с,Васкауцы,,cuatm:4546000,name
 Soroca,Nistrul de Jos,23,с,Шетрени,,,
-Soroca,Nistrul de Jos,24,с,Тимилиуцы,,h:sat-timiliuti-volost-vascauti-soroca,name
+Soroca,Nistrul de Jos,24,с,Тимилиуцы,,cuatm:4542000,name
 Soroca,Câmpul de Jos,1,с,Чернина,,cuatm:4514000,by hand
 Soroca,Câmpul de Jos,2,с,Кошерница,,cuatm:4517000,name
 Soroca,Câmpul de Jos,3,с,Ункитешты,,cuatm:4519002,name
@@ -218,8 +218,8 @@ Soroca,Câmpul de Jos,16,с,Гаузены,,cuatm:8318000,name
 Soroca,Câmpul de Jos,17,с,Добруша,,cuatm:8316000,name
 Soroca,Câmpul de Jos,18,с,Рачешти,,cuatm:8316001,name
 Soroca,Câmpul de Jos,19,с,Загорна,,cuatm:8316002,name
-Soroca,Câmpul de Jos,20,с,Гарбуцканы,,h:sat-harsutcani-volost-cotiujeni-soroca,name
-Soroca,Câmpul de Jos,21,с,Бодешты,,h:sat-bodesti-volost-cotiujeni-soroca,name
+Soroca,Câmpul de Jos,20,с,Гарбуцканы,,cuatm:8323000,part
+Soroca,Câmpul de Jos,21,с,Бодешты,,cuatm:8323000,part
 Soroca,Câmpul de Jos,22,с,Погорны,,cuatm:8323000,name
 Soroca,Câmpul de Jos,23,с,Котюжены,,cuatm:8314000,name
 Soroca,Câmpul de Jos,24,с,Кунича,,cuatm:4520000,name
@@ -338,7 +338,7 @@ Soroca,Câmpul de Sus,11,х,Дропия,,cuatm:3615000,by hand
 Soroca,Câmpul de Sus,12,с,Новый Мындык,,cuatm:3622000,name
 Soroca,Câmpul de Sus,13,с,Старый Мындык,,cuatm:3622000,name
 Soroca,Câmpul de Sus,14,х,Хутор при Старом Мындыке,,,left out
-Soroca,Câmpul de Sus,15,с,Шалвири,,h:sat-salviri-volost-tirnova-soroca,name
+Soroca,Câmpul de Sus,15,с,Шалвири,,cuatm:3633000,name
 Soroca,Câmpul de Sus,16,с,Гиздита,,cuatm:3617001,name
 Soroca,Câmpul de Sus,17,х,Боросены,,h:sat-boroseni-comuna-plopi-judet-soroca,name
 Soroca,Câmpul de Sus,18,с,Тырнова,,cuatm:3428000,name
@@ -382,7 +382,7 @@ Iași,Ciuhur,15,с,Боросени,,cuatm:7112000,by hand
 Iași,Ciuhur,16,с,Копачанка,,cuatm:7101000,name
 Iași,Ciuhur,17,с,Кукуеци,,cuatm:7110002,name
 Iași,Ciuhur,18,с,Хилиуцы,,cuatm:7118000,name
-Iași,Ciuhur,19,с,Стынгачены,,h:sat-stingaceni-volost-zabriceni-balti,name
+Iași,Ciuhur,19,с,Стынгачены,,cuatm:7127001,name
 Iași,Ciuhur,20,х,Станкауцы,,h:sat-stincauti-uezd-iasi,name
 Iași,Ciuhur,21,л,Малаешты часть Чухуряну,,,left out
 Iași,Ciuhur,22,с,Малаешты,,cuatm:7116001,name
@@ -426,7 +426,7 @@ Iași,Câmpului,2,с,Корлатени,,cuatm:7114000,name
 Iași,Câmpului,2,с,Алунишь,,cuatm:7111000,name
 Iași,Câmpului,3,с,Пырлицы,,cuatm:4332000,name
 Iași,Câmpului,4,х,Правила Верхняя,,cuatm:4327004,by hand
-Iași,Câmpului,5,с,Обрежа,,h:sat-obreja-volost-falesti-balti,name
+Iași,Câmpului,5,с,Обрежа,,cuatm:4329000,name
 Iași,Câmpului,6,с,Ламбени,,cuatm:4823000,name
 Iași,Câmpului,7,х,Кырпицы,,h:sat-cirpita-volost-glodeni-balti,name
 Iași,Câmpului,8,х,Яблона,,cuatm:4821000,name
@@ -490,7 +490,7 @@ Iași,Braniștii,16,с,Фрасынешты,,cuatm:9225001,name
 Iași,Braniștii,17,с,Бакшин,,cuatm:6013001,name
 Iași,Braniștii,18,с,Макарешты,,cuatm:9225000,name
 Iași,Braniștii,19,с,Братулены,,cuatm:6015000,name
-Iași,Braniștii,20,с,Флорицоя,,h:sat-floritoaia-volost-ungheni-balti,name
+Iași,Braniștii,20,с,Флорицоя,,cuatm:9223000,name
 Iași,Braniștii,21,с,Читирени,,cuatm:9216000,by hand
 Iași,Braniștii,22,с,Онцешты,,cuatm:9238000,spelling
 Iași,Braniștii,23,с,Маталешты,,,
@@ -603,7 +603,7 @@ Orheiu,Răutul de Sus,1,с,Брагичены,,cuatm:6413000,spelling
 Orheiu,Răutul de Sus,2,с,Тырзиены,,cuatm:6425001,name
 Orheiu,Răutul de Sus,3,х,Урсула,,,left out
 Orheiu,Răutul de Sus,4,с,Чоколтены,,cuatm:6416000,name
-Orheiu,Răutul de Sus,5,с,Саратены,,h:sat-sarateni-volost-ciocilteni-orheiu,name
+Orheiu,Răutul de Sus,5,с,Саратены,,cuatm:8931000,name
 Orheiu,Răutul de Sus,6,х,Хутор арендатора из Саратен,,,left out
 Orheiu,Răutul de Sus,7,с,Ындерепничи,,cuatm:8927000,name
 Orheiu,Răutul de Sus,8,с,Цынцерены,,cuatm:8935000,name
@@ -618,7 +618,7 @@ Orheiu,Răutul de Sus,16,с,Копачены,,cuatm:7417000,name
 Orheiu,Răutul de Sus,17,с,Препелица,,cuatm:7429000,name
 Orheiu,Răutul de Sus,18,с,Бенешты,,cuatm:8910000,name
 Orheiu,Răutul de Sus,19,с,Вережены,,cuatm:8937000,name
-Orheiu,Răutul de Sus,20,с,Загайканы,,h:sat-zahaicani-volost-ciocilteni-orheiu,name
+Orheiu,Răutul de Sus,20,с,Загайканы,,cuatm:8930003,name
 Orheiu,Răutul de Sus,21,с,Коропчены,,cuatm:8919000,name
 Orheiu,Răutul de Sus,22,с,Клишова,,cuatm:6417000,name
 Orheiu,Răutul de Sus,23,с,Брянова,,cuatm:6427001,name
@@ -664,7 +664,7 @@ Orheiu,Nistrul de Jos,10,с,Погочены,,cuatm:1027000,spelling
 Orheiu,Nistrul de Jos,11,с,Билаков,,cuatm:1018000,spelling
 Orheiu,Nistrul de Jos,12,с,Старые Дубоссары,,cuatm:3119000,name
 Orheiu,Nistrul de Jos,13,с,Коржов,,cuatm:3114000,name
-Orheiu,Nistrul de Jos,14,с,Малу-Тогатинулуй,,h:sat-malul-tohatinului-volost-mireni-chisinau,spelling
+Orheiu,Nistrul de Jos,14,с,Малу-Тогатинулуй,,cuatm:3110001,spelling
 Orheiu,Nistrul de Jos,15,с,Ваду-луй-вода,,cuatm:0141000,name
 Orheiu,Nistrul de Jos,16,с,Оницканы,,cuatm:3128000,name
 Orheiu,Nistrul de Jos,17,с,Слобода Каличены,,cuatm:3131000,name
@@ -799,7 +799,7 @@ Orheiu,Ichel,12,с,Слобода Рышка,,cuatm:3130000,by hand
 Orheiu,Ichel,13,с,Стицканы,,cuatm:3127001,name
 Orheiu,Ichel,14,с,Миклешты,,cuatm:3127000,name
 Orheiu,Ichel,15,с,Редены,,cuatm:8024000,name
-Orheiu,Ichel,16,с,Белиешты,,h:sat-biliesti-volost-siret-chisinau,by hand
+Orheiu,Ichel,16,с,Белиешты,,cuatm:8024001,by hand
 Orheiu,Ichel,17,с,Греблешты,,cuatm:8017000,name
 Orheiu,Ichel,18,с,Кобылка,,cuatm:8012000,name
 Orheiu,Ichel,19,м,Скит Цыганешты,,,left out

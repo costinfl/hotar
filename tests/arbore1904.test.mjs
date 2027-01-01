@@ -38,7 +38,17 @@ test("every settlement has one județ, at most one volost of the dictionary, and
 
 test("a settlement without a match has a name and no point", () => {
   const own = file.entities.filter((e) => /^h:sat-.*-(volost|uezd)-/.test(e.id));
-  assert.ok(own.length > 200 && own.length <= 232, String(own.length));
+  assert.ok(own.length > 50 && own.length <= 105, String(own.length));
   for (const e of own) assert.ok(e.names[0].name.length > 2 && !e.coord, e.id);
   assert.ok(index.periods.some((p) => p.area === "areaBessarabia" && p.day === DAY));
+});
+
+test("the second reading: other names, neighbours, and two misprints of the book", () => {
+  const at = (id) => { const u = unitsOn(all, id, DAY); return [ids(u, "district")[0], ids(u, "county")[0]]; };
+  assert.deepEqual(at("cuatm:9613000"), ["h:volost-ceadir-lunga-bender", "h:uezd-bender"], "Beșghioz, then Copcui");
+  assert.deepEqual(at("cuatm:6423002"), ["h:volost-susleni-orheiu", "h:uezd-orheiu"], "Furceni, printed under Bender");
+  assert.deepEqual(at("cuatm:7835000"), ["h:volost-arionesti-soroca", "h:uezd-soroca"], "Tătărăuca Veche, printed under Acherman");
+  assert.deepEqual(at("cuatm:1424000"), ["h:volost-edinet-hotin", "h:uezd-hotin"], "Halahora de Sus, then Halahora-Veche");
+  // Ciorești is in the Russian list of 1859, so it was not given to Moldavia in 1856
+  assert.deepEqual(ids(unitsOn(all, "cuatm:6018000", "1858-07-01"), "county"), ["h:uezd-chisinau"]);
 });

@@ -18,8 +18,8 @@ Chișinău,1,16,с,Городище,,cuatm:2519000,name
 Chișinău,1,17,с,Пержолтены,,cuatm:2525000,name
 Chișinău,1,18,с,Буда,,cuatm:2512000,name
 Chișinău,1,19,с,Кабаешты,,cuatm:2513000,name
-Chișinău,1,20,с,Черешты,,h:sat-ciarasti-volost-bolduresti-chisinau,name
-Chișinău,1,21,с,Селище,,h:sat-selistea-volost-pirjolteni-chisinau,spelling
+Chișinău,1,20,с,Черешты,,cuatm:6018000,name
+Chișinău,1,21,с,Селище,,cuatm:2532002,spelling
 Chișinău,1,22,с,Чутешты,,cuatm:6019000,name
 Chișinău,1,23,с,Вынаторы,,cuatm:6030000,name
 Chișinău,1,24,с,Гаурены,,cuatm:6010001,name
@@ -81,7 +81,7 @@ Chișinău,2,79,с,Богичены,,cuatm:5312000,name
 Chișinău,2,80,с,Бужор,,cuatm:5314000,name
 Chișinău,2,81,д,Мирешты,,cuatm:5334000,name
 Chișinău,2,82,с,Шишканы,,cuatm:6027000,name
-Chișinău,2,83,сл,Петрос,Афумац,h:sat-afumati-volost-bujora-chisinau,by hand
+Chișinău,2,83,сл,Петрос,Афумац,cuatm:6027000,part
 Chișinău,2,84,с,Кацалены,,cuatm:5319000,name
 Chișinău,2,85,д,Хилиштиены,Гелештеи,cuatm:6023001,name
 Chișinău,3,86,с,Резены,,cuatm:5525000,name
@@ -117,7 +117,7 @@ Chișinău,3,115,с,Чигирлены,,cuatm:5512000,name
 Chișinău,3,116,с,Мерешены,,cuatm:5332000,name
 Chișinău,3,117,с,Спариецы,,h:sat-sperieti-comuna-dahnovici-judet-lapusna,name
 Chișinău,3,118,с,Друлешты,,cuatm:0121000,spelling
-Chișinău,3,119,д,Картыш,,h:sat-cartisa-volost-ialoveni-chisinau,name
+Chișinău,3,119,д,Картыш,,h:sat-cartusa-comuna-durlesti-judet-lapusna,name
 Chișinău,3,120,д,Кичера,,,
 Chișinău,3,121,с,Неморены,Мемурены,cuatm:5522000,name
 Chișinău,3,122,с,Малкочи,,cuatm:5519000,name
@@ -149,7 +149,7 @@ Chișinău,4,147,сл,Дресличены,,cuatm:3118000,name
 Chișinău,4,148,с,Микауцы,,cuatm:8019000,name
 Chișinău,4,149,с,Замчожи,,cuatm:8024002,name
 Chișinău,4,150,с,Редены,,cuatm:8024000,name
-Chișinău,4,151,с,Билиешты,,h:sat-biliesti-volost-siret-chisinau,name
+Chișinău,4,151,с,Билиешты,,cuatm:8024001,name
 Chișinău,4,152,ст,Кишиневская почта,,,left out
 Chișinău,4,153,ст,Пашканы,,,left out
 Chișinău,4,154,с,Логанешты,,cuatm:3118001,name
@@ -163,7 +163,7 @@ Chișinău,4,161,с,Гояны,,cuatm:0152002,name
 Chișinău,4,162,сл,Колоница,Чокан,cuatm:0144000,name
 Chișinău,4,163,с,Будешты,,cuatm:0143000,name
 Chișinău,4,164,с,Ваду-Луй-Воды,,cuatm:0141000,name
-Chișinău,4,165,с,Малотогашены,Малотогатин,h:sat-malul-tohatinului-volost-mireni-chisinau,by hand
+Chișinău,4,165,с,Малотогашены,Малотогатин,cuatm:3110001,by hand
 Chișinău,4,166,с,Балабанешты,,cuatm:3110000,name
 Chișinău,4,167,сл,Крузешты,,cuatm:0145000,name
 Chișinău,4,168,ст,Меренская,,,left out
@@ -174,7 +174,7 @@ Chișinău,4,172,с,Бубуюж,,cuatm:0142000,by hand
 Chișinău,4,173,кол,Константиновка,,,
 Chișinău,4,174,х,Броска,,,left out
 Chișinău,4,175,сл,Мунчешты,,,
-Chișinău,4,176,х,Скинос,,h:sat-schinoasa-volost-mireni-chisinau,spelling
+Chișinău,4,176,х,Скинос,,h:sat-schinoasa-grup-de-case-comuna-sangera-judet-lapusna,spelling
 Chișinău,4,177,с,Синжера,,cuatm:0111000,name
 Chișinău,4,178,х,Кетрос,,,left out
 Acherman,1,179,посад,Папушоя,,,
@@ -217,11 +217,11 @@ Acherman,1,215,д,Джалаири,,katottg:UA51040230180020938,by hand
 Acherman,1,216,ст.каз,Волонтеровка,Бабеи,cuatm:8531000,by hand
 Acherman,1,217,с,Семеновка,,cuatm:8526000,by hand
 Acherman,1,218,с,Копчак,,cuatm:8516000,name
-Acherman,1,219,с,Александровка,,h:sat-alexandrovca-volost-alexandrovca-acherman,name
+Acherman,1,219,с,Александровка,,katottg:UA51040150030084920,name
 Acherman,1,220,мыза,Дача Рылеева,,,left out
 Acherman,1,221,х,Манжи,,katottg:UA51040150020036270,name
 Acherman,1,222,х,Кантемир,,,left out
-Acherman,1,223,д,Николаевка,,h:sat-nicolaevca-volost-alexandrovca-acherman,name
+Acherman,1,223,д,Николаевка,,,
 Acherman,1,224,х,Тамур,,,left out
 Acherman,1,225,х,Челегидер,Тамур,,left out
 Acherman,1,226,кол,Шабо,,h:sat-saba-colonie-comuna-saba-colonie-judet-cetatea-alba,by hand
@@ -230,7 +230,7 @@ Acherman,2,228,сл,Быкоза,Карловка,katottg:UA51040130030040436,na
 Acherman,2,229,ст,Трех-Хаты,,,left out
 Acherman,2,230,х,Монаши,,katottg:UA51040110050097207,name
 Acherman,2,231,д,Чельмекчия,,katottg:UA51040230040028304,name
-Acherman,2,232,д,Корниловка,,h:sat-carnilovca-volost-postal-acherman,spelling
+Acherman,2,232,д,Корниловка,,katottg:UA51040230070070538,spelling
 Acherman,2,233,д,Бабеи 1-е,,katottg:UA51040230140049701,spelling
 Acherman,2,234,д,Бабеи 2-е,,katottg:UA51040230140049701,part
 Acherman,2,235,ст.каз,Староказачья,,katottg:UA51040230010038726,name
@@ -243,7 +243,7 @@ Acherman,2,241,сл,Забары,,katottg:UA51040290020061252,name
 Acherman,2,242,с,Райлянка,,katottg:UA51040290080034632,name
 Acherman,2,243,д,Чемчелы,,katottg:UA51040290030077743,name
 Acherman,2,244,сл,Ляшкова,,h:sat-leascova-volost-plahteevca-acherman,name
-Acherman,2,245,д,Негрова,,h:sat-negrova-volost-plahteevca-acherman,name
+Acherman,2,245,д,Негрова,,katottg:UA51040170060032496,name
 Acherman,2,246,д,Надежда,Молодова,katottg:UA51040170050021582,name
 Acherman,2,247,сл,Морузены,,katottg:UA51040150040062792,name
 Acherman,2,248,х,Фараоново,,katottg:UA51040150070017487,spelling
@@ -254,12 +254,12 @@ Acherman,2,252,с,Формушика,,h:sat-frumusica-noua-comuna-frumusica-noua
 Acherman,2,253,х,Челегидер,,,left out
 Acherman,2,254,с,Введенское,Тамур,katottg:UA51040190020061976,other name
 Acherman,2,255,х,Кашпалат,,h:sat-caspalat-comuna-amara-judet-cetatea-alba,name
-Acherman,2,256,с,Вознесенское,Челегидер; Джалаир,h:sat-voznesenscoe-volost-plahteevca-acherman,name
+Acherman,2,256,с,Вознесенское,Челегидер; Джалаир,katottg:UA51060150040012748,name
 Acherman,2,257,с,Плахтиевка,Курудора,katottg:UA51040170010098605,name
 Acherman,2,258,сл,Монаши,Алкалия,katottg:UA51040110050097207,by hand
 Acherman,2,259,д,Алкалия,Белостанкова,katottg:UA51040110070088210,name
-Acherman,2,260,сл,Булакчели Старые,,h:sat-balaccelea-vechie-volost-plahteevca-acherman,name
-Acherman,2,261,сл,Булакчели Новые,,h:sat-balaccelea-noua-volost-plahteevca-acherman,name
+Acherman,2,260,сл,Булакчели Старые,,katottg:UA51040170030071069,part
+Acherman,2,261,сл,Булакчели Новые,,katottg:UA51040170030071069,part
 Acherman,2,262,с,Гура Челегидер,Сатунов,katottg:UA51040190100078800,name
 Acherman,2,263,с,Павловка,,katottg:UA51060150010018466,name
 Acherman,3,264,ст.каз,Николаевка Новороссийская,Байрамча,katottg:UA51040290060020389,name
@@ -325,7 +325,7 @@ Acherman,5,323,кол,Лихтенталь,,katottg:UA51040190110035251,by hand
 Acherman,5,324,кол,Гнаденталь,Новая Сарата,katottg:UA51060150050010818,name
 Acherman,5,325,кол,Бриенн,,h:sat-brieni-comuna-brieni-judet-cetatea-alba,name
 Acherman,5,326,кол,Арсис 1-й,Старый Арсис,katottg:UA51060010010032913,name
-Acherman,5,327,кол,Арсис 2-й,Новый Арсис; Джалаир,h:sat-djalair-volost-artiz-acherman,by hand
+Acherman,5,327,кол,Арсис 2-й,Новый Арсис; Джалаир,katottg:UA51060150030057274,by hand
 Acherman,5,328,кол,Полоцк,Драгуля,katottg:UA51060010100056815,spelling
 Acherman,5,329,кол,Лейпциг,Скинос,katottg:UA51060170030028026,spelling
 Acherman,5,330,кол,Тарутино,Анчокрак,katottg:UA51060170010058387,name
@@ -362,17 +362,17 @@ Bender,1,360,с,Солцы,,,
 Bender,1,361,д,Баймаклия,,cuatm:2711000,name
 Bender,1,362,с,Тараклия,,cuatm:2731000,name
 Bender,1,363,х,Дженан-Абад,Джаманбет,,left out
-Bender,1,364,м,Петровка,Чага; Шага Витиштей,h:sat-petrovca-volost-taraclia-bender,name
+Bender,1,364,м,Петровка,Чага; Шага Витиштей,katottg:UA51060050270025628,name
 Bender,1,365,х,Сарацика,,katottg:UA51060050180096027,name
 Bender,1,366,х,Кантомир,,,left out
 Bender,1,367,х,Колбариш,,katottg:UA51060050240025176,name
 Bender,1,368,д,Колбариш,Лак,katottg:UA51060050060051973,other name
-Bender,1,369,х,Алексеевка,Рухля,h:sat-ruhlea-volost-iosefsdorf-bender,other name
+Bender,1,369,х,Алексеевка,Рухля,katottg:UA51060050250037067,other name
 Bender,1,370,х,Булатовка,,katottg:UA51060050040083587,name
-Bender,1,371,х,Скривановка,,h:sat-scrivanouca-volost-iosefsdorf-bender,name
+Bender,1,371,х,Скривановка,,katottg:UA51060050320055087,name
 Bender,1,372,с,Стурдзени,,cuatm:2735000,spelling
 Bender,1,373,х,Елисаветовка,,katottg:UA51060050130097276,name
-Bender,1,374,х,Арса,,h:sat-arsa-volost-iosefsdorf-bender,name
+Bender,1,374,х,Арса,,h:sat-arsa-bulgara-comuna-vozneseni-judet-tighina,name
 Bender,1,375,х,Ласкариевка,Ламбровка,katottg:UA51060050160024960,other name
 Bender,1,376,х,Ивановка,,,left out
 Bender,1,377,с,Чара-Мурза,,katottg:UA51060050200096079,spelling
@@ -567,13 +567,13 @@ Orheiu,2,565,с,Бушевка,,cuatm:6710000,spelling
 Orheiu,2,566,с,Курлены,,cuatm:6432000,name
 Orheiu,2,567,д,Гавриловка,,h:sat-gavrilovca-comuna-curleni-judet-orhei,name
 Orheiu,2,568,с,Сырота,,cuatm:6418002,name
-Orheiu,3,569,с,Серотены,,h:sat-sarateni-volost-ciocilteni-orheiu,spelling
+Orheiu,3,569,с,Серотены,,cuatm:8931000,spelling
 Orheiu,3,570,с,Чоколтены,,cuatm:6416000,name
 Orheiu,3,571,д,Малаешты,,cuatm:6425000,name
 Orheiu,3,572,с,Бравичены,,cuatm:6413000,name
 Orheiu,3,573,д,Чишме,,cuatm:6429001,name
 Orheiu,3,574,д,Миток,,cuatm:6426000,name
-Orheiu,3,575,с,Загайканы,,h:sat-zahaicani-volost-ciocilteni-orheiu,by hand
+Orheiu,3,575,с,Загайканы,,cuatm:8930003,by hand
 Orheiu,3,576,с,Клишова,,cuatm:6417000,name
 Orheiu,3,577,с,Коробчены,,cuatm:8919000,spelling
 Orheiu,3,578,с,Сухулучены,,cuatm:8933000,name
@@ -584,7 +584,7 @@ Orheiu,3,582,с,Индерепнич,,cuatm:8927000,name
 Orheiu,3,583,с,Скорцены,,cuatm:8932000,name
 Orheiu,3,584,с,Киштельница,,cuatm:8915000,name
 Orheiu,3,585,с,Какарезены,,cuatm:6419000,name
-Orheiu,3,586,д,Окницы,Бравичены-веки,h:sat-ocnita-volost-ciocilteni-orheiu,name
+Orheiu,3,586,д,Окницы,Бравичены-веки,cuatm:6419001,name
 Orheiu,3,587,кол,Николаева Благодать,Николаевка,h:sat-nicolaevca-blagodati-volost-ciocilteni-orheiu,name
 Orheiu,3,588,д,Бологан,,cuatm:6412000,name
 Orheiu,3,589,с,Домна,,,
@@ -756,7 +756,7 @@ Soroca,2,754,с,Аснашаны-Маре,Большие Аснашаны,cuatm:
 Soroca,2,755,с,Плопы,Транстены,cuatm:3422000,name
 Soroca,2,756,с,Городичул,Цау,cuatm:3429000,by hand
 Soroca,2,757,с,Тырнова,Молдавска,cuatm:3428000,name
-Soroca,2,758,д,Шальвиры,,h:sat-salviri-volost-tirnova-soroca,name
+Soroca,2,758,д,Шальвиры,,cuatm:3633000,name
 Soroca,2,759,д,Марамоновка,,cuatm:3620000,name
 Soroca,2,760,с,Мендык,Старый Мендык,cuatm:3622000,name
 Soroca,2,761,д,Слонина,Новый Мендык,cuatm:3622000,spelling
@@ -769,7 +769,7 @@ Soroca,2,767,с,Кетросы-де-сус,,cuatm:3612000,name
 Soroca,2,768,д,Кетросская Слободзея,Боронча,cuatm:3611000,by hand
 Soroca,2,769,д,Надушита,Буянка,cuatm:3616000,name
 Soroca,2,770,д,Надушита,Почта,cuatm:3616000,name
-Soroca,2,771,д,Анфисовка,София,h:sat-anfisouca-volost-nadusita-soroca,name
+Soroca,2,771,д,Анфисовка,София,cuatm:3632000,name
 Soroca,2,772,д,Дементиевка,Бурден Галица,h:sat-dementauca-volost-nadusita-soroca,spelling
 Soroca,2,773,кол,Бричова,,cuatm:3428001,name
 Soroca,2,774,с,Скаяны,,cuatm:3425000,name
@@ -787,7 +787,7 @@ Soroca,2,785,с,Коболта,Маймарелуй,cuatm:7420000,by hand
 Soroca,2,786,д,Степановка,,,
 Soroca,2,787,ст,Кайнарская,,,left out
 Soroca,3,788,с,Бужаровка,,h:sat-bujareuca-volost-ocolina-soroca,by hand
-Soroca,3,789,д,Егоровка,,h:sat-egorouca-volost-ocolina-soroca,name
+Soroca,3,789,д,Егоровка,,cuatm:7818000,name
 Soroca,3,790,с,Косауцы,,cuatm:7814000,name
 Soroca,3,791,д,Ципилова,,cuatm:7823001,name
 Soroca,3,792,с,Христич,,cuatm:7820000,name
@@ -828,8 +828,8 @@ Soroca,3,826,с,Бобулешты,Перепетка,cuatm:4524001,name
 Soroca,3,827,с,Стырчены,,cuatm:4545001,name
 Soroca,3,828,д,Гиндешты,,cuatm:4502000,name
 Soroca,3,829,с,Бородничены,Ченуша,cuatm:4538001,name
-Soroca,3,830,сл,Цыра Высшая,,h:sat-tira-volost-floresti-soroca,by hand
-Soroca,3,831,с,Цыра Низшая,,h:sat-tira-volost-floresti-soroca,by hand
+Soroca,3,830,сл,Цыра Высшая,,cuatm:4523003,by hand
+Soroca,3,831,с,Цыра Низшая,,cuatm:4523003,by hand
 Soroca,3,832,д,Кайнар-Ноу,,,
 Soroca,3,833,с,Гвоздова,,cuatm:4524002,name
 Soroca,3,834,с,Препелица,,cuatm:7429000,name
@@ -848,7 +848,7 @@ Soroca,4,846,с,Капрешты,,cuatm:4535001,name
 Soroca,4,847,кол,Капрешты,,cuatm:4535001,name
 Soroca,4,848,д,Чиришновец,Редь,cuatm:7827000,by hand
 Soroca,4,849,с,Черепков,,cuatm:4515000,name
-Soroca,4,850,сл,Димитриевка,,h:sat-dmitrouca-volost-floresti-soroca,by hand
+Soroca,4,850,сл,Димитриевка,,cuatm:4510002,by hand
 Soroca,4,851,д,Чорница,,cuatm:4514000,name
 Soroca,4,852,с,Кошерница,,cuatm:4517000,name
 Soroca,4,853,с,Рогожены,,cuatm:8326001,name
@@ -857,16 +857,16 @@ Soroca,4,855,с,Думулужены,,cuatm:4521000,spelling
 Soroca,4,856,сл,Стефанешты,,cuatm:4541000,name
 Soroca,4,857,сл,Проданешты,,cuatm:4535000,name
 Soroca,4,858,д,Раковец,,cuatm:7826000,name
-Soroca,4,859,д,Тимилиуцы,,h:sat-timiliuti-volost-vascauti-soroca,name
+Soroca,4,859,д,Тимилиуцы,,cuatm:4542000,name
 Soroca,4,860,с,Васкауцы,Шатрены,cuatm:4546000,name
 Soroca,4,861,д,Ункитешт,,cuatm:4519002,name
 Soroca,4,862,мон,Кошелевка,,,left out
 Soroca,4,863,сл,Погорна,Сергеева,cuatm:8323000,name
 Soroca,4,864,сл,Погорна,,cuatm:8323000,name
 Soroca,4,865,сл,Загорна,,cuatm:8316002,name
-Soroca,4,866,с,Бодешты,,h:sat-bodesti-volost-cotiujeni-soroca,name
+Soroca,4,866,с,Бодешты,,cuatm:8323000,part
 Soroca,4,867,д,Речешты,,cuatm:8316001,name
-Soroca,4,868,сл,Гарбуцканы,Гарбузаны,h:sat-harsutcani-volost-cotiujeni-soroca,by hand
+Soroca,4,868,сл,Гарбуцканы,Гарбузаны,cuatm:8323000,part
 Soroca,4,869,д,Кугурешты Высшие,,cuatm:4519000,by hand
 Soroca,4,870,д,Кугурешты Низшие,,cuatm:4518000,by hand
 Soroca,4,871,д,Пояна-Куничи,,h:sat-poiana-comuna-cusmirca-judet-soroca,by hand
@@ -946,7 +946,7 @@ Hotin,2,944,с,Баласинешты,,cuatm:1410000,name
 Hotin,2,945,с,Залуча,,cuatm:1422000,name
 Hotin,2,946,с,Дренкоуцы,,cuatm:1422000,by hand
 Hotin,2,947,с,Крива,,cuatm:1421000,name
-Hotin,2,948,с,Негринцы,,h:sat-negrinti-volost-stalinesti-hotin,name
+Hotin,2,948,с,Негринцы,,katottg:UA73040090050072192,name
 Hotin,2,949,с,Данкоуцы,,katottg:UA73040190060046957,by hand
 Hotin,2,950,с,Кишла-Замжиева,,katottg:UA73040070070083978,name
 Hotin,2,951,сл,Козыраны-Чубревске,Пуцыта,katottg:UA73040070030058525,by hand
@@ -962,7 +962,7 @@ Hotin,2,960,с,Анадолы,,katottg:UA73040190020037491,name
 Hotin,2,961,с,Широуцы-де-жос,,cuatm:1432000,by hand
 Hotin,2,962,сл,Широуцкая слободка,,cuatm:1431000,by hand
 Hotin,2,963,с,Перерыта,Янова,cuatm:1430000,name
-Hotin,2,964,с,Чебрев,,h:sat-cebrova-volost-lipcani-hotin,by hand
+Hotin,2,964,с,Чебрев,,cuatm:1422000,part
 Hotin,2,965,с,Мамалыга,,katottg:UA73040090010045589,name
 Hotin,2,966,с,Кошуляны,,katottg:UA73040090040027466,name
 Hotin,2,967,с,Шендряны,,katottg:UA73040090030034170,name
@@ -970,7 +970,7 @@ Hotin,2,968,с,Костичаны,,katottg:UA73060030050082393,name
 Hotin,2,969,с,Думены,,katottg:UA73060030030068352,name
 Hotin,2,970,с,Сталинешты,,katottg:UA73040090080028450,name
 Hotin,2,971,с,Гиждеу,,katottg:UA73040190110055916,spelling
-Hotin,2,972,с,Белоуцы,,h:sat-beleuti-volost-stalinesti-hotin,spelling
+Hotin,2,972,с,Белоуцы,,katottg:UA73040190040095379,spelling
 Hotin,2,973,с,Форосна,,katottg:UA73060030080092607,name
 Hotin,2,974,с,Синжер,,katottg:UA73060030040020051,spelling
 Hotin,2,975,с,Круглик,,katottg:UA73040190080041773,name
@@ -981,7 +981,7 @@ Hotin,2,979,с,Вороничаны,,katottg:UA73040190050053445,spelling
 Hotin,2,980,с,Глинная-де-сус,,cuatm:1425000,name
 Hotin,2,981,с,Котельна,Котела,cuatm:1419000,name
 Hotin,2,982,с,Медвежа,Ведмежа,cuatm:1428000,name
-Hotin,2,983,с,Кишла Зелена,,h:sat-cisla-zelena-volost-lipcani-hotin,name
+Hotin,2,983,с,Кишла Зелена,,katottg:UA73040070020088469,name
 Hotin,2,984,с,Ларга,,cuatm:1426000,name
 Hotin,2,985,сл,Громадзены,,h:sat-grumezeni-comuna-bilavati-judet-hotin,by hand
 Hotin,2,986,с,Билявинцы,,cuatm:1411000,name
@@ -1037,7 +1037,7 @@ Hotin,4,1035,с,Бырнова-де-сус,,katottg:UA73040030030059169,name
 Hotin,4,1036,с,Вороновица,,katottg:UA73040030090053667,name
 Hotin,4,1037,выс,Атаки Рестевские,,,left out
 Hotin,4,1038,с,Комаров,,katottg:UA73040030130086466,name
-Hotin,4,1039,с,Молодава,,h:sat-molodova-volost-romancauti-hotin,spelling
+Hotin,4,1039,с,Молодава,,katottg:UA73040170030025542,spelling
 Hotin,4,1040,с,Кормань,,katottg:UA73040170110026144,name
 Hotin,4,1041,с,Кулишовка,,katottg:UA73040170120087482,name
 Hotin,4,1042,с,Непоротов,,katottg:UA73040170160037278,name
@@ -1060,7 +1060,7 @@ Hotin,4,1058,выс,Пеливанов-Яр,,,left out
 Hotin,4,1059,с,Селище,,katottg:UA73040170230019897,name
 Hotin,4,1060,с,Шобутинцы,,katottg:UA73040170250041549,spelling
 Hotin,4,1061,с,Витрянка,,katottg:UA73040170050044512,name
-Hotin,4,1062,с,Михалкова,Решенца,h:sat-mihalcovo-volost-secureni-hotin,by hand
+Hotin,4,1062,с,Михалкова,Решенца,katottg:UA73040170150099112,by hand
 Hotin,4,1063,с,Ломачинцы,,katottg:UA73040170130026041,name
 Hotin,4,1064,с,Михалашаны,,cuatm:6222000,name
 Hotin,4,1065,д,Гриноуцы,,cuatm:6217001,by hand
@@ -1090,8 +1090,8 @@ Hotin,4,1088,с,Кельменцы,Кельмешты,katottg:UA7304003001005246
 Iași,1,1089,д,Сингурены-веки,,cuatm:7131000,part
 Iași,1,1090,х,Биржовка,,,left out
 Iași,1,1091,д,Стрымба,,cuatm:7131000,name
-Iași,1,1092,д,Пеленей,,h:sat-pelenei-volost-slobozia-balti-balti,name
-Iași,1,1093,д,Реча,,h:sat-racea-volost-slobozia-balti-balti,name
+Iași,1,1092,д,Пеленей,,cuatm:3627000,name
+Iași,1,1093,д,Реча,,cuatm:7130000,name
 Iași,1,1094,д,Стурдзовка,,cuatm:4825000,spelling
 Iași,1,1095,д,Алуниш,,cuatm:7111000,name
 Iași,1,1096,х,Лата,,,left out
@@ -1130,7 +1130,7 @@ Iași,1,1128,д,Кошкодены,,cuatm:7418000,name
 Iași,1,1129,д,Бешены,,cuatm:8925001,name
 Iași,1,1130,кол,Валя-луй-Влад,,cuatm:7423002,name
 Iași,2,1131,д,Корпачи,,cuatm:4120000,name
-Iași,2,1132,д,Куконешты,,h:sat-cuconesti-volost-zabriceni-balti,name
+Iași,2,1132,д,Куконешты,,cuatm:4121001,name
 Iași,2,1133,д,Шербака,,h:sat-sarbaca-volost-zabriceni-balti,name
 Iași,2,1134,д,Думены,,cuatm:7115001,name
 Iași,2,1135,д,Костешты,,cuatm:7102000,name
@@ -1142,13 +1142,13 @@ Iași,2,1140,д,Городище,,cuatm:7119000,spelling
 Iași,2,1141,д,Варатик,,cuatm:7135000,name
 Iași,2,1142,д,Дуруитор,,cuatm:7102002,spelling
 Iași,2,1143,д,Проскурены,,cuatm:7102004,name
-Iași,2,1144,д,Блещеноуцы,,h:sat-blesinauti-volost-zabriceni-balti,spelling
+Iași,2,1144,д,Блещеноуцы,,cuatm:4114000,spelling
 Iași,2,1145,д,Володены,,cuatm:4114001,name
 Iași,2,1146,д,Забричены,,cuatm:4141000,name
 Iași,2,1147,д,Порчулянка,,cuatm:4141001,name
 Iași,2,1148,д,Почумбоуцы,,cuatm:7126000,spelling
 Iași,2,1149,д,Почумбены,,cuatm:7127000,name
-Iași,2,1150,д,Стынгачены,Друца,h:sat-stingaceni-volost-zabriceni-balti,name
+Iași,2,1150,д,Стынгачены,Друца,cuatm:7127001,name
 Iași,2,1151,д,Галашены,,cuatm:7116000,name
 Iași,2,1152,д,Малаешты,,cuatm:7116001,name
 Iași,2,1153,д,Стынкауцы,,,
@@ -1222,7 +1222,7 @@ Iași,3,1220,д,Леонардовка,Новые-Лембены,cuatm:4822000,b
 Iași,3,1221,с,Лембены-Старые,,cuatm:4823000,name
 Iași,3,1222,с,Устья,,cuatm:4826000,name
 Iași,3,1223,с,Навернец,,cuatm:4328000,name
-Iași,3,1224,с,Обрежа,,h:sat-obreja-volost-falesti-balti,name
+Iași,3,1224,с,Обрежа,,cuatm:4329000,name
 Iași,3,1225,с,Пынзарены,,cuatm:4331000,name
 Iași,3,1226,выс,Новые Рытены,,,left out
 Iași,3,1227,выс,Новая Чучуля,,cuatm:4813000,part
@@ -1249,7 +1249,7 @@ Iași,4,1247,д,Мегурели,,cuatm:9226000,name
 Iași,4,1248,сл,Мегура,,cuatm:4330001,name
 Iași,4,1249,д,Мегура,Брадены,cuatm:4330001,name
 Iași,4,1250,д,Петросы,,cuatm:4330000,name
-Iași,4,1251,д,Боканы,,h:sat-bocana-volost-cornesti-balti,name
+Iași,4,1251,д,Боканы,,cuatm:4311000,name
 Iași,4,1252,д,Бахмут,,cuatm:2510000,name
 Iași,4,1253,д,Корнешты,,cuatm:9202000,name
 Iași,4,1254,д,Негурены,,cuatm:9230000,by hand
@@ -1266,7 +1266,7 @@ Iași,4,1264,д,Челаковка,,,
 Iași,4,1265,д,Шолтоя,,cuatm:4315004,name
 Iași,4,1266,д,Чоропканы,,cuatm:9218000,name
 Iași,4,1267,с,Бумбота,,cuatm:9214000,name
-Iași,4,1268,д,Зазулены,,h:sat-zazuleni-volost-cornesti-balti,name
+Iași,4,1268,д,Зазулены,,cuatm:9230003,name
 Iași,4,1269,с,Стынжинены-Бушила,,cuatm:9215000,by hand
 Iași,4,1270,д,Кирилены,,cuatm:9217000,name
 Iași,4,1271,д,Флорешты,,cuatm:9213002,name
@@ -1280,13 +1280,13 @@ Iași,4,1278,д,Тодорешты,,cuatm:9237000,spelling
 Iași,4,1279,с,Унцешты,,cuatm:9238000,name
 Iași,4,1280,д,Унцешты,,cuatm:9238000,name
 Iași,4,1281,с,Четирены,,cuatm:9216000,by hand
-Iași,4,1282,д,Флорицоя,,h:sat-floritoaia-volost-ungheni-balti,name
-Iași,4,1283,с,Резина-Веки,,h:sat-razina-vechie-volost-ungheni-balti,name
+Iași,4,1282,д,Флорицоя,,cuatm:9223000,name
+Iași,4,1283,с,Резина-Веки,,cuatm:9227002,name
 Iași,4,1284,д,Манойлешты,Валя-Рошка,cuatm:9227000,name
 Iași,4,1285,д,Вульпешты,,cuatm:9227003,name
 Iași,4,1286,д,Валя-Маре,,cuatm:9239000,name
 Iași,4,1287,с,Берешты,,,
-Iași,4,1288,д,Морены,,h:sat-moreni-volost-ungheni-balti,name
+Iași,4,1288,д,Морены,,cuatm:9239003,name
 Iași,4,1289,д,Дануцены,,cuatm:9201000,name
 Iași,4,1290,д,Унгены,,cuatm:9201000,name
 Iași,4,1291,д,Минзатешты-Веки,Василика,cuatm:9201000,name

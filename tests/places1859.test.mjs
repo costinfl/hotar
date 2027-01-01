@@ -50,7 +50,7 @@ test("the south that went to Moldavia in 1856 is not in the list", () => {
 
 test("a settlement without a match has a name and no point; stations, farms and monasteries are left out", () => {
   const matched = new Set(rows.map((r) => r.at(-2))), own = file.entities.filter((e) => e.level === "village" && !matched.has(e.id));
-  assert.ok(own.length > 0 && own.length <= 34, String(own.length));
+  assert.ok(own.length > 0 && own.length <= 35, String(own.length));
   for (const e of own) assert.ok(/^h:sat-[a-z0-9-]+-uezd-[a-z]+$/.test(e.id) && e.names[0].name.length > 2 && !e.coord, e.id);
   assert.ok(rows.filter((r) => r.at(-1) === "left out").every((r) => !r.at(-2) && !["г", "с", "д", "сл", "кол", "м"].includes(r[3])));
   assert.ok(index.periods.some((p) => p.area === "areaBessarabia" && p.day === DAY));
