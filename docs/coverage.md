@@ -353,32 +353,32 @@ of the time counts in one. **Not found**: shown without a point on the map; the 
 
 | County | Districts | Towns | Communes | Places | Not found |
 |---|---|---|---|---|---|
-| Alsó-Fehér | 8 | 4 | 172 | 195 | 1 |
-| Arad | 10 | 1 | 195 | 191 | 2 |
+| Alsó-Fehér | 8 | 4 | 172 | 194 |  |
+| Arad | 10 | 1 | 195 | 190 | 1 |
 | Beszterce-Naszód | 4 | 1 | 94 | 97 |  |
-| Bihar | 14 | 1 | 414 | 414 | 4 |
+| Bihar | 14 | 1 | 414 | 412 | 2 |
 | Brassó | 3 | 1 | 23 | 27 |  |
 | Csanád | 2 |  | 3 | 3 |  |
 | Csík | 4 | 2 | 41 | 43 |  |
 | Fogaras | 4 | 1 | 86 | 83 |  |
-| Háromszék | 4 | 2 | 59 | 64 | 1 |
-| Hunyad | 10 | 4 | 425 | 433 | 1 |
+| Háromszék | 4 | 2 | 59 | 63 |  |
+| Hunyad | 10 | 4 | 425 | 432 |  |
 | Kis-Küküllő | 4 | 1 | 115 | 114 |  |
 | Kolozs | 9 | 2 | 226 | 230 |  |
 | Krassó-Szörény | 14 | 2 | 319 | 324 |  |
 | Máramaros | 4 | 1 | 43 | 44 |  |
-| Maros-Torda | 5 | 2 | 145 | 146 | 3 |
+| Maros-Torda | 5 | 2 | 145 | 145 | 1 |
 | Nagy-Küküllő | 5 | 2 | 122 | 124 |  |
-| Szatmár | 7 | 3 | 184 | 191 | 1 |
+| Szatmár | 7 | 3 | 184 | 190 |  |
 | Szeben | 6 | 2 | 84 | 88 |  |
-| Szilágy | 6 | 2 | 234 | 237 | 3 |
+| Szilágy | 6 | 2 | 233 | 235 | 1 |
 | Szolnok-Doboka | 7 | 1 | 315 | 318 |  |
 | Temes | 9 | 1 | 158 | 156 |  |
-| Torda-Aranyos | 6 | 1 | 137 | 154 | 2 |
+| Torda-Aranyos | 6 | 1 | 137 | 153 | 1 |
 | Torontál | 8 |  | 33 | 32 |  |
 | Udvarhely | 3 | 1 | 39 | 39 |  |
 | Ugocsa | 1 |  | 8 | 9 |  |
-| **All** | 157 | 38 | 3674 | 3756 | 18 |
+| **All** | 157 | 38 | 3673 | 3745 | 6 |
 
 ## 21 February 1956
 

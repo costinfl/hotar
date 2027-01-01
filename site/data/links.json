@@ -28161,7 +28161,10 @@
 ["h:sat-cislodelnita-macaresna-uezd-iasi","cuatm:8917000","by hand"],
 ["h:sat-fontina-nou-uezd-iasi","cuatm:4123000","other name in the dictionary of 1904"],
 ["h:sat-celacovca-uezd-iasi","cuatm:4315001","by hand"],
-["h:sat-beresti-uezd-iasi","h:sat-beresti-volost-ungheni-balti","name"]
+["h:sat-beresti-uezd-iasi","h:sat-beresti-volost-ungheni-balti","name"],
+["h:sat-andrasfalau-kozseg-andrasfalau-maros-torda","h:sat-santandrei-comuna-santandrei-judet-mures","by hand"],
+["h:sat-uleac-kozseg-uleac-szilagy","siruta:109318","the book lists it twice"],
+["h:kozseg-uleac-szilagy","h:kozseg-somes-uileac-szilagy","the book lists it twice"]
 ],
 "absorbed":[
 ["h:sat-6-martie-comuna-iana-raion-barlad","siruta:164357","merged into it"],
@@ -29108,5 +29111,15 @@
 ["h:sat-dirjeni-tinut-hotin","cuatm:6215000","part"],
 ["h:sat-tinjalesti-tinut-iasi","cuatm:6001000","part"],
 ["h:sat-cerssau-tinut-bender","cuatm:9618000","part"],
-["h:sat-macresti-tinut-codru","cuatm:2117000","part"]
+["h:sat-macresti-tinut-codru","cuatm:2117000","part"],
+["h:sat-uifalau-kozseg-uifalau-also-feher","siruta:6556","part of it"],
+["h:sat-brusturescu-kozseg-brusturescu-arad","siruta:11049","part of it"],
+["h:sat-bodiu-kozseg-bodiu-bihar","siruta:30265","part of it"],
+["h:sat-coli-kozseg-coli-bihar","siruta:30933","part of it"],
+["h:sat-gura-dobrii-kozseg-gura-dobrii-hunyad","siruta:89437","part of it"],
+["h:sat-voial-kozseg-voial-haromszek","siruta:64880","part of it"],
+["h:sat-egerseg-kozseg-egerseg-maros-torda","siruta:114391","part of it"],
+["h:sat-osvarau-kozseg-osvarau-szatmar","siruta:137194","part of it"],
+["h:sat-boian-kozseg-boian-szilagy","siruta:140556","part of it"],
+["h:sat-rachis-kozseg-rachis-torda-aranyos","siruta:58730","part of it"]
 ]}

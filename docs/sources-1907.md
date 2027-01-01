@@ -32,15 +32,16 @@ din Transilvania* (1966–1968).
 ## How it was matched
 
 By the Romanian and the Hungarian name together, among the villages of the same district; then the rest by hand, with Suciu's dictionary for places renamed
-or joined since. The Hungarian names in the gazetteer of 1893 settled 16 more. `builders/tables/togan_1907.csv` has 3,798 rows: 3,712 communes and towns, 84 hamlets, and two more villages of Buzăul-ungar.
+or joined since. The Hungarian names in the gazetteer of 1893 settled 16 more. `builders/tables/togan_1907.csv` has 3,797 rows: 3,711 communes and towns, 84 hamlets, and two more villages of Buzăul-ungar.
 
 | `match` | Rows | Meaning |
 |---|---|---|
-| name | 3251 | found by its names |
-| by hand | 359 | looked up: renamed, joined to another, or badly printed |
-| part | 86 | one of several that are one place today: Berivoiu-mare and Berivoiu-mic are Berivoi |
+| name | 3241 | found by its names |
+| by hand | 360 | looked up: renamed, joined to another, or badly printed |
+| part | 106 | one of several that are one place today: Berivoiu-mare and Berivoiu-mic are Berivoi |
 | hamlet | 84 | a hamlet that the book puts under the commune, and that is a village today |
-| (empty) | 18 | no `today`: not found |
+| abroad | 1 | Cocod is Kokad, in Hungary today; the row stays so that its id does too |
+| (empty) | 5 | no `today`: not found |
 
 150 hamlets that are no village today, or could not be told from another place, were left out.
 
@@ -48,6 +49,33 @@ Buzăul-ungar (*Magyarbodza*) stands for three villages: Varga's lists say that 
 
 **Check.** Varga's lists have the same places by district in 1900 and 1910, from another source. Leaving out the rows marked part,
 only 13 places are in a district that neither list gives them, and all 13 are in one whose name is spelled in two ways there (Szinérváraljai, Szinyérváraljai). **The matches have not been checked one by one.**
+
+## Second reading of the 18 open communes (2027-01-01)
+
+Read one by one, by Claude and not by a person. The book's Hungarian names were the key: the table had them only where they were known from another source.
+
+- **Joined to a neighbour that exists today** (`part`), with the source that says so:
+
+| Commune | Hungarian name | Today in | Source |
+|---|---|---|---|
+| Uifalău | Szászújfalu | Rădești | Suciu II, *Tompahaza-Szaszujfalu* under Rădești |
+| Brusturescu | Brusztureszk | Zimbru | Suciu I, *Brusturescu* |
+| Bodiu | Bogy | Ucuriș | Suciu I, *Bodiu* |
+| Voial | Karatnavolál | Turia | Suciu II, *Volal* |
+| Rachiș | Aranyosrákos | Moldovenești | Suciu (Vălenii de Arieș); counted with Moldovenești since the census of 1956 |
+| Boian | Boján | Cizer | census of 1956; [Romanian Wikipedia, Cizer](https://ro.wikipedia.org/wiki/Comuna_Cizer,_Sălaj) |
+| Oșvarău | Batizvasvári | Botiz, since 1920 | [Romanian Wikipedia, Botiz](https://ro.wikipedia.org/wiki/Comuna_Botiz,_Satu_Mare) |
+| Egerseg | Egerszeg | Sâncraiu de Mureș, about 1930 | [Romanian Wikipedia, Sâncraiu de Mureș](https://ro.wikipedia.org/wiki/Comuna_Sâncraiu_de_Mureș,_Mureș) |
+| Coli | Kóly | Cadea, after 1920 | [Hungarian Wikipedia, Nagykágya](https://hu.wikipedia.org/wiki/Nagykágya) |
+| Gura-Dobrii | Guradobra | Dobra, in 1914 | [Hungarian Wikipedia, Dobra](https://hu.wikipedia.org/wiki/Dobra_(Hunyad_megye)) |
+
+- **Andrașfalău** (Nyárádandrásfalva) is Sântandrei, a commune still in 1931.
+- **Uleac** (*Szilágyújlak*) is Someș-Uileac (*Szamosújlak*) a second time. The gazetteer of 1893 and the list of 1910 have one Újlak in the district, and Suciu gives both names to one village. The book's two
+  entries have different numbers of inhabitants, so this is a conclusion, not a statement of a source. It is one commune here now.
+- **Cocod** is Kokad, in Hungary.
+- **Open**, because no source read here says which village each joined. Mr Demeter's table of 1910 gives the positions of four:
+  *Baltele* (Báltyele), today a hamlet of the commune Gurahonț between its villages ([Arad county library](https://digital.bibliotecaarad.ro/files/original/adcb0c2304995b69d90ca5da0b4e8c4a0058f591.pdf)); *Chișfalud* (Maroskisfalud, later Micești), beside Sântioana de Mureș;
+  *Pățalul-mic* (Kispacal), beside Viișoara; *Șeușa-de-Câmpie* (Kerelősóspatak), beside Șăușa. *Bărești* (Barest), beside Vașcău, is not in the table of 1910.
 
 ## Not found yet
 

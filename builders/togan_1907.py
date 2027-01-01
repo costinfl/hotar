@@ -7,7 +7,7 @@ one, with its district and county. Read from the scan (the method is in docs/sou
 - kind: small, large, town, municipality (a town with municipal rights);
 - county, district, town: the unit's name in Varga's lists of 1900 and 1910, so that the ids are the same; empty where the book gives none;
 - village: empty for the village that gives the commune its name; else a hamlet that the book puts under it;
-- today: the same place in the other files; match: name; by hand; part (now in or with a larger place); hamlet.
+- today: the same place in the other files; match: name; by hand; part (now in or with a larger place); hamlet; abroad (not in today's Romania).
 
 A commune without `today` gets a village of its own and no point on the map. Such places, and those that joined a town since, get their state here."""
 import csv, json
@@ -70,4 +70,4 @@ def build(out):
     claims = [{"child": sorted(kids), "parent": p, **(VILLAGE if low else UNIT), **({"note": note} if note else {})} for (p, note, low), kids in up.items()]
     size = write(out / "togan/1907.json", {"format": 1, "sources": {"togan1909": SOURCE}}, entities=[entities[i] for i in sorted(entities)], claims=claims)
     kinds = Counter(e["type"] for e in entities.values() if e["level"] == "commune")
-    print(f"communes 1907: {dict(kinds)}, {sum(bool(r['village']) for r in rows)} hamlets, {sum(not r['today'] for r in rows)} not found, {size/1e6:.1f} MB")
+    print(f"communes 1907: {dict(kinds)}, {sum(bool(r['village']) for r in rows)} hamlets, {sum(not r['match'] for r in rows)} not found, {size/1e6:.1f} MB")

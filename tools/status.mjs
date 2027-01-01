@@ -49,7 +49,7 @@ const mean = (pick) => Math.round(rows.reduce((n, r) => { const v = Object.value
 const open = Object.fromEntries([[1817, "census_1817"], [1820, "catagrafie_1820"], [1831, "catagrafie_1831"], [1832, "catagrafie_1832"], [1859, "places_1859"], [1896, "grigorovitza_1896"], [1904, "arbore_1904"], [1907, "togan_1907"], [1931, "communes_1931"], [1941, "communes_1941"], [1956, "census_1956"]].map(([year, file]) => {
   const [head, ...lines] = readFileSync(new URL(`../builders/tables/${file}.csv`, import.meta.url), "utf8").trimEnd().split("\n").map((l) => l.split(","));
   const at = head.indexOf("today") - head.length;
-  return [year, lines.filter((l) => !l.at(at) && !["merged", "deserted", "left out"].includes(l.at(at + 1))).length];
+  return [year, lines.filter((l) => !l.at(at) && !["merged", "deserted", "left out", "abroad"].includes(l.at(at + 1))).length];
 }));
 const out = { format: 1, data: index.generated_at, open, overall: { some: mean("some"), all: mean("all") }, periods: rows };
 writeFileSync(new URL("../status.json", root), JSON.stringify(out, null, 1) + "\n");

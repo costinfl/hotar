@@ -50,7 +50,7 @@ must be transcribed.
 - [x] Old Kingdom 1904: RoHGIS settlements → commune → county; commune names from the settlements and the dictionary
 - [x] Old Kingdom c. 1900: plasă from the *Marele dicționar geografic*, by vote among a commune's articles; conflicts kept.
       Result per county: [docs/coverage.md](docs/coverage.md)
-- [ ] The 409 communes of 1904 not matched to the dictionary, and settlements with only a neighbour today: by hand, in
+- [ ] Next: the 409 communes of 1904 not matched to the dictionary, and settlements with only a neighbour today: by hand, in
       `builders/tables/links.csv`
 - [ ] One test case each for the other four areas
 
@@ -97,7 +97,8 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] The places of Bessarabia in 1859, second reading: 13 of the 35 that had no match ([docs/sources-1812-1918.md](docs/sources-1812-1918.md))
 - [ ] The other 22 of 1859: only with a new source, in `builders/tables/places_1859.csv`
 - [x] About 1907: the communes of Transylvania, Banat, Crișana and Maramureș with Romanian inhabitants ([docs/sources-1907.md](docs/sources-1907.md))
-- [ ] Next: the 18 communes of 1907 without a match: by hand, in `builders/tables/togan_1907.csv`
+- [x] The communes of 1907, second reading: 13 of the 18 that had no match ([docs/sources-1907.md](docs/sources-1907.md))
+- [ ] The other 5 of 1907: only with a new source, in `builders/tables/togan_1907.csv`
 - [x] About 1896: the communes of Bukovina ([docs/sources-1896.md](docs/sources-1896.md))
 - [ ] The villages of Bukovina for which that book names no commune
 - [x] 1893: the communes of Transylvania, Banat, Crișana and Maramureș that the book of 1907 does not have, mostly without Romanian inhabitants ([docs/sources-1893.md](docs/sources-1893.md))

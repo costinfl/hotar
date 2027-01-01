@@ -12,7 +12,7 @@ const on = (id, day = DAY) => { const u = unitsOn(all, id, day); return ["commun
 
 test("the numbers of communes and towns, and the period of the slider", () => {
   const count = (f) => file.entities.filter((e) => e.level === "commune" && f(e)).length;
-  assert.equal(count((e) => e.type === "comună mică"), 3177); assert.equal(count((e) => e.type === "comună mare"), 497); assert.equal(count((e) => e.type === "oraș"), 38);
+  assert.equal(count((e) => e.type === "comună mică"), 3176); assert.equal(count((e) => e.type === "comună mare"), 497); assert.equal(count((e) => e.type === "oraș"), 38);
   assert.deepEqual(index.periods.find((p) => p.from === 1907).levels, ["commune", "district", "county", "region", "state"]);
 });
 
@@ -51,4 +51,11 @@ test("Varga's lists of 1900 and 1910 have the communes in the same districts", (
   let n = 0; const mixed = new Set(file.claims.filter((c) => /^(Part of it|The book lists)/.test(c.note ?? "")).flatMap((c) => c.child)), wrong = [];
   for (const id of places) { if (mixed.has(id)) continue; const theirs = near(id); if (theirs.size) n++; if (theirs.size && !on(id)[1].split("+").every((d) => !d || theirs.has(d))) wrong.push(id); }
   assert.deepEqual(wrong, []); assert.ok(n > 3300, String(n));
+});
+
+test("the second reading: communes that joined a neighbour are on it, with a note; Cocod, in Hungary today, keeps its id", () => {
+  for (const [id, kozseg] of [["siruta:30933", "coli-bihar"], ["siruta:89437", "gura-dobrii-hunyad"], ["siruta:137194", "osvarau-szatmar"]])
+    assert.ok(unitsOn(all, id, DAY).commune.some((u) => u.id === `h:kozseg-${kozseg}`), id);
+  assert.deepEqual(unitsOn(all, "h:sat-cocod-kozseg-cocod-bihar", DAY).commune.map((u) => u.id), ["h:kozseg-cocod-bihar"]);
+  assert.equal(unitsOn(all, "siruta:109318", DAY).commune.length, 1);
 });
