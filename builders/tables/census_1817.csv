@@ -21,7 +21,7 @@ Hotin,Nistrul de Sus,19,с,Волчанецы,,katottg:UA73040030080028189,name
 Hotin,Nistrul de Sus,20,с,Бурдова,,katottg:UA73040030060097673,by hand
 Hotin,Nistrul de Jos,1,с,Карлакеу,,,
 Hotin,Nistrul de Jos,2,с,Романкауцы,,katottg:UA73040170220083791,name
-Hotin,Nistrul de Jos,3,с,Жаботиница,,,
+Hotin,Nistrul de Jos,3,с,Жаботиница,,katottg:UA73040170250041549,by hand
 Hotin,Nistrul de Jos,4,с,Кормани,,katottg:UA73040170110026144,name
 Hotin,Nistrul de Jos,5,с,Кулишевка,,katottg:UA73040170120087482,name
 Hotin,Nistrul de Jos,6,с,Витрянка,,katottg:UA73040170050044512,name
@@ -61,7 +61,7 @@ Hotin,Ciuhur,16,с,Паладова,,cuatm:6210001,spelling
 Hotin,Ciuhur,17,с,Барладянул,,cuatm:6210000,name
 Hotin,Ciuhur,18,с,Гренеуцы,,cuatm:6215001,by hand
 Hotin,Ciuhur,19,с,Михалешины,,cuatm:6222000,name
-Hotin,Ciuhur,20,с,Дыржени,,,
+Hotin,Ciuhur,20,с,Дыржени,,cuatm:6215000,part
 Hotin,Ciuhur,21,с,Булбока,,cuatm:1415000,spelling
 Hotin,Ciuhur,22,с,Гадиреуцы,,cuatm:6218000,name
 Hotin,Ciuhur,23,с,Окница,,cuatm:6224000,by hand
@@ -88,7 +88,7 @@ Hotin,Mijlocului,19,с,Маркауцы,,cuatm:1427000,name
 Hotin,Mijlocului,20,с,Балкауцы ди-жос,,cuatm:1412000,spelling
 Hotin,Mijlocului,21,с,Куликауцы,,cuatm:1417000,spelling
 Hotin,Prutul de Jos,1,с,Костешты,,cuatm:7102000,name
-Hotin,Prutul de Jos,2,с,Слободзия Думний,,,
+Hotin,Prutul de Jos,2,с,Слободзия Думний,,cuatm:7115001,by hand
 Hotin,Prutul de Jos,3,с,Варатикул,,cuatm:7135000,name
 Hotin,Prutul de Jos,4,с,Городище,,cuatm:7119000,name
 Hotin,Prutul de Jos,5,с,Теребна,,cuatm:4136000,name
@@ -182,9 +182,9 @@ Soroca,Nistrul de Jos,5,с,Выртежни,,cuatm:4547000,spelling
 Soroca,Nistrul de Jos,6,с,Нападова,,cuatm:4531000,name
 Soroca,Nistrul de Jos,7,с,Сенатеука,,cuatm:4539000,name
 Soroca,Nistrul de Jos,8,с,Жапка,,cuatm:4528000,name
-Soroca,Nistrul de Jos,9,с,Ламанова,,,
+Soroca,Nistrul de Jos,9,с,Ламанова,,cuatm:4528001,by hand
 Soroca,Nistrul de Jos,10,с,Салче,,cuatm:8327000,name
-Soroca,Nistrul de Jos,11,с,Котул Подоймий,,,
+Soroca,Nistrul de Jos,11,с,Котул Подоймий,,cuatm:8312001,by hand
 Soroca,Nistrul de Jos,12,с,Климауцы,,cuatm:8312000,name
 Soroca,Nistrul de Jos,13,с,Сокол,,cuatm:8331001,name
 Soroca,Nistrul de Jos,14,с,Тарасова,,cuatm:6730001,name
@@ -231,7 +231,7 @@ Soroca,Răut,2,с,Капрешты,,cuatm:4535001,name
 Soroca,Răut,3,с,Проданешты,,cuatm:4535000,name
 Soroca,Răut,4,с,Ордашеи,,cuatm:8928000,name
 Soroca,Răut,5,с,Рогожены,,cuatm:8326001,name
-Soroca,Răut,6,с,Ваду Цыри,,,
+Soroca,Răut,6,с,Ваду Цыри,,cuatm:4523003,by hand
 Soroca,Răut,7,с,Гиндешты,,cuatm:4502000,name
 Soroca,Răut,8,с,Перипетка,,cuatm:4524001,name
 Soroca,Răut,9,с,Гура-Каменка,,cuatm:4524000,name
@@ -363,7 +363,7 @@ Soroca,,1,т,Могилев,,cuatm:6203000,by hand
 Soroca,,2,т,Сороки,,cuatm:7801000,name
 Soroca,,3,т,Бельцы,,cuatm:0301000,name
 Soroca,,4,т,Рашков,,cuatm:8331000,by hand
-Iași,Ciuhur,1,с,Данжени,,cuatm:6215000,name
+Iași,Ciuhur,1,с,Данжени,,cuatm:6215000,part
 Iași,Ciuhur,2,с,Хренауцы,,cuatm:6217000,by hand
 Iași,Ciuhur,3,с,Редю Маре,,cuatm:3424000,name
 Iași,Ciuhur,4,с,Ружиница,,cuatm:6210002,spelling
@@ -477,12 +477,12 @@ Iași,Braniștii,3,с,Балаурешты,,cuatm:6011000,name
 Iași,Braniștii,4,с,Збероя,,cuatm:6031000,name
 Iași,Braniștii,5,с,Пончешты,,,
 Iași,Braniștii,6,с,Грозешты,,cuatm:6021000,name
-Iași,Braniștii,7,с,Титиены,,,
+Iași,Braniștii,7,с,Титиены,,cuatm:6012000,by hand
 Iași,Braniștii,8,с,Вале-Траистени,,cuatm:6028000,name
 Iași,Braniștii,9,с,Салажени,,cuatm:6028001,spelling
 Iași,Braniștii,10,л,Бадрасоя,,,left out
 Iași,Braniștii,11,л,Исайканы,,cuatm:6028001,name
-Iași,Braniștii,12,с,Тынжалешты,,,
+Iași,Braniștii,12,с,Тынжалешты,,cuatm:6001000,part
 Iași,Braniștii,13,с,Маринич,,cuatm:6023000,name
 Iași,Braniștii,14,с,Быздыга,,cuatm:6028002,name
 Iași,Braniștii,15,с,Солтанешты,,cuatm:6026000,name
@@ -525,7 +525,7 @@ Iași,Turii,21,с,Пырлицы,,cuatm:9232000,name
 Iași,Turii,22,п,Почта Резина,,,left out
 Iași,Turii,23,с,Бучумены,,cuatm:9213000,name
 Iași,Turii,24,с,Флорешты,,cuatm:9213002,name
-Iași,Turii,25,с,Стынжанены,Слободзея Бушилова,,
+Iași,Turii,25,с,Стынжанены,Слободзея Бушилова,cuatm:9215000,by hand
 Iași,Turii,26,с,Грасены,,cuatm:9237001,name
 Iași,Turii,27,х,Костинель,,,left out
 Iași,Turii,28,с,Чоропкани,,cuatm:9218000,name
@@ -742,7 +742,7 @@ Orheiu,Bâcovăț,11,с,Ворничены,,cuatm:8033000,name
 Orheiu,Bâcovăț,12,с,Лозово,,cuatm:8018000,name
 Orheiu,Bâcovăț,13,с,Миклаушены,,cuatm:8020000,name
 Orheiu,Bâcovăț,14,с,Дольна,,cuatm:8014000,name
-Orheiu,Bâcovăț,15,с,Ниспорены,,cuatm:6001000,name
+Orheiu,Bâcovăț,15,с,Ниспорены,,cuatm:6001000,part
 Orheiu,Bâcovăț,16,с,Малина,,,
 Orheiu,Bâcovăț,17,л,За рогаткою вокруг Кишинева,,,left out
 Orheiu,Fața Bâcului,1,с,Гидигиш,,cuatm:0125000,name
@@ -854,10 +854,10 @@ Orheiu,Măietinilor,19,с,Богзешты,,cuatm:8911000,name
 Bender,Bugeac,1,б,Киришта,,,
 Bender,Bugeac,2,б,Копчак,,,
 Bender,Bugeac,3,б,Дизиндже,,cuatm:9626000,by hand
-Bender,Bugeac,4,б,Боскиос,,cuatm:9618000,by hand
-Bender,Bugeac,5,б,Керссау,,,
+Bender,Bugeac,4,б,Боскиос,,cuatm:9618000,part
+Bender,Bugeac,5,б,Керссау,,cuatm:9618000,part
 Bender,Bugeac,6,б,Чок-мойдан,,cuatm:9619000,by hand
-Bender,Bugeac,7,б,Каназа,,,
+Bender,Bugeac,7,б,Каназа,,cuatm:9622000,by hand
 Bender,Bugeac,8,б,Беш-альма,,cuatm:9612000,name
 Bender,Bugeac,9,б,Боурчи,,cuatm:9611000,by hand
 Bender,Bugeac,10,б,Новая Чадир-Лунга,,cuatm:9602000,name
@@ -888,11 +888,11 @@ Bender,Căușeni,12,с,Кицканы,,cuatm:2714000,name
 Bender,Căușeni,13,с,Карнацены,,cuatm:2716000,name
 Bender,Căușeni,14,с,Поповка,,cuatm:8523000,name
 Bender,Căușeni,15,с,Ермоклия,,cuatm:8518000,name
-Bender,Căușeni,16,с,Слобода Ханессы,,,
+Bender,Căușeni,16,с,Слобода Ханессы,,cuatm:8527000,by hand
 Bender,Căușeni,17,с,Фештелицы,,cuatm:8519000,name
 Bender,Căușeni,18,т,Каушаны,,cuatm:2701000,name
 Bender,Căușeni,19,с,Старые Каушаны,,cuatm:2701000,name
-Bender,Căușeni,20,с,Фрумошика,,,
+Bender,Căușeni,20,с,Фрумошика,,katottg:UA51040150060036178,by hand
 Bender,Akkerman,1,с,Карахасан,,cuatm:8513000,name
 Bender,Akkerman,2,с,Коркмаз,,cuatm:8517000,name
 Bender,Akkerman,3,с,Тудора,,cuatm:8530000,name
@@ -902,7 +902,7 @@ Bender,Akkerman,6,с,Рошия,,katottg:UA51040230090036077,by hand
 Bender,Akkerman,7,с,Каплань,,cuatm:8514000,name
 Bender,Akkerman,8,с,Татар-бурну,,katottg:UA51040250010015619,by hand
 Bender,Akkerman,9,с,Ташлык,,katottg:UA51060010060070745,by hand
-Bender,Akkerman,10,с,Зулукары,,,
+Bender,Akkerman,10,с,Зулукары,,katottg:UA51040090010065285,by hand
 Bender,Bugeac,1,с,Тараклия,,cuatm:2731000,name
 Bender,Bugeac,2,с,Баймаклия,,cuatm:2711000,name
 Bender,Bugeac,3,с,Батырь,,cuatm:2911000,name
@@ -913,7 +913,7 @@ Bender,Bugeac,7,с,Ченак,,cuatm:2912000,name
 Bender,Bugeac,8,с,Чукур-менджир,,cuatm:2913000,name
 Bender,Bugeac,9,с,Абаклыджаба,,cuatm:1210000,name
 Bender,Bugeac,10,с,Слобода Чорамырза,,katottg:UA51060050200096079,name
-Bender,Bugeac,11,с,Слобода Пержова,,,
+Bender,Bugeac,11,с,Слобода Пержова,,cuatm:8722000,by hand
 Codru,Codru,1,с,Казанджик,,cuatm:5713000,name
 Codru,Codru,2,х,Брашована,,,left out
 Codru,Codru,3,х,Тудорея,,,left out
@@ -922,12 +922,12 @@ Codru,Codru,5,с,Точены,,cuatm:2134000,name
 Codru,Codru,6,с,Леканы,,cuatm:2110001,spelling
 Codru,Codru,7,с,Кания,,cuatm:2112000,name
 Codru,Codru,8,с,Харагеш,,cuatm:2124000,name
-Codru,Codru,9,с,Ларга,,,
+Codru,Codru,9,с,Ларга,,cuatm:2125000,by hand
 Codru,Codru,10,с,Старые Ханасены,,cuatm:2127001,name
 Codru,Codru,11,с,Кочалия,,cuatm:2119000,name
 Codru,Codru,12,с,Тигечь,,cuatm:5728000,name
-Codru,Codru,13,с,Макрешты,,,
-Codru,Codru,14,с,Карпешты,,cuatm:2117000,name
+Codru,Codru,13,с,Макрешты,,cuatm:2117000,part
+Codru,Codru,14,с,Карпешты,,cuatm:2117000,part
 Codru,Codru,15,с,Бороганы,,cuatm:5712000,name
 Codru,Codru,16,с,Ениккиой,,cuatm:2122000,name
 Codru,Codru,17,с,Баймаклия,,cuatm:2111000,name
@@ -960,7 +960,7 @@ Codru,Hotărniceni,13,с,Карбуна,,cuatm:5511000,name
 Codru,Hotărniceni,14,с,Кайнары,,cuatm:2702000,name
 Codru,Hotărniceni,15,с,Кошкалия,,cuatm:2719000,name
 Codru,Hotărniceni,16,с,Бакчалия,,cuatm:2710000,name
-Codru,Hotărniceni,17,с,Лицены,,,
+Codru,Hotărniceni,17,с,Лицены,,cuatm:1032000,by hand
 Codru,Hotărniceni,18,с,Джямына,,cuatm:1020000,name
 Codru,Hotărniceni,19,с,Гангура,,cuatm:5514000,name
 Codru,Hotărniceni,20,с,Погонешты,,cuatm:5341000,name
@@ -1039,19 +1039,19 @@ Greceni,Cahul,2,с,Кырба-оглу,,cuatm:9615000,by hand
 Greceni,Cahul,3,с,Мусаит,,cuatm:8719000,name
 Greceni,Cahul,4,с,Чомай,,cuatm:8723002,by hand
 Greceni,Cahul,5,с,Алуат,,cuatm:8712000,name
-Greceni,Cahul,6,с,Акбута,,,
+Greceni,Cahul,6,с,Акбута,,h:sat-acbota-vechie-uezd-izmail,by hand
 Greceni,Cahul,7,с,Хаджикиой,,cuatm:8710001,name
 Greceni,Cahul,8,с,Джягылпая,,,
 Greceni,Cahul,9,с,Тартаул-переселенцы,,cuatm:1740000,by hand
 Greceni,Cahul,10,с,Тараклия,,cuatm:1739000,by hand
 Greceni,Cahul,11,с,Баймаклия,,,
 Greceni,Cahul,12,с,Борчак,,cuatm:1715100,name
-Greceni,Cahul,13,с,Чукур-мише,,,
+Greceni,Cahul,13,с,Чукур-мише,,h:sat-ciucur-miseni-uezd-izmail,by hand
 Greceni,Cahul,14,с,Кесолиу Большой,,cuatm:1720000,by hand
 Greceni,Cahul,15,с,Кесолиу Малый,,cuatm:9616100,by hand
 Greceni,Cahul,16,с,Каят,,cuatm:2116000,by hand
 Greceni,Cahul,17,с,Кочдамгалия Большая,,cuatm:2120000,by hand
-Greceni,Cahul,18,с,Татар-баурчи,,,
+Greceni,Cahul,18,с,Татар-баурчи,,h:sat-tatar-baurci-uezd-izmail,name
 Greceni,Cahul,19,с,Казаяклия,,cuatm:9616000,name
 Greceni,Cahul,20,с,Луцешты,,cuatm:1733000,by hand
 Greceni,Cahul,21,с,Чобалакчии-татары,,,

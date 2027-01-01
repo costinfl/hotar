@@ -38,18 +38,28 @@ test("the order of 24 July 1816 (Julian): Hotărniceni to Codru, Tomarova rename
   assert.deepEqual(dates.entities.filter((e) => e.level === "county").length, 10);
 });
 
-test("in 1817 every place has one ținut, at most one ocol, and is in the Russian Empire alone", () => {
+test("in 1817 every place has one ținut, but for two whose halves the border divided, at most one ocol, and is in the Russian Empire alone", () => {
   assert.ok(places.length > 950, String(places.length));
+  const twice = ["cuatm:6215000", "cuatm:6001000"];     // Dîngeni; Nisporeni with Tînjalești
   for (const k of places) {
     const u = unitsOn(all, k, "1817-07-01");
-    assert.equal(ids(u, "county").length, 1, k); assert.ok(ids(u, "district").length <= 1, k); assert.deepEqual(ids(u, "state"), ["h:imperiul-rus"], k);
+    const n = twice.includes(k) ? 2 : 1;
+    assert.equal(ids(u, "county").length, n, k); assert.ok(ids(u, "district").length <= n, k); assert.deepEqual(ids(u, "state"), ["h:imperiul-rus"], k);
   }
 });
 
 test("a place without a match has a name and no point; farms, stations and monasteries are left out", () => {
   const matched = new Set(rows.map((r) => r.at(-2))), own = census.entities.filter((e) => e.level === "village" && !matched.has(e.id));
-  assert.ok(own.length > 0 && own.length <= 60, String(own.length));
+  assert.ok(own.length > 0 && own.length <= 39, String(own.length));
   for (const e of own) assert.ok(/^h:sat-[a-z0-9-]+-tinut-[a-z]+$/.test(e.id) && e.names[0].name.length > 2 && !e.coord, e.id);
   assert.ok(rows.filter((r) => r.at(-1) === "left out").every((r) => !r.at(-2) && !["т", "с", "б"].includes(r[3])));
   assert.ok(index.periods.some((p) => p.area === "areaBessarabia" && p.day === "1817-07-01"));
+});
+
+test("the second reading: places known by the census's own words, and the ocol they had", () => {
+  for (const [id, name, ocol] of [["katottg:UA73040170250041549", "Жаботиница", "nistrul-de-jos-hotin"], ["cuatm:1032000", "Лицены", "hotarniceni-codru"], ["cuatm:9622000", "Каназа", "bugeac-bender"]]) {
+    assert.deepEqual(ids(unitsOn(all, id, "1817-07-01"), "district"), [`h:ocol-${ocol}`], id);
+    assert.ok(census.entities.find((e) => e.id === id).names.some((n) => n.name === name), name);
+  }
+  assert.deepEqual(county("cuatm:6215000", "1817-07-01").map(([id]) => id).sort(), ["h:tinut-hotin", "h:tinut-iasi"], "Dîngeni");
 });
