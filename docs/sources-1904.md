@@ -33,6 +33,24 @@ In `builders/tables/dictionary_fixes.csv`:
   had therefore been put in the other Predealul, in plaiul Teleajenul.
 - **Stănești** and **Șerbănești** in Vâlcea are two communes each. Five villages name the plasă of the wrong one; the communes' own articles list them correctly.
 
+## Settlements that are not a village today (2027-01-01)
+2286 settlements of the map of 1904 had no place of today; for 1737 of them the site could only name a village close by. They were looked up in D. and E. Ghinea's
+*Localitățile din România* (2000), which says what an abolished village joined and what a village was called before. Facts only; read by a program and then by Claude, not by a person.
+
+| Result | Settlements | Where |
+|---|---|---|
+| joined a place of today | 536 | `builders/tables/quarters.csv` |
+| are a village of today under an older name | 81 | `builders/tables/links.csv` |
+| still without a place | 1669, of which 1248 close to a village | |
+
+- **How a match was made**: the name of 1904, and the village that the dictionary names within 9 km, in the commune and county that it gives. Entries where the commune or county did not fit were read one by one.
+- **Older name, yet "joined"**: where two old villages are one today (*Recea-de-Sus* and *Recea-de-Jos*), or a list has both names side by side (*Polieni* and Ulmi in 1931), the settlement is a part of today's village and not the same place. So each keeps its own history.
+- **The lists of 1820–1941** had some of the renamed ones under the point of 1904 (36 in 1931, 23 in 1941); they now stand under today's village.
+- **Dates**: the dictionary gives one for few villages (mostly 17 February 1968). None is taken, so the site does not say when a settlement joined.
+- **Left open on purpose**: names with two possible places (*Linia Mare*, *Popești* and *Negulești* near Cocu, *Cotorani*, *Drumul Mare*), a commune or county that does not fit (*Mijlocu*, *Drăgoteștii*, *Recea-de-Jos*), or a village too far for the name alone
+  (*Gura Tîrcovului*, *Gura Hangului*, *Budeasa*). *Neamțu* joined Marsilieni, which has no commune in today's list yet. *Chioara* joined Vlădeni by the dictionary, but was abolished in 1977 by the decree; the decree is kept.
+- **Less certain**: *Gratia Mare* as Gratia, *Broștenii-de-Jos* as Broșteni (Broșteni-Deal in the lists), *Starosilța-Stavri* as Mihai Eminescu (5 km), *Surdu* as Hângănești (4 km), *Gherăești* of two communes, both in Bacău.
+
 ## To correct or add a match
 
 Add a line to `builders/tables/communes_1904.csv`: the commune's code, the id of the article, the name, the reason. The builder stops if the code or the article is used

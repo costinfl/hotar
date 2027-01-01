@@ -37,3 +37,14 @@ test("a commune without a match has a name only if it is one settlement, and the
 test("a commune made of two is not given the name of one of them", () => {
   for (const id of ["rohgis:c10055", "rohgis:c27005", "rohgis:c26009"]) assert.ok(!named.has(id), id);
 });
+
+test("settlements of 1904 that are no village today: an older name is the same place, a joined one keeps its own history", () => {
+  const { same, joined } = JSON.parse(readFileSync(new URL("../site/data/links.json", import.meta.url), "utf8"));
+  const pair = (list, a, b) => list.some((l) => l[0] === a && l[1] === b);
+  assert.ok(pair(same, "siruta:38036", "rohgis:006546"), "Stroici, now Sadoveni");
+  assert.ok(pair(same, "siruta:62404", "rohgis:009699"), "Cara-Omer, now Negru Vodă");
+  assert.ok(pair(joined, "rohgis:001706", "siruta:179356"), "Glina-Gherman, part of Glina");
+  assert.ok(pair(joined, "rohgis:003402", "siruta:18420"), "Recea de Sus, one of two that are Recea");
+  const gone = new Set(joined.map(([a]) => a)), is = new Set(same.map(([, b]) => b));
+  assert.deepEqual([...gone].filter((id) => is.has(id)), [], "no settlement is both the same place and a part of one");
+});

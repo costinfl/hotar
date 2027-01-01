@@ -617,7 +617,7 @@ Putna,Lunca,7,Angheleștii,siruta:177575,name
 Putna,Lunca,8,Slobozia Boului,siruta:26074,part
 Putna,Lunca,9,Păunești,siruta:177245,name
 Putna,Lunca,10,Bejenarii,,
-Putna,Lunca,11,Domnești,rohgis:009106,name
+Putna,Lunca,11,Domnești,siruta:177389,name
 Putna,Lunca,12,Călimănești,siruta:174977,name
 Putna,Lunca,13,Slobozia Huipești,,
 Putna,Lunca,14,Pădureni,siruta:174995,name
@@ -908,7 +908,7 @@ Covurlui,Mijlocul,14,Bursucani,siruta:75560,name
 Covurlui,Mijlocul,15,Schitul Zimbru,rohgis:009574,name
 Covurlui,Mijlocul,16,Slobozia Tălpăloaia,,taken
 Covurlui,Mijlocul,17,Drăgușăni,siruta:76184,spelling
-Covurlui,Mijlocul,18,Mănăstireni,rohgis:009580,name
+Covurlui,Mijlocul,18,Mănăstireni,siruta:164865,name
 Covurlui,Mijlocul,19,Zmulți,siruta:77279,spelling
 Covurlui,Mijlocul,20,Slobozia Milești,,
 Covurlui,Mijlocul,21,Slobozia Bălțați,,
@@ -1572,7 +1572,7 @@ Dorohoi,Bașăul,43,Odaia Gitcăuții,rohgis:006508,without its kind
 Dorohoi,Bașăul,44,Odaia Ciorbeni,,
 Dorohoi,Bașăul,45,Nichitenii,siruta:36872,name
 Dorohoi,Coșula,1,Derțca,siruta:37020,spelling
-Dorohoi,Coșula,2,Hilișăul Curteștilor,rohgis:006418,longer name
+Dorohoi,Coșula,2,Hilișăul Curteștilor,siruta:37681,longer name
 Dorohoi,Coșula,3,Hilișăul Gafencului,rohgis:006419,spelling
 Dorohoi,Coșula,4,Buhaiul,siruta:39159,spelling
 Dorohoi,Coșula,5,Șăndricenii de Sus,siruta:39131,part
@@ -1968,7 +1968,7 @@ Iași,Copoul,33,Popricanii,siruta:98514,name
 Iași,Copoul,34,Epurenii,siruta:98275,name
 Iași,Copoul,35,Lețcanii Vechi,siruta:97697,name
 Iași,Copoul,36,Lețcanii Noi,siruta:97688,part
-Iași,Copoul,36,Căcărăzănii,rohgis:007057,spelling
+Iași,Copoul,36,Căcărăzănii,siruta:96968,spelling
 Iași,Copoul,37,Bulbucanii,siruta:97349,name
 Iași,Copoul,38,Aron Vodă,siruta:95756,dictionary
 Iași,Copoul,39,Șorogarii,siruta:95783,name
@@ -1982,7 +1982,7 @@ Iași,Copoul,45,Muntenii,rohgis:007153,name
 Iași,Copoul,46,Moara Dancului,siruta:95186,without its kind
 Iași,Copoul,47,Mălăieștii,siruta:97367,part
 Iași,Copoul,48,Bereștii,rohgis:007223,name
-Iași,Copoul,49,Odaia lui Bran,rohgis:007149,spelling
+Iași,Copoul,49,Odaia lui Bran,siruta:97116,spelling
 Iași,Copoul,50,Gropnița,siruta:97330,name
 Iași,Codrul,1,Tomeștii,siruta:95300,name
 Iași,Codrul,2,Poienile,siruta:98872,spelling

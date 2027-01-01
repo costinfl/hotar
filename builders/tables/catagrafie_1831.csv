@@ -240,7 +240,7 @@ Mehedinți,plasă,Blahnița de Jos,14,Dănceu,siruta:112575,name
 Mehedinți,plasă,Blahnița de Jos,15,Izvoarăle,siruta:112058,spelling
 Mehedinți,plasă,Blahnița de Jos,16,Pătulele,siruta:112888,name
 Mehedinți,plasă,Blahnița de Jos,17,Gruia,siruta:112049,name
-Mehedinți,plasă,Blahnița de Jos,18,Flămânda,rohgis:005954,name
+Mehedinți,plasă,Blahnița de Jos,18,Flămânda,siruta:112557,name
 Mehedinți,plasă,Blahnița de Jos,19,Gogoși,siruta:111872,spelling
 Mehedinți,plasă,Blahnița de Jos,20,Tigănașii,siruta:110982,spelling
 Mehedinți,plasă,Blahnița de Jos,21,Batoți,siruta:111505,name
@@ -255,7 +255,7 @@ Mehedinți,plasă,Motrului,7,Lupșa de Sus,siruta:110928,name
 Mehedinți,plasă,Motrului,8,Broșteni,siruta:110884,nearest
 Mehedinți,plasă,Motrului,9,Orbeni,rohgis:006160,name
 Mehedinți,plasă,Motrului,10,Gârbovățu,siruta:111337,nearest
-Mehedinți,plasă,Motrului,11,Valea Rea,rohgis:006066,nearest
+Mehedinți,plasă,Motrului,11,Valea Rea,siruta:82822,nearest
 Mehedinți,plasă,Motrului,12,Cernaia,siruta:111300,name
 Mehedinți,plasă,Motrului,13,Vrabeți,rohgis:006172,spelling
 Mehedinți,plasă,Motrului,14,Menții din Față,siruta:110198,name
@@ -291,7 +291,7 @@ Mehedinți,plasă,Baia,15,Călceștii de Sus,siruta:80463,part
 Mehedinți,plasă,Baia,16,Călceștii de Jos,siruta:80463,part
 Mehedinți,plasă,Baia,17,Peștenița,siruta:111756,spelling
 Mehedinți,plasă,Baia,18,Bala de Sus,siruta:110312,name
-Mehedinți,plasă,Baia,19,Bala de Jos,rohgis:006329,name
+Mehedinți,plasă,Baia,19,Bala de Jos,siruta:110303,name
 Mehedinți,plasă,Baia,20,Hodorasca,siruta:79781,spelling
 Mehedinți,plasă,Baia,21,Rudina,siruta:110410,name
 Mehedinți,plasă,Baia,22,Runcșoru,siruta:110429,name
@@ -346,7 +346,7 @@ Gorj,plasă,Jiului de Sus,2,Vădeni,rohgis:005732,name
 Gorj,plasă,Jiului de Sus,3,Curtișoara,siruta:79326,name
 Gorj,plasă,Jiului de Sus,4,Câineni,rohgis:005408,name
 Gorj,plasă,Jiului de Sus,5,Sâmbotinu,siruta:81996,name
-Gorj,plasă,Jiului de Sus,6,Cernădia,rohgis:005710,name
+Gorj,plasă,Jiului de Sus,6,Cernădia,siruta:82190,name
 Gorj,plasă,Jiului de Sus,7,Alexeni,siruta:82154,name
 Gorj,plasă,Jiului de Sus,8,Arcani,siruta:78677,name
 Gorj,plasă,Jiului de Sus,9,Ursățăi,rohgis:005736,spelling
@@ -405,7 +405,7 @@ Gorj,plasă,Gilortului de Jos,12,Socul,siruta:78864,name
 Gorj,plasă,Gilortului de Jos,13,Jupâneștii cu mahalaua Bozieni,siruta:80622,longer name
 Gorj,plasă,Gilortului de Jos,14,Pârâu,siruta:79291,name
 Gorj,plasă,Gilortului de Jos,15,Boia,siruta:80631,name
-Gorj,plasă,Gilortului de Jos,16,Petreștii de Sus,rohgis:005528,name
+Gorj,plasă,Gilortului de Jos,16,Petreștii de Sus,siruta:78338,name
 Gorj,plasă,Gilortului de Jos,17,Cărbunești,rohgis:005540,name
 Gorj,plasă,Gilortului de Jos,18,Dutăști,rohgis:005542,spelling
 Gorj,plasă,Gilortului de Jos,19,Ungurelu de Jos,rohgis:005537,part
@@ -451,7 +451,7 @@ Gorj,plasă,Amărăzii de Sus,6,Șitoaia,siruta:81567,name
 Gorj,plasă,Amărăzii de Sus,7,Roșia de Sus,siruta:81503,name
 Gorj,plasă,Amărăzii de Sus,8,Roșia de Jos,rohgis:005557,name
 Gorj,plasă,Amărăzii de Sus,9,Alunu,siruta:168238,name
-Gorj,plasă,Amărăzii de Sus,10,Ciuperceni,rohgis:005465,name
+Gorj,plasă,Amărăzii de Sus,10,Ciuperceni,siruta:78560,name
 Gorj,plasă,Amărăzii de Sus,11,Ponoarele,rohgis:005464,name
 Gorj,plasă,Amărăzii de Sus,12,Poenari,siruta:79399,name
 Gorj,plasă,Amărăzii de Sus,13,Zorilești,siruta:81488,spelling
@@ -520,7 +520,7 @@ Gorj,plasă,Tismanii de Jos,2,Fărcășeștii-Birnici,siruta:80294,part
 Gorj,plasă,Tismanii de Jos,3,Fărcășeștii-Moșteni,siruta:80294,part
 Gorj,plasă,Tismanii de Jos,4,Valea cu Apă,siruta:80356,name
 Gorj,plasă,Tismanii de Jos,5,Urdari,siruta:82742,name
-Gorj,plasă,Tismanii de Jos,6,Stejaru,rohgis:005646,name
+Gorj,plasă,Tismanii de Jos,6,Stejaru,siruta:82751,name
 Gorj,plasă,Tismanii de Jos,7,Strâmba,rohgis:005650,nearest
 Gorj,plasă,Tismanii de Jos,8,Ceplea,siruta:81308,name
 Gorj,plasă,Tismanii de Jos,9,Gârbovu,siruta:82635,name
@@ -584,7 +584,7 @@ Gorj,plasă,Novaci,13,Pociovalistea,siruta:78294,name
 Gorj,plasă,Novaci,14,Ciocadea,siruta:78917,spelling
 Gorj,plasă,Novaci,15,Surupati,siruta:81772,name
 Gorj,plasă,Novaci,16,Ohaba,siruta:78800,name
-Gorj,plasă,Novaci,17,Turbați,rohgis:005413,name
+Gorj,plasă,Novaci,17,Turbați,siruta:79914,name
 Gorj,plasă,Novaci,18,Drăgoești,siruta:79905,name
 Gorj,plasă,Novaci,19,Larga,siruta:80971,name
 Gorj,plasă,Novaci,20,Stăncești,siruta:80962,name
@@ -730,7 +730,7 @@ Vâlcea,plasă,Coziei,6,Bodești,siruta:168568,name
 Vâlcea,plasă,Coziei,7,Tomsani,siruta:173944,name
 Vâlcea,plasă,Coziei,8,Bărbătești,siruta:168577,name
 Vâlcea,plasă,Coziei,9,Pietrarii de Sus,siruta:172368,name
-Vâlcea,plasă,Coziei,10,Pietrarii de Jos,rohgis:004556,name
+Vâlcea,plasă,Coziei,10,Pietrarii de Jos,siruta:172359,name
 Vâlcea,plasă,Coziei,11,Bârzești,siruta:168586,name
 Vâlcea,plasă,Coziei,12,Zmiorătul,rohgis:004545,spelling
 Vâlcea,plasă,Coziei,13,Sărăcinești,siruta:172135,name
@@ -750,7 +750,7 @@ Vâlcea,plasă,Oltului de Sus,6,Aurești,siruta:171897,name
 Vâlcea,plasă,Oltului de Sus,7,Gura Scundului,,
 Vâlcea,plasă,Oltului de Sus,8,Nemoiu,siruta:168336,name
 Vâlcea,plasă,Oltului de Sus,9,Amărăști,siruta:168318,name
-Vâlcea,plasă,Oltului de Sus,10,Ioneștii Govorii,rohgis:004665,spelling
+Vâlcea,plasă,Oltului de Sus,10,Ioneștii Govorii,siruta:170523,spelling
 Vâlcea,plasă,Oltului de Sus,11,Fișcălia,siruta:170569,name
 Vâlcea,plasă,Oltului de Sus,12,Izvoru,siruta:169324,name
 Vâlcea,plasă,Oltului de Sus,13,Călina,siruta:172484,name
@@ -1035,7 +1035,7 @@ Dolj,plasă,Gilortului,6,Piscurile,siruta:81353,name
 Dolj,plasă,Gilortului,7,Căpinteni,rohgis:005152,name
 Dolj,plasă,Gilortului,8,Florești,siruta:82724,name
 Dolj,plasă,Gilortului,9,Poiana de Jos,rohgis:005146,name
-Dolj,plasă,Gilortului,10,Poiana de Sus,rohgis:005145,name
+Dolj,plasă,Gilortului,10,Poiana de Sus,siruta:82582,name
 Dolj,plasă,Gilortului,11,Valea lui Câine,siruta:79282,name
 Dolj,plasă,Gilortului,12,Arpadia,siruta:82706,name
 Dolj,plasă,Gilortului,13,Cocorova,siruta:82573,name
@@ -1289,7 +1289,7 @@ Olt,plasă,Plăpcii,24,Tătărăi,rohgis:003907,name
 Olt,plasă,Plăpcii,25,Bălțați,siruta:128739,name
 Olt,plasă,Șerbănești,1,Buta,siruta:126424,name
 Olt,plasă,Șerbănești,2,Văleni,siruta:129772,nearest
-Olt,plasă,Șerbănești,3,Mihăeștii de Jos,rohgis:004080,name
+Olt,plasă,Șerbănești,3,Mihăeștii de Jos,siruta:127554,name
 Olt,plasă,Șerbănești,4,Mihăeștii de Mijloc,siruta:127545,part
 Olt,plasă,Șerbănești,5,Floru,siruta:127340,name
 Olt,plasă,Șerbănești,6,Vâlcelile,,
@@ -1673,7 +1673,7 @@ Muscel,plasă,Dealului,5,Cârstieni,siruta:15144,name
 Muscel,plasă,Dealului,6,Ștefănești,siruta:13409,name
 Muscel,plasă,Dealului,7,Valea Mare,siruta:18304,nearest
 Muscel,plasă,Dealului,8,Gorganul,siruta:15162,spelling
-Muscel,plasă,Dealului,8,Udenii,rohgis:003274,spelling
+Muscel,plasă,Dealului,8,Udenii,siruta:15199,spelling
 Muscel,plasă,Dealului,9,Călinești,siruta:15126,name
 Muscel,plasă,Cârcinovului,1,Glâmbocata,siruta:16855,name
 Muscel,plasă,Cârcinovului,2,Glâmbocelu,rohgis:003256,nearest
@@ -1814,7 +1814,7 @@ Dâmbovița,plasă,Cornățelului,19,Stănești,siruta:68707,name
 Dâmbovița,plasă,Cornățelului,20,Conțeștii de Sus,rohgis:002507,name
 Dâmbovița,plasă,Cornățelului,21,Băleni,,several
 Dâmbovița,plasă,Cornățelului,22,Mărcești,siruta:67318,name
-Dâmbovița,plasă,Cârcinoavelor,1,Grecii,rohgis:002194,spelling
+Dâmbovița,plasă,Cârcinoavelor,1,Grecii,siruta:14744,spelling
 Dâmbovița,plasă,Cârcinoavelor,2,Botești,siruta:14735,name
 Dâmbovița,plasă,Cârcinoavelor,3,Cândeștii din Deal,rohgis:002193,name
 Dâmbovița,plasă,Cârcinoavelor,4,Valea Strâmbă,,
@@ -2747,11 +2747,11 @@ Teleorman,plasă,Cotmeana,8,Podișorul,siruta:14548,name
 Teleorman,plasă,Cotmeana,9,Vlășcuța,siruta:18992,name
 Teleorman,plasă,Cotmeana,10,Martalogi,siruta:16640,name
 Teleorman,plasă,Cotmeana,11,Ciești,siruta:16980,name
-Teleorman,plasă,Cotmeana,12,Căcărăzeni,rohgis:003431,name
+Teleorman,plasă,Cotmeana,12,Căcărăzeni,siruta:18965,name
 Teleorman,plasă,Cotmeana,13,Urlueni,siruta:14566,name
 Teleorman,plasă,Cotmeana,14,Lunca Corbului,siruta:16953,name
 Teleorman,plasă,Cotmeana,15,Tufeni,siruta:129594,name
-Teleorman,plasă,Cotmeana,16,Mozăceni,rohgis:002996,name
+Teleorman,plasă,Cotmeana,16,Mozăceni,siruta:14539,name
 Teleorman,plasă,Cotmeana,17,Malu,siruta:14511,name
 Teleorman,plasă,Cotmeana,18,Cochinești,siruta:18956,name
 Teleorman,plasă,Cotmeana,19,Hârsești,siruta:16622,name
@@ -2922,7 +2922,7 @@ Vlașca,plasă,Greci,2,Drăghineasca,rohgis:003448,name
 Vlașca,plasă,Greci,3,Broșteni,siruta:69358,name
 Vlașca,plasă,Greci,4,Răscăeți,siruta:69376,name
 Vlașca,plasă,Greci,5,Udeni,siruta:154335,name
-Vlașca,plasă,Greci,6,Adunați Sârbeni,rohgis:002794,name
+Vlașca,plasă,Greci,6,Adunați Sârbeni,siruta:154326,name
 Vlașca,plasă,Greci,7,Gherghești,siruta:65789,name
 Vlașca,plasă,Greci,8,Sârbenii de Jos,siruta:154317,name
 Vlașca,plasă,Greci,9,Atârnații ot Adunații Sârbi,,
@@ -2984,7 +2984,7 @@ Vlașca,plasă,Câlniștea,5,Târnava de Jos,siruta:152207,name
 Vlașca,plasă,Câlniștea,6,Crovu,rohgis:002667,name
 Vlașca,plasă,Câlniștea,7,Copaciu,siruta:103256,name
 Vlașca,plasă,Câlniștea,8,Răsucenii de Sus,siruta:104797,name
-Vlașca,plasă,Câlniștea,9,Asan Ata,rohgis:002595,name
+Vlașca,plasă,Câlniștea,9,Asan Ata,siruta:152289,name
 Vlașca,plasă,Câlniștea,10,Drăgănești,rohgis:002599,name
 Vlașca,plasă,Câlniștea,11,Prunari,siruta:152305,spelling
 Vlașca,plasă,Câlniștea,12,Naipu,siruta:103265,name
@@ -3065,7 +3065,7 @@ Vlașca,plasă,Bălții,18,Tufa,siruta:104145,dictionary
 Vlașca,plasă,Bălții,19,Stănești,rohgis:002647,name
 Vlașca,plasă,Bălții,20,Dadilovu,siruta:104127,spelling
 Vlașca,plasă,Bălții,21,Ciurari,rohgis:001951,nearest
-Vlașca,plasă,Bălții,22,Pueni,rohgis:002663,name
+Vlașca,plasă,Bălții,22,Pueni,siruta:104706,name
 Vlașca,plasă,Bălții,23,Gostinarii Văcărești,rohgis:002005,spelling
 Vlașca,plasă,Bălții,24,Gostinari,siruta:103381,name
 Vlașca,plasă,Bălții,25,Băneasa,siruta:101010,name
@@ -3223,7 +3223,7 @@ Ilfov,plasă,Znagov,23,Căciulații Episcopului,siruta:104261,dictionary
 Ilfov,plasă,Znagov,24,Lipia,siruta:103531,name
 Ilfov,plasă,Znagov,24,Bojdani,rohgis:002132,name
 Ilfov,plasă,Znagov,25,Ciumați,siruta:133483,name
-Ilfov,plasă,Znagov,26,Sărăcineasca,rohgis:002124,spelling
+Ilfov,plasă,Znagov,26,Sărăcineasca,siruta:101939,spelling
 Ilfov,plasă,Znagov,27,Balta Doamnei,siruta:132235,name
 Ilfov,plasă,Znagov,28,Lacu Turcului,siruta:132262,name
 Ilfov,plasă,Znagov,29,Gruiu,siruta:103522,name
@@ -3565,7 +3565,7 @@ Ialomița,plasă,Gârbovi,10,Răcărești,,
 Ialomița,plasă,Gârbovi,11,Uluiți,,
 Ialomița,plasă,Gârbovi,12,Pupezeni,rohgis:001676,name
 Ialomița,plasă,Gârbovi,13,Alexeni,siruta:100861,name
-Ialomița,plasă,Gârbovi,14,Broștenii Noi,rohgis:001678,name
+Ialomița,plasă,Gârbovi,14,Broștenii Noi,siruta:103880,name
 Ialomița,plasă,Gârbovi,15,Broștenii Vechi,rohgis:001638,name
 Ialomița,plasă,Gârbovi,16,Malul cu Osebiții ot Slujitori,siruta:94483,without its kind
 Ialomița,plasă,Gârbovi,17,Fundu Crăsanilor,rohgis:001632,spelling

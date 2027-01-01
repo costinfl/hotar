@@ -608,7 +608,7 @@ Putna,Lunca,4,Angheleștii,siruta:177575,name
 Putna,Lunca,5,Rugineștii,siruta:177566,name
 Putna,Lunca,6,Păuneștii,siruta:177245,name
 Putna,Lunca,7,Slobozia Bou,siruta:177254,without its kind
-Putna,Lunca,8,Domneștii,rohgis:009106,name
+Putna,Lunca,8,Domneștii,siruta:177389,name
 Putna,Lunca,12,Călimăneștii,siruta:174977,name
 Putna,Lunca,13,Pădurenii,siruta:174995,name
 Putna,Răcăciuni,1,Parava,siruta:24043,name
@@ -972,8 +972,8 @@ Dorohoi,Bașăul,31,Petricani,siruta:36113,name
 Dorohoi,Bașăul,40,Câșla de pe Lehnești,siruta:38768,without its kind
 Dorohoi,Bașăul,43,Teșcureni,h:sat-tescurenii-ocol-basaul-dorohoi-moldova,1832
 Dorohoi,Coșula,1,Derțca,siruta:37020,name
-Dorohoi,Coșula,2,Hilișăul clucerului Costache Curt,rohgis:006418,part
-Dorohoi,Coșula,3,Hilișăul medelnicerului Vasile Curt,rohgis:006418,part
+Dorohoi,Coșula,2,Hilișăul clucerului Costache Curt,siruta:37681,part
+Dorohoi,Coșula,3,Hilișăul medelnicerului Vasile Curt,siruta:37681,part
 Dorohoi,Coșula,4,Șăndricenii de Sus,siruta:39131,name
 Dorohoi,Coșula,5,Șăndricenii de Jos,siruta:39131,name
 Dorohoi,Coșula,6,Ieșiții lui Bosie,h:sat-iesitii-lui-bosie-ocol-cosula-dorohoi-moldova,1832
@@ -1265,7 +1265,7 @@ Iași,Turia,39,Odaia Ciornoholu,rohgis:006613,without its kind
 Iași,Turia,41,Berza,siruta:38928,name
 Iași,Turia,41,Găurenii,siruta:100200,name
 Iași,Copoul,1,Lețcanii Noi,siruta:97688,name
-Iași,Copoul,2,Căcărăzănii,rohgis:007057,name
+Iași,Copoul,2,Căcărăzănii,siruta:96968,name
 Iași,Copoul,3,Lețcanii Vechi,siruta:97697,name
 Iași,Copoul,3,Brătulenii,siruta:97946,name
 Iași,Copoul,4,Tăuteștii,siruta:95275,name
