@@ -41,7 +41,7 @@ In `builders/tables/dictionary_fixes.csv`:
 |---|---|---|
 | joined a place of today | 536 | `builders/tables/quarters.csv` |
 | are a village of today under an older name | 81 | `builders/tables/links.csv` |
-| still without a place | 1669, of which 1248 close to a village | |
+| still without a place | 1669, of which 1248 close to a village; 911 and 553 after the second pass, below | |
 
 - **How a match was made**: the name of 1904, and the village that the dictionary names within 9 km, in the commune and county that it gives. Entries where the commune or county did not fit were read one by one.
 - **Older name, yet "joined"**: where two old villages are one today (*Recea-de-Sus* and *Recea-de-Jos*), or a list has both names side by side (*Polieni* and Ulmi in 1931), the settlement is a part of today's village and not the same place. So each keeps its own history.
@@ -50,6 +50,21 @@ In `builders/tables/dictionary_fixes.csv`:
 - **Left open on purpose**: names with two possible places (*Linia Mare*, *Popești* and *Negulești* near Cocu, *Cotorani*, *Drumul Mare*), a commune or county that does not fit (*Mijlocu*, *Drăgoteștii*, *Recea-de-Jos*), or a village too far for the name alone
   (*Gura Tîrcovului*, *Gura Hangului*, *Budeasa*). *Neamțu* joined Marsilieni, which has no commune in today's list yet. *Chioara* joined Vlădeni by the dictionary, but was abolished in 1977 by the decree; the decree is kept.
 - **Less certain**: *Gratia Mare* as Gratia, *Broștenii-de-Jos* as Broșteni (Broșteni-Deal in the lists), *Starosilța-Stavri* as Mihai Eminescu (5 km), *Surdu* as Hângănești (4 km), *Gherăești* of two communes, both in Bacău.
+
+### The second pass (2027-01-01)
+758 more settlements have a place now, 255 of the 391 among them that the lists of 1931 or 1941 also have.
+
+| Evidence | Joined a place | Are a village of today |
+|---|---|---|
+| Ghinea's dictionary, read again with room for the errors of the scan, and the older names in the article of today's village | 237 | 44 |
+| the map: the same name in another spelling or with an addition, at the same place (*Segarcea din Vale*, Segarcea-Vale) | 217 | 238 |
+| the lists: one village of 1931, at most 0.8 km from one that the lists have only later (*Principele Nicolae*, Vlașin) | | 22 |
+
+- **How near**: at most 1 km for the same name where the village is taken as the same place, with a few up to 1.6 km that have no other village near; up to 2 km for the parts of a village (*Satul Negrești* and *Tîrgul Negrești*).
+- **Parts**: where two settlements have the name of one village, or one list has both, they are parts of it (`joined`), not the same place. For these the source given is the map itself, since no text says when they joined.
+- **By position only**: the 22 of the lists, mostly villages with a royal name until 1948. No text read here says that they are the same. *Domnița* was left open, because the list of 1941 has Mihail Kogălniceanu beside it.
+- **A check from the other side of the border**: no settlement of the Old Kingdom may be a place of Bukovina or Transylvania before 1918, but for Cândești and Mitocu Dragomirnei, which were known to be on both sides. *Cotul Tisăuți* failed it: Tișăuți was in Bukovina, so it stays open.
+- **Left open**: 136 of the 391. Most are hamlets of hill communes (Argeș, Buzău, Vâlcea) and monasteries, whose village today has another name.
 
 ## To correct or add a match
 

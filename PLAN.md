@@ -55,7 +55,8 @@ must be transcribed.
 - [x] The places of 1956 known only from the map of 1904: 18 of 47 tied to a place of today, 19 explained, 10 open
       ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] Settlements of 1904 without a place of today, with Ghinea's dictionary: 617 tied to one ([docs/sources-1904.md](docs/sources-1904.md))
-- [ ] Next: the 1248 settlements of 1904 that still have only a neighbour today: `builders/tables/links.csv`, `builders/tables/quarters.csv`
+- [x] A second pass, by spelling, place and the lists of 1931–1956: 758 more
+- [ ] Next: the 553 settlements of 1904 that still have only a neighbour today: `builders/tables/links.csv`, `builders/tables/quarters.csv`
 - [ ] One test case each for the other four areas
 
 Done when: all five test cases pass on built data.

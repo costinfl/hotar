@@ -48,3 +48,14 @@ test("settlements of 1904 that are no village today: an older name is the same p
   const gone = new Set(joined.map(([a]) => a)), is = new Set(same.map(([, b]) => b));
   assert.deepEqual([...gone].filter((id) => is.has(id)), [], "no settlement is both the same place and a part of one");
 });
+
+test("settlements of 1904 found by spelling and place, and none of them over the old border", () => {
+  const { same, joined } = json("links.json"), now = new Map(same.filter(([, b]) => b.startsWith("rohgis:")).map(([a, b]) => [b, a]));
+  const part = new Map(joined.map(([a, b]) => [a, b]));
+  assert.ok(now.has("rohgis:002846") && now.has("rohgis:002847") && now.get("rohgis:002846") !== now.get("rohgis:002847"), "Segarcea din Vale and din Deal");
+  assert.equal(now.get("rohgis:002643"), "siruta:105017", "Principele Nicolae, now Vlașin");
+  assert.equal(part.get("rohgis:007918"), part.get("rohgis:007919"), "the market and the village of Negrești");
+  const bukovina = new Set(json("grigorovitza/1896.json").claims.flatMap((c) => c.child));
+  const old = new Set([...now].filter(([b]) => /^rohgis:\d/.test(b)).map(([, a]) => a));
+  assert.deepEqual([...old].filter((id) => bukovina.has(id)).sort(), ["siruta:146334", "siruta:38198"], "two villages that the border divided");
+});
