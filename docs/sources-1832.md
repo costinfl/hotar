@@ -39,14 +39,14 @@ this did not find were compared by eye with the places near by.
 | part | 158 | a part named after its owner or its place: Brăieștii Cavacului and Brăieștii Emandioaiei are Brăești |
 | without its kind | 87 | Odaia Balinții, Balinți; Slobozia Fundeanu, Fundeanu |
 | longer name | 21 | Tecucelul, Tecucelu Sec |
-| dictionary | 13 | another name of the place or of a part of it, by the dictionary of 1898–1902 (Lăzărenii, Cilibiu) |
+| dictionary | 14 | another name of the place or of a part of it, by the dictionary of 1898–1902 (Lăzărenii, Cilibiu) |
 | nearest | 1 | two places of this name are near, this one is nearer |
 | other name | 1 | Buneștii, today Șes |
 | several | 32 | no `today`: which of several places is not clear |
 | taken | 15 | no `today`: another village of the census is that place |
 | far | 1 | no `today`: the only place of this name is too far away |
 | other state | 1 | no `today`: Novosulița of Herța; Noua Suliță across the Prut was Russian and Austrian |
-| (empty) | 194 | no `today`: not found |
+| (empty) | 193 | no `today`: not found |
 
 The matches were checked against the counties of 1904. Where an ocol has places in two of them, they lie along the later county border:
 Racova went from Tutova to Vaslui, Fundul de Sus in part to Roman, Hârlău and Cârligătura to Botoșani and Iași. **The matches have not been checked one by one.**
@@ -55,6 +55,9 @@ On 2026-12-31 the 312 places that had no match were gone through one by one (by 
 the spelling of Moldavian speech (Chetrișul, Pietriș; Schinenii, Spineni; Ierghiceni, Erbiceni) and with the *Marele dicționar geografic al
 României*, 1898–1902, which gives old names. A doubtful place stays a gap. Two places were called Bunești: the one on the Moldavian side of the
 border with Bukovina is Șes today, and the other files now follow this too.
+
+On 2027-01-01 the second reading of [1820](sources-1820.md) also changed three places here: Târgul Nou is Mihăileni, Dora is Dorna, and the Rădiul
+beside Mârzăștii is open again.
 
 Most of the places without a match are estates' hamlets (*odaie*, *hliza*, *slobozie*), hermitages and post stations. They are shown without
 a point on the map. To add one, fill in `today` in `builders/tables/catagrafie_1832.csv`; once this is published, its old id must also go

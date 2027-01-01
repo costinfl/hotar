@@ -2626,3 +2626,54 @@ h:sat-puica-comuna-bucerdea-granoasa-raion-tarnaveni,siruta:4231,same,by hand
 h:sat-butura-comuna-tiur-raion-tarnaveni,siruta:1366,absorbed,merged into it
 h:sat-saratura-comuna-tiur-raion-tarnaveni,siruta:1375,absorbed,merged into it
 h:sat-padureniu-mic-comuna-padureni-raion-ciacova,siruta:157442,absorbed,merged into it
+h:sat-poiana-pustii-ocol-siretul-de-sus-suceava-moldova,h:sat-poiana-pustie-ocol-siretul-de-sus-suceava-moldova,same,one id for 1820 and 1832
+h:sat-lipovenii-ot-bratesti-ocol-siretul-de-jos-suceava-moldova,siruta:99183,same,longer name
+h:sat-stroiestii-ocol-moldova-suceava-moldova,h:sat-cotuna-stroestii-ocol-moldova-suceava-moldova,same,one id for 1820 and 1832
+h:sat-lescani-ocol-moldova-suceava-moldova,h:sat-letcanii-ocol-moldova-suceava-moldova,same,one id for 1820 and 1832
+h:sat-lipovenii-ot-manole-ocol-moldova-suceava-moldova,siruta:148550,same,longer name
+h:sat-rusii-ocol-somuzul-suceava-moldova,siruta:150025,same,spelling
+h:sat-dorna-ocol-muntele-suceava-moldova,siruta:148159,same,name
+h:sat-mitocul-sarbii-ocol-de-sus-neamt-moldova,rohgis:006973,same,longer name
+h:sat-borcesti-ocol-mijlocul-neamt-moldova,h:sat-borsasti-ocol-mijlocul-neamt-moldova,same,one id for 1820 and 1832
+h:sat-bodesti-ocol-bistrita-neamt-moldova,rohgis:007577,same,spelling
+h:sat-cotul-dragesti-ocol-de-jos-roman-moldova,siruta:22148,absorbed,part
+h:sat-rusii-moldoveni-ocol-de-jos-roman-moldova,rohgis:007678,absorbed,part
+h:sat-rusii-lipoveni-ocol-de-jos-roman-moldova,rohgis:007678,absorbed,part
+h:sat-griesti-ocol-mijlocul-roman-moldova,siruta:122677,same,spelling
+h:sat-turluiu-ocol-bistrita-de-jos-bacau-moldova,siruta:25674,same,dictionary
+h:sat-ungurii-calugarii-ocol-bistrita-de-jos-bacau-moldova,siruta:23369,same,other name
+h:sat-gligoresti-ocol-tazlaul-de-sus-bacau-moldova,siruta:25335,same,spelling
+h:sat-bahnile-ocol-milcovul-de-jos-putna-moldova,h:sat-bahnele-de-jos-ocol-milcovul-de-jos-putna-moldova,same,one id for 1820 and 1832
+h:sat-irestii-de-supt-magura-ocol-garlele-putna-moldova,siruta:178402,absorbed,part
+h:sat-gura-rapezii-ocol-zabrauti-putna-moldova,siruta:177824,same,longer name
+h:sat-cotul-pahnesti-ocol-podoleni-falciu-moldova,siruta:162185,absorbed,part
+h:sat-ivanesti-ocol-crasna-falciu-moldova,siruta:165112,same,spelling
+h:sat-chetris-lipoveni-ocol-crasna-falciu-moldova,siruta:96931,same,longer name
+h:sat-iesitii-din-molnita-tinut-herta-moldova,h:sat-tesitii-din-molnita-tinut-herta-moldova,same,one id for 1820 and 1832
+h:sat-novosalita-tinut-herta-moldova,h:sat-novosulita-tinut-herta-moldova,same,one id for 1820 and 1832
+h:sat-oroftiana-ocol-targul-dorohoi-moldova,h:sat-oroftiana-frunzatoaiei-ocol-targul-dorohoi-moldova,same,one id for 1820 and 1832
+h:sat-hotcauti-ocol-prutul-dorohoi-moldova,h:sat-hotcautii-dimitriului-ocol-prutul-dorohoi-moldova,same,one id for 1820 and 1832
+h:sat-casla-de-la-nichiteni-ocol-prutul-dorohoi-moldova,siruta:36872,same,without its kind
+h:sat-casla-de-la-liveni-ocol-basaul-dorohoi-moldova,siruta:38009,same,without its kind
+h:sat-casla-de-la-buneni-ocol-basaul-dorohoi-moldova,h:sat-odaia-bunenii-ocol-basaul-dorohoi-moldova,same,one id for 1820 and 1832
+h:sat-casla-de-la-domosani-ocol-basaul-dorohoi-moldova,h:sat-odaia-domusanii-ocol-basaul-dorohoi-moldova,same,one id for 1820 and 1832
+h:sat-casla-bivolarii-ocol-basaul-dorohoi-moldova,siruta:37128,absorbed,part
+h:sat-targul-nou-ocol-berhometele-dorohoi-moldova,siruta:38170,same,dictionary
+h:sat-brandestii-lui-vasile-tautu-ocol-campul-botosani-moldova,siruta:39079,absorbed,part
+h:sat-brandestii-lui-alexandru-veliscu-ocol-campul-botosani-moldova,siruta:39079,absorbed,part
+h:sat-levorda-ocol-targul-botosani-moldova,h:sat-levarda-ocol-targul-botosani-moldova,same,one id for 1820 and 1832
+h:sat-pausasca-ocol-de-jos-carligatura-moldova,rohgis:007059,same,dictionary
+h:sat-nedienii-ocol-de-jos-carligatura-moldova,h:sat-nedeienii-ocol-de-jos-carligatura-moldova,same,one id for 1820 and 1832
+h:sat-chilia-ocol-de-jos-carligatura-moldova,h:sat-chilie-ocol-de-jos-carligatura-moldova,same,one id for 1820 and 1832
+h:sat-poiana-mironesei-ocol-de-jos-carligatura-moldova,siruta:97884,same,longer name
+h:sat-siliscanii-ocol-prutul-iasi-moldova,rohgis:006586,same,spelling
+h:sat-budestii-ocol-prutul-iasi-moldova,siruta:37271,same,other name
+h:sat-carantina-sculeni-ocol-copoul-iasi-moldova,siruta:100059,same,longer name
+h:sat-tomestii-ocol-copoul-iasi-moldova,siruta:95300,absorbed,part
+h:sat-radiu-de-la-copou-ocol-copoul-iasi-moldova,h:sat-radiul-ocol-copoul-iasi-moldova,same,one id for 1820 and 1832
+h:sat-manzastii-ocol-copoul-iasi-moldova,h:sat-marzastii-ocol-copoul-iasi-moldova,same,one id for 1820 and 1832
+h:sat-mitocul-neamtului-ocol-branistea-iasi-moldova,rohgis:008120,absorbed,part
+h:sat-grajdiurile-ocol-codrul-iasi-moldova,siruta:97250,absorbed,part
+h:sat-targusoru-nicolina-ocol-codrul-iasi-moldova,h:sat-nicolina-tinut-iasi-moldova,same,one id for 1820 and 1832
+h:sat-dora-ocol-muntele-suceava-moldova,siruta:148159,same,spelling
+h:sat-targul-nou-tinut-dorohoi-moldova,siruta:38170,same,dictionary

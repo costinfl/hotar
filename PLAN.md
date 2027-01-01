@@ -88,9 +88,11 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [ ] The other 529 (one older match was taken back): only with a new source, in `builders/tables/catagrafie_1831.csv`
 - [x] 1832, Moldavia: ținut and ocol from the fiscal census ([docs/sources-1832.md](docs/sources-1832.md))
 - [x] 69 of the 312 places of 1832 that had no match, and 8 of 1820: by hand, with the dictionary of 1898–1902 ([docs/sources-1832.md](docs/sources-1832.md))
-- [ ] The other 243: only with a new source, in `builders/tables/catagrafie_1832.csv`
+- [ ] The other 242: only with a new source, in `builders/tables/catagrafie_1832.csv`
 - [x] 1820, Moldavia: ținut and ocol from the census of that year, without Tecuci, Covurlui and Tutova ([docs/sources-1820.md](docs/sources-1820.md))
-- [ ] Next: the 93 places of 1820 without a match: by hand, in `builders/tables/catagrafie_1820.csv`
+- [x] The places of 1820, second reading: 50 of the 93 that had no match ([docs/sources-1820.md](docs/sources-1820.md))
+- [ ] The other 43 of 1820: only with a new source, in `builders/tables/catagrafie_1820.csv`
+- [ ] Next: the 60 places of Bessarabia in 1817 without a match: by hand, in `builders/tables/census_1817.csv`
 - [x] About 1907: the communes of Transylvania, Banat, Crișana and Maramureș with Romanian inhabitants ([docs/sources-1907.md](docs/sources-1907.md))
 - [ ] The 18 communes of 1907 without a match: by hand, in `builders/tables/togan_1907.csv`
 - [x] About 1896: the communes of Bukovina ([docs/sources-1896.md](docs/sources-1896.md))

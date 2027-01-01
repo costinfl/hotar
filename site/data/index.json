@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2027-01-01T17:35:11Z",
+ "generated_at": "2027-01-01T17:55:53Z",
  "links": "links.json",
  "periods": [
   {
@@ -483,7 +483,7 @@
   {
    "path": "rohgis/1930.json",
    "what": "units",
-   "bytes": 596242,
+   "bytes": 596226,
    "sources": [
     "rohgis1930"
    ]
@@ -507,7 +507,7 @@
   {
    "path": "ohm/states-1775.json",
    "what": "units",
-   "bytes": 622504,
+   "bytes": 622457,
    "sources": [
     "ohm"
    ]
@@ -515,7 +515,7 @@
   {
    "path": "ohm/states-1913.json",
    "what": "units",
-   "bytes": 1709679,
+   "bytes": 1709599,
    "sources": [
     "ohm"
    ]
@@ -555,7 +555,7 @@
   {
    "path": "istrati/1832.json",
    "what": "units",
-   "bytes": 276464,
+   "bytes": 276666,
    "sources": [
     "catagrafie1832"
    ]
@@ -563,7 +563,7 @@
   {
    "path": "istrati/1820.json",
    "what": "units",
-   "bytes": 117634,
+   "bytes": 120493,
    "sources": [
     "catagrafie1820"
    ]
@@ -651,7 +651,7 @@
   {
    "path": "tablou/1931.json",
    "what": "units",
-   "bytes": 3581787,
+   "bytes": 3581785,
    "sources": [
     "tablou1931"
    ]
@@ -683,7 +683,7 @@
   {
    "path": "rowiki/counties.json",
    "what": "units",
-   "bytes": 516509,
+   "bytes": 516493,
    "sources": [
     "rowikicounties"
    ]

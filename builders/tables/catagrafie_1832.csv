@@ -152,7 +152,7 @@ Suceava,Muntele,9,Broștenii,siruta:147367,name
 Suceava,Muntele,9,Holda,siruta:147410,name
 Suceava,Muntele,10,Crucea,siruta:147893,name
 Suceava,Muntele,10,Chirilu,siruta:147900,spelling
-Suceava,Muntele,11,Dora,,
+Suceava,Muntele,11,Dora,siruta:148159,spelling
 Suceava,Muntele,11,Șaru,siruta:150515,spelling
 Suceava,Muntele,11,Păltiniș,siruta:149744,name
 Neamț,,1,Piatra,siruta:120735,name
@@ -1477,7 +1477,7 @@ Herța,,25,Țintenii,rohgis:006372,name
 Herța,,26,Târnauca,katottg:UA73060130110014476,name
 Herța,,27,Proboteștii,katottg:UA73060130040038355,name
 Dorohoi,,1,Dorohoi,siruta:36015,name
-Dorohoi,,2,Târgul Nou,,
+Dorohoi,,2,Târgul Nou,siruta:38170,dictionary
 Dorohoi,Târgul,1,Pomârla hatmanului Bașotă,siruta:38553,part
 Dorohoi,Târgul,2,Popenii,siruta:37431,name
 Dorohoi,Târgul,3,Pomârla serdarului Rale,siruta:38553,part
@@ -1953,7 +1953,7 @@ Iași,Copoul,18,Zahorna,rohgis:007303,name
 Iași,Copoul,19,Zahorna,rohgis:007303,name
 Iași,Copoul,20,Larga,siruta:98284,name
 Iași,Copoul,21,Mârzăștii,,
-Iași,Copoul,22,Rădiul,siruta:95248,spelling
+Iași,Copoul,22,Rădiul,,
 Iași,Copoul,23,Izvoarăle,rohgis:007299,spelling
 Iași,Copoul,24,Cârligul,siruta:98523,name
 Iași,Copoul,25,Tăuteștii,siruta:95275,name
@@ -1975,7 +1975,7 @@ Iași,Copoul,39,Șorogarii,siruta:95783,name
 Iași,Copoul,40,Rusănii,rohgis:010006,spelling
 Iași,Copoul,41,Rădiul Aldei,siruta:95774,spelling
 Iași,Copoul,42,Liuzii Căcărăzăni,,
-Iași,Copoul,43,Rădiul lui Tătar,rohgis:007306,spelling
+Iași,Copoul,43,Rădiul lui Tătar,siruta:95248,spelling
 Iași,Copoul,44,Gropnița,siruta:97330,name
 Iași,Copoul,44,Forăștii,siruta:97358,name
 Iași,Copoul,45,Muntenii,rohgis:007153,name
