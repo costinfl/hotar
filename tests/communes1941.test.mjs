@@ -53,7 +53,7 @@ test("the totals of the index: 60 counties, 149 towns", () => {
   assert.equal(new Set(rows.map((r) => r[0])).size, 60);
   assert.equal(rows.filter((r) => r[2] === "town").length, 149);
   assert.equal(new Set(rows.filter((r) => r[3]).map((r) => r[0] + r[1])).size, 73);
-  assert.ok(rows.filter((r) => !r[6]).length <= 137, "places without a match");
+  assert.ok(rows.filter((r) => !r[6]).length <= 80, "places without a match");
   assert.equal(index.periods.find((p) => p.from === 1941 && p.levels.includes("commune")).day, APRIL);
 });
 
@@ -64,4 +64,16 @@ test("the footnotes of the volume: renamed villages keep their place, new ones o
   assert.deepEqual([at("Ilfov", "Fălcoianca", "Fălcoianca"), at("Ilfov", "Crețulești", "Fălcoianu")], ["siruta:103434", "siruta:102339"]);
   assert.deepEqual([at("Cernăuți", "Iurcăuți", "Boianceni"), at("Dorohoi", "Horbova", "Bănceni")], ["katottg:UA73060650030082072", "katottg:UA73060430020086760"]);
   assert.equal(at("Iași", "Răsboeni", "Rediu"), "");
+});
+
+test("the second reading: names of 1930 from the footnotes, a misprinted county, and Câșla is not Câșlița", () => {
+  const at = (id) => { const u = on(id, OCTOBER); return [ours(u.commune)[0]?.id, u.county.find((x) => x.certain)?.id]; };
+  assert.deepEqual(at("katottg:UA51040250010015619"), ["h:comuna-tatar-bunar-judet-cetatea-alba", "h:judet-chilia"], "Tatar-Bunar, called Tătărăști in 1941");
+  assert.deepEqual(at("cuatm:2718000"), ["h:comuna-copanca-judet-tighina", "h:judet-tighina"], "Copanca, called I. G. Duca in 1941");
+  const april = (id) => on(id, APRIL).county.filter((x) => x.certain).map((x) => x.id);
+  assert.deepEqual(april("siruta:71901"), ["h:judet-dolj"], "Cârcea, printed under Gorj");
+  assert.deepEqual(ours(on("siruta:161320", APRIL).commune).map((x) => x.id), ["h:comuna-casla-judet-tulcea"], "Mineri");
+  assert.deepEqual(ours(on("siruta:160190", APRIL).commune).map((x) => names.get(x.id)), ["Chilia-Veche"], "Câșlița");
+  const joined = new Map(read("links.json").joined.map(([id, today]) => [id, today]));
+  assert.equal(joined.get("h:sat-plopi-comuna-plopi-judet-timis-torontal"), "siruta:155252");
 });

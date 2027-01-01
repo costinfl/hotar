@@ -124,11 +124,12 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] The same for 1880, 1890, 1900, and county and plasă of 1920 ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
 - [x] County and járás of 1910 in Transylvania, by village, from Varga ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
 - [x] Communes of 1941 in the whole country, from the index of the *Indicatorul localităților* of 1943 ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
-- [ ] Next: the 136 places of 1941 without a match (381 more are known only from the table of 1931): by hand, in `builders/tables/communes_1941.csv`
+- [x] The places of 1941, second reading: 58 of the 136 still open ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
+- [ ] The other 80 of 1941 (387 more are known only from the table of 1931): only with a new source, in `builders/tables/communes_1941.csv`
 - [ ] Plăși of 1932-1950, and communes of its other years, in the rest of the country: a source is missing ([docs/sources-1938-1950.md](docs/sources-1938-1950.md))
 - [ ] 1990-2026 certain in the same way, after the years before 1990 are done
 - [ ] The communes merged for nine months by law 2/1989 (25 April 1989 to 23 January 1990)
-- [ ] The 50 places of 1956 without a match, 22 of them outside Suciu's area: by hand, in `builders/tables/census_1956.csv`
+- [ ] Next: the 42 places of 1956 without a match, 22 of them outside Suciu's area: by hand, in `builders/tables/census_1956.csv`
 - [x] Villages known only from the map of 1904, whose new name is in the decree of 1964 or the law of 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] Villages known only from the map of 1904 that the law of 1968 merged under their own name: 662 name the village they joined
 - [ ] The 46 places of 1956 known only from the map of 1904 that no source here joins to a place of today (206 others are, 2026-12-28)

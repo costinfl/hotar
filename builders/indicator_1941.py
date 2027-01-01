@@ -7,7 +7,9 @@ Dobruja were not in Romania. It was read from the scan (the method is in docs/so
 - commune, village: as printed, misprints corrected where the book's errata or its other lines show them; town: whose suburb the commune is;
 - page: the printed page of the index;
 - today: the same place in the other files; match: how it was found. "1931": as a place of the table of 1931 with that name;
-  "1931 spelling", "spelling": a name nearly the same, near by; "part": the same place as another one of the list; "by hand";
+  "1931 spelling", "spelling": a name nearly the same, near by; "part": the same place as another one of the list; "other name": another name of it,
+  mostly from the footnotes of the book; "longer name": one of the two has an addition; "by hand". A place that joined one of another commune
+  later and has no `today` is in joined_1941.csv, with the source;
 - unit: the commune's id, where it is not the one its name gives: the id it has in the table of 1931.
 
 The index leaves the plăși out, so none is given. A place without `today` gets an id of its own and no point on the map."""
@@ -29,9 +31,13 @@ SOURCE = {
 
 
 def build(out, items, linked):
-    """Returns the links of its communes to today's, for links.json, where the table of 1931 (`linked`) has none."""
+    """Returns the links of its communes to today's, where the table of 1931 (`linked`) has none, and the places that joined another one, for links.json."""
     rows = list(csv.DictReader(open(ROOT / "builders/tables/communes_1941.csv", encoding="utf-8")))
     today = {id_of(q, it): it for q, it in items.items()}
+    later = {(r["county"], r["commune"], r["village"]): r for r in csv.DictReader(open(ROOT / "builders/tables/joined_1941.csv", encoding="utf-8"))}
+    lost = later.keys() - {(r["county"], r["commune"], r["village"]) for r in rows if not r["today"]}
+    if lost: raise SystemExit(f"joined_1941.csv: not a place without an id: {lost}")
+    gone = []
     entities, up, same, units, halves, abroad = {}, defaultdict(set), {}, {}, defaultdict(list), defaultdict(list)
     def unit(id_, level, kind, name, **more):
         entities.setdefault(id_, {"id": id_, "level": level, "type": kind, "names": [{"name": name, "lang": "ro"}], **more}); return id_
@@ -62,8 +68,10 @@ def build(out, items, linked):
         if not town and commune not in joined and place in today and key(name) == key(today[place]["label"]) == key(r["commune"]):
             for p in today[place]["parents"]:
                 if p in items and "Q659103" in items[p]["classes"] and key(items[p]["label"]) == key(name) and id_of(p, items[p]) not in has_today: same.setdefault(id_of(p, items[p]), commune)
-        up[commune, late, f"Part of it: the index lists {', '.join(several[:-1])} and {several[-1]}." if len(several) > 1 else ""].add(place)
+        note = f"Part of it: the index lists {', '.join(several[:-1])} and {several[-1]}." if len(several) > 1 else ""
+        if j := later.get((r["county"], r["commune"], name)): note = f"Later joined to {j['into']} ({j['source']})."; gone.append([place, j["today"], j["source"]])
+        up[commune, late, note].add(place)
     claims = [{"child": sorted(kids), "parent": p, **(AFTER if late else CENSUS), **({"note": note} if note else {})} for (p, late, note), kids in up.items()]
     size = write(out / "indicator/1941.json", {"format": 1, "sources": {"indicator1941": SOURCE}}, entities=[entities[i] for i in sorted(entities)], claims=claims)
     print(f"communes 1941: {len(rows)} places, {dict(Counter(k for _, _, k, _ in units))}, {sum(not r['today'] for r in rows)} places not found, {len(same)} more communes are communes today, {size/1e6:.1f} MB")
-    return [[a, b, "name and seat"] for a, b in sorted(same.items())]
+    return [[a, b, "name and seat"] for a, b in sorted(same.items())], gone

@@ -73,13 +73,13 @@ def main():
     others = {q: it for q, it in others.items() if area.get(q) is not None}      # only what was in Romania in 1930
     old_kingdom = {q: it for q, it in others.items() if units[area[q]]["county"] == "Dorohoi"}       # the Herța area, now in Ukraine
     linked_1931, joined = tablou_1931.build(out, items)
-    linked_1941 = indicator_1941.build(out, items, linked_1931)
+    linked_1941, joined_1941 = indicator_1941.build(out, items, linked_1931)
     linked_1956, joined_1956 = census_1956.build(out, items, settlements)
     linked_1966 = varga.build(out, items)
     varga.build_1910(out)
     varga.build_1850(out)
     varga.build_1880(out)
-    same = link.build(out, settlements, items | old_kingdom, from_dictionary + linked_1956 + linked_1966 + linked_1931 + linked_1941 + law_1968.build(out, items, settlements), joined + joined_1956)
+    same = link.build(out, settlements, items | old_kingdom, from_dictionary + linked_1956 + linked_1966 + linked_1931 + linked_1941 + law_1968.build(out, items, settlements), joined + joined_1941 + joined_1956)
     rowiki_1950.build(out, items)
     rowiki_regions.build(out)
     wikidata.build(out, items, {q for q, it in items.items() if it["level"] == "village"})

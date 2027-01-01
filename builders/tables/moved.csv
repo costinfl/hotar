@@ -2533,3 +2533,73 @@ h:sat-voroncovani-volost-badiceni-soroca,cuatm:7810000,absorbed,part
 h:sat-voznesenscoe-volost-plahteevca-acherman,katottg:UA51060150040012748,same,spelling
 h:sat-zahaicani-volost-ciocilteni-orheiu,cuatm:8930003,same,by hand
 h:sat-zazuleni-volost-cornesti-balti,cuatm:9230003,same,by hand
+h:sat-persicani-comuna-radna-judet-arad,siruta:11557,same,other name
+h:sat-suha-valeni-comuna-malini-judet-baia,rohgis:006889,absorbed,part
+h:comuna-branzeni-stroesti-judet-balti,h:comuna-branzeni-judet-balti,same,renamed
+h:sat-branzeni-stroesti-comuna-branzeni-stroesti-judet-balti,cuatm:4116000,same,longer name
+h:sat-cuhnesti-movileni-comuna-cuhnesti-judet-balti,cuatm:4815003,same,longer name
+h:comuna-ion-duca-judet-balti,h:comuna-pepeni-judet-balti,same,renamed
+h:sat-ion-duca-comuna-ion-duca-judet-balti,cuatm:7428000,same,other name
+h:sat-petrosani-comuna-malaesti-judet-balti,cuatm:7123000,same,spelling
+h:sat-ivanesti-comuna-pravila-de-sus-judet-balti,cuatm:4327003,same,by hand
+h:sat-ranghilesti-fabrica-comuna-ranghilesti-judet-botosani,h:sat-fabrica-ranghilesti-comuna-ranghilesti-judet-botosani,same,other name
+h:sat-marele-voevod-mihai-comuna-marele-voevod-mihai-judet-braila,siruta:43000,same,other name
+h:sat-colonia-concordia-comuna-vulcan-judet-brasov,siruta:42414,same,other name
+h:sat-pisculeni-pana-in-garla-comuna-hales-judet-buzau,rohgis:000908,absorbed,part
+h:sat-pisculeni-pana-in-garla-comuna-tisau-judet-buzau,rohgis:000908,same,longer name
+h:comuna-i-g-duca-judet-cahul,h:comuna-gotesti-judet-cahul,same,other name
+h:sat-i-g-duca-comuna-i-g-duca-judet-cahul,cuatm:2123000,same,other name
+h:sat-tighiceanca-comuna-leova-judet-cahul,cuatm:5701000,absorbed,part
+h:sat-burtesti-comuna-manta-judet-cahul,h:sat-burtiovca-comuna-manta-judet-cahul,same,by hand
+h:sat-rosia-cosa-comuna-gura-rosie-judet-cetatea-alba,katottg:UA51040230090036077,same,other name
+h:sat-paveleni-comuna-paveleni-judet-cetatea-alba,h:sat-pavieni-comuna-postal-judet-cetatea-alba,same,by hand
+h:sat-brienii-noui-comuna-arciz-judet-cetatea-alba,h:sat-brieni-comuna-brieni-judet-cetatea-alba,absorbed,part
+h:sat-brienii-vechi-comuna-arciz-judet-cetatea-alba,h:sat-brieni-comuna-brieni-judet-cetatea-alba,absorbed,part
+h:comuna-i-g-duca-judet-chilia,h:comuna-satul-nou-judet-cetatea-alba,same,other name
+h:sat-i-g-duca-comuna-i-g-duca-judet-chilia,katottg:UA51040190100078800,same,other name
+h:comuna-tatarasti-judet-chilia,h:comuna-tatar-bunar-judet-cetatea-alba,same,other name
+h:sat-tatarasti-comuna-tatarasti-judet-chilia,katottg:UA51040250010015619,same,other name
+h:comuna-cuiungiuc-judet-constanta,h:comuna-cuiugiuc-judet-durostor,same,other name
+h:sat-cuiungiuc-fantanita-comuna-cuiungiuc-judet-constanta,siruta:62100,same,other name
+h:sat-matei-voevod-comuna-matei-voevod-judet-dambovita,siruta:65351,absorbed,part
+h:sat-vacaresti-merdesti-comuna-vacaresti-judet-dambovita,siruta:69269,same,by hand
+h:sat-adunati-comuna-adunatii-de-geormane-judet-dolj,siruta:71233,same,by hand
+h:sat-bradestii-din-fata-comuna-bradesti-judet-dolj,siruta:71064,same,other name
+h:sat-potmeltu-cetatuia-comuna-mihaita-judet-dolj,siruta:71947,same,longer name
+h:sat-cetatuia-perisoru-comuna-perisoru-judet-dolj,siruta:71830,same,longer name
+h:sat-sarata-colonisti-comuna-hanesti-judet-dorohoi,siruta:37654,same,other name
+h:sat-i-g-duca-comuna-cretestii-de-jos-judet-falciu,siruta:163244,same,by hand
+h:comuna-carcea-judet-gorj,h:comuna-carcea-judet-dolj,same,name
+h:sat-carcea-comuna-carcea-judet-gorj,siruta:71901,same,name
+h:sat-stalinestii-noui-comuna-corestauti-judet-hotin,cuatm:6214001,same,longer name
+h:sat-ceacu-valea-plopului-comuna-calarasii-vechi-judet-ialomita,siruta:93290,same,longer name
+h:sat-general-dragalina-comuna-dragalina-judet-ialomita,siruta:93496,same,longer name
+h:sat-prisacani-moreni-comuna-prisacani-judet-iasi,siruta:98612,same,other name
+h:sat-epureni-isvoare-comuna-rediu-mitropoliei-judet-iasi,siruta:98275,same,other name
+h:sat-darasti-comuna-darasti-judet-ilfov,siruta:102534,same,other name
+h:sat-dudesti-cioplea-comuna-dudesti-cioplea-judet-ilfov,rohgis:001785,same,by hand
+h:sat-grivita-comuna-grivita-judet-ilfov,rohgis:001702,same,by hand
+h:comuna-voevodul-mihai-judet-ilfov,h:comuna-marele-voevod-mihai-judet-ilfov,same,by hand
+h:sat-voevodul-mihai-comuna-voevodul-mihai-judet-ilfov,rohgis:002110,same,by hand
+h:comuna-i-g-duca-judet-ismail,h:comuna-erdec-burno-judet-ismail,same,other name
+h:sat-i-g-duca-comuna-i-g-duca-judet-ismail,katottg:UA51080090190011844,same,other name
+h:comuna-regele-mihai-i-judet-ismail,h:comuna-regele-carol-al-ii-lea-judet-ismail,same,other name
+h:sat-regele-mihai-i-comuna-regele-mihai-i-judet-ismail,katottg:UA51080110010083652,same,other name
+h:sat-otovasca-bac-comuna-bubueci-judet-lapusna,h:sat-otovasca-comuna-bubueci-judet-lapusna,same,by hand
+h:sat-mihai-viteazu-comuna-gratiesti-judet-lapusna,h:sat-cefcari-comuna-ghidighici-judet-lapusna,same,other name
+h:sat-i-c-bratianu-comuna-sarata-galbena-judet-lapusna,cuatm:5342001,same,by hand
+h:sat-regele-carol-comuna-sarata-galbena-judet-lapusna,cuatm:5342003,same,by hand
+h:sat-vadu-nou-comuna-vadu-lui-voda-judet-lapusna,cuatm:0141001,same,by hand
+h:sat-marele-voevod-mihai-comuna-pitulati-judet-ramnicu-sarat,siruta:43965,same,by hand
+h:sat-lingurari-comuna-dagata-judet-roman,siruta:96780,same,other name
+h:sat-turnu-comuna-turnu-judet-severin,siruta:54421,absorbed,part
+h:sat-vladeni-comuna-dominteni-judet-soroca,cuatm:3614000,absorbed,part
+h:sat-zgura-comuna-zgurita-judet-soroca,cuatm:3636000,absorbed,part
+h:sat-tamaseni-comuna-umbraresti-judet-tecuci,siruta:77411,absorbed,part
+h:sat-dumitresti-comuna-cimislia-judet-tighina,cuatm:2901003,same,by hand
+h:comuna-i-g-duca-judet-tighina,h:comuna-copanca-judet-tighina,same,other name
+h:sat-i-g-duca-comuna-i-g-duca-judet-tighina,cuatm:2718000,same,other name
+h:sat-selinoasa-sat-comuna-isirlia-noua-judet-tighina,h:sat-schinoasa-sat-comuna-isirlia-noua-judet-tighina,same,spelling
+h:sat-nicolaenii-noui-comuna-larga-judet-tighina,cuatm:1034002,same,by hand
+h:sat-ochi-rosi-vechl-comuna-larga-judet-tighina,h:sat-ochi-rosi-vechi-comuna-larga-judet-tighina,same,renamed commune
+h:sat-casle-comuna-kilia-veche-judet-tulcea,siruta:160190,same,name

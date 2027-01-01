@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2027-01-01T16:18:04Z",
+ "generated_at": "2027-01-01T17:23:20Z",
  "links": "links.json",
  "periods": [
   {
@@ -627,7 +627,7 @@
   {
    "path": "spiski/1859.json",
    "what": "units",
-   "bytes": 129177,
+   "bytes": 129125,
    "sources": [
     "spiski1859"
    ]
@@ -635,7 +635,7 @@
   {
    "path": "arbore/1904.json",
    "what": "units",
-   "bytes": 136113,
+   "bytes": 136061,
    "sources": [
     "arbore1904"
    ]
@@ -659,7 +659,7 @@
   {
    "path": "indicator/1941.json",
    "what": "units",
-   "bytes": 2919413,
+   "bytes": 2916530,
    "sources": [
     "indicator1941"
    ]
