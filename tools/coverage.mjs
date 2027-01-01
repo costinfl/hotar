@@ -101,7 +101,7 @@ writeFileSync(new URL("../docs/coverage.md", import.meta.url), `# Coverage
 
 Made by \`node tools/coverage.mjs\` from the published data. The rest is a gap, and the site shows it as one.
 
-- **Communes 1904**: codes in RoHGIS. **Named**, **with plasă**: matched to a commune of the dictionary, which gives both.
+- **Communes 1904**: codes in RoHGIS. **Named**, **with plasă**: matched to a commune of the dictionary, which gives both; a commune of one settlement without a match has the settlement's name ([sources-1904.md](sources-1904.md)).
 - **Conflicts**: the dictionary's articles about one commune name more than one plasă. All are kept; the majority is marked.
 - **Places**: RoHGIS settlements that have a commune. **Commune c. 1900**, **plasă c. 1900**: from the dictionary.
 - **Today**: the same settlement is found in Wikidata by name. **Only near**: a village with another name is within 1.5 km; it may be

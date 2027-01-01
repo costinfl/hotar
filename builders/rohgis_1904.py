@@ -17,6 +17,9 @@ SOURCE = {
 }
 
 
+ALONE = "The source gives the commune only a code. It is named here after its one settlement."
+
+
 def load():
     rows = list(csv.DictReader(io.StringIO(cached("rohgis/rohgis_setro_0413.csv", URL, tries=8).decode("utf-8-sig"))))
     for r in rows:
@@ -30,8 +33,9 @@ def load():
 def county_id(code): return "h:judet-" + slug(COUNTIES[code])
 
 
-def build(out):
-    rows, communes, counties = load(), defaultdict(list), defaultdict(set)
+def build(out, rows=None, linked=()):
+    """`linked`: communes that have their name from the dictionary."""
+    rows, communes, counties = rows or load(), defaultdict(list), defaultdict(set)
     entities = [{"id": county_id(c), "level": "county", "type": "județ", "names": [{"name": n, "lang": "ro"}]} for c, n in COUNTIES.items()]
     for r in rows:
         if r["commune"]:
@@ -40,11 +44,13 @@ def build(out):
                   "names": [{"name": n.strip(), "lang": "ro"} for n in [r["nume"], *r["nume_alt"].split(",")] if n.strip()]}
         if r["coord"]: entity["coord"] = r["coord"]
         entities.append(entity)
-    entities += [{"id": c, "level": "commune", "type": "comună", "names": [], "code": c[-5:]} for c in sorted(communes)]
-    claims = [{"child": sorted(v), "parent": c, **YEAR} for c, v in sorted(communes.items())]
+    name = {r["id"]: r["nume"] for r in rows}
+    alone = {c: name[v[0]] for c, v in communes.items() if len(v) == 1 and c not in linked}      # a commune of one settlement has its name
+    entities += [{"id": c, "level": "commune", "type": "comună", "names": [{"name": alone[c], "lang": "ro"}] if c in alone else [], "code": c[-5:]} for c in sorted(communes)]
+    claims = [{"child": sorted(v), "parent": c, **YEAR, **({"note": ALONE} if c in alone else {})} for c, v in sorted(communes.items())]
     claims += [{"child": sorted(v), "parent": county_id(c), **YEAR} for c, v in sorted(counties.items())]
     size = write(out / "rohgis/1904.json", {"format": 1, "sources": {"rohgis": SOURCE}}, entities=entities, claims=claims)
-    print(f"rohgis: {len(rows)} settlements, {len(communes)} communes, {sum(not r['commune'] for r in rows)} without a commune, {size/1e6:.1f} MB")
+    print(f"rohgis: {len(rows)} settlements, {len(communes)} communes, {len(alone)} named after their one settlement, {sum(not r['commune'] for r in rows)} without a commune, {size/1e6:.1f} MB")
     return rows
 
 

@@ -61,10 +61,11 @@ def main():
     local = "--local" in sys.argv
     out = STORE / "site-data" if local else ROOT / "site/data"
     if not local and LOCAL: print(f"not built, licence not confirmed: {[l[0] for l in LOCAL]}")
-    settlements = rohgis_1904.build(out)
+    settlements = rohgis_1904.load()
+    from_dictionary, old = dictionary.build(out, settlements)
+    rohgis_1904.build(out, settlements, set(old["pairs"].values()))
     ohm_states.build(out, settlements)
     base_map.build(out)
-    from_dictionary, _ = dictionary.build(out, settlements)
     items = wikidata.load(quiet=True)
     units, counties = rohgis_1930.load()
     finder = rohgis_1930.Finder(units)

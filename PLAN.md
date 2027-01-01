@@ -50,8 +50,9 @@ must be transcribed.
 - [x] Old Kingdom 1904: RoHGIS settlements → commune → county; commune names from the settlements and the dictionary
 - [x] Old Kingdom c. 1900: plasă from the *Marele dicționar geografic*, by vote among a commune's articles; conflicts kept.
       Result per county: [docs/coverage.md](docs/coverage.md)
-- [ ] Next: the 409 communes of 1904 not matched to the dictionary, and settlements with only a neighbour today: by hand, in
-      `builders/tables/links.csv`
+- [x] The communes of 1904 without a match in the dictionary: 192 of 409 matched by hand, 119 named after their one settlement;
+      98 stay without a name ([docs/sources-1904.md](docs/sources-1904.md))
+- [ ] Settlements of 1904 with only a neighbour today: by hand, in `builders/tables/links.csv`
 - [ ] One test case each for the other four areas
 
 Done when: all five test cases pass on built data.

@@ -50,7 +50,8 @@ def find(name, by_key):
 
 def read(settlements):
     """Communes and villages of the dictionary, each village with its commune where the article names one we can identify."""
-    articles = [a if a.county else a._replace(county=county_by_plasa(a)) for a in load()]
+    fixes = {(int(r["article"]), r["field"]): r["value"] for r in csv.DictReader(open(ROOT / "builders/tables/dictionary_fixes.csv", encoding="utf-8"))}
+    articles = [a._replace(county=fixes[a.n, "county"]) if (a.n, "county") in fixes else a if a.county else a._replace(county=county_by_plasa(a)) for a in load()]
     articles = [a for a in articles if a.county]
     in_rohgis = defaultdict(set)
     for r in settlements:
@@ -80,11 +81,25 @@ def read(settlements):
     for v in villages:
         options = find(v["read"], by_key[v["county"]]) if v["read"] else []
         if len(options) > 1: options = [d for d in options if v["plasa"] and communes[d]["own"] == v["plasa"]]
+        if fixed := fixes.get((int(v["id"][5:]), "commune")): options = [f"dict:{fixed}"]
         if len(options) == 1:
             v["commune"] = options[0]
             communes[options[0]]["villages"].append(v)
             if v["plasa"]: communes[options[0]]["votes"][v["plasa"]] += 1
     return communes, villages
+
+
+def by_hand(communes):
+    """{dictionary id: RoHGIS commune} from builders/tables/communes_1904.csv; its names correct what the scan misread."""
+    pairs = {}
+    for r in csv.DictReader(open(ROOT / "builders/tables/communes_1904.csv", encoding="utf-8")):
+        d, code = r["dictionary"], r["rohgis"]
+        if d not in communes: raise SystemExit(f"communes_1904.csv: {d} is not a commune of the dictionary")
+        if d in pairs or code in pairs.values(): raise SystemExit(f"communes_1904.csv: {code} or {d} is there twice")
+        if communes[d]["county"] != code[8:10]: raise SystemExit(f"communes_1904.csv: {code} and {d} are in two counties")
+        if r["name"] != communes[d]["name"][0]: communes[d]["name"] = [r["name"]]
+        pairs[d] = code
+    return pairs
 
 
 def link(communes, villages, settlements):
@@ -115,6 +130,8 @@ def link(communes, villages, settlements):
         top = options.most_common(2)
         return top[0][0] if top and top[0][1] >= 1.5 and (len(top) == 1 or top[0][1] > top[1][1]) else None
     pairs = {d: code for code in score if (d := first(score[code])) and first(back[d]) == code}
+    decided = by_hand(communes)
+    pairs = {d: code for d, code in pairs.items() if d not in decided and code not in decided.values()} | decided
     # what is left: the same name, or one or two letters apart, if it fits only one commune on each side
     for same_key in (lambda a, b: a == b, close):
         free_codes = {code: {k for r in rows for k in r["keys"]} for code, rows in by_code.items() if code not in set(pairs.values())}
