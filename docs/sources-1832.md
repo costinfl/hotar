@@ -34,19 +34,23 @@ this did not find were compared by eye with the places near by.
 
 | `match` | Places | Meaning |
 |---|---|---|
-| name | 1102 | the same name, with or without the article |
-| spelling | 426 | a spelling of the time (Grimeștii, Grămești; Șâvița, Șivița) |
-| part | 158 | a part named after its owner or its place: Brăieștii Cavacului and Brăieștii Emandioaiei are Brăești |
+| name | 1100 | the same name, with or without the article |
+| spelling | 429 | a spelling of the time (Grimeștii, Grămești; Șâvița, Șivița) |
+| part | 163 | a part named after its owner or its place: Brăieștii Cavacului and Brăieștii Emandioaiei are Brăești |
 | without its kind | 87 | Odaia Balinții, Balinți; Slobozia Fundeanu, Fundeanu |
-| longer name | 21 | Tecucelul, Tecucelu Sec |
+| longer name | 23 | Tecucelul, Tecucelu Sec |
 | dictionary | 14 | another name of the place or of a part of it, by the dictionary of 1898–1902 (Lăzărenii, Cilibiu) |
-| nearest | 1 | two places of this name are near, this one is nearer |
-| other name | 1 | Buneștii, today Șes |
-| several | 32 | no `today`: which of several places is not clear |
+| nearest | 2 | two places of this name are near, this one is nearer |
+| other name | 4 | Buneștii, today Șes |
+| divided | 13 | one village then, two or three later: `today` has all of them, with `\|` between (Dolheștii; Dolheștii Mari and Dolheștii Mici) |
+| one of | 15 | two or more villages of one name then and later, and which is which is not known: `today` has all of them |
+| article | 4 | another name of it, by the Romanian Wikipedia |
+| article joined | 2 | it later became a part of that village, by the Romanian Wikipedia |
+| several | 7 | no `today`: which of several places is not clear |
 | taken | 15 | no `today`: another village of the census is that place |
 | far | 1 | no `today`: the only place of this name is too far away |
 | other state | 1 | no `today`: Novosulița of Herța; Noua Suliță across the Prut was Russian and Austrian |
-| (empty) | 193 | no `today`: not found |
+| (empty) | 172 | no `today`: not found |
 
 The matches were checked against the counties of 1904. Where an ocol has places in two of them, they lie along the later county border:
 Racova went from Tutova to Vaslui, Fundul de Sus in part to Roman, Hârlău and Cârligătura to Botoșani and Iași. **The matches have not been checked one by one.**
@@ -64,3 +68,25 @@ a point on the map. To add one, fill in `today` in `builders/tables/catagrafie_1
 into `builders/tables/moved.csv`.
 
 Taxpayers and their numbers are in the same tables. They are not Hotar's subject and are left out.
+
+## Second reading of the 242 open places (2027-01-02)
+
+Read one by one, by Claude and not by a person: with the neighbours in the register, the map of 1904, the census of 1820 and the articles of the
+Romanian Wikipedia. 46 are settled, 196 are open. Where the census of 1820 has the same place, its list follows.
+
+- **Divided: 13.** The census has one *Dolheștii*; later there are Dolheștii Mari and Dolheștii Mici. Until now such a village had no match. Each of
+  the later villages is now in the ocol, with a note. *Soveja* is Dragosloveni and Rucăreni, the two villages of the commune of Soveja.
+- **One of: 15.** The census has two *Vizantia*, three *Bivolul* and four *Tomești*; later there are two, two and three villages. All were in the same
+  ocol, so each of them gets it; the note says that it is not known which is which.
+- **Another name, by an article: 4.** *Poiana Pustie* is [Adâncata](https://ro.wikipedia.org/wiki/Adâncata,_Suceava), *Șcheulețul*
+  [Alexandru I. Cuza](https://ro.wikipedia.org/wiki/Alexandru_I._Cuza,_Iași), which was moved away from the Siret in 1878, *Coțmăneștii*
+  [Pogana](https://ro.wikipedia.org/wiki/Pogana,_Vaslui), *Coarnele* [Coarnele Caprei](https://ro.wikipedia.org/wiki/Coarnele_Caprei,_Iași).
+- **Joined, by an article: 2.** *Nițăle* became a part of [Pietrăria](https://ro.wikipedia.org/wiki/Pietrăria,_Iași), *Bilahoiu* of
+  [Deleni](https://ro.wikipedia.org/wiki/Comuna_Deleni,_Vaslui).
+- **By name and place: 12.** *Tazlăul*, listed beside Solonțul and Cucuieții, is not the monastery but Zemeș, which was called Tazlău de Sus.
+  *Scobințănii* is Scobâlțeni, *Odaia Tohileni* Tocileni; the *Cotul* of Nicșeni and of Țuțora and the *liudi* of Curtești are parts of these.
+- **Less certain**: *Răcătăul*, in an ocol that ends some 5 km from today's two Răcătău; *Cotuna Ciurului* as Ciurea; *Gura Doamnei* as Doamna; *Rădiul*
+  of Stemnicul as the nearest of three Rediu; *Muncelul* of Roman as Muncelu de Sus.
+- **Left open although there is a candidate**: *Borșăști*, in 1820 *Borcești*, may be Borșeni; *Mărășăștii* of Berheciul may be Mărăști; the three
+  *Liveni* of Câmpul and the one of Târgul, two ocoale that share two villages; *Orășănii*, as Orășeni is 9 km from that ocol; *Teșcurenii*, of which
+  the census of 1820 has three; *Stolnicenii* of Suceava, as the two Stolniceni are 18 km apart.

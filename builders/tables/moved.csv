@@ -2724,7 +2724,7 @@ h:sat-boian-kozseg-boian-szilagy,siruta:140556,absorbed,part of it
 h:sat-rachis-kozseg-rachis-torda-aranyos,siruta:58730,absorbed,part of it
 h:sat-uleac-kozseg-uleac-szilagy,siruta:109318,same,the book lists it twice
 h:kozseg-uleac-szilagy,h:kozseg-somes-uileac-szilagy,same,the book lists it twice
-dict:16033,dict:20424,same,"Erbiceni: the article only refers to Ierbiceni"
+dict:16033,dict:20424,same,Erbiceni: the article only refers to Ierbiceni
 h:sat-garla-plasa-campul-de-jos-mehedinti,siruta:111792,absorbed,part
 h:sat-garla-de-sus-plasa-campul-de-jos-mehedinti,siruta:111792,absorbed,part
 h:sat-adunatii-ot-teiu-plasa-dumbrava-de-sus-mehedinti,siruta:110599,same,spelling
@@ -2832,3 +2832,51 @@ h:sat-sever-bocu-comuna-ghiroda-judet-timis-torontal,siruta:155298,absorbed,part
 h:sat-steluta-comuna-manzar-judet-tighina,cuatm:2735001,same,other name
 h:sat-tomai-noua-comuna-vozneseni-judet-tighina,katottg:UA51060050070050582,absorbed,part
 h:sat-valea-panzareni-comuna-falesti-judet-balti,cuatm:4331001,same,other name
+h:sat-poiana-pustie-ocol-siretul-de-sus-suceava-moldova,siruta:146806,same,other name
+h:sat-dolhestii-ocol-somuzul-suceava-moldova,siruta:148104,same,divided into Dolheștii Mari and Dolheștii Mici
+h:sat-gura-doamnei-ocol-piatra-neamt-moldova,siruta:120753,same,longer name
+h:sat-tutcanii-ocol-siretul-neamt-moldova,siruta:121224,same,divided into Țuțcanii din Deal and Țuțcanii din Vale
+h:sat-peletiucii-ocol-siretul-neamt-moldova,rohgis:008152,same,divided into Peletucii de Jos and Peletucii de Sus
+h:sat-scheuletul-ocol-mijlocul-roman-moldova,siruta:95621,same,other name
+h:sat-muncelul-ocol-mijlocul-roman-moldova,siruta:98186,same,longer name
+h:sat-cautisanii-ocol-de-jos-roman-moldova,rohgis:007690,same,"divided into Căutișenii-Iurașcu, Căutișenii-Burchii and Căutișenii-Răzeși"
+h:sat-tazlaul-ocol-tazlaul-de-sus-bacau-moldova,siruta:26298,same,other name
+h:sat-soveja-ocol-susita-putna-moldova,siruta:177771,same,divided into Dragosloveni and Rucăreni
+h:sat-vizantia-ocol-susita-putna-moldova,siruta:178581,absorbed,one of the villages of this name
+h:sat-vizantia-ocol-susita-putna-moldova-2,siruta:178581,absorbed,one of the villages of this name
+h:sat-mircesti-ocol-milcovul-de-jos-putna-moldova,siruta:178652,same,divided into Mirceștii Vechi and Mirceștii Noi
+h:sat-blajari-ocol-barladul-tecuci-moldova,rohgis:009256,same,divided into Blăjerii de Jos and Blăjerii de Sus
+h:sat-corni-ocol-polocinul-tecuci-moldova,siruta:25763,same,divided into Cornii de Jos and Cornii de Sus
+h:sat-milestii-ocol-polocinul-tecuci-moldova,siruta:24114,same,divided into Mileștii de Jos and Mileștii de Sus
+h:sat-racataul-ocol-polocinul-tecuci-moldova,siruta:23001,same,divided into Răcătău de Jos and Răcătău-Răzeși
+h:sat-tot-tatarca-ocol-prutul-covurlui-moldova,siruta:77368,absorbed,part
+h:sat-cotuna-bilahoiu-ocol-simila-tutova-moldova,siruta:163333,absorbed,part
+h:sat-cotmanestii-ocol-tutova-tutova-moldova,siruta:165425,same,other name
+h:sat-rusanii-ocol-tutova-tutova-moldova,siruta:24490,same,divided into Rusenii de Sus and Rusenii Răzeși
+h:sat-radiul-ocol-stemnicul-vaslui-moldova,siruta:161990,same,nearest
+h:sat-podolenii-ocol-podoleni-falciu-moldova,siruta:96628,same,divided into Podolenii de Sus and Podolenii de Jos
+h:sat-buda-de-jos-tinut-herta-moldova,katottg:UA73060430030024724,absorbed,one of the villages of this name
+h:sat-buda-de-sus-tinut-herta-moldova,katottg:UA73060430030024724,absorbed,one of the villages of this name
+h:sat-bivolul-lui-bals-ocol-prutul-dorohoi-moldova,siruta:39667,absorbed,one of the villages of this name
+h:sat-bivolul-lui-palade-ocol-prutul-dorohoi-moldova,siruta:39667,absorbed,one of the villages of this name
+h:sat-bivolul-peioaiei-ocol-prutul-dorohoi-moldova,siruta:39667,absorbed,one of the villages of this name
+h:sat-odaia-plopenii-ocol-basaul-dorohoi-moldova,siruta:39499,absorbed,one of the villages of this name
+h:sat-plopenii-ocol-basaul-dorohoi-moldova,siruta:39499,absorbed,one of the villages of this name
+h:sat-bunenii-ocol-basaul-dorohoi-moldova,rohgis:006643,absorbed,one of the villages of this name
+h:sat-odaia-bunenii-ocol-basaul-dorohoi-moldova,rohgis:006643,absorbed,one of the villages of this name
+h:sat-liudii-curtesti-ocol-targul-botosani-moldova,siruta:35768,absorbed,part
+h:sat-odaia-tomesti-ocol-campul-botosani-moldova,rohgis:006723,absorbed,one of the villages of this name
+h:sat-odaia-tomesti-ocol-campul-botosani-moldova-2,rohgis:006723,absorbed,one of the villages of this name
+h:sat-odaia-tomesti-ocol-campul-botosani-moldova-3,rohgis:006723,absorbed,one of the villages of this name
+h:sat-tomesti-ocol-campul-botosani-moldova,rohgis:006723,absorbed,one of the villages of this name
+h:sat-cotul-nicsani-ocol-campul-botosani-moldova,siruta:38465,absorbed,part
+h:sat-coarnele-ocol-meletinul-harlau-moldova,siruta:96343,same,other name
+h:sat-starosilta-ocol-cosula-harlau-moldova,siruta:37486,same,divided into George Coșbuc and Mihai Eminescu
+h:sat-odaia-iacobenii-cosulei-ocol-cosula-harlau-moldova,siruta:37084,absorbed,part
+h:sat-odaia-tohileni-ocol-cosula-harlau-moldova,siruta:35919,same,spelling
+h:sat-scobintanii-ocol-de-sus-carligatura-moldova,siruta:98426,same,spelling
+h:sat-cotuna-ciurului-ocol-codrul-iasi-moldova,siruta:96263,same,spelling
+h:sat-nitale-ocol-codrul-iasi-moldova,siruta:95122,absorbed,part
+h:sat-cotul-tutorei-ocol-branistea-iasi-moldova,siruta:99931,absorbed,part
+h:sat-vizantie-ocol-susita-putna-moldova,siruta:178581,same,divided into Vizantea Mănăstirească and Vizantea Răzășească
+h:sat-bivolul-ocol-prutul-dorohoi-moldova,siruta:39667,same,divided into Viișoara and Viișoara Mică

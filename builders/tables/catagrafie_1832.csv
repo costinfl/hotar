@@ -14,7 +14,7 @@ Suceava,Berhometele,9,Rudeștii,siruta:148952,name
 Suceava,Berhometele,10,Verpole,siruta:146682,name
 Suceava,Siretul de Sus,1,Mitocul,siruta:146361,name
 Suceava,Siretul de Sus,2,Burdujănii,rohgis:006786,spelling
-Suceava,Siretul de Sus,3,Poiana Pustie,,
+Suceava,Siretul de Sus,3,Poiana Pustie,siruta:146806,article
 Suceava,Siretul de Sus,4,Plopenii,siruta:146405,name
 Suceava,Siretul de Sus,5,Salcea,siruta:146389,name
 Suceava,Siretul de Sus,6,Dumbrăvenii,siruta:148435,name
@@ -121,7 +121,7 @@ Suceava,Șomuzul,12,Preoteștii Adămoaici,siruta:149977,part
 Suceava,Șomuzul,13,Preoteștii Brăiescului,siruta:149977,part
 Suceava,Șomuzul,14,Basarabie,siruta:149995,spelling
 Suceava,Șomuzul,15,Arghiria,siruta:149986,spelling
-Suceava,Șomuzul,16,Dolheștii,,several
+Suceava,Șomuzul,16,Dolheștii,siruta:148104|siruta:148113,divided
 Suceava,Șomuzul,17,Poiana Răhtivanului,siruta:148042,spelling
 Suceava,Șomuzul,18,Știrbățul,siruta:150695,name
 Suceava,Șomuzul,19,Siliștea,siruta:149272,name
@@ -260,7 +260,7 @@ Neamț,Piatra,21,Vânătorii Pietrei,rohgis:007568,name
 Neamț,Piatra,22,Tătărașii Bistriții,,
 Neamț,Piatra,23,Mărățăii Tătarași,rohgis:007395,part
 Neamț,Piatra,24,Mărățăii peste Vale,rohgis:007395,part
-Neamț,Piatra,25,Gura Doamnei,,
+Neamț,Piatra,25,Gura Doamnei,siruta:120753,longer name
 Neamț,Piatra,26,Sărata Bistriței,siruta:122338,part
 Neamț,Piatra,27,Bistrița,siruta:124974,name
 Neamț,Piatra,27,Plopușori,,
@@ -326,7 +326,7 @@ Neamț,Siretul,12,Porceștii,siruta:123237,name
 Neamț,Siretul,13,Hârleștii,siruta:22647,name
 Neamț,Siretul,14,Hociungii,siruta:123246,name
 Neamț,Siretul,15,Broștenii,siruta:121199,name
-Neamț,Siretul,15,Țuțcanii,,
+Neamț,Siretul,15,Țuțcanii,siruta:121224|siruta:121233,divided
 Neamț,Siretul,16,Bahna,siruta:121162,name
 Neamț,Siretul,16,Urzicii,rohgis:007831,name
 Neamț,Siretul,17,Hărmăneștii,,
@@ -339,7 +339,7 @@ Neamț,Siretul,22,Galbenii,siruta:22638,name
 Neamț,Siretul,23,Climeștii,siruta:122640,name
 Neamț,Siretul,24,Bereștii,siruta:21258,name
 Neamț,Siretul,25,Șărbeștii lui Istrati,siruta:25282,part
-Neamț,Siretul,26,Peletiucii,,several
+Neamț,Siretul,26,Peletiucii,rohgis:008152|rohgis:008153,divided
 Neamț,Siretul,27,Cățăleștii,siruta:25273,name
 Neamț,Siretul,28,Săuceștii,siruta:25237,name
 Neamț,Siretul,29,Radomireștii de Sus,siruta:20386,name
@@ -406,13 +406,13 @@ Roman,Mijlocul,16,Cordunul,siruta:120897,name
 Roman,Mijlocul,17,Boteștii,siruta:121803,name
 Roman,Mijlocul,18,Tupilații,siruta:124769,name
 Roman,Mijlocul,19,Mogoșăștii,siruta:98177,spelling
-Roman,Mijlocul,20,Șcheulețul,,
+Roman,Mijlocul,20,Șcheulețul,siruta:95621,article
 Roman,Mijlocul,21,Ciohorănii,siruta:98079,name
 Roman,Mijlocul,22,Sterpul,rohgis:007819,spelling
 Roman,Mijlocul,23,Hălăuceștii,siruta:97447,name
 Roman,Mijlocul,24,Luțca,siruta:124180,name
 Roman,Mijlocul,25,Cotul Vameșului,siruta:120940,name
-Roman,Mijlocul,26,Muncelul,,several
+Roman,Mijlocul,26,Muncelul,siruta:98186,longer name
 Roman,de Jos,1,Gâdinți,siruta:124171,name
 Roman,de Jos,2,Brăteștii,rohgis:007627,name
 Roman,de Jos,2,Izvorul,siruta:123139,spelling
@@ -437,7 +437,7 @@ Roman,de Jos,18,Fundul Șâștariului,rohgis:007650,spelling
 Roman,de Jos,19,Muncelul,siruta:123148,spelling
 Roman,de Jos,20,Misihăneștii,siruta:25013,name
 Roman,de Jos,21,Bărbicenii,siruta:25399,spelling
-Roman,de Jos,22,Căutișănii,,several
+Roman,de Jos,22,Căutișănii,rohgis:007690|rohgis:007691|rohgis:007692,divided
 Roman,de Jos,23,Poiana lui Iurașcu,siruta:23699,name
 Roman,de Jos,24,Dămieneștii,siruta:22120,name
 Roman,de Jos,25,Rocna,siruta:123077,name
@@ -477,7 +477,7 @@ Bacău,Tazlăul de Sus,12,Tărâța,siruta:24418,name
 Bacău,Tazlăul de Sus,13,Băhnășănii,siruta:24356,spelling
 Bacău,Tazlăul de Sus,14,Cucuieții,siruta:25503,name
 Bacău,Tazlăul de Sus,15,Solonțul,siruta:25497,name
-Bacău,Tazlăul de Sus,16,Tazlăul,,
+Bacău,Tazlăul de Sus,16,Tazlăul,siruta:26298,other name
 Bacău,Tazlăul de Sus,17,Măgireștii,siruta:23396,name
 Bacău,Tazlăul de Sus,18,Stăneștii,siruta:23412,name
 Bacău,Tazlăul de Sus,19,Șăsurile,siruta:23421,spelling
@@ -636,11 +636,11 @@ Putna,Zăbrăuți,11,Mănăstioara,siruta:176203,name
 Putna,Zăbrăuți,12,Movilița,siruta:176800,name
 Putna,Zăbrăuți,13,Spărieții,rohgis:009225,spelling
 Putna,Zăbrăuți,14,Diocheții,rohgis:009223,name
-Putna,Sușița,1,Soveja,,
+Putna,Sușița,1,Soveja,siruta:177771|siruta:177780,divided
 Putna,Sușița,2,Rotilești,siruta:175714,name
 Putna,Sușița,3,Câmpurile,siruta:175689,spelling
-Putna,Sușița,4,Vizantia,,several
-Putna,Sușița,5,Vizantia,,several
+Putna,Sușița,4,Vizantia,siruta:178581|siruta:178590,one of
+Putna,Sușița,5,Vizantia,siruta:178581|siruta:178590,one of
 Putna,Sușița,6,Ciurucul,rohgis:009191,name
 Putna,Sușița,7,Răcoasa,siruta:177414,name
 Putna,Sușița,8,Mărăști,siruta:177432,name
@@ -650,7 +650,7 @@ Putna,Milcovul de Jos,2,Pomii Străzăscului,siruta:176294,part
 Putna,Milcovul de Jos,3,Ciușlea,siruta:176249,name
 Putna,Milcovul de Jos,4,Paraipani,rohgis:009035,name
 Putna,Milcovul de Jos,5,Rădulești,siruta:178670,name
-Putna,Milcovul de Jos,6,Mircești,,several
+Putna,Milcovul de Jos,6,Mircești,siruta:178652|siruta:178643,divided
 Putna,Milcovul de Jos,7,Jorăști,siruta:178634,name
 Putna,Milcovul de Jos,8,Vadul Turcului,,
 Putna,Milcovul de Jos,9,Mândrești,siruta:174762,name
@@ -751,7 +751,7 @@ Tecuci,Bârladul,7,Slobozia Umbrărești,siruta:77411,without its kind
 Tecuci,Bârladul,8,Movileni,siruta:76754,name
 Tecuci,Bârladul,9,Slobozia Movileni,siruta:76754,without its kind
 Tecuci,Bârladul,10,Liești,siruta:76683,name
-Tecuci,Bârladul,11,Blăjări,,several
+Tecuci,Bârladul,11,Blăjări,rohgis:009256|rohgis:009267,divided
 Tecuci,Bârladul,12,Fundeni,siruta:76371,name
 Tecuci,Bârladul,13,Șărbănești,rohgis:009254,spelling
 Tecuci,Bârladul,14,Barcea,siruta:75524,name
@@ -801,7 +801,7 @@ Tecuci,Polocinul,4,Drăgești,siruta:25781,name
 Tecuci,Polocinul,5,Florești,siruta:23074,name
 Tecuci,Polocinul,6,Giurgenii,siruta:25807,name
 Tecuci,Polocinul,7,Tătărești,siruta:25754,name
-Tecuci,Polocinul,8,Corni,,several
+Tecuci,Polocinul,8,Corni,siruta:25763|siruta:25772,divided
 Tecuci,Polocinul,9,Poienarii,rohgis:009382,spelling
 Tecuci,Polocinul,10,Ploscuțăni,siruta:176490,spelling
 Tecuci,Polocinul,11,Slobozia Bălești,,
@@ -813,14 +813,14 @@ Tecuci,Polocinul,16,Răgoazile,siruta:22022,spelling
 Tecuci,Polocinul,17,Petreștii,siruta:24258,name
 Tecuci,Polocinul,17,Vlajnahul,,
 Tecuci,Polocinul,18,Gălișeștii,,
-Tecuci,Polocinul,19,Mileștii,,several
+Tecuci,Polocinul,19,Mileștii,siruta:24114|siruta:24123,divided
 Tecuci,Polocinul,20,Zlătari,siruta:26010,name
 Tecuci,Polocinul,20,Ungureni,siruta:25816,name
 Tecuci,Polocinul,21,Nănești,siruta:24132,name
 Tecuci,Polocinul,22,Păncești,siruta:24196,name
 Tecuci,Polocinul,23,Părincea,siruta:24098,spelling
 Tecuci,Polocinul,24,Bibirești,siruta:25969,name
-Tecuci,Polocinul,25,Răcătăul,,
+Tecuci,Polocinul,25,Răcătăul,siruta:23001|siruta:22996,divided
 Tecuci,Polocinul,26,Văleni,siruta:23038,name
 Tecuci,Polocinul,27,Viforeni,siruta:26001,name
 Tecuci,Berheciul,1,Vlamnicul,siruta:24178,spelling
@@ -947,7 +947,7 @@ Covurlui,Prutul,2,Odaia lui Manolache,siruta:75187,name
 Covurlui,Prutul,3,Slobozia Movilei,rohgis:009537,name
 Covurlui,Prutul,4,Tulucești,siruta:77340,name
 Covurlui,Prutul,5,Tatarca,siruta:77368,spelling
-Covurlui,Prutul,6,tot Tatarca,,
+Covurlui,Prutul,6,tot Tatarca,siruta:77368,part
 Covurlui,Prutul,7,Șâvița,siruta:77359,spelling
 Covurlui,Prutul,8,Slobozia Izdelenii,siruta:76335,without its kind
 Covurlui,Prutul,9,Scânteieștii,siruta:77135,name
@@ -1006,7 +1006,7 @@ Tutova,Simila,31,Perienii,siruta:165283,name
 Tutova,Simila,32,Puțul Olarului,siruta:162130,name
 Tutova,Simila,33,Costeștii,siruta:163146,name
 Tutova,Simila,34,Slobozia Gura Similei,rohgis:008671,without its kind
-Tutova,Simila,35,Cotuna Bilahoiu,,
+Tutova,Simila,35,Cotuna Bilahoiu,siruta:163333,article joined
 Tutova,Simila,36,Poșta Strâmtura,rohgis:008644,without its kind
 Tutova,Simila,37,Limbăești,siruta:162773,name
 Tutova,Racova,1,Schitul Golgofta,rohgis:008015,without its kind
@@ -1032,7 +1032,7 @@ Tutova,Racova,19,Fundul Racovei,siruta:164099,part
 Tutova,Racova,20,Golășăii,,
 Tutova,Racova,21,Poiana Râșnițăi,siruta:164641,without its kind
 Tutova,Racova,22,Laza,siruta:164605,name
-Tutova,Tutova,1,Coțmăneștii,,
+Tutova,Tutova,1,Coțmăneștii,siruta:165425,article
 Tutova,Tutova,2,Bogeștii,siruta:165434,name
 Tutova,Tutova,3,Cârjăoanii,siruta:165443,spelling
 Tutova,Tutova,4,Măscureii,siruta:165452,name
@@ -1062,7 +1062,7 @@ Tutova,Tutova,26,Lipova răzășească,siruta:23216,part
 Tutova,Tutova,27,Plopana,siruta:24436,name
 Tutova,Tutova,28,Ițcanii,siruta:24472,name
 Tutova,Tutova,29,Budeștii,siruta:24445,name
-Tutova,Tutova,30,Rusănii,,several
+Tutova,Tutova,30,Rusănii,siruta:24490|siruta:24481,divided
 Tutova,Tutova,30,Slobozia Străchinoasa,siruta:24506,without its kind
 Tutova,Tutova,31,Poiana Petrii,siruta:163556,spelling
 Tutova,Tutova,32,Slobozia Bungenii,rohgis:008774,part
@@ -1305,7 +1305,7 @@ Vaslui,Stemnicul,17,Muntenești,siruta:166128,name
 Vaslui,Stemnicul,18,Bârzăști,siruta:166075,spelling
 Vaslui,Stemnicul,19,Tăcmănești,siruta:166093,name
 Vaslui,Stemnicul,20,Călugăreni,siruta:166093,name
-Vaslui,Stemnicul,21,Rădiul,,several
+Vaslui,Stemnicul,21,Rădiul,siruta:161990,nearest
 Vaslui,Stemnicul,21,Pușcași,siruta:164632,name
 Fălciu,,1,Fălciu,siruta:163841,name
 Fălciu,,2,Huși,siruta:161838,name
@@ -1313,7 +1313,7 @@ Fălciu,Podoleni,1,Petrimăneștii,,
 Fălciu,Podoleni,2,Ghermăneștii,siruta:163654,name
 Fălciu,Podoleni,3,Hliza Drănceni,siruta:163627,without its kind
 Fălciu,Podoleni,4,Cotul Arsurei,siruta:162158,without its kind
-Fălciu,Podoleni,5,Podolenii,,several
+Fălciu,Podoleni,5,Podolenii,siruta:96628|siruta:96619,divided
 Fălciu,Podoleni,6,Cozmeștii,siruta:96600,name
 Fălciu,Podoleni,7,Moșna,siruta:98211,name
 Fălciu,Podoleni,8,Hliza Ghidișănii,,
@@ -1464,9 +1464,9 @@ Herța,,12,Lucovița de Jos,katottg:UA73060430060064819,part
 Herța,,13,Lucovița de Sus,katottg:UA73060430060064819,part
 Herța,,14,Slobozia,rohgis:006371,name
 Herța,,15,Novosulița,,other state
-Herța,,16,Buda de Jos,,
+Herța,,16,Buda de Jos,katottg:UA73060430030024724|katottg:UA73060430070086633,one of
 Herța,,17,Slobozia Răptii,rohgis:006360,spelling
-Herța,,18,Buda de Sus,,
+Herța,,18,Buda de Sus,katottg:UA73060430030024724|katottg:UA73060430070086633,one of
 Herța,,19,Mogoșăștii,katottg:UA73060130020087695,spelling
 Herța,,20,Culicenii,katottg:UA73060130050080939,name
 Herța,,21,Fundoaia,rohgis:006357,name
@@ -1509,9 +1509,9 @@ Dorohoi,Prutul,8,Ivancăuții,rohgis:006499,name
 Dorohoi,Prutul,9,Cuzlău,siruta:38517,name
 Dorohoi,Prutul,10,Horodiștea lui Bașotă,siruta:38526,part
 Dorohoi,Prutul,11,Horodiștea Doftorului,siruta:38526,part
-Dorohoi,Prutul,12,Bivolul lui Balș,,several
-Dorohoi,Prutul,13,Bivolul lui Palade,,several
-Dorohoi,Prutul,14,Bivolul Peioaiei,,several
+Dorohoi,Prutul,12,Bivolul lui Balș,siruta:39667|siruta:39685,one of
+Dorohoi,Prutul,13,Bivolul lui Palade,siruta:39667|siruta:39685,one of
+Dorohoi,Prutul,14,Bivolul Peioaiei,siruta:39667|siruta:39685,one of
 Dorohoi,Prutul,15,Crăinicenii,rohgis:006494,name
 Dorohoi,Prutul,16,Ișnovățul,siruta:38660,spelling
 Dorohoi,Prutul,17,Rădăuții și odaia,siruta:38642,name
@@ -1536,13 +1536,13 @@ Dorohoi,Bașăul,8,Odaia Știubienii,siruta:39239,without its kind
 Dorohoi,Bașăul,9,Odaia Tăuteștii,siruta:39514,without its kind
 Dorohoi,Bașăul,10,Odaia Gârbenii,siruta:37583,without its kind
 Dorohoi,Bașăul,11,Odaia Borzăștii,siruta:39435,without its kind
-Dorohoi,Bașăul,12,Odaia Plopenii,,several
-Dorohoi,Bașăul,13,Plopenii,,several
+Dorohoi,Bașăul,12,Odaia Plopenii,siruta:39499|siruta:39505,one of
+Dorohoi,Bașăul,13,Plopenii,siruta:39499|siruta:39505,one of
 Dorohoi,Bașăul,14,Vicolenii,siruta:39523,name
 Dorohoi,Bașăul,15,Săvenii,siruta:36079,name
 Dorohoi,Bașăul,16,Vlăsâneștii,siruta:39809,spelling
-Dorohoi,Bașăul,17,Bunenii,,several
-Dorohoi,Bașăul,18,Odaia Bunenii,,several
+Dorohoi,Bașăul,17,Bunenii,rohgis:006643|rohgis:006644,one of
+Dorohoi,Bașăul,18,Odaia Bunenii,rohgis:006643|rohgis:006644,one of
 Dorohoi,Bașăul,19,Brătenii,siruta:37164,name
 Dorohoi,Bașăul,20,Dolnicenii,rohgis:006564,name
 Dorohoi,Bașăul,21,Sârbii,siruta:39827,name
@@ -1619,7 +1619,7 @@ Botoșani,Târgul,9,Buzăni,siruta:36337,spelling
 Botoșani,Târgul,10,Zăicești,siruta:36364,name
 Botoșani,Târgul,11,Oncani,,
 Botoșani,Târgul,12,Băiceni,siruta:35786,name
-Botoșani,Târgul,13,Liudii Curtești,,
+Botoșani,Târgul,13,Liudii Curtești,siruta:35768,part
 Botoșani,Târgul,14,Curtești,siruta:35768,name
 Botoșani,Târgul,15,Mănăstirea Doamnei,siruta:35802,name
 Botoșani,Târgul,16,Schitul Agafton,siruta:35777,without its kind
@@ -1654,10 +1654,10 @@ Botoșani,Câmpul,9,Trușăștii,siruta:39337,spelling
 Botoșani,Câmpul,10,Băbiceni,siruta:37235,name
 Botoșani,Câmpul,11,Băbiceni,siruta:37235,name
 Botoșani,Câmpul,12,Socrujăni,siruta:37510,spelling
-Botoșani,Câmpul,13,Odaia Tomești,,several
-Botoșani,Câmpul,14,Odaia Tomești,,several
-Botoșani,Câmpul,15,Odaia Tomești,,several
-Botoșani,Câmpul,16,Tomești,,several
+Botoșani,Câmpul,13,Odaia Tomești,rohgis:006723|rohgis:006724|rohgis:006729,one of
+Botoșani,Câmpul,14,Odaia Tomești,rohgis:006723|rohgis:006724|rohgis:006729,one of
+Botoșani,Câmpul,15,Odaia Tomești,rohgis:006723|rohgis:006724|rohgis:006729,one of
+Botoșani,Câmpul,16,Tomești,rohgis:006723|rohgis:006724|rohgis:006729,one of
 Botoșani,Câmpul,17,Vicoleni,rohgis:006525,name
 Botoșani,Câmpul,18,Epureni,rohgis:006702,name
 Botoșani,Câmpul,19,Gorbănești,siruta:37468,name
@@ -1666,7 +1666,7 @@ Botoșani,Câmpul,21,Mănăstireni,siruta:39578,name
 Botoșani,Câmpul,22,Odaia Călugăreni,siruta:39444,without its kind
 Botoșani,Câmpul,23,Nicșăni,siruta:38465,spelling
 Botoșani,Câmpul,24,Teișorii din Deal,rohgis:006684,part
-Botoșani,Câmpul,24,Cotul Nicșăni,,
+Botoșani,Câmpul,24,Cotul Nicșăni,siruta:38465,part
 Botoșani,Câmpul,25,Teișorii din Vale,rohgis:006684,part
 Botoșani,Câmpul,26,Odaia Cogârgaci,siruta:38839,without its kind
 Botoșani,Câmpul,27,Odaia Mătieni,siruta:36710,without its kind
@@ -1744,7 +1744,7 @@ Hârlău,Meletinul,14,Nemândrii,,
 Hârlău,Meletinul,15,Nelipeștii,,
 Hârlău,Meletinul,16,Oneștii,siruta:98364,name
 Hârlău,Meletinul,16,Coroleuca,,
-Hârlău,Meletinul,16,Coarnele,,
+Hârlău,Meletinul,16,Coarnele,siruta:96343,article
 Hârlău,Meletinul,17,Odaia Trăisteni,,
 Hârlău,Meletinul,18,Odaia Cioara,siruta:97081,without its kind
 Hârlău,Meletinul,19,Sângerii,siruta:97385,name
@@ -1780,7 +1780,7 @@ Hârlău,Coșula,1,Odaia Iacobenii Coșteanului,siruta:37084,part
 Hârlău,Coșula,2,Odaia Strahotin,siruta:37093,without its kind
 Hârlău,Coșula,3,Ungurenii Cuciureanului,siruta:39426,part
 Hârlău,Coșula,4,Ungurenii lui Roman,siruta:39426,part
-Hârlău,Coșula,5,Starosilța,,several
+Hârlău,Coșula,5,Starosilța,siruta:37486|siruta:37495,divided
 Hârlău,Coșula,6,Odaia Durnești,siruta:39462,without its kind
 Hârlău,Coșula,7,Odaia Bătrânești,,taken
 Hârlău,Coșula,8,Viforănii,siruta:37529,spelling
@@ -1788,12 +1788,12 @@ Hârlău,Coșula,9,Uricenii,siruta:38410,other name
 Hârlău,Coșula,10,Sâlișcanii,siruta:37501,spelling
 Hârlău,Coșula,11,Tălhăreștii,rohgis:006722,spelling
 Hârlău,Coșula,12,Ipoteștii,siruta:38072,spelling
-Hârlău,Coșula,13,Odaia Iacobenii Coșulei,,
+Hârlău,Coșula,13,Odaia Iacobenii Coșulei,siruta:37084,part
 Hârlău,Coșula,14,Oncanii,,
 Hârlău,Coșula,15,Orășănii,,several
 Hârlău,Coșula,16,Odaia Coștenii,rohgis:006645,without its kind
 Hârlău,Coșula,17,Coșula,siruta:36603,name
-Hârlău,Coșula,18,Odaia Tohileni,,
+Hârlău,Coșula,18,Odaia Tohileni,siruta:35919,spelling
 Hârlău,Coșula,18,Prelipca,,
 Hârlău,Coșula,19,Băloșănii,siruta:36319,spelling
 Cârligătura,,1,Târgul Frumos,siruta:95480,name
@@ -1821,7 +1821,7 @@ Cârligătura,de Sus,20,Popeștii,siruta:98444,name
 Cârligătura,de Sus,21,Mădârjacul,siruta:97786,name
 Cârligătura,de Sus,22,Lunganii de Sus,siruta:97731,part
 Cârligătura,de Sus,23,Doroșcanii,siruta:98453,name
-Cârligătura,de Sus,24,Scobințănii,,
+Cârligătura,de Sus,24,Scobințănii,siruta:98426,spelling
 Cârligătura,de Sus,25,Cosâțănii,siruta:98408,spelling
 Cârligătura,de Sus,26,Holmul,siruta:98417,name
 Cârligătura,de Sus,27,Romăneștii,siruta:98747,spelling
@@ -2003,9 +2003,9 @@ Iași,Codrul,16,Curăturile,siruta:96272,spelling
 Iași,Codrul,17,Ciurbeștii,siruta:97955,name
 Iași,Codrul,18,Cercul,siruta:95104,spelling
 Iași,Codrul,19,Piciorul Lupului,siruta:96316,name
-Iași,Codrul,20,Cotuna Ciurului,,
+Iași,Codrul,20,Cotuna Ciurului,siruta:96263,spelling
 Iași,Codrul,21,Pietrăria,siruta:95122,name
-Iași,Codrul,21,Nițăle,,
+Iași,Codrul,21,Nițăle,siruta:95122,article joined
 Iași,Codrul,22,Zania lui Aron Vodă,rohgis:007212,part
 Iași,Codrul,23,Slobozia Dobrovățului,siruta:96325,part
 Iași,Codrul,24,Miroslava Gălății,siruta:97928,part
@@ -2025,7 +2025,7 @@ Iași,Codrul,36,Dancășul,siruta:97973,spelling
 Iași,Codrul,37,Cotuna Horpaz,siruta:97991,without its kind
 Iași,Codrul,38,Lunca Cetățuiei,siruta:96307,name
 Iași,Braniștea,1,Țuțora,siruta:99931,name
-Iași,Braniștea,2,Cotul Țuțorei,,
+Iași,Braniștea,2,Cotul Țuțorei,siruta:99931,part
 Iași,Braniștea,3,Oprișănii de Sus,rohgis:007246,spelling
 Iași,Braniștea,4,Oprișănii de Jos,rohgis:007245,spelling
 Iași,Braniștea,5,Morenii,siruta:98630,name

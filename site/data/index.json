@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2027-01-02T14:38:27Z",
+ "generated_at": "2027-01-02T14:56:38Z",
  "links": "links.json",
  "periods": [
   {
@@ -555,7 +555,7 @@
   {
    "path": "istrati/1832.json",
    "what": "units",
-   "bytes": 278407,
+   "bytes": 284624,
    "sources": [
     "catagrafie1832"
    ]
@@ -563,7 +563,7 @@
   {
    "path": "istrati/1820.json",
    "what": "units",
-   "bytes": 121453,
+   "bytes": 126103,
    "sources": [
     "catagrafie1820"
    ]

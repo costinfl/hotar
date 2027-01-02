@@ -35,15 +35,18 @@ First with the list of 1832: the same name in the same ținut is the same place.
 
 | `match` | Places | Meaning |
 |---|---|---|
-| name | 994 | the same name, with or without the article |
+| name | 992 | the same name, with or without the article |
 | spelling | 149 | a spelling of the time (Bilieștii, Biliești; Târzâia, Tîrzia) |
-| part | 52 | a part named after its owner or its place: Pleșăștii Hermeziului and Pleșăștii Sineascăi are Pleșești |
+| part | 53 | a part named after its owner or its place: Pleșăștii Hermeziului and Pleșăștii Sineascăi are Pleșești |
 | without its kind | 27 | Slobozia Bou, Bou; Târgușorul Moinești, Moinești |
-| longer name | 15 | Cornii Unguri; Teșcurenii lui Timuș |
+| longer name | 17 | Cornii Unguri; Teșcurenii lui Timuș |
 | dictionary | 9 | another name, by the dictionary of 1898–1902, as for 1832 |
-| other name | 3 | Bunești, today Șes; the census itself gives the second name of two others |
-| 1832 | 82 | `today` is a place that only the census of 1832 has, in the same ocol or ținut, so both lists show one place |
-| several | 3 | no `today`: which of several places is not clear |
+| other name | 5 | Bunești, today Șes; the census itself gives the second name of two others |
+| 1832 | 66 | `today` is a place that only the census of 1832 has, in the same ocol or ținut, so both lists show one place |
+| divided | 11 | as for 1832 |
+| one of | 2 | as for 1832 |
+| article | 2 | as for 1832 |
+| several | 1 | no `today`: which of several places is not clear |
 | taken | 4 | no `today`: another village of the census is that place |
 | far | 2 | no `today`: the only place of this name is too far away |
 | other state | 1 | no `today`: Zagarancea; the place of this name lies across the Prut |
@@ -67,3 +70,5 @@ Read one by one, by Claude and not by a person: with the list of 1832, the dicti
 
 To add a place, fill in `today` in `builders/tables/catagrafie_1820.csv`; once this is published, its old id must also go into
 `builders/tables/moved.csv`.
+
+On 2027-01-02, 18 places followed the [second reading of 1832](sources-1832.md); 41 are open.

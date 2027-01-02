@@ -93,10 +93,11 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] 273 of the 801 villages of 1831 that had no match: by hand, with two dictionaries of 1892–1902 ([docs/sources-1831.md](docs/sources-1831.md))
 - [x] 68 of the other 529, with the articles of the Romanian Wikipedia and as villages that are two today
 - [ ] The other 461: only with a new source, in `builders/tables/catagrafie_1831.csv`
-- [ ] Next: the 242 villages of Moldavia of 1832 without a match, in `builders/tables/catagrafie_1832.csv`
+- [ ] Next: the 107 villages of Bessarabia in the dictionary of 1904 without a match, in `builders/tables/arbore_1904.csv`
 - [x] 1832, Moldavia: ținut and ocol from the fiscal census ([docs/sources-1832.md](docs/sources-1832.md))
 - [x] 69 of the 312 places of 1832 that had no match, and 8 of 1820: by hand, with the dictionary of 1898–1902 ([docs/sources-1832.md](docs/sources-1832.md))
-- [ ] The other 242: only with a new source, in `builders/tables/catagrafie_1832.csv`
+- [x] 1832, second reading: 46 of the other 242, and 18 of 1820 with them
+- [ ] The other 196: only with a new source, in `builders/tables/catagrafie_1832.csv`
 - [x] 1820, Moldavia: ținut and ocol from the census of that year, without Tecuci, Covurlui and Tutova ([docs/sources-1820.md](docs/sources-1820.md))
 - [x] The places of 1820, second reading: 50 of the 93 that had no match ([docs/sources-1820.md](docs/sources-1820.md))
 - [ ] The other 43 of 1820: only with a new source, in `builders/tables/catagrafie_1820.csv`

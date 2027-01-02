@@ -57,3 +57,15 @@ test("places matched by hand: another name by the dictionary, and Bunești on th
     assert.deepEqual(state("siruta:147474", day), ["h:austro-ungaria"], day);
   }
 });
+
+test("one village then and two later: each has the ocol, with a note; where two of one name are listed, the note says that it is not known which is which", () => {
+  const notes = (f, id) => f.claims.filter((c) => c.child.includes(id)).map((c) => c.note), before = read("istrati/1820.json"), links = read("links.json");
+  for (const id of ["siruta:148104", "siruta:148113"]) for (const f of [file, before]) assert.match(notes(f, id)[0], /^The census lists Dolhești[i]?, one village; later there were 2\.$/, id);
+  for (const id of ["siruta:178581", "siruta:178590"]) assert.deepEqual(notes(file, id), ["The census lists Vizantia 2 times; which of them is this place is not known."], id);
+  for (const id of ["katottg:UA73060430030024724", "katottg:UA73060430070086633"]) {
+    assert.deepEqual(notes(file, id), ["The census lists Buda de Jos and Buda de Sus; which of them is this place is not known."], id);
+    assert.deepEqual(unitsOn(all, id, DAY).county.map((u) => u.id), ["h:tinut-herta-moldova"], id);
+  }
+  assert.deepEqual(notes(file, "siruta:146806"), ["The census lists Poiana Pustie: another name of it, by the Romanian Wikipedia."], "Adâncata");
+  assert.equal(links.moved.find(([old]) => old === "h:sat-tazlaul-ocol-tazlaul-de-sus-bacau-moldova")?.[1], "siruta:26298", "Zemeș");
+});
