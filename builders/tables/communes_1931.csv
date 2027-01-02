@@ -1296,7 +1296,7 @@ Bacău,63,Secueni,rural,Gura-Drumului,,34,rohgis:008229,name
 Bacău,63,Secueni,rural,Secueni,yes,34,siruta:25371,other name
 Bacău,63,Secueni,rural,Văleni,,34,siruta:25479,name
 Bacău,64,Slănic,rural,Băile Slănic,,34,siruta:20929,other name
-Bacău,64,Slănic,rural,Biserica,,34,rohgis:008569,name
+Bacău,64,Slănic,rural,Biserica,,34,siruta:20947,renamed
 Bacău,64,Slănic,rural,Slănicel,,34,rohgis:008567,spelling
 Bacău,64,Slănic,rural,Cerdac,,34,siruta:20938,name
 Bacău,64,Slănic,rural,Satu-Nou,yes,34,rohgis:008565,name
@@ -10770,7 +10770,7 @@ Prahova,82,Măneciu Ungureni,rural,Făcăeni,,303,siruta:134149,name
 Prahova,82,Măneciu Ungureni,rural,Gheaba,,303,siruta:134158,name
 Prahova,82,Măneciu Ungureni,rural,Măneciu Ungureni,yes,303,siruta:134103,name
 Prahova,82,Măneciu Ungureni,rural,Plaetu,,303,siruta:134185,name
-Prahova,82,Măneciu Ungureni,rural,Teleajen,,303,rohgis:001341,far
+Prahova,82,Măneciu Ungureni,rural,Teleajen,,303,siruta:134112,far
 Prahova,83,Manești,rural,Cocărăști-Grind,,304,siruta:134256,spelling
 Prahova,83,Manești,rural,Manești,yes,304,siruta:134201,name
 Prahova,84,Marginenii-de-Jos,rural,Marginenii-de-Jos,yes,304,siruta:133250,name
@@ -14827,7 +14827,7 @@ Tulcea,4,Beștepe,rural,Carasuhatul-de-Jos,,436,siruta:160742,other name
 Tulcea,4,Beștepe,rural,Carasuhatul-de-Sus,,436,siruta:160751,other name
 Tulcea,5,Caramanchioi,rural,Caramanchioi,yes,436,siruta:160671,other name
 Tulcea,6,Carcaliu,rural,Carcaliu,yes,436,siruta:159954,name
-Tulcea,7,Carmen-Sylva,rural,Carmen-Sylva,yes,436,rohgis:009980,far
+Tulcea,7,Carmen-Sylva,rural,Carmen-Sylva,yes,436,siruta:160270,far
 Tulcea,7,Carmen-Sylva,rural,Fântâna Dulce,,436,rohgis:009973,name
 Tulcea,7,Carmen-Sylva,rural,Floriile,,436,rohgis:009981,far
 Tulcea,7,Carmen-Sylva,rural,Gorogova,,436,siruta:160804,spelling

@@ -41,7 +41,7 @@ In `builders/tables/dictionary_fixes.csv`:
 |---|---|---|
 | joined a place of today | 536 | `builders/tables/quarters.csv` |
 | are a village of today under an older name | 81 | `builders/tables/links.csv` |
-| still without a place | 1669, of which 1248 close to a village; 911 and 553 after the second pass, below | |
+| still without a place | 1669, of which 1248 close to a village; 911 and 553 after the second pass, 858 and 518 after the third, below | |
 
 - **How a match was made**: the name of 1904, and the village that the dictionary names within 9 km, in the commune and county that it gives. Entries where the commune or county did not fit were read one by one.
 - **Older name, yet "joined"**: where two old villages are one today (*Recea-de-Sus* and *Recea-de-Jos*), or a list has both names side by side (*Polieni* and Ulmi in 1931), the settlement is a part of today's village and not the same place. So each keeps its own history.
@@ -65,6 +65,14 @@ In `builders/tables/dictionary_fixes.csv`:
 - **By position only**: the 22 of the lists, mostly villages with a royal name until 1948. No text read here says that they are the same. *Domnița* was left open, because the list of 1941 has Mihail Kogălniceanu beside it.
 - **A check from the other side of the border**: no settlement of the Old Kingdom may be a place of Bukovina or Transylvania before 1918, but for Cândești and Mitocu Dragomirnei, which were known to be on both sides. *Cotul Tisăuți* failed it: Tișăuți was in Bukovina, so it stays open.
 - **Left open**: 136 of the 391. Most are hamlets of hill communes (Argeș, Buzău, Vâlcea) and monasteries, whose village today has another name.
+
+### The third pass (2027-01-02)
+The names of the 911 settlements left were looked up in the articles of the Romanian Wikipedia on the villages and communes up to 8 km away. 149 are named in one; 53 of these articles also say what became of the settlement.
+
+- **Joined a place of today: 40**, most of them around the towns of Bacău (Comănești, Moinești, Buhuși, Târgu Ocna) and Pucioasa, where the law of 1968 joined the villages to the town, and Corabia and Turnu Măgurele, which took in their neighbours.
+- **Are a village of today: 13**, under an older name: *Tatlageacu Mare* is 23 August, *Caracoium* is Năvodari, *Fleașca* is Vultureni, *Teleajenu* is Cheia.
+- **Less certain**: *Ceacîru* is 1.8 km from Tufești, and *Carmen Sylva* 1.3 km from Crișan. *Mahalaua* is Valea Voievozilor by one sentence, which calls it the old name of that part of the village. *Cosoba* (1.5 km) is taken as one of the two villages that became Cosoba in 1931.
+- **Left open**: the other 96. Their articles name the settlement only among the villages of a commune, or say that it vanished (*Guțu*, *Atîrnați*, *Livedea*).
 
 ## To correct or add a match
 

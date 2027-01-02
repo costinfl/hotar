@@ -59,3 +59,11 @@ test("settlements of 1904 found by spelling and place, and none of them over the
   const old = new Set([...now].filter(([b]) => /^rohgis:\d/.test(b)).map(([, a]) => a));
   assert.deepEqual([...old].filter((id) => bukovina.has(id)).sort(), ["siruta:146334", "siruta:38198"], "two villages that the border divided");
 });
+
+test("settlements of 1904 whose end an article of the Romanian Wikipedia tells", () => {
+  const { same, joined } = json("links.json"), has = (list, a, b) => list.some((x) => x[0] === a && x[1] === b);
+  assert.ok(has(same, "siruta:60605", "rohgis:009742"), "Tatlageacu Mare, now 23 August");
+  assert.ok(has(same, "siruta:43064", "rohgis:000291"), "Fleașca, now Vultureni");
+  for (const id of ["rohgis:002644", "rohgis:002645"]) assert.ok(has(joined, id, "siruta:101706"), "the two Strîmba, now Hulubești");
+  for (const id of ["rohgis:008542", "rohgis:008543"]) assert.ok(has(joined, id, "siruta:23298"), "the two Valea Rea, now Livezi");
+});

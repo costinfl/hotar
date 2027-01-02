@@ -56,7 +56,8 @@ must be transcribed.
       ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] Settlements of 1904 without a place of today, with Ghinea's dictionary: 617 tied to one ([docs/sources-1904.md](docs/sources-1904.md))
 - [x] A second pass, by spelling, place and the lists of 1931–1956: 758 more
-- [ ] Next: the 553 settlements of 1904 that still have only a neighbour today: `builders/tables/links.csv`, `builders/tables/quarters.csv`
+- [x] A third pass, with the articles of the Romanian Wikipedia: 53 more
+- [ ] Next: the 518 settlements of 1904 that still have only a neighbour today: `builders/tables/links.csv`, `builders/tables/quarters.csv`
 - [ ] One test case each for the other four areas
 
 Done when: all five test cases pass on built data.
