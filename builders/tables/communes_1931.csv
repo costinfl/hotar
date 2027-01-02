@@ -1657,23 +1657,23 @@ Bălți,22,Cuconeștii-Vechi,rural,Corpac,,42,cuatm:4120000,name
 Bălți,22,Cuconeștii-Vechi,rural,Cuconeștii-Noui,,42,cuatm:4121000,spelling
 Bălți,22,Cuconeștii-Vechi,rural,Cuconeștii-Vechi,yes,42,cuatm:4121001,name
 Bălți,22,Cuconeștii-Vechi,rural,Serbeni,,42,,
-Bălți,23,Drăgănești,rural,Alexandria,,42,,
+Bălți,23,Drăgănești,rural,Alexandria,,42,cuatm:7419001,renamed
 Bălți,23,Drăgănești,rural,Cotigenii-Mici,,42,cuatm:7419000,by hand
 Bălți,23,Drăgănești,rural,Drăgănești,yes,42,cuatm:7422000,name
 Bălți,23,Drăgănești,rural,Gura-Oituz,,42,cuatm:7419002,name
-Bălți,23,Drăgănești,rural,Nicolina,,42,,
+Bălți,23,Drăgănești,rural,Nicolina,,42,cuatm:4532000,renamed
 Bălți,23,Drăgănești,rural,Șeicăreni,,42,cuatm:7422002,spelling
 Bălți,23,Drăgănești,rural,Sârbești,,42,cuatm:4516003,name
 Bălți,24,Fălești,rural,Călugăr,,42,cuatm:4314000,name
 Bălți,24,Fălești,rural,Fălești,yes,42,cuatm:4301000,name
 Bălți,24,Fălești,rural,Făleștii-Noui,,42,cuatm:4317000,spelling
-Bălți,24,Fălești,rural,Gheorghieni,,42,,
+Bălți,24,Fălești,rural,Gheorghieni,,42,cuatm:4316000,renamed
 Bălți,24,Fălești,rural,Hâtrești,,42,cuatm:4337001,name
 Bălți,24,Fălești,rural,Ilineuca,,42,cuatm:4321000,by hand
 Bălți,24,Fălești,rural,Pânzăreni,,42,cuatm:4331000,name
 Bălți,24,Fălești,rural,Socii-Noui,,42,cuatm:4314002,spelling
 Bălți,24,Fălești,rural,Socii Vechi,,42,cuatm:4314003,name
-Bălți,24,Fălești,rural,Valea-Pânzăreni,,42,,
+Bălți,24,Fălești,rural,Valea-Pânzăreni,,42,cuatm:4331001,renamed
 Bălți,25,Glingeni,rural,Burghelea-Soci,,42,cuatm:4322001,longer name
 Bălți,25,Glingeni,rural,Glingeni,yes,42,cuatm:4318000,other name
 Bălți,25,Glingeni,rural,Ișcălău-Vechi,,42,,merged
@@ -1723,7 +1723,7 @@ Bălți,34,Năpădeni,rural,Năpădeni,yes,43,cuatm:9229000,name
 Bălți,35,Năvârneț,rural,Albineț,,43,cuatm:4310000,longer name
 Bălți,35,Năvârneț,rural,Albineștii-Noui,,43,cuatm:4310001,by hand
 Bălți,35,Năvârneț,rural,Călinești,,43,cuatm:4313000,name
-Bălți,35,Năvârneț,rural,Hâncești-Niorcani,,43,,
+Bălți,35,Năvârneț,rural,Hâncești-Niorcani,,43,cuatm:4319100,longer name
 Bălți,35,Năvârneț,rural,Logofteni,,43,cuatm:4324000,name
 Bălți,35,Năvârneț,rural,Moldovanca,,43,cuatm:4324001,spelling
 Bălți,35,Năvârneț,rural,Năvârneț,yes,43,cuatm:4328000,name
@@ -1757,7 +1757,7 @@ Bălți,41,Pelinia,rural,Grinăuți,,44,cuatm:7117000,name
 Bălți,41,Pelinia,rural,Pelinia,yes,44,cuatm:3627000,name
 Bălți,41,Pelinia,rural,Strâmba-Nouă,,44,,
 Bălți,42,Pepeni,rural,Bălășești,,44,cuatm:7411000,name
-Bălți,42,Pepeni,rural,Frătești,,44,,
+Bălți,42,Pepeni,rural,Frătești,,44,,merged
 Bălți,42,Pepeni,rural,Pepeni,yes,44,cuatm:7428000,name
 Bălți,42,Pepeni,rural,Prepelița,,44,cuatm:7429000,name
 Bălți,42,Pepeni,rural,Răzălău,,44,cuatm:7428002,spelling
@@ -1814,7 +1814,7 @@ Bălți,51,Sculeni,rural,Miclăușeni,,45,cuatm:9234003,merged
 Bălți,51,Sculeni,rural,Sculeni-Sat,,45,cuatm:9234000,part
 Bălți,51,Sculeni,rural,Sculeni-Târg,yes,45,cuatm:9234000,part
 Bălți,51,Sculeni,rural,Taxobeni,,45,cuatm:4339000,name
-Bălți,52,Scumpia,rural,Cotul Sandagiului,,45,,
+Bălți,52,Scumpia,rural,Cotul Sandagiului,,45,cuatm:9218001,renamed
 Bălți,52,Scumpia,rural,Măgureanca,,45,cuatm:4338002,name
 Bălți,52,Scumpia,rural,Nicolăeni,,45,cuatm:4338003,other name
 Bălți,52,Scumpia,rural,Sărata-Nouă,,45,cuatm:4337002,name
@@ -3299,10 +3299,10 @@ Cahul,4,Aluatu,rural,Balaban,,87,cuatm:8713000,name
 Cahul,4,Aluatu,rural,Bisericuța-de-Jos,,87,cuatm:8720101,merged
 Cahul,4,Aluatu,rural,Bisericuța-de-Sus,,87,cuatm:8720101,merged
 Cahul,4,Aluatu,rural,Ciumai,,87,cuatm:8723002,name
-Cahul,4,Aluatu,rural,Oituz,,87,,
+Cahul,4,Aluatu,rural,Oituz,,87,cuatm:8723001,renamed
 Cahul,5,Badicu,rural,Badicu,yes,87,,
 Cahul,5,Badicu,rural,Badicu-Nou,,87,cuatm:1714000,merged
-Cahul,5,Badicu,rural,Badicu-Vechi,,87,,
+Cahul,5,Badicu,rural,Badicu-Vechi,,87,cuatm:1725002,renamed
 Cahul,5,Badicu,rural,Constantinești,,87,cuatm:2123001,name
 Cahul,6,Baimaclia,rural,Acui-de-Jos,,87,cuatm:2111001,part
 Cahul,6,Baimaclia,rural,Acui-de-Mijloc,,87,cuatm:2111001,part
@@ -3315,7 +3315,7 @@ Cahul,8,Beșalma,rural,Beșalma,yes,87,cuatm:9612000,name
 Cahul,9,Beștemac,rural,Beștemac,yes,87,cuatm:5711000,name
 Cahul,10,Borceag,rural,Alexeeni,,87,cuatm:9631001,by hand
 Cahul,10,Borceag,rural,Borceag,yes,87,cuatm:1715100,name
-Cahul,10,Borceag,rural,Ciucureni,,87,,
+Cahul,10,Borceag,rural,Ciucureni,,87,cuatm:8711001,renamed
 Cahul,10,Borceag,rural,Ciucurești,,87,,
 Cahul,10,Borceag,rural,Cortinul-Nou,,87,cuatm:8717001,spelling
 Cahul,10,Borceag,rural,Denevița,,87,cuatm:9631000,other name
@@ -3362,7 +3362,7 @@ Cahul,21,Chioselia,rural,Chioselia-Mare,,88,cuatm:1720000,name
 Cahul,21,Chioselia,rural,Chioselia-Mică,,88,cuatm:9616100,by hand
 Cahul,21,Chioselia,rural,Telpiz,,88,cuatm:2116001,renamed
 Cahul,21,Chioselia,rural,Tărăncuța,,88,cuatm:2114001,name
-Cahul,22,Chirutnea,rural,Chirutnea,yes,89,,
+Cahul,22,Chirutnea,rural,Chirutnea,yes,89,cuatm:8718000,renamed
 Cahul,23,Cociulia,rural,Cociulia,yes,89,cuatm:2119000,name
 Cahul,24,Colibași,rural,Colibași,yes,89,cuatm:1722000,name
 Cahul,25,Congaz,rural,Cârlăneni,,89,cuatm:9625000,renamed
@@ -3395,12 +3395,12 @@ Cahul,35,Mingir,rural,Horjești,,89,cuatm:5318001,name
 Cahul,35,Mingir,rural,Mingir,yes,89,cuatm:5333000,name
 Cahul,35,Mingir,rural,Regina Maria,,89,cuatm:5333001,other name
 Cahul,35,Mingir,rural,Voinescu,,89,cuatm:5347000,name
-Cahul,36,Moscovei,rural,Bairamcea,,90,,
-Cahul,36,Moscovei,rural,Gigalboaia,,90,,
+Cahul,36,Moscovei,rural,Bairamcea,,90,cuatm:1735000,merged
+Cahul,36,Moscovei,rural,Gigalboaia,,90,cuatm:1732000,merged
 Cahul,36,Moscovei,rural,Lopățica,,90,cuatm:1732000,name
 Cahul,36,Moscovei,rural,Moscovei,yes,90,cuatm:1735000,name
-Cahul,36,Moscovei,rural,Moscovei-Răzeși,,90,,
-Cahul,36,Moscovei,rural,Moscovei-Vechi,,90,,
+Cahul,36,Moscovei,rural,Moscovei-Răzeși,,90,cuatm:1735000,merged
+Cahul,36,Moscovei,rural,Moscovei-Vechi,,90,cuatm:1735000,merged
 Cahul,36,Moscovei,rural,Moscovița,,90,,merged
 Cahul,37,Pelinei,rural,Crihana-Nouă,,90,cuatm:1731000,other name
 Cahul,37,Pelinei,rural,Făgădău,,90,cuatm:1731000,merged
@@ -3429,7 +3429,7 @@ Cahul,42,Samalia,rural,Taraclia,,90,cuatm:2130001,name
 Cahul,43,Sărata-Nouă,rural,Cepcui,,90,cuatm:5718000,by hand
 Cahul,43,Sărata-Nouă,rural,Românești,,90,cuatm:5722000,other name
 Cahul,43,Sărata-Nouă,rural,Sărata-Nouă,yes,90,cuatm:5723000,name
-Cahul,43,Sărata-Nouă,rural,Sărata-Nouă II,,90,,
+Cahul,43,Sărata-Nouă,rural,Sărata-Nouă II,,90,,merged
 Cahul,44,Sărățica-Nouă,rural,Fundul-Sărățichei,,90,,merged
 Cahul,44,Sărățica-Nouă,rural,Sărățica-Nouă,yes,90,cuatm:5726000,name
 Cahul,44,Sărățica-Nouă,rural,Tomai,,90,,
@@ -3453,7 +3453,7 @@ Cahul,46,Tartaul,rural,Tutovanu,,91,,
 Cahul,46,Tartaul,rural,Victoria,,91,cuatm:2115002,by hand
 Cahul,47,Taraclia,rural,Taraclia,yes,91,cuatm:8701000,name
 Cahul,48,Tatar-Copceac,rural,Tatar-Copceac,yes,91,cuatm:9624000,spelling
-Cahul,49,Tătărăști,rural,Broasca,,91,,
+Cahul,49,Tătărăști,rural,Broasca,,91,cuatm:1716000,renamed
 Cahul,49,Tătărăști,rural,Ciorâța,,91,,deserted
 Cahul,49,Tătărăști,rural,Huluboaia,,91,cuatm:1728000,name
 Cahul,49,Tătărăști,rural,Lucești,,91,cuatm:1733000,name
@@ -4124,7 +4124,7 @@ Cetatea Albă,70,Pavlovca,rural,Pavlovca,yes,114,katottg:UA51060150010018466,oth
 Cetatea Albă,71,Paris,rural,Paris,yes,114,katottg:UA51060190020067816,renamed
 Cetatea Albă,71,Paris,rural,Parisul-Nou,,114,katottg:UA51060190040061775,name
 Cetatea Albă,72,Păpușoiu,rural,Păpușoiu,yes,114,katottg:UA51040310070039705,name
-Cetatea Albă,73,Păuleni,rural,Aninoasa,,114,,
+Cetatea Albă,73,Păuleni,rural,Aninoasa,,114,katottg:UA51040150020036270,merged
 Cetatea Albă,73,Păuleni,rural,Manja,,114,katottg:UA51040150020036270,name
 Cetatea Albă,73,Păuleni,rural,Păuleni,yes,114,katottg:UA51040150010078698,name
 Cetatea Albă,74,Plahteevca,rural,Plahteevca,yes,114,katottg:UA51040170010098605,name
@@ -4145,7 +4145,7 @@ Cetatea Albă,81,Satul-Nou,rural,Satul-Nou,yes,115,katottg:UA51040190100078800,n
 Cetatea Albă,82,Sărăria,rural,Catlabug,,115,,deserted
 Cetatea Albă,82,Sărăria,rural,Hagi,,115,katottg:UA51040030060010575,by hand
 Cetatea Albă,82,Sărăria,rural,Marazli,,115,katottg:UA51040030070084299,name
-Cetatea Albă,82,Sărăria,rural,Principele-Carol,,115,,
+Cetatea Albă,82,Sărăria,rural,Principele-Carol,,115,katottg:UA51040030040018102,merged
 Cetatea Albă,82,Sărăria,rural,Răileni,,115,katottg:UA51040030100050377,name
 Cetatea Albă,82,Sărăria,rural,Regele Ferdinand,,115,katottg:UA51040030080085477,renamed
 Cetatea Albă,82,Sărăria,rural,Regina Maria,,115,,
@@ -5085,7 +5085,7 @@ Dâmbovița,92,Priboiu,rural,Priboiu,yes,145,siruta:68967,name
 Dâmbovița,92,Priboiu,rural,Sturzeni,,145,rohgis:002341,name
 Dâmbovița,93,Principele Mihai,rural,Atârnați-Regie,,145,rohgis:002486,name
 Dâmbovița,93,Principele Mihai,rural,Dâmbovicioara-Dobrească,,145,siruta:66170,by hand
-Dâmbovița,93,Principele Mihai,rural,Principele Mihai,yes,145,,
+Dâmbovița,93,Principele Mihai,rural,Principele Mihai,yes,145,rohgis:002487,renamed
 Dâmbovița,94,Produlești,rural,Broșteni,,145,siruta:68547,name
 Dâmbovița,94,Produlești,rural,Costești-Deal,,145,siruta:68556,spelling
 Dâmbovița,94,Produlești,rural,Produlești,yes,145,siruta:68538,name
@@ -5198,7 +5198,7 @@ Dâmbovița,131,Vulcana Pandele,rural,Vulcana Pandele,yes,148,siruta:66063,name
 Dâmbovița,132,Zărăfoaia,rural,Glodeni,,148,siruta:65967,name
 Dâmbovița,132,Zărăfoaia,rural,Malurile,,148,siruta:65976,name
 Dâmbovița,132,Zărăfoaia,rural,Podurile-de-Jos,,148,rohgis:002254,name
-Dâmbovița,132,Zărăfoaia,rural,Zărăfoaia,yes,148,,
+Dâmbovița,132,Zărăfoaia,rural,Zărăfoaia,yes,148,,merged
 Dâmbovița,,Târgoviște,town,Târgoviște,yes,476,siruta:65351,name
 Dâmbovița,,Găești,town,Găești,yes,476,siruta:65690,name
 Dâmbovița,,Pucioasa,town,Pucioasa,yes,476,siruta:65930,name
@@ -6712,7 +6712,7 @@ Gorj,,Tg.-Jiu,town,Tg.-Jiu,yes,477,siruta:77821,name
 Hotin,1,Balamutca,rural,Balamutca,yes,188,katottg:UA73060650020064703,name
 Hotin,1,Balamutca,rural,Rjavinți,,188,katottg:UA73060650070017042,name
 Hotin,1,Balamutca,rural,Grumești,,188,,
-Hotin,1,Balamutca,rural,Onutul-Mic,,188,,
+Hotin,1,Balamutca,rural,Onutul-Mic,,188,,deserted
 Hotin,1,Balamutca,rural,Peribicauți,,188,katottg:UA73040050080089036,spelling
 Hotin,2,Babin,rural,Babin,yes,188,katottg:UA73040030020044061,name
 Hotin,2,Babin,rural,Buzovița,,188,katottg:UA73040030050056667,name
@@ -6728,7 +6728,7 @@ Hotin,4,Bașcov,rural,Grineacica,,188,katottg:UA73040050030064899,name
 Hotin,4,Bașcov,rural,Poiana,,188,katottg:UA73040050090089228,name
 Hotin,5,Badragii-Vechi,rural,Badragii-Noui,,188,cuatm:4112000,spelling
 Hotin,5,Badragii-Vechi,rural,Badragii-Vechi,yes,188,cuatm:4113000,name
-Hotin,5,Badragii-Vechi,rural,Heredeuca,,188,,
+Hotin,5,Badragii-Vechi,rural,Heredeuca,,188,,deserted
 Hotin,5,Badragii-Vechi,rural,Viișoara,,188,cuatm:4140000,name
 Hotin,6,Bălășinești,rural,Bălășinești,yes,188,cuatm:1410000,name
 Hotin,6,Bălășinești,rural,Pererita,,188,cuatm:1430000,name
@@ -6814,7 +6814,7 @@ Hotin,28,Gordinești,rural,Fetești,,190,cuatm:4122000,name
 Hotin,28,Gordinești,rural,Gordinești,yes,190,cuatm:4125000,name
 Hotin,28,Gordinești,rural,Târnova,,190,cuatm:4137000,name
 Hotin,29,Hajdeu-de-Sus,rural,Belăuți,,190,katottg:UA73040190040095379,name
-Hotin,29,Hajdeu-de-Sus,rural,Hajdeu-de-Jos,,190,,
+Hotin,29,Hajdeu-de-Sus,rural,Hajdeu-de-Jos,,190,katottg:UA73040190110055916,merged
 Hotin,29,Hajdeu-de-Sus,rural,Hajdeu-de-Sus,yes,190,katottg:UA73040190110055916,name
 Hotin,29,Hajdeu-de-Sus,rural,Sânger,,190,katottg:UA73060030040020051,name
 Hotin,30,Ianăuți,rural,Ianăuți,yes,190,katottg:UA73040030120053513,name
@@ -7655,7 +7655,7 @@ Iași,9,Galata,rural,Valea Ursului,,216,siruta:98033,name
 Iași,9,Galata,rural,Vorovești,,216,siruta:98042,name
 Iași,9,Galata,rural,Valea Lupului,,216,siruta:95284,name
 Iași,9,Galata,rural,Uricani,,216,siruta:98015,name
-Iași,10,Golăești,rural,Berești,,216,,
+Iași,10,Golăești,rural,Berești,,216,siruta:96012,merged
 Iași,10,Golăești,rural,Bosia,,216,siruta:96012,name
 Iași,10,Golăești,rural,Bran,,216,siruta:97116,name
 Iași,10,Golăești,rural,Chișărăi,,216,siruta:97143,other name
@@ -8002,7 +8002,7 @@ Ilfov,55,Fundulea,rural,Fundulea Mardaloescu,,224,siruta:103041,merged
 Ilfov,55,Fundulea,rural,Fundulea General-Popescu,,224,siruta:103041,merged
 Ilfov,55,Fundulea,rural,Fundulea Mihăilescu,,224,siruta:103041,merged
 Ilfov,55,Fundulea,rural,Fundulea Gh. Razorea,,224,siruta:103041,merged
-Ilfov,55,Fundulea,rural,Fundulea Stația Fundulea,,224,,
+Ilfov,55,Fundulea,rural,Fundulea Stația Fundulea,,224,siruta:103041,merged
 Ilfov,55,Fundulea,rural,Principele Nicolae,,224,siruta:103050,hint
 Ilfov,56,Gostinari,rural,Gostinari Belu,yes,224,siruta:103381,other name
 Ilfov,56,Gostinari,rural,Văcărești,,224,rohgis:002005,other name
@@ -8113,7 +8113,7 @@ Ilfov,92,Poenari-Ulmi,rural,Ghionoa,,226,siruta:105669,spelling
 Ilfov,92,Poenari-Ulmi,rural,Poenari Enuță,yes,226,siruta:105696,renamed
 Ilfov,92,Poenari-Ulmi,rural,Poenari Florescu,,226,rohgis:001995,name
 Ilfov,92,Poenari-Ulmi,rural,Poenari-Moșten,,226,rohgis:001996,name
-Ilfov,92,Poenari-Ulmi,rural,Poenari Spiridon,,226,,
+Ilfov,92,Poenari-Ulmi,rural,Poenari Spiridon,,226,rohgis:001996,merged
 Ilfov,92,Poenari-Ulmi,rural,Uulmi,,226,siruta:105632,spelling
 Ilfov,93,Poenari-Vulpești,rural,Ciocănari,,227,siruta:104403,name
 Ilfov,93,Poenari-Vulpești,rural,Movila,,227,siruta:104412,name
@@ -8297,7 +8297,7 @@ Ismail,22,Cișmichioi,rural,Cișmichioi,yes,231,cuatm:9620000,name
 Ismail,23,Curciu,rural,Curciu,yes,231,katottg:UA51060030020013301,name
 Ismail,24,Cuza-Vodă,rural,Cuza-Vodă,yes,231,cuatm:1711000,renamed
 Ismail,25,Dermendere,rural,Dermendere,yes,231,katottg:UA51080090050071179,name
-Ismail,25,Dermendere,rural,Marineanca,,231,,
+Ismail,25,Dermendere,rural,Marineanca,,231,katottg:UA51080090140080041,renamed
 Ismail,26,Doluchioi,rural,Doluchioi,yes,231,katottg:UA51080090020052903,name
 Ismail,27,Draculea,rural,Draculea,yes,231,katottg:UA51080050080012654,name
 Ismail,28,Dumitrești,rural,Dumitrești,yes,231,katottg:UA51080050030097390,name
@@ -8362,7 +8362,7 @@ Lăpușna,6,Boldurești,rural,Brătuleni,,233,cuatm:6015000,name
 Lăpușna,7,Bubueci,rural,Bâc,,233,cuatm:0142001,name
 Lăpușna,7,Bubueci,rural,Bubueci,yes,233,cuatm:0142000,other name
 Lăpușna,7,Bubueci,rural,Ciocana-Nouă,,233,,merged
-Lăpușna,7,Bubueci,rural,Otovasca,,233,,
+Lăpușna,7,Bubueci,rural,Otovasca,,233,,merged
 Lăpușna,8,Budești,rural,Bălțata,,233,cuatm:3111000,name
 Lăpușna,8,Budești,rural,Budești,yes,233,cuatm:0143000,name
 Lăpușna,8,Budești,rural,Cheltuitor,,233,cuatm:0146002,name
@@ -8371,7 +8371,7 @@ Lăpușna,8,Budești,rural,Cioara,,233,,
 Lăpușna,8,Budești,rural,Fundul-Togatin,,233,,
 Lăpușna,8,Budești,rural,Sahaidac,,233,cuatm:3111002,spelling
 Lăpușna,8,Budești,rural,Togatin,,233,cuatm:0146000,other name
-Lăpușna,8,Budești,rural,Valea-Palade,,233,,
+Lăpușna,8,Budești,rural,Valea-Palade,,233,,deserted
 Lăpușna,9,Bujoru,rural,Bujoru,yes,233,cuatm:5314000,name
 Lăpușna,9,Bujoru,rural,Chetroșanii-Noui,,233,cuatm:5334001,part
 Lăpușna,9,Bujoru,rural,Chetroșanii-Vechi,,233,cuatm:5334001,part
@@ -8410,7 +8410,7 @@ Lăpușna,20,Cricova,rural,Goiana-Veche,,234,cuatm:0152002,part
 Lăpușna,20,Cricova,rural,Stavcinii-Noui,,234,cuatm:0154000,by hand
 Lăpușna,21,Costești,rural,Costești,yes,234,cuatm:5513000,name
 Lăpușna,21,Costești,rural,Gârla,,234,cuatm:5513000,merged
-Lăpușna,21,Costești,rural,Hanul-Vechi,,234,,
+Lăpușna,21,Costești,rural,Hanul-Vechi,,234,cuatm:5516000,renamed
 Lăpușna,22,Costuleni,rural,Brătuleanca,,234,,
 Lăpușna,22,Costuleni,rural,Costuleni,yes,234,cuatm:9222000,name
 Lăpușna,22,Costuleni,rural,Sicovăț,,234,cuatm:9228001,name
@@ -8425,7 +8425,7 @@ Lăpușna,26,Drăsliceni,rural,Drăsliceni,yes,234,cuatm:3118000,name
 Lăpușna,26,Drăsliceni,rural,Logănești,,234,cuatm:3118001,name
 Lăpușna,26,Drăsliceni,rural,Măgdăcești,,234,cuatm:3126000,name
 Lăpușna,26,Drăsliceni,rural,Micâuți,,234,cuatm:8019000,other name
-Lăpușna,27,Durlești,rural,Cartușa,,235,,
+Lăpușna,27,Durlești,rural,Cartușa,,235,,merged
 Lăpușna,27,Durlești,rural,Durlești,yes,235,cuatm:0121000,name
 Lăpușna,28,Gălești,rural,Gălești,yes,235,cuatm:8015000,name
 Lăpușna,28,Gălești,rural,Tătărești,,235,cuatm:8030000,name
@@ -8517,7 +8517,7 @@ Lăpușna,58,Pitușca,rural,Pitușca,yes,237,cuatm:2524000,name
 Lăpușna,58,Pitușca,rural,Vărzărestii-Noui,,237,cuatm:2536000,spelling
 Lăpușna,59,Puhoi,rural,Bălțați,,237,cuatm:5529001,name
 Lăpușna,59,Puhoi,rural,Budei,,237,cuatm:5529002,other name
-Lăpușna,59,Puhoi,rural,Curenii-Noui,,237,,
+Lăpușna,59,Puhoi,rural,Curenii-Noui,,237,,merged
 Lăpușna,59,Puhoi,rural,Puhoi,yes,237,cuatm:5524000,name
 Lăpușna,59,Puhoi,rural,Strișca,,237,,
 Lăpușna,59,Puhoi,rural,Tipala,,237,cuatm:5529000,name
@@ -8559,7 +8559,7 @@ Lăpușna,74,Șapte-Sate,rural,Marinici,,238,cuatm:6023000,name
 Lăpușna,74,Șapte-Sate,rural,Mirești,,238,cuatm:5334000,name
 Lăpușna,74,Șapte-Sate,rural,Șapte-Sate,yes,238,,
 Lăpușna,75,Tălăeștii-Noui,rural,Principele Carol,,238,,
-Lăpușna,75,Tălăeștii-Noui,rural,Principesa Elena,,238,,
+Lăpușna,75,Tălăeștii-Noui,rural,Principesa Elena,,238,,merged
 Lăpușna,75,Tălăeștii-Noui,rural,Tălăeștii-Noui,yes,238,cuatm:5323000,merged
 Lăpușna,75,Tălăeștii-Noui,rural,Tălăeștii-Vechi,,238,cuatm:5323000,merged
 Lăpușna,76,Trușeni,rural,Trușeni,yes,238,cuatm:0126000,name
@@ -10395,7 +10395,7 @@ Orhei,19,Cuizovca,rural,Cuizovca,yes,294,cuatm:6713000,by hand
 Orhei,19,Cuizovca,rural,Otac,,294,cuatm:6724000,name
 Orhei,19,Cuizovca,rural,Roșcana,,294,cuatm:6726101,name
 Orhei,20,Curleni,rural,Curleni,yes,294,cuatm:6432000,other name
-Orhei,20,Curleni,rural,Gavrilovca,,294,,
+Orhei,20,Curleni,rural,Gavrilovca,,294,,merged
 Orhei,20,Curleni,rural,Sirota,,294,cuatm:6418002,name
 Orhei,20,Curleni,rural,Zahareni,,294,cuatm:6443000,spelling
 Orhei,21,Dâșcova,rural,Dâșcova,yes,294,cuatm:6434001,name
@@ -11295,7 +11295,7 @@ Rădăuți,54,Straja,rural,Straja,yes,317,siruta:150301,name
 Rădăuți,55,Sucevița,rural,Sucevița,yes,317,siruta:150427,name
 Rădăuți,56,Șipotele-Sucevei,rural,Șipotele-Sucevei,yes,317,katottg:UA73020150100021548,name
 Rădăuți,57,Tereblecea,rural,Tereblecea,yes,317,katottg:UA73060550010087926,name
-Rădăuți,58,Tereblecea-Nouă,rural,Tereblecea-Nouă,yes,317,,
+Rădăuți,58,Tereblecea-Nouă,rural,Tereblecea-Nouă,yes,317,,merged
 Rădăuți,59,Țibeni,rural,Țibeni,yes,317,siruta:150212,name
 Rădăuți,60,Vicovul-de-Jos,rural,Vicovul-de-Jos,yes,317,siruta:151086,name
 Rădăuți,61,Vicovul-de-Sus,rural,Vicovul-de-Sus,yes,317,siruta:151102,name
@@ -13118,7 +13118,7 @@ Soroca,1,Arionești,rural,Arionești,yes,378,cuatm:3410000,name
 Soroca,1,Arionești,rural,Unguri,,378,cuatm:6226000,name
 Soroca,2,Bădiceni,rural,Bădiceni,yes,378,cuatm:7810000,name
 Soroca,2,Bădiceni,rural,Cureșnița-Nouă,,378,cuatm:7834001,name
-Soroca,2,Bădiceni,rural,General Poetaș,,378,,
+Soroca,2,Bădiceni,rural,General Poetaș,,378,cuatm:7819001,renamed
 Soroca,2,Bădiceni,rural,Grigorești,,378,cuatm:7810001,by hand
 Soroca,2,Bădiceni,rural,Holoșnița,,378,cuatm:7819000,name
 Soroca,2,Bădiceni,rural,Livezi,,378,cuatm:7815001,name
@@ -13272,7 +13272,7 @@ Soroca,36,Otaci,rural,Volcineț,,381,cuatm:6227000,other name
 Soroca,37,Pohoarna,rural,Pohoarna,yes,381,cuatm:8323000,name
 Soroca,37,Pohoarna,rural,Rogojeni,,381,cuatm:8326001,name
 Soroca,37,Pohoarna,rural,Zaharna,,381,cuatm:8316002,by hand
-Soroca,38,Plopi,rural,Boroseni,,381,,
+Soroca,38,Plopi,rural,Boroseni,,381,cuatm:3417101,name
 Soroca,38,Plopi,rural,Elisabeta,,381,cuatm:3417100,by hand
 Soroca,38,Plopi,rural,Plopi,yes,381,cuatm:3422000,name
 Soroca,38,Plopi,rural,Țaul,,381,cuatm:3429000,name
@@ -14221,7 +14221,7 @@ Tighina,1,Abaclia,rural,Carabateni,,414,cuatm:1212000,spelling
 Tighina,1,Abaclia,rural,Iordăneni,,414,cuatm:1213000,other name
 Tighina,2,Alexandreni,rural,Alexandreni,yes,414,katottg:UA51040150030084920,name
 Tighina,3,Aneni,rural,Anenii-Noui,yes,414,cuatm:1001000,spelling
-Tighina,3,Aneni,rural,Anenii-Vechi,,414,,
+Tighina,3,Aneni,rural,Anenii-Vechi,,414,cuatm:1001000,merged
 Tighina,3,Aneni,rural,Brezoc,,414,cuatm:1001002,other name
 Tighina,3,Aneni,rural,Conac Zingher,,414,,
 Tighina,4,Avdarma,rural,Avdarma,yes,414,cuatm:9610000,name
@@ -14234,7 +14234,7 @@ Tighina,6,Baimaz,rural,Baimaz,yes,414,cuatm:1015001,by hand
 Tighina,6,Baimaz,rural,Ciobana,,414,cuatm:1015000,by hand
 Tighina,6,Baimaz,rural,Dunduc,,414,cuatm:1015002,renamed
 Tighina,6,Baimaz,rural,Nicoleanca Nouă,,414,cuatm:1034002,by hand
-Tighina,6,Baimaz,rural,Pădureț,,414,,
+Tighina,6,Baimaz,rural,Pădureț,,414,,deserted
 Tighina,6,Baimaz,rural,Satul-de-Sus,,414,,
 Tighina,6,Baimaz,rural,Ștefănești,,414,,
 Tighina,6,Baimaz,rural,Scroafa,,414,cuatm:1015003,merged
@@ -14261,7 +14261,7 @@ Tighina,11,Căinari,rural,Surchiceni,,414,cuatm:2711001,name
 Tighina,12,Cărbuna,rural,Alexenet,,415,,
 Tighina,12,Cărbuna,rural,Bișcotari,,415,cuatm:2914000,renamed
 Tighina,12,Cărbuna,rural,Cărbuna,yes,415,cuatm:5511000,name
-Tighina,12,Cărbuna,rural,Hârtop Hasan,,415,,
+Tighina,12,Cărbuna,rural,Hârtop Hasan,,415,,deserted
 Tighina,13,Cărnățeni,rural,Cărnățeni,yes,415,cuatm:2716000,spelling
 Tighina,13,Cărnățeni,rural,Fântâna Mascului,,415,cuatm:2728000,merged
 Tighina,13,Cărnățeni,rural,Leontina,,415,cuatm:2723001,by hand
@@ -14290,12 +14290,12 @@ Tighina,26,Cioara-Murzei,rural,Bulățeni,,415,katottg:UA51060050040083587,by ha
 Tighina,26,Cioara-Murzei,rural,Cioara-Murzei,yes,415,katottg:UA51060050200096079,name
 Tighina,26,Cioara-Murzei,rural,Ivanceanca,,415,katottg:UA51060050140068905,spelling
 Tighina,26,Cioara-Murzei,rural,Minciuna,,415,katottg:UA51060170140094558,other name
-Tighina,27,Cobusca,rural,Asnașeni,,415,,
+Tighina,27,Cobusca,rural,Asnașeni,,415,,deserted
 Tighina,27,Cobusca,rural,Cobusca-Nouă,,415,cuatm:1016000,name
 Tighina,27,Cobusca,rural,Cobusca-Veche,yes,415,cuatm:1017000,name
 Tighina,27,Cobusca,rural,Cotâria,,415,,
 Tighina,27,Cobusca,rural,Floresti,,415,cuatm:1017001,name
-Tighina,27,Cobusca,rural,Petricani,,415,,
+Tighina,27,Cobusca,rural,Petricani,,415,,deserted
 Tighina,27,Cobusca,rural,Salcea,,415,cuatm:1010001,by hand
 Tighina,27,Cobusca,rural,Soprona,,415,,
 Tighina,28,Copanca,rural,Copanca,yes,415,cuatm:2718000,name
@@ -14303,7 +14303,7 @@ Tighina,29,Curudjica,rural,Colăceni,,415,katottg:UA51060170060032051,name
 Tighina,29,Curudjica,rural,Curudjica,yes,415,katottg:UA51060170150037275,renamed
 Tighina,29,Curudjica,rural,Petrești,,415,katottg:UA51060170110073936,name
 Tighina,30,Delacheu,rural,Delacheu,yes,416,cuatm:1018000,spelling
-Tighina,30,Delacheu,rural,Nazareni,,416,,
+Tighina,30,Delacheu,rural,Nazareni,,416,,deserted
 Tighina,30,Delacheu,rural,Pugoceni,,416,cuatm:1027000,spelling
 Tighina,31,Dezghinge,rural,Dezghinge,yes,416,cuatm:9626000,spelling
 Tighina,32,Dubasari,rural,Dubasari,yes,416,cuatm:3119000,longer name
@@ -14352,7 +14352,7 @@ Tighina,45,Gura Galbenă,rural,Albina,,417,cuatm:2910000,name
 Tighina,45,Gura Galbenă,rural,Broscari,,417,cuatm:2922001,merged
 Tighina,45,Gura Galbenă,rural,Fetința,,417,cuatm:2910001,spelling
 Tighina,45,Gura Galbenă,rural,Gura Galbenă,yes,417,cuatm:2917000,name
-Tighina,45,Gura Galbenă,rural,Ioneasca,,417,,
+Tighina,45,Gura Galbenă,rural,Ioneasca,,417,cuatm:2920000,renamed
 Tighina,45,Gura Galbenă,rural,Lipoveni,,417,cuatm:2922000,name
 Tighina,45,Gura Galbenă,rural,Manteni,,417,cuatm:2922001,name
 Tighina,45,Gura Galbenă,rural,Schinoasa,,417,cuatm:2922002,by hand
@@ -14382,20 +14382,20 @@ Tighina,50,Manzâr,rural,Inculțenii,,417,katottg:UA51060050090026814,spelling
 Tighina,50,Manzâr,rural,Inculțenii-Noui,,417,,
 Tighina,50,Manzâr,rural,Manzâr,yes,417,katottg:UA51060050170021542,name
 Tighina,50,Manzâr,rural,Sarții-Noui,,417,,
-Tighina,50,Manzâr,rural,Steluța,,417,,
+Tighina,50,Manzâr,rural,Steluța,,417,cuatm:2735001,renamed
 Tighina,51,Nicolaeni,rural,Anești,,417,katottg:UA51040150080045393,name
 Tighina,51,Nicolaeni,rural,Nicolaeni,yes,417,katottg:UA51060050190042939,name
 Tighina,51,Nicolaeni,rural,Ocnița,,417,,
 Tighina,52,Opaci,rural,Opaci,yes,417,cuatm:2726000,name
-Tighina,53,Plăcinta,rural,Andreeni,,417,,
-Tighina,53,Plăcinta,rural,Cantemir-Nou,,417,,
+Tighina,53,Plăcinta,rural,Andreeni,,417,,deserted
+Tighina,53,Plăcinta,rural,Cantemir-Nou,,417,katottg:UA51060050280080425,merged
 Tighina,53,Plăcinta,rural,Cantemir-Vechi,,417,katottg:UA51060050280080425,renamed
-Tighina,53,Plăcinta,rural,Fântânele,,417,,
+Tighina,53,Plăcinta,rural,Fântânele,,417,katottg:UA51060050250037067,renamed
 Tighina,53,Plăcinta,rural,Ilânești,,417,,
 Tighina,53,Plăcinta,rural,Plăcinta,yes,417,katottg:UA51060050290096341,name
 Tighina,53,Plăcinta,rural,Tarutino-Nou,,417,katottg:UA51060050210047604,renamed
-Tighina,54,Românești,rural,Basarabeanca,,417,,
-Tighina,54,Românești,rural,Bojoga,,417,,
+Tighina,54,Românești,rural,Basarabeanca,,417,cuatm:1201000,merged
+Tighina,54,Românești,rural,Bojoga,,417,,deserted
 Tighina,54,Românești,rural,Românești,yes,417,cuatm:1201000,other name
 Tighina,55,Sadaclia,rural,Bogdănească-Nouă,,417,cuatm:2901001,by hand
 Tighina,55,Sadaclia,rural,Sadaclia,yes,417,cuatm:1215000,name
@@ -14407,7 +14407,7 @@ Tighina,58,Sălcuța,rural,Sălcuța,yes,418,cuatm:2730000,name
 Tighina,59,Satu Nou,rural,Baurci,,418,cuatm:2713001,name
 Tighina,59,Satu Nou,rural,Satu Nou,yes,418,cuatm:2926000,name
 Tighina,59,Satu Nou,rural,Șuric,,418,cuatm:2928000,name
-Tighina,60,Selemet,rural,Bahmutea,,418,,
+Tighina,60,Selemet,rural,Bahmutea,,418,cuatm:2923000,renamed
 Tighina,60,Selemet,rural,Selemet,yes,418,cuatm:2927000,name
 Tighina,60,Selemet,rural,Șuinduc,,418,,
 Tighina,61,Serpeni,rural,Serpeni,yes,418,cuatm:1030000,name
@@ -14417,7 +14417,7 @@ Tighina,62,Simionești,rural,Iacobstal,,418,cuatm:8510001,other name
 Tighina,62,Simionești,rural,Simionești,yes,418,cuatm:8526000,by hand
 Tighina,63,Sturzeni,rural,Bogdana Hajdău,,418,katottg:UA51060050030033924,by hand
 Tighina,63,Sturzeni,rural,Chițcanii-Noui,,418,,
-Tighina,63,Sturzeni,rural,Gura Văilor,,418,,
+Tighina,63,Sturzeni,rural,Gura Văilor,,418,katottg:UA51060050130097276,renamed
 Tighina,63,Sturzeni,rural,Lambrovca,,418,katottg:UA51060050160024960,other name
 Tighina,63,Sturzeni,rural,Perja Mică,,418,,
 Tighina,63,Sturzeni,rural,Râileni,,418,katottg:UA51060050340053969,renamed
@@ -14437,7 +14437,7 @@ Tighina,67,Taraclia,rural,Baimaclia,,418,cuatm:2711000,name
 Tighina,67,Taraclia,rural,Taraclia,yes,418,cuatm:2731000,name
 Tighina,68,Telița,rural,Speia,,418,cuatm:1029000,name
 Tighina,68,Telița,rural,Telița,yes,418,cuatm:1031000,name
-Tighina,69,Tocuz,rural,Ileanca,,418,,
+Tighina,69,Tocuz,rural,Ileanca,,418,,deserted
 Tighina,69,Tocuz,rural,Tocuz,yes,418,cuatm:2734000,name
 Tighina,70,Tomai,rural,Feraputianca,,418,cuatm:9628000,by hand
 Tighina,70,Tomai,rural,Tomai,yes,418,cuatm:9632000,name
@@ -14449,15 +14449,15 @@ Tighina,73,Valea-Perjei,rural,Valea Perjei-Nouă,yes,419,cuatm:8722000,merged
 Tighina,73,Valea-Perjei,rural,Valea Perjei-Vechi,,419,cuatm:8722000,merged
 Tighina,74,Varnița,rural,Calfa,,419,cuatm:1012000,name
 Tighina,74,Varnița,rural,Varnița,yes,419,cuatm:1033000,name
-Tighina,75,Vozneșeni,rural,Arsa Bulgară,,419,,
+Tighina,75,Vozneșeni,rural,Arsa Bulgară,,419,katottg:UA51060050300095545,renamed
 Tighina,75,Vozneșeni,rural,Arsa Germană,,419,katottg:UA51060050110089162,merged
 Tighina,75,Vozneșeni,rural,Capriori,,419,katottg:UA51060050020084966,renamed
 Tighina,75,Vozneșeni,rural,Evghenița,,419,katottg:UA51060050110089162,name
-Tighina,75,Vozneșeni,rural,Gheorghenii-Vechi,,419,,
-Tighina,75,Vozneșeni,rural,Gheorghenii-Noui,,419,,
-Tighina,75,Vozneșeni,rural,Persianca,,419,,
+Tighina,75,Vozneșeni,rural,Gheorghenii-Vechi,,419,katottg:UA51060050320055087,renamed
+Tighina,75,Vozneșeni,rural,Gheorghenii-Noui,,419,katottg:UA51060050150064305,renamed
+Tighina,75,Vozneșeni,rural,Persianca,,419,,merged
 Tighina,75,Vozneșeni,rural,Tvardița-Nouă,,419,katottg:UA51060050080097464,renamed
-Tighina,75,Vozneșeni,rural,Tomai-Nouă,,419,,
+Tighina,75,Vozneșeni,rural,Tomai-Nouă,,419,katottg:UA51060050070050582,merged
 Tighina,75,Vozneșeni,rural,Voevod Mihai,,419,katottg:UA51060050330083624,renamed
 Tighina,75,Vozneșeni,rural,Vozneșeni,yes,419,katottg:UA51060050070050582,name
 Tighina,76,Zaim,rural,Zaim,yes,419,cuatm:2737002,name
@@ -14561,7 +14561,7 @@ Timiș-Torontal,93,Gherteniș,rural,Gherteniș,yes,424,siruta:51537,name
 Timiș-Torontal,94,Ghilad,rural,Ghilad,yes,424,siruta:156393,name
 Timiș-Torontal,95,Ghiroda,rural,Crișana,,424,,merged
 Timiș-Torontal,95,Ghiroda,rural,Ghiroda,yes,424,siruta:155298,name
-Timiș-Torontal,95,Ghiroda,rural,Sever Bocu,,424,,
+Timiș-Torontal,95,Ghiroda,rural,Sever Bocu,,424,siruta:155298,merged
 Timiș-Torontal,96,Ghizela,rural,Ghizela,yes,424,siruta:157200,name
 Timiș-Torontal,97,Giarmata,rural,Giarmata,yes,424,siruta:157255,name
 Timiș-Torontal,98,Gier,rural,Gier,yes,424,siruta:157282,name

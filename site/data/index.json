@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2027-01-02T11:11:26Z",
+ "generated_at": "2027-01-02T14:38:27Z",
  "links": "links.json",
  "periods": [
   {
@@ -571,7 +571,7 @@
   {
    "path": "trudy/1817.json",
    "what": "units",
-   "bytes": 103561,
+   "bytes": 103507,
    "sources": [
     "halippa1907"
    ]
@@ -579,7 +579,7 @@
   {
    "path": "tyragetia/1812.json",
    "what": "units",
-   "bytes": 26425,
+   "bytes": 26398,
    "sources": [
     "postarencu2009"
    ]
@@ -587,7 +587,7 @@
   {
    "path": "tyragetia/1818.json",
    "what": "units",
-   "bytes": 49280,
+   "bytes": 49231,
    "sources": [
     "postarencu2009"
    ]
@@ -627,7 +627,7 @@
   {
    "path": "spiski/1859.json",
    "what": "units",
-   "bytes": 129013,
+   "bytes": 128810,
    "sources": [
     "spiski1859"
    ]
@@ -635,7 +635,7 @@
   {
    "path": "arbore/1904.json",
    "what": "units",
-   "bytes": 136331,
+   "bytes": 136260,
    "sources": [
     "arbore1904"
    ]
@@ -651,7 +651,7 @@
   {
    "path": "tablou/1931.json",
    "what": "units",
-   "bytes": 3581679,
+   "bytes": 3582429,
    "sources": [
     "tablou1931"
    ]
@@ -659,7 +659,7 @@
   {
    "path": "indicator/1941.json",
    "what": "units",
-   "bytes": 2916026,
+   "bytes": 2914635,
    "sources": [
     "indicator1941"
    ]
@@ -683,7 +683,7 @@
   {
    "path": "rowiki/counties.json",
    "what": "units",
-   "bytes": 510093,
+   "bytes": 508126,
    "sources": [
     "rowikicounties"
    ]

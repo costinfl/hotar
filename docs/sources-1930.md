@@ -157,7 +157,7 @@ of Lisa, *Brusturi* (Bihor) that of a hamlet of Finiș first listed in 1956 (Suc
 The footnotes of the [volume of 1941](sources-1938-1950.md) say which places were renamed or part of another village by then (*Indicatorul 1943, notes*). A place
 that joined a village of its own commune has that village's id; for the others `joined_1931.csv` says where they went.
 
-547 places have no match now. 193 of them are explained (143 merged, mostly into another commune, 50 deserted). Most of the other 354 are hamlets, estates and stations, many of them in Bessarabia.
+508 places have no match now. 214 of them are explained (153 merged, mostly into another commune, 61 deserted). Most of the other 294 are hamlets, estates and stations.
 
 **Third reading** (2026-12-31), of the 402 places still open, one by one, by Claude and not by a person: 48 are settled. A doubtful place stays a gap.
 - **Renamed**, by the Romanian Wikipedia or Wikidata's older names: *Neculai Fleva* is Socariciu, *Regina Maria* (Tulcea) Horia, *Carol I* (Tutova) 1 Decembrie, *Principele Mihai* (Satu Mare) Traian,
@@ -170,6 +170,17 @@ that joined a village of its own commune has that village's id; for the others `
   *Inculțenii-Noui* stays open: the village those pages name is 22 km from its commune.
 - **Deserted**: *Frumușica-Nouă*, *Hofnungstal* and *Cantemir*, emptied in 1946 for the Tarutino training ground ([Bessarabia Inform](https://bessarabiainform.com/2019/05/tsentr-etnograficheskogo-turizma-frumushika-nova-v-tarutinskom-rajone-selo-vozrozhdennoe-lyudmi-zabytoe-vlastyami/)); *Halle* and *Catlabug*, by the pages of the Verein.
 - Left open: estates (*Conac …*), monasteries, stations, colonies named after the royal family, and names with several candidates.
+
+**Fourth reading** (2027-01-02), of the 354 places still open, by Claude and not by a person: 60 are settled, 54 of them in Bessarabia and northern Bukovina. The source is the Romanian
+Wikipedia (dump of December 2026): its articles on the plăși of Bessarabia, for example [Plasa Căinari](https://ro.wikipedia.org/wiki/Plasa_Căinari,_județul_Tighina), list the villages
+of 1925-1938 with their present name, and many articles on villages give the name between the wars.
+- **Renamed: 22**, and two under their own name. *Oituz* is Chirilovca, *Chirutnea* Corten, *General Poetaș* (Soroca) Cureșnița, *Cotul Sandagiului* Bulhac, *Hanul-Vechi* Hansca, *Gura Văilor* Ielîzavetivka.
+- **Merged: 25**, for example *Cartușa* into Durlești and *Hajdeu-de-Jos* into Hajdeu de Sus. One that older lists have as a village of its own keeps its own place (`joined_1931.csv`).
+- **Deserted: 11**, for example *Heredeuca*, struck off the register in 1999.
+- *Hansca* and *Boroseni* have a point in today's data that is some 20 km or more off; so has probably *Hîncești* (Fălești).
+- **Not followed**, because an official source says otherwise: *Cașpalat* as Novi Kaplany (by the decree of 1945 that is *Cuza-Vodă*, and Кашпалат became Рожевий) and *Strâmba* as Corlăteni
+  (the handbook of 1988 has it merged with Singureni in 1966). *Strâmba-Nouă* stays open with it. *Ștefănești* (Baimaz), *Inculțenii-Noui* and *Gavrilovca* in Sîngerei lie too far away.
+- *Traian* (Lăpușna) and *Principesa Elena* (Tălăeștii-Noui) are both Pervomaiscoe today.
 
 ### Checked against the printed totals
 For 60 of the 71 counties the communes and villages equal the "Recapitulație". For the others the rows were counted again on the scan, and they

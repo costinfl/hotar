@@ -23,7 +23,7 @@ test("the numbers are of the data as published: if not, run node tools/status.mj
 });
 test("the open places of the lists are counted", () => {
   assert.deepEqual(Object.keys(status.open), ["1817", "1820", "1831", "1832", "1859", "1896", "1904", "1907", "1931", "1941", "1956"]);
-  assert.ok(status.open[1817] <= 39 && status.open[1931] <= 354 && status.open[1941] <= 80 && status.open[1820] <= 43 && status.open[1831] <= 461 && status.open[1832] <= 242 && status.open[1859] <= 22 && status.open[1896] <= 6 && status.open[1904] <= 107 && status.open[1907] <= 5 && status.open[1956] <= 10);
+  assert.ok(status.open[1817] <= 39 && status.open[1931] <= 294 && status.open[1941] <= 80 && status.open[1820] <= 43 && status.open[1831] <= 461 && status.open[1832] <= 242 && status.open[1859] <= 22 && status.open[1896] <= 6 && status.open[1904] <= 107 && status.open[1907] <= 5 && status.open[1956] <= 10);
 });
 test("the page is about Hotar alone, and links lead back to the map", () => {
   assert.doesNotMatch(read("status.html") + read("status.js") + read("status-text.js"), /meridian|ocina/i);

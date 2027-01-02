@@ -2411,7 +2411,7 @@ h:sat-alexandrovca-volost-alexandrovca-acherman,katottg:UA51040150030084920,same
 h:sat-andrusa-uezd-izmail,cuatm:1713000,same,by hand
 h:sat-anfisouca-volost-nadusita-soroca,cuatm:3632000,same,by hand
 h:sat-anovca-volost-iosefsdorf-bender,katottg:UA51060050090026814,same,by hand
-h:sat-arsa-volost-iosefsdorf-bender,h:sat-arsa-bulgara-comuna-vozneseni-judet-tighina,same,by hand
+h:sat-arsa-volost-iosefsdorf-bender,katottg:UA51060050300095545,same,by hand
 h:sat-atachi-volost-romancauti-hotin,h:sat-atachi-catun-comuna-resteu-atachi-judet-hotin,same,by hand
 h:sat-balaccelea-noua-volost-plahteevca-acherman,katottg:UA51040170030071069,absorbed,part
 h:sat-balaccelea-vechie-volost-plahteevca-acherman,katottg:UA51040170030071069,absorbed,part
@@ -2793,3 +2793,42 @@ h:sat-cuiburile-plasa-slobozia-ialomita,siruta:92667,absorbed,part
 h:sat-frecatei-plasa-garbovi-ialomita,siruta:46929,absorbed,part
 h:sat-vadul-pietros-impreuna-cu-sarbii-ot-tam-plasa-dridu-ialomita,siruta:100950,same,longer name
 h:sat-capitanu-plasa-vadenilor-braila,siruta:44275,absorbed,part
+h:sat-alexandria-comuna-draganesti-judet-balti,cuatm:7419001,same,other name
+h:sat-anenii-vechi-comuna-aneni-judet-tighina,cuatm:1001000,absorbed,part
+h:sat-aninoasa-comuna-pauleni-judet-cetatea-alba,katottg:UA51040150020036270,absorbed,part
+h:sat-arsa-bulgara-comuna-vozneseni-judet-tighina,katottg:UA51060050300095545,same,other name
+h:sat-badicu-vechi-comuna-badicu-judet-cahul,cuatm:1725002,same,other name
+h:sat-bahmutea-comuna-selemet-judet-tighina,cuatm:2923000,same,other name
+h:sat-bairamcea-comuna-moscovei-judet-cahul,cuatm:1735000,absorbed,part
+h:sat-basarabeanca-comuna-romanesti-judet-tighina,cuatm:1201000,absorbed,part
+h:sat-beresti-comuna-golaesti-judet-iasi,siruta:96012,absorbed,part
+h:sat-boroseni-comuna-plopi-judet-soroca,cuatm:3417101,same,name
+h:sat-broasca-comuna-tatarasti-judet-cahul,cuatm:1716000,same,other name
+h:sat-cantemir-nou-comuna-placinta-judet-tighina,katottg:UA51060050280080425,absorbed,part
+h:sat-chirutnea-comuna-chirutnea-judet-cahul,cuatm:8718000,same,other name
+h:sat-ciucureni-comuna-borceag-judet-cahul,cuatm:8711001,same,other name
+h:sat-cotul-sandagiului-comuna-scumpia-judet-balti,cuatm:9218001,same,other name
+h:sat-fantanele-comuna-placinta-judet-tighina,katottg:UA51060050250037067,same,other name
+h:sat-fundulea-statia-fundulea-comuna-fundulea-judet-ilfov,siruta:103041,absorbed,part
+h:sat-general-poetas-comuna-badiceni-judet-soroca,cuatm:7819001,same,other name
+h:sat-gheorghenii-noui-comuna-vozneseni-judet-tighina,katottg:UA51060050150064305,same,other name
+h:sat-gheorghenii-vechi-comuna-vozneseni-judet-tighina,katottg:UA51060050320055087,same,other name
+h:sat-gheorghieni-comuna-falesti-judet-balti,cuatm:4316000,same,other name
+h:sat-gigalboaia-comuna-moscovei-judet-cahul,cuatm:1732000,absorbed,part
+h:sat-gura-vailor-comuna-sturzeni-judet-tighina,katottg:UA51060050130097276,same,other name
+h:sat-hajdeu-de-jos-comuna-hajdeu-de-sus-judet-hotin,katottg:UA73040190110055916,absorbed,part
+h:sat-hancesti-niorcani-comuna-navarnet-judet-balti,cuatm:4319100,same,longer name
+h:sat-hanul-vechi-comuna-costesti-judet-lapusna,cuatm:5516000,same,other name
+h:sat-ioneasca-comuna-gura-galbena-judet-tighina,cuatm:2920000,same,other name
+h:sat-marineanca-comuna-dermendere-judet-ismail,katottg:UA51080090140080041,same,other name
+h:sat-moscovei-razesi-comuna-moscovei-judet-cahul,cuatm:1735000,absorbed,part
+h:sat-moscovei-vechi-comuna-moscovei-judet-cahul,cuatm:1735000,absorbed,part
+h:sat-nicolina-comuna-draganesti-judet-balti,cuatm:4532000,same,other name
+h:sat-oituz-comuna-aluatu-judet-cahul,cuatm:8723001,same,other name
+h:sat-poenari-spiridon-comuna-poenari-ulmi-judet-ilfov,rohgis:001996,absorbed,part
+h:sat-principele-carol-comuna-sararia-judet-cetatea-alba,katottg:UA51040030040018102,absorbed,part
+h:sat-principele-mihai-comuna-principele-mihai-judet-dambovita,rohgis:002487,same,other name
+h:sat-sever-bocu-comuna-ghiroda-judet-timis-torontal,siruta:155298,absorbed,part
+h:sat-steluta-comuna-manzar-judet-tighina,cuatm:2735001,same,other name
+h:sat-tomai-noua-comuna-vozneseni-judet-tighina,katottg:UA51060050070050582,absorbed,part
+h:sat-valea-panzareni-comuna-falesti-judet-balti,cuatm:4331001,same,other name
