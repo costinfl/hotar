@@ -35,21 +35,24 @@ By name, among the villages of today and the settlements of 1904, at a plausible
 
 | `match` | Villages | Meaning |
 |---|---|---|
-| name | 2131 | the same name |
-| spelling | 518 | a spelling of the time (Vârbicioara, Verbicioara) or an ending (Calafatu, Calafat) |
+| name | 2120 | the same name |
+| spelling | 523 | a spelling of the time (Vârbicioara, Verbicioara) or an ending (Calafatu, Calafat) |
 | part | 296 | a half or a repeated name: Murta de Jos and Murta de Sus are Murta |
-| nearest | 69 | two places of this name are near, this one is nearer |
+| nearest | 72 | two places of this name are near, this one is nearer |
 | dictionary | 24 | another name of the place, by one of the two dictionaries below (Căciulații Banului, Pașcani) |
 | without its kind | 21 | Cătunul Surlari, Surlari |
-| longer name | 35 | Galicea, Galicea Mare; or the census adds a word (Oltenii de Știubei, Olteni) |
+| longer name | 45 | Galicea, Galicea Mare; or the census adds a word (Oltenii de Știubei, Olteni) |
 | joined | 2 | later a part of the place, by a dictionary (Giurești, Coșereni) |
 | owner | 2 | the census adds the owner (Cațichea Mitropoliei, Cațichea) |
-| other name | 1 | another name that the other files give |
-| several | 46 | no `today`: which of several places is not clear |
-| far | 28 | no `today`: the only place of this name is too far away |
+| other name | 12 | another name that the other files give |
+| article | 13 | another name of the place, by an article of the Romanian Wikipedia (Slobozia lui Bagdat, Pântecani) |
+| article joined | 7 | later a part of the place, by such an article (Ciungul, Dăbuleni) |
+| divided | 30 | one village then, two or three today (Fierbinți) |
+| several | 20 | no `today`: which of several places is not clear |
+| far | 24 | no `today`: the only place of this name is too far away |
 | other state | 3 | no `today`: the only place of this name was in Moldavia or Dobrogea |
 | taken | 20 | no `today`: another village of the census is that place |
-| (empty) | 432 | no `today`: not found |
+| (empty) | 394 | no `today`: not found |
 
 The matches were checked against the counties of 1904: nearly all are in the same county or in one that is known to have taken over that
 part. A random sample of 40 was looked through and none looked wrong. **They have not been checked one by one.**
@@ -65,7 +68,19 @@ A village that the census divides by owner (Orăștii Clucerului, Orăștii Lăm
 and so does one that would put a place in two plăși. Two older matches were corrected: Butimanul of Dâmbovița is the settlement of that county in 1904, not the one in
 Ilfov, and Albești in plasa Râfovului is a gap, because Albeștii de Mur is another row.
 
-Hamlets named after another village (*Adunații ot X*, *Osebiții ot X*, *Sârbii ot X*: people from X, or gathered at it) are not matched to X.
+On 2027-01-02 the 529 villages without a match were looked up in the articles of the Romanian Wikipedia on the villages around each plasă, and
+68 got one. 126 of these articles speak of 1831, and many quote this census. Where they give the name and the plasă, they agree with the matches made here.
+
+- **Another name or a later part: 20.** *Bertești* stands in two counties: in Slam Râmnic it is Berteștii de Jos, in Ialomița Berteștii de Sus.
+  *Cătunu din Malu Spart*, which was taken as Malu Spart, is Suseni.
+- **Divided: 30.** The census has one *Fierbinți*; today there are Fierbinți-Târg, Fierbinții de Jos and Fierbinții de Sus. Until now such a village had
+  no place, because it could be any of them. Now each of them gets the plasă, and the note says that it was one village. That holds only if they lie near
+  the plasă (at most about 7 km from its nearest village) and no other row is one of them. The census does not say that the second village did not exist yet.
+  The same name on two or four rows of one plasă (*Crețulești*, *Talpa*) stands for all the villages of that name.
+- **By name: 19.** Less certain: *Săuca* is Seuca (4 km), *Vârfu* is Vârfuri (4.7 km), *Oiești* is Uiești (3.3 km).
+
+Hamlets named after another village (*Adunații ot X*, *Osebiții ot X*, *Sârbii ot X*: people from X, or gathered at it) are not matched to X, unless
+X itself is not in the census and lies within 4 km of the plasă (*Adunații ot Băligoși*, Băligoși).
 Most of the villages without a match are such hamlets, or estates' villages in Ilfov, Râmnicu Sărat and Brăila that moved, merged or
 changed their name. They are shown without a point on the map. To add one, fill in `today` in `builders/tables/catagrafie_1831.csv`; once
 this is published, its old id must also go into `builders/tables/moved.csv`.

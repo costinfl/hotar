@@ -69,3 +69,13 @@ test("the villages matched by hand: both Căciulații of Ilfov, a village with a
   assert.equal(to("absorbed", "h:sat-giuresti-plasa-dridu-ialomita"), "siruta:102259");
   assert.match(note("siruta:102259"), /Giurești, which later became a part of it/);
 });
+
+test("one village of 1831 that is three today gives its plasă to each; villages named by an article of the Romanian Wikipedia", () => {
+  const of = (id) => file.claims.filter((c) => c.child.includes(id)).map((c) => [c.parent, c.note]);
+  for (const id of ["siruta:102758", "siruta:102767", "siruta:102776"])
+    assert.deepEqual(of(id), [["h:plasa-gherghitei-de-jos-ilfov", "The census lists Fierbinți, one village where there are 3 today."]], id);
+  assert.deepEqual(of("siruta:42851").map((c) => c[0]), ["h:plasa-baltii-ramnicu-sarat"], "Berteștii de Jos");
+  assert.deepEqual(of("siruta:42860").map((c) => c[0]), ["h:plasa-orasului-ialomita"], "Berteștii de Sus");
+  assert.equal(of("siruta:43215")[0][1], "The census lists Slobozia lui Bagdat: another name of it, by the Romanian Wikipedia.");
+  assert.ok(file.claims.every((c) => c.child.every((id) => !id.includes("|"))));
+});

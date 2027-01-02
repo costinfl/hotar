@@ -10,7 +10,9 @@ from the scan (the method is in docs/sources-1831.md) into builders/tables/catag
 - match: how it was found: name; spelling (Vârbicioara, Verbicioara); nearest (two places of the name are near, this one is nearer);
   part (Murta de Jos and Murta de Sus are Murta); longer name; without its kind (Cătunul Surlari, Surlari); dictionary (a dictionary of
   1892–1902 says that it is another name of the place); joined (a dictionary says that it has become a part of the place); owner (the
-  census adds the owner: Cațichea Mitropoliei, Cațichea).
+  census adds the owner: Cațichea Mitropoliei, Cațichea); article (an article of the Romanian Wikipedia says that it is another name of
+  the place) and article joined (that it has become a part of it); divided (one village then, two or three now: their ids, with | between
+  them).
   Without `today`: several (which one is not clear), far (the only place of the name is too far away), taken (another row is that
   place), other state (the only place of the name was in Moldavia or Dobrogea), or empty: not found.
 
@@ -41,7 +43,7 @@ def known(out):
 def build(out):
     rows = list(csv.DictReader(open(ROOT / "builders/tables/catagrafie_1831.csv", encoding="utf-8")))
     names = known(out)
-    lost = [r["today"] for r in rows if r["today"] and r["today"] not in names]
+    lost = [p for r in rows for p in r["today"].split("|") if p and p not in names]
     if lost: raise SystemExit(f"catagrafie_1831.csv: not in the other files: {lost}")
     entities, up, here = {}, defaultdict(set), defaultdict(list)
     def unit(id_, level, kind, *called):
@@ -49,13 +51,19 @@ def build(out):
 
     unit("h:tara-romaneasca", "state", "principat", "Țara Românească")
     for r in rows:
-        if r["today"]: here[r["today"]].append(r["village"])
+        for p in filter(None, r["today"].split("|")): here[p].append(r["village"])
     for r in rows:
         where, called = COUNTIES.get(r["county"], (slug(r["county"]), [r["county"]]))
         county = unit(f"h:judet-{where}", "county", "județ", *called)
         district = unit(f"h:{slug(r['kind'])}-{slug(r['unit'])}-{where}", "district", r["kind"], r["unit"])
         up["h:tara-romaneasca", ""].add(county); up[county, ""].add(district)
         name, place, note = r["village"], r["today"], ""
+        if r["match"] == "divided":
+            for p in place.split("|"):
+                names_ = entities[unit(p, "village", "sat")]["names"]
+                if plain(name) not in names[p] and name not in [n["name"] for n in names_]: names_.append({"name": name, "lang": "ro"})
+                up[district, f"The census lists {name}, one village where there are {len(place.split('|'))} today."].add(p)
+            continue
         if not place:
             place = base = f"h:sat-{slug(name)}-{district[2:]}"; n = 1
             while place in entities: n += 1; place = f"{base}-{n}"
@@ -69,6 +77,8 @@ def build(out):
             elif len(here[place]) > 1: note = f"Part of it: the census lists {name} {len(here[place])} times."
             elif r["match"] in ("part", "longer name", "without its kind", "owner"): note = f"The census lists {name}."
             elif r["match"] == "dictionary": note = f"The census lists {name}: another name of it, by a dictionary of 1892–1902."
+            elif r["match"] == "article": note = f"The census lists {name}: another name of it, by the Romanian Wikipedia."
+            elif r["match"] == "article joined": note = f"The census lists {name}, which later became a part of it, by the Romanian Wikipedia."
             elif r["match"] == "joined": note = f"The census lists {name}, which later became a part of it, by a dictionary of 1892–1902."
             elif r["match"] == "nearest": note = "Matched by name; another place of this name is not much farther away."
         up[district, note].add(place)

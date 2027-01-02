@@ -57,7 +57,7 @@ must be transcribed.
 - [x] Settlements of 1904 without a place of today, with Ghinea's dictionary: 617 tied to one ([docs/sources-1904.md](docs/sources-1904.md))
 - [x] A second pass, by spelling, place and the lists of 1931–1956: 758 more
 - [x] A third pass, with the articles of the Romanian Wikipedia: 53 more
-- [ ] Next: the 518 settlements of 1904 that still have only a neighbour today: `builders/tables/links.csv`, `builders/tables/quarters.csv`
+- [ ] Later, with a new source: the 518 settlements of 1904 that still have only a neighbour today: `builders/tables/links.csv`, `builders/tables/quarters.csv`
 - [ ] One test case each for the other four areas
 
 Done when: all five test cases pass on built data.
@@ -91,7 +91,9 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] Bessarabia from 1818 to 1859: the counties after each change ([docs/sources-1812-1918.md](docs/sources-1812-1918.md))
 - [x] 1831, Wallachia: plasă and county from the census ([docs/sources-1831.md](docs/sources-1831.md))
 - [x] 273 of the 801 villages of 1831 that had no match: by hand, with two dictionaries of 1892–1902 ([docs/sources-1831.md](docs/sources-1831.md))
-- [ ] The other 529 (one older match was taken back): only with a new source, in `builders/tables/catagrafie_1831.csv`
+- [x] 68 of the other 529, with the articles of the Romanian Wikipedia and as villages that are two today
+- [ ] The other 461: only with a new source, in `builders/tables/catagrafie_1831.csv`
+- [ ] Next: the 354 places of 1931 without a match, in `builders/tables/communes_1931.csv`
 - [x] 1832, Moldavia: ținut and ocol from the fiscal census ([docs/sources-1832.md](docs/sources-1832.md))
 - [x] 69 of the 312 places of 1832 that had no match, and 8 of 1820: by hand, with the dictionary of 1898–1902 ([docs/sources-1832.md](docs/sources-1832.md))
 - [ ] The other 242: only with a new source, in `builders/tables/catagrafie_1832.csv`
