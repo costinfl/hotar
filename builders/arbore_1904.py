@@ -4,7 +4,7 @@ Zamfir C. Arbore, *Dicționarul geografic al Basarabiei*, Bucharest 1904, has an
 volosti Răzîna". The method is in docs/sources-1812-1918.md. builders/tables/arbore_1904.csv has one row for each settlement:
 
 - county: the județ (Russian uezd) as printed; volost: the volost, empty if the article names none or the județ is Izmail, which had communes;
-- kind: sat, colonie, cătun, tîrg, oraș, mănăstire; village: the head of the article, in today's letters; page: of the scan;
+- kind: sat, colonie, cătun, tîrg, oraș, suburbie, mănăstire; village: the head of the article, in today's letters; page: of the scan;
 - today: the same place in the other files; match: how it was found: name; spelling; part (Prajila-de-Jos is in Popovca); nearest; by hand.
   divided: one village then, two today (Brînzeni, later Brînzenii Vechi and Brînzenii Noi): both ids, with | between them.
   Without `today`: several (which one is not clear); merged (a quarter of a town today: joined_1904.csv says of which one, with the source);

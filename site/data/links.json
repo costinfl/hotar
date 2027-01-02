@@ -28822,7 +28822,9 @@
 ["h:sat-surie-uezd-bender","cuatm:2928000","by hand"],
 ["h:sat-teura-volost-chiscareni-balti","cuatm:7431000","divided into Tăura Veche and Tăura Nouă"],
 ["h:sat-tomesti-volost-bolotina-balti","cuatm:4810004","divided into Tomeștii Vechi and Tomeștii Noi"],
-["h:sat-sirbesti-mitoc-volost-pepeni-soroca","cuatm:4516003","by hand"]
+["h:sat-sirbesti-mitoc-volost-pepeni-soroca","cuatm:4516003","by hand"],
+["h:sat-cornesti-sobani-volost-bolduresti-chisinau","cuatm:6015001","by hand"],
+["h:sat-alexandrovca-uezd-acherman","katottg:UA51060090040099377","by hand"]
 ],
 "absorbed":[
 ["h:sat-6-martie-comuna-iana-raion-barlad","siruta:164357","merged into it"],

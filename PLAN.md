@@ -93,7 +93,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] 273 of the 801 villages of 1831 that had no match: by hand, with two dictionaries of 1892–1902 ([docs/sources-1831.md](docs/sources-1831.md))
 - [x] 68 of the other 529, with the articles of the Romanian Wikipedia and as villages that are two today
 - [ ] The other 461: only with a new source, in `builders/tables/catagrafie_1831.csv`
-- [ ] Next: about 60 villages of Bessarabia whose article in the dictionary of 1904 was missed by the first reading ([docs/sources-1812-1918.md](docs/sources-1812-1918.md))
+- [x] The villages of Bessarabia whose article in the dictionary of 1904 the first reading had missed: 79 more ([docs/sources-1812-1918.md](docs/sources-1812-1918.md))
 - [x] 1832, Moldavia: ținut and ocol from the fiscal census ([docs/sources-1832.md](docs/sources-1832.md))
 - [x] 69 of the 312 places of 1832 that had no match, and 8 of 1820: by hand, with the dictionary of 1898–1902 ([docs/sources-1832.md](docs/sources-1832.md))
 - [x] 1832, second reading: 46 of the other 242, and 18 of 1820 with them
@@ -124,7 +124,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [ ] The other 294 of 1931: only with a new source, in `builders/tables/communes_1931.csv` (215 more have no place of today: 61 deserted, 154 merged, mostly into another commune)
 - [x] The dictionary of Bessarabia of 1904, second reading: 127 of the 232 places still open ([docs/sources-1812-1918.md](docs/sources-1812-1918.md))
 - [x] The dictionary of Bessarabia of 1904, third reading: 33 of the other 107
-- [ ] The other 74 of 1904: only with a new source, in `builders/tables/arbore_1904.csv`
+- [ ] The other 76 of 1904: only with a new source, in `builders/tables/arbore_1904.csv`
 - [x] The villages of 1956 renamed in 1964 or merged in 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] 1956: Transylvania, Banat, Crișana and Maramureș with Suciu's dictionary ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] Communes, towns and counties of 20 December 1968 and 27 July 1981 ([docs/sources-1940-today.md](docs/sources-1940-today.md))
@@ -150,7 +150,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [ ] The other 10 of 1956: only with a new source, in `builders/tables/census_1956.csv`
 - [x] Villages known only from the map of 1904, whose new name is in the decree of 1964 or the law of 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] Villages known only from the map of 1904 that the law of 1968 merged under their own name: 662 name the village they joined
-- [ ] The 46 places of 1956 known only from the map of 1904 that no source here joins to a place of today (206 others are, 2026-12-28)
+- [ ] Next: the 46 places of 1956 known only from the map of 1904 that no source here joins to a place of today (206 others are, 2026-12-28)
 - [x] The years around 1956, only where an article on ro.wikipedia states them (own file, CC BY-SA)
 
 Order: 1968–today, 1950–1968, 1918–1950, 1864–1918, then earlier. Each period is released by county when it is complete.

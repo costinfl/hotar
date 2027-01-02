@@ -38,7 +38,7 @@ test("every settlement has one județ, at most one volost of the dictionary, and
 
 test("a settlement without a match has a name and no point", () => {
   const own = file.entities.filter((e) => /^h:sat-.*-(volost|uezd)-/.test(e.id));
-  assert.ok(own.length > 50 && own.length <= 79, String(own.length));
+  assert.ok(own.length > 50 && own.length <= 81, String(own.length));
   for (const e of own) assert.ok(e.names[0].name.length > 2 && !e.coord, e.id);
   assert.ok(index.periods.some((p) => p.area === "areaBessarabia" && p.day === DAY));
 });
@@ -71,4 +71,12 @@ test("the third reading: one village then and two today, a village in two județ
   assert.deepEqual(at(beresti), ["h:volost-ungheni-balti", "h:uezd-balti"]); assert.deepEqual(ids(unitsOn(all, "rohgis:007223", DAY), "state"), ["h:regatul-romaniei"]);
   assert.ok(links.joined.some(([old, today]) => old === beresti && today === "cuatm:9201000"));
   assert.equal(unitsOn(all, "h:sat-radoe-uezd-acherman", DAY).county, undefined);
+});
+
+test("the articles that the first reading missed: seats of volosts, and villages of one name on one page", () => {
+  const at = (id) => { const u = unitsOn(all, id, DAY); return [ids(u, "district")[0], ids(u, "county")[0]]; };
+  for (const [id, volost, uezd] of [["cuatm:6438000", "susleni", "orheiu"], ["katottg:UA73040090080028450", "stalinesti", "hotin"], ["cuatm:3414000", "climauti", "soroca"], ["cuatm:8531000", "volontirovca", "acherman"],
+    ["cuatm:3411000", "copaceanca", "balti"], ["cuatm:8511000", "ivanovca-ruseasca", "acherman"], ["katottg:UA51040230150013333", "ivanovca-ruseasca", "acherman"], ["cuatm:3611000", "nadusita", "soroca"], ["cuatm:6015001", "bolduresti", "chisinau"]])
+    assert.deepEqual(at(id), [`h:volost-${volost}-${uezd}`, `h:uezd-${uezd}`], id);
+  for (const id of ["cuatm:1734000", "cuatm:1722000", "cuatm:5330000", "cuatm:1721000", "cuatm:9603000"]) assert.deepEqual(ids(unitsOn(all, id, DAY), "county"), ["h:uezd-izmail"], id);
 });
