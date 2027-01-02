@@ -80,7 +80,7 @@ def main():
     varga.build_1910(out)
     varga.build_1850(out)
     varga.build_1880(out)
-    same = link.build(out, settlements, items | old_kingdom, from_dictionary + linked_1956 + linked_1966 + linked_1931 + linked_1941 + law_1968.build(out, items, settlements), joined + joined_1941 + joined_1956)
+    same = link.build(out, settlements, items | old_kingdom, from_dictionary + linked_1956 + linked_1966 + linked_1931 + linked_1941 + law_1968.build(out, items, settlements), joined + joined_1941 + joined_1956 + arbore_1904.joined())
     rowiki_1950.build(out, items)
     rowiki_regions.build(out)
     wikidata.build(out, items, {q for q, it in items.items() if it["level"] == "village"})

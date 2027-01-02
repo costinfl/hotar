@@ -49,7 +49,7 @@ test("in 1817 every place has one ținut, but for two whose halves the border di
 });
 
 test("a place without a match has a name and no point; farms, stations and monasteries are left out", () => {
-  const matched = new Set(rows.map((r) => r.at(-2))), own = census.entities.filter((e) => e.level === "village" && !matched.has(e.id));
+  const matched = new Set(rows.flatMap((r) => r.at(-2).split("|"))), own = census.entities.filter((e) => e.level === "village" && !matched.has(e.id));
   assert.ok(own.length > 0 && own.length <= 39, String(own.length));
   for (const e of own) assert.ok(/^h:sat-[a-z0-9-]+-tinut-[a-z]+$/.test(e.id) && e.names[0].name.length > 2 && !e.coord, e.id);
   assert.ok(rows.filter((r) => r.at(-1) === "left out").every((r) => !r.at(-2) && !["т", "с", "б"].includes(r[3])));

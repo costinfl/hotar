@@ -235,7 +235,8 @@ cuatm:7813000,Căinarii Vechi,Soroca,Iași,map
 cuatm:4522000,Frumușica,Soroca,Iași,map
 cuatm:4544000,Trifănești,Soroca,Iași,map
 cuatm:4540000,Sevirova,Soroca,Iași,map
-h:sat-brinzeni-volost-cazanesti-orheiu,Brînzeni*,Soroca,,
+cuatm:8912001,Brînzenii Vechi,Soroca,,
+cuatm:8912000,Brînzenii Noi,Soroca,,
 cuatm:8929000,Pistruieni,Soroca,,
 cuatm:7428002,Răzălăi,Soroca,Iași,map
 cuatm:7411000,Bălășești,Soroca,Iași,map
@@ -289,7 +290,8 @@ cuatm:7832000,Stoicani,Soroca,Iași,map
 cuatm:7832001,Soloneț,Soroca,Iași,map
 cuatm:4515000,Ciripcău,Soroca,Iași,map
 cuatm:7817000,Dubna,Soroca,Iași,map
-h:sat-raduleni-volost-floresti-soroca,Răduleni*,Soroca,Iași,map
+cuatm:4537000,Rădulenii Vechi,Soroca,Iași,map
+cuatm:4510003,Rădulenii Noi,Soroca,Iași,map
 cuatm:7838000,Vădeni,Soroca,Iași,map
 cuatm:7824000,Parcani,Soroca,Iași,map
 cuatm:7827000,Redi-Cereșnovăț,Soroca,Iași,map
@@ -365,7 +367,8 @@ cuatm:7125000,Pîrjota,Iași,Iași,1859
 cuatm:7113003,Reteni-Vasileuți,Iași,Iași,1859
 cuatm:4810000,Balatina,Iași,Iași,1859
 h:sat-munteni-volost-bolotina-balti,Munteni*,Iași,Iași,1859
-h:sat-tomesti-volost-bolotina-balti,Tomești*,Iași,Iași,map
+cuatm:4810004,Tomeștii Vechi,Iași,Iași,map
+cuatm:4810003,Tomeștii Noi,Iași,Iași,map
 cuatm:4815001,Bisericani,Iași,Iași,1859
 cuatm:4815000,Cuhnești,Iași,Iași,1859
 cuatm:4813000,Ciuciulea,Iași,Iași,1859
@@ -375,7 +378,7 @@ cuatm:4314100,Chetriș,Iași,Iași,1859
 cuatm:4826000,Ustia,Iași,Iași,1859
 cuatm:4328000,Năvîrneț,Iași,Iași,1859
 cuatm:4313000,Călinești,Iași,Iași,1859
-h:sat-gancesti-volost-bolotina-balti,Găncești*,Iași,Iași,1859
+cuatm:4319100,Hîncești,Iași,Iași,1859
 cuatm:4334002,Drujineni,Iași,Iași,1859
 cuatm:4334000,Pruteni,Iași,Iași,1859
 cuatm:7130000,Recea,Iași,Iași,map
@@ -392,7 +395,8 @@ cuatm:4310000,Albinețul Vechi,Iași,Iași,1859
 cuatm:4301000,Fălești,Iași,Iași,1859
 cuatm:4312000,Catranîc,Iași,Iași,1859
 cuatm:4318000,Glinjeni,Iași,Iași,1859
-h:sat-izereni-volost-chiscareni-balti,Izereni*,Iași,Iași,1859
+cuatm:7426000,Iezărenii Vechi,Iași,Iași,1859
+cuatm:7426001,Iezărenii Noi,Iași,Iași,1859
 cuatm:7416000,Ciuciuieni,Iași,Iași,1859
 cuatm:7414000,Bursuceni,Iași,Iași,1859
 cuatm:7418000,Coșcodeni,Iași,Iași,1859
@@ -536,7 +540,8 @@ cuatm:8931000,Sărățenii-Vechi,Orheiu,Orheiu,map
 cuatm:8927000,Nucăreni,Orheiu,,
 cuatm:8935000,Țînțăreni,Orheiu,,
 cuatm:8926000,Negureni,Orheiu,,
-h:sat-chitcani-volost-cazanesti-orheiu,Chițcani*,Orheiu,,
+cuatm:8916000,Chițcanii Vechi,Orheiu,,
+cuatm:8916001,Chițcanii Noi,Orheiu,,
 cuatm:8914000,Căzănești,Orheiu,,
 cuatm:8914001,Vadul-Leca,Orheiu,,
 cuatm:7428000,Pepeni,Orheiu,Iași,map
@@ -738,7 +743,8 @@ cuatm:8925000,Mîndrești,Orheiu,Iași,1859
 cuatm:8916100,Ciulucani,Orheiu,Iași,1859
 cuatm:8921000,Ghiliceni,Orheiu,Iași,1859
 cuatm:8938000,Zgărdești,Orheiu,Iași,1859
-h:sat-cucioia-volost-chiscareni-balti,Cucioia*,Orheiu,Iași,1859
+cuatm:8921001,Cucioaia,Orheiu,Iași,1859
+cuatm:8921002,Cucioaia Nouă,Orheiu,Iași,1859
 cuatm:8901001,Mihălașa,Orheiu,,
 cuatm:8923000,Inești,Orheiu,,
 cuatm:8901000,Telenești,Orheiu,,

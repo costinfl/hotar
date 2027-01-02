@@ -128,7 +128,7 @@ test("a suburb that joined a town keeps its own place, and the note names the to
   const note = (village) => file.claims.find((c) => c.child.some((id) => id.startsWith(`h:sat-${village}-comuna-`)) && /^Later joined/.test(c.note ?? ""))?.note;
   assert.equal(note("gusterita"), "Later joined to Sibiu (Suciu I, p. 276).");
   assert.equal(note("burdujeni"), "Later joined to Suceava (Romanian Wikipedia, Suceava).");
-  assert.equal(file.claims.filter((c) => /^Later joined/.test(c.note ?? "")).length, 143);
+  assert.equal(file.claims.filter((c) => /^Later joined/.test(c.note ?? "")).length, 144);
   assert.equal(note("comolau"), "Later joined to Reci (Law 2/1968).");
 });
 

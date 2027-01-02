@@ -2696,7 +2696,7 @@ h:sat-larga-tinut-codru,cuatm:2125000,same,by hand
 h:sat-macresti-tinut-codru,cuatm:2117000,absorbed,part
 h:sat-liteni-tinut-codru,cuatm:1032000,same,by hand
 h:sat-acbuta-tinut-greceni,h:sat-acbota-vechie-uezd-izmail,same,by hand
-h:sat-cucur-mise-tinut-greceni,h:sat-ciucur-miseni-uezd-izmail,same,by hand
+h:sat-cucur-mise-tinut-greceni,cuatm:8711001,same,by hand
 h:sat-tatar-baurci-tinut-greceni,h:sat-tatar-baurci-uezd-izmail,same,name
 h:sat-odaia-delariului-uezd-chisinau,cuatm:5337000,same,other name in the dictionary of 1904
 h:sat-buzueni-uezd-chisinau,cuatm:5313000,same,by hand
@@ -2710,7 +2710,7 @@ h:sat-beltcaia-slobodzeia-uezd-iasi,h:sat-slobozia-balti-comuna-slobozia-balti-j
 h:sat-cislodelnita-macaresna-uezd-iasi,cuatm:8917000,same,by hand
 h:sat-fontina-nou-uezd-iasi,cuatm:4123000,same,other name in the dictionary of 1904
 h:sat-celacovca-uezd-iasi,cuatm:4315001,same,by hand
-h:sat-beresti-uezd-iasi,h:sat-beresti-volost-ungheni-balti,same,name
+h:sat-beresti-uezd-iasi,h:sat-beresti-comuna-ungheni-judet-balti,same,name
 h:sat-uifalau-kozseg-uifalau-also-feher,siruta:6556,absorbed,part of it
 h:sat-brusturescu-kozseg-brusturescu-arad,siruta:11049,absorbed,part of it
 h:sat-bodiu-kozseg-bodiu-bihar,siruta:30265,absorbed,part of it
@@ -2880,3 +2880,31 @@ h:sat-nitale-ocol-codrul-iasi-moldova,siruta:95122,absorbed,part
 h:sat-cotul-tutorei-ocol-branistea-iasi-moldova,siruta:99931,absorbed,part
 h:sat-vizantie-ocol-susita-putna-moldova,siruta:178581,same,divided into Vizantea Mănăstirească and Vizantea Răzășească
 h:sat-bivolul-ocol-prutul-dorohoi-moldova,siruta:39667,same,divided into Viișoara and Viișoara Mică
+h:sat-beresti-volost-ungheni-balti,h:sat-beresti-comuna-ungheni-judet-balti,same,name
+h:sat-blagodati-uezd-bender,katottg:UA51060050020084966,same,spelling
+h:sat-bolgaria-noua-volost-cubei-acherman,katottg:UA51060030040034042,same,by hand
+h:sat-brinzeni-volost-cazanesti-orheiu,cuatm:8912001,same,divided into Brînzenii Vechi and Brînzenii Noi
+h:sat-casovca-uezd-soroca,cuatm:4512000,same,by hand
+h:sat-cazanciuc-uezd-izmail,cuatm:5713000,same,spelling
+h:sat-chitcani-volost-cazanesti-orheiu,cuatm:8916000,same,divided into Chițcanii Vechi and Chițcanii Noi
+h:sat-ciucur-miseni-uezd-izmail,cuatm:8711001,same,by hand
+h:sat-cucioia-volost-chiscareni-balti,cuatm:8921001,same,divided into Cucioaia and Cucioaia Nouă
+h:sat-eleneuca-volost-falesti-balti,cuatm:4321000,same,by hand
+h:sat-gancesti-volost-bolotina-balti,cuatm:4319100,same,by hand
+h:sat-greceni-noi-uezd-izmail,cuatm:1726000,same,by hand
+h:sat-hiltoasa-uezd-izmail,cuatm:2135001,same,by hand
+h:sat-hrinouti-volost-climauti-soroca,cuatm:6217000,absorbed,part
+h:sat-huzumanesti-volost-falesti-balti,cuatm:4821000,absorbed,part
+h:sat-ivanca-volost-gura-galbena-bender,cuatm:2920000,same,by hand
+h:sat-izereni-volost-chiscareni-balti,cuatm:7426000,same,divided into Iezărenii Vechi and Iezărenii Noi
+h:sat-nicolaevca-blagodati-volost-ciocilteni-orheiu,cuatm:6428000,same,by hand
+h:sat-orliceni-volost-dancauti-hotin,katottg:UA73040190050053445,same,by hand
+h:sat-pistureni-volost-cazanesti-orheiu,cuatm:8929000,same,spelling
+h:sat-raduleni-volost-floresti-soroca,cuatm:4537000,same,divided into Rădulenii Vechi and Rădulenii Noi
+h:sat-solonetul-rosietici-volost-floresti-soroca,cuatm:4538000,same,by hand
+h:sat-surie-uezd-bender,cuatm:2928000,same,by hand
+h:sat-teura-volost-chiscareni-balti,cuatm:7431000,same,divided into Tăura Veche and Tăura Nouă
+h:sat-timiliuti-de-jos-volost-pirjolteni-chisinau,cuatm:2531000,absorbed,part
+h:sat-tomesti-volost-bolotina-balti,cuatm:4810004,same,divided into Tomeștii Vechi and Tomeștii Noi
+h:sat-bobuci-volost-mireni-chisinau,cuatm:0142000,absorbed,part
+h:sat-sirbesti-mitoc-volost-pepeni-soroca,cuatm:4516003,same,by hand

@@ -7,7 +7,7 @@ builders/tables/census_1817.csv has one row for each name, in the order of the b
 - tinut, ocol: ocol is empty for the towns that the book lists apart; no: the number in the ocol;
 - kind: т town, с village, б village of Bulgarians (listed apart in the ocol of Bugeac), х farm, л people, estate or part of a village, м monastery, п post station;
 - name, other: as printed, in today's Russian letters; other: the name in brackets;
-- today: the same place in the other files; match: name; spelling; by hand; left out (no settlement today); or empty: not found.
+- today: the same place in the other files; match: name; spelling; by hand; divided (as in places_1859.py); left out (no settlement today); or empty: not found.
 
 The dates of the sources are Julian; here they are Gregorian (12 days later)."""
 import csv, json
@@ -39,7 +39,7 @@ def build(out):
     earlier = json.loads((out / "spiski/1859.json").read_text(encoding="utf-8"))["entities"]
     for e in earlier:
         if e["level"] == "village": names[e["id"]] |= {plain(n["name"]).replace("-", " ") for n in e["names"]}
-    lost = [r["today"] for r in rows if r["today"] and r["today"] not in names]
+    lost = [p for r in rows for p in filter(None, r["today"].split("|")) if p not in names]
     if lost: raise SystemExit(f"census_1817.csv: not in the other files: {lost}")
     entities, up, here, home = {}, defaultdict(set), defaultdict(list), {}
     def unit(id_, level, kind, *name):
@@ -49,7 +49,7 @@ def build(out):
     province = {"id": PROVINCE, "level": "region", "type": "oblast", "names": [{"name": "regiunea Basarabia", "lang": "ro"}, {"name": "Бессарабская область", "lang": "ru"}]}
     entities[PROVINCE] = province; up["h:imperiul-rus", ""].add(PROVINCE)
     for r in rows:
-        if r["today"]: here[r["today"]].append(r)
+        for p in filter(None, r["today"].split("|")): here[p].append(r)
     for r in rows:
         if r["match"] == "left out": continue
         county = parent = tinut(r["tinut"])
@@ -57,6 +57,11 @@ def build(out):
         if r["ocol"]:
             parent = unit(f"h:ocol-{slug(r['ocol'])}-{slug(r['tinut'])}", "district", "ocol", (r["ocol"], "ro")); up[county, ""].add(parent)
         place, note = r["today"], ""
+        if r["match"] == "divided":
+            for p in place.split("|"):
+                if plain(r["name"]).replace("-", " ") not in names[p]: entities.setdefault(p, {"id": p, "level": "village", "type": "sat", "names": []})["names"].append({"name": r["name"], "lang": "ru"})
+                up[parent, f"The census has {r['name']}, one village; later there were two."].add(p); home[p] = (r["tinut"], r["ocol"])
+            continue
         if not place:
             base = place = f"h:sat-{slug(''.join(LATIN.get(c, c) for c in r['name'].lower()))}-{county[2:]}"; n = 1
             while place in entities: n += 1; place = f"{base}-{n}"

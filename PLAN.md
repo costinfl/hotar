@@ -93,7 +93,7 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] 273 of the 801 villages of 1831 that had no match: by hand, with two dictionaries of 1892–1902 ([docs/sources-1831.md](docs/sources-1831.md))
 - [x] 68 of the other 529, with the articles of the Romanian Wikipedia and as villages that are two today
 - [ ] The other 461: only with a new source, in `builders/tables/catagrafie_1831.csv`
-- [ ] Next: the 107 villages of Bessarabia in the dictionary of 1904 without a match, in `builders/tables/arbore_1904.csv`
+- [ ] Next: about 60 villages of Bessarabia whose article in the dictionary of 1904 was missed by the first reading ([docs/sources-1812-1918.md](docs/sources-1812-1918.md))
 - [x] 1832, Moldavia: ținut and ocol from the fiscal census ([docs/sources-1832.md](docs/sources-1832.md))
 - [x] 69 of the 312 places of 1832 that had no match, and 8 of 1820: by hand, with the dictionary of 1898–1902 ([docs/sources-1832.md](docs/sources-1832.md))
 - [x] 1832, second reading: 46 of the other 242, and 18 of 1820 with them
@@ -121,9 +121,10 @@ Transcribed from published lists (laws, censuses, indexes of communes), one coun
 - [x] Large cities: Bucharest's municipality, towns shown as towns, their names on the map, old suburbs linked to their town
 - [x] 1931, third reading: 48 of the 402 places still open ([docs/sources-1930.md](docs/sources-1930.md))
 - [x] 1931, fourth reading, with the Romanian Wikipedia's lists of the plăși: 60 of the other 354
-- [ ] The other 294 of 1931: only with a new source, in `builders/tables/communes_1931.csv` (214 more have no place of today: 61 deserted, 153 merged, mostly into another commune)
+- [ ] The other 294 of 1931: only with a new source, in `builders/tables/communes_1931.csv` (215 more have no place of today: 61 deserted, 154 merged, mostly into another commune)
 - [x] The dictionary of Bessarabia of 1904, second reading: 127 of the 232 places still open ([docs/sources-1812-1918.md](docs/sources-1812-1918.md))
-- [ ] The other 107 of 1904 (Berești and Petricani were added on 2027-01-01): only with a new source, in `builders/tables/arbore_1904.csv`
+- [x] The dictionary of Bessarabia of 1904, third reading: 33 of the other 107
+- [ ] The other 74 of 1904: only with a new source, in `builders/tables/arbore_1904.csv`
 - [x] The villages of 1956 renamed in 1964 or merged in 1968 ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] 1956: Transylvania, Banat, Crișana and Maramureș with Suciu's dictionary ([docs/sources-1950-1968.md](docs/sources-1950-1968.md))
 - [x] Communes, towns and counties of 20 December 1968 and 27 July 1981 ([docs/sources-1940-today.md](docs/sources-1940-today.md))

@@ -6,7 +6,8 @@ uezd and police section (участок). The method is in docs/sources-1812-191
 - uezd: Iași is the one with its seat in Bălți, called Bălți later; section: the number of the police section, empty for the seven towns;
 - no: the number in the list; kind: as printed (г town, посад, м market town, с, сл, д villages, кол colony, х farm, ст station, мон monastery ...);
 - name, other: the name and the names in brackets, in today's Russian letters, with the corrections that the book has at its end;
-- today: the same place in the other files; match: name; spelling; other name; part (with others one place today); by hand.
+- today: the same place in the other files; match: name; spelling; other name; part (with others one place today); by hand;
+  divided (one village then, two today: both ids, with | between them).
   Without `today`: left out (a station, farm, monastery, estate that is no settlement today), or empty: not found.
 
 The year is given, not the day, so the claims hold for 1859 and say nothing about the years around it."""
@@ -38,7 +39,7 @@ def known(out):
 
 def build(out):
     rows, names = list(csv.DictReader(open(ROOT / "builders/tables/places_1859.csv", encoding="utf-8"))), known(out)
-    lost = [r["today"] for r in rows if r["today"] and r["today"] not in names]
+    lost = [p for r in rows for p in filter(None, r["today"].split("|")) if p not in names]
     if lost: raise SystemExit(f"places_1859.csv: not in the other files: {lost}")
     entities, up, here = {}, defaultdict(set), defaultdict(list)
     def unit(id_, level, kind, *name):
@@ -46,7 +47,7 @@ def build(out):
 
     unit(PROVINCE, "region", "oblast", ("regiunea Basarabia", "ro"), ("Бессарабская область", "ru")); up["h:imperiul-rus", ""].add(PROVINCE)
     for r in rows:
-        if r["today"]: here[r["today"]].append(r)
+        for p in filter(None, r["today"].split("|")): here[p].append(r)
     for r in rows:
         if r["match"] == "left out": continue
         county = unit(f"h:uezd-{slug(r['uezd'])}", "county", "uezd", (r["uezd"], "ro"), (f"{UEZD[r['uezd']]} уезд", "ru"))
@@ -56,6 +57,11 @@ def build(out):
             parent = unit(f"h:uciastoc-{r['section']}-{slug(r['uezd'])}", "district", "uciastoc", (f"{r['uezd']} {r['section']}", "ro"), (f"{r['section']}-й участок, {UEZD[r['uezd']]} уезд", "ru"))
             up[county, ""].add(parent)
         place, note = r["today"], ""
+        if r["match"] == "divided":
+            for p in place.split("|"):
+                if plain(r["name"]).replace("-", " ") not in names[p]: entities.setdefault(p, {"id": p, "level": "village", "type": "sat", "names": []})["names"].append({"name": r["name"], "lang": "ru"})
+                up[parent, f"The list has {r['name']}, one village; later there were two."].add(p)
+            continue
         if not place:
             base = place = f"h:sat-{slug(''.join(LATIN.get(c, c) for c in r['name'].lower()))}-{county[2:]}"; n = 1
             while place in entities: n += 1; place = f"{base}-{n}"

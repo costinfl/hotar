@@ -413,7 +413,7 @@ Bender,3,411,м,Гура-Галбина,,cuatm:2917000,name
 Bender,3,412,д,Ивановка,Колония,h:sat-colonia-volost-gura-galbena-bender,other name
 Bender,3,413,с,Молешты,,cuatm:5521000,name
 Bender,3,414,ур,Андреевка,,,left out
-Bender,3,415,ур,Бурзовка,Благодать; Фагадеу,h:sat-blagodati-uezd-bender,other name
+Bender,3,415,ур,Бурзовка,Благодать; Фагадеу,katottg:UA51060050020084966,other name
 Bender,3,416,с,Градешты,,cuatm:2916000,name
 Bender,3,417,с,Сагайдак,,cuatm:2925000,name
 Bender,3,418,д,Михайловка,Бахмут,cuatm:2923000,name
@@ -484,13 +484,13 @@ Orheiu,1,482,с,Корнова,,cuatm:9221000,name
 Orheiu,1,483,с,Красношены,,cuatm:8920000,name
 Orheiu,1,484,с,Михалаши,,cuatm:8901001,name
 Orheiu,1,485,с,Банешты,,cuatm:8910000,name
-Orheiu,1,486,с,Брынзены,,h:sat-brinzeni-volost-cazanesti-orheiu,name
+Orheiu,1,486,с,Брынзены,,cuatm:8912001|cuatm:8912000,divided
 Orheiu,1,487,с,Вадулека,,cuatm:8914001,name
 Orheiu,1,488,с,Вережаны,,cuatm:8937000,name
 Orheiu,1,489,д,Гаузены,,cuatm:8318000,name
 Orheiu,1,490,с,Инешты,,cuatm:8923000,name
 Orheiu,1,491,с,Казанешты,,cuatm:8914000,name
-Orheiu,1,492,с,Кицканы,Тицканы,h:sat-chitcani-volost-cazanesti-orheiu,name
+Orheiu,1,492,с,Кицканы,Тицканы,cuatm:8916000|cuatm:8916001,divided
 Orheiu,1,493,с,Негурены,,cuatm:8926000,name
 Orheiu,1,494,с,Ордашеи,,cuatm:8928000,name
 Orheiu,1,495,с,Тершицеи,,cuatm:8934000,name
@@ -585,7 +585,7 @@ Orheiu,3,583,с,Скорцены,,cuatm:8932000,name
 Orheiu,3,584,с,Киштельница,,cuatm:8915000,name
 Orheiu,3,585,с,Какарезены,,cuatm:6419000,name
 Orheiu,3,586,д,Окницы,Бравичены-веки,cuatm:6419001,name
-Orheiu,3,587,кол,Николаева Благодать,Николаевка,h:sat-nicolaevca-blagodati-volost-ciocilteni-orheiu,name
+Orheiu,3,587,кол,Николаева Благодать,Николаевка,cuatm:6428000,name
 Orheiu,3,588,д,Бологан,,cuatm:6412000,name
 Orheiu,3,589,с,Домна,,,
 Orheiu,3,590,сл,Рышка,,h:sat-risca-volost-susleni-orheiu,name
@@ -804,8 +804,8 @@ Soroca,3,802,сл,Кремина,Слободзея Стойкан; Извори
 Soroca,3,803,с,Парканы,,cuatm:7824000,name
 Soroca,3,804,с,Дубна,Припичены,cuatm:7817000,name
 Soroca,3,805,с,Стойканы,,cuatm:7832000,name
-Soroca,3,806,с,Радулены,,h:sat-raduleni-volost-floresti-soroca,name
-Soroca,3,807,д,Касовка,,h:sat-casovca-uezd-soroca,name
+Soroca,3,806,с,Радулены,,cuatm:4537000|cuatm:4510003,divided
+Soroca,3,807,д,Касовка,,cuatm:4512000,name
 Soroca,3,808,с,Чутулешты,,cuatm:4516000,name
 Soroca,3,809,с,Трефоуцы,,cuatm:7836000,spelling
 Soroca,3,810,с,Васильков,,cuatm:7837000,name
@@ -1114,7 +1114,7 @@ Iași,1,1112,д,Правила-де-жос,,cuatm:4327004,part
 Iași,1,1113,д,Биличены,,cuatm:7413000,name
 Iași,1,1114,д,Козешты,,cuatm:7424001,name
 Iași,1,1115,д,Чугуены,,cuatm:7416000,spelling
-Iași,1,1116,д,Езерены,,h:sat-izereni-volost-chiscareni-balti,name
+Iași,1,1116,д,Езерены,,cuatm:7426000|cuatm:7426001,divided
 Iași,1,1117,д,Кишкарены,,cuatm:7415000,name
 Iași,1,1118,д,Глиношены,,cuatm:4318000,by hand
 Iași,1,1119,д,Чулуканы,,cuatm:8916100,name
@@ -1122,7 +1122,7 @@ Iași,1,1120,д,Мындрешты,,cuatm:8925000,name
 Iași,1,1121,д,Кишлодельница Макаресна,,cuatm:8917000,by hand
 Iași,1,1122,д,Згардешты,,cuatm:8938000,name
 Iași,1,1123,д,Гиличены,,cuatm:8921000,name
-Iași,1,1124,д,Кучой,,h:sat-cucioia-volost-chiscareni-balti,name
+Iași,1,1124,д,Кучой,,cuatm:8921001|cuatm:8921002,divided
 Iași,1,1125,д,Нападены,,cuatm:9229000,name
 Iași,1,1126,д,Думбровица,,cuatm:7423000,spelling
 Iași,1,1127,д,Фламынзены,,cuatm:7418002,name
@@ -1194,7 +1194,7 @@ Iași,3,1192,с,Бисериканы,Сиргиены-лунки,cuatm:4815001,n
 Iași,3,1193,с,Кухнешты,Жулешты; Слободка; Бисериканы,cuatm:4815000,by hand
 Iași,3,1194,с,Кетриш,Загорены,cuatm:4314100,name
 Iași,3,1195,с,Калинешты,,cuatm:4313000,name
-Iași,3,1196,с,Гончешты,Ниорканы,h:sat-gancesti-volost-bolotina-balti,spelling
+Iași,3,1196,с,Гончешты,Ниорканы,cuatm:4319100,spelling
 Iași,3,1197,с,Дружунены,Курлучены,cuatm:4334002,name
 Iași,3,1198,д,Кузьмены,,cuatm:4334001,name
 Iași,3,1199,м,Фалешты,Пынзерены-нижние,cuatm:4301000,name
@@ -1285,7 +1285,7 @@ Iași,4,1283,с,Резина-Веки,,cuatm:9227002,name
 Iași,4,1284,д,Манойлешты,Валя-Рошка,cuatm:9227000,name
 Iași,4,1285,д,Вульпешты,,cuatm:9227003,name
 Iași,4,1286,д,Валя-Маре,,cuatm:9239000,name
-Iași,4,1287,с,Берешты,,h:sat-beresti-volost-ungheni-balti,name
+Iași,4,1287,с,Берешты,,h:sat-beresti-comuna-ungheni-judet-balti,name
 Iași,4,1288,д,Морены,,cuatm:9239003,name
 Iași,4,1289,д,Дануцены,,cuatm:9201000,name
 Iași,4,1290,д,Унгены,,cuatm:9201000,name

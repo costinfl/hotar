@@ -916,39 +916,44 @@ cuatm:9630000,Joltai,Cahul,Bender,yes
 cuatm:9632000,Tomai,Cahul,Bender,yes
 h:sat-alexandreni-comuna-coiuceni-judet-balti,Alexandreni,Iași,Iași,yes
 katottg:UA51060050300095545,Arsa*,Bender,Bender,possible
-h:sat-beresti-volost-ungheni-balti,Berești*,Iași,Iași,possible
+h:sat-beresti-comuna-ungheni-judet-balti,Berești*,Iași,Iași,possible
 cuatm:3417101,Boroseni,Soroca,Soroca,yes
 h:sat-brieni-comuna-brieni-judet-cetatea-alba,Brieni,Acherman,Acherman,yes
-h:sat-brinzeni-volost-cazanesti-orheiu,Brînzeni*,Orheiu,Orheiu,yes
+cuatm:8912001,Brînzenii Vechi,Orheiu,Orheiu,yes
+cuatm:8912000,Brînzenii Noi,Orheiu,Orheiu,yes
 h:sat-bujareuca-volost-ocolina-soroca,Bujăreuca*,Soroca,Soroca,yes
 h:sat-cartusa-comuna-durlesti-judet-lapusna,Cărtîșa*,Chișinău,Chișinău,possible
-h:sat-casovca-uezd-soroca,Casovca*,Soroca,Soroca,possible
-h:sat-chitcani-volost-cazanesti-orheiu,Chițcani*,Orheiu,Orheiu,yes
+cuatm:4512000,Cașunca,Soroca,Soroca,possible
+cuatm:8916000,Chițcanii Vechi,Orheiu,Orheiu,yes
+cuatm:8916001,Chițcanii Noi,Orheiu,Orheiu,yes
 h:sat-cirpita-volost-glodeni-balti,Cîrpița*,Iași,Iași,yes
 h:sat-cotelnici-volost-hirtop-orheiu,Cotelnici*,Orheiu,Orheiu,possible
-h:sat-cucioia-volost-chiscareni-balti,Cucioia*,Iași,Iași,yes
+cuatm:8921001,Cucioaia,Iași,Iași,yes
+cuatm:8921002,Cucioaia Nouă,Iași,Iași,yes
 h:sat-cucueti-volost-floresti-soroca,Cucueți*,Soroca,Soroca,yes
 h:sat-dementauca-volost-nadusita-soroca,Dementăuca*,Soroca,Soroca,possible
 h:sat-floceni-volost-cornesti-balti,Floceni*,Iași,Iași,possible
 h:sat-fratesti-comuna-pepeni-judet-balti,Frătești,Soroca,Soroca,yes
-h:sat-gancesti-volost-bolotina-balti,Găncești*,Iași,Iași,yes
+cuatm:4319100,Hîncești,Iași,Iași,yes
 h:sat-gavrilovca-comuna-curleni-judet-orhei,Gavrilovca,Orheiu,Orheiu,possible
 h:sat-glinoia-volost-briceni-hotin,Glinoia*,Hotin,Hotin,possible
 h:sat-grumesti-comuna-balamutca-judet-hotin,Grumești,Hotin,Hotin,possible
 h:sat-grumezeni-comuna-bilavati-judet-hotin,Grumezeni,Hotin,Hotin,possible
 h:sat-hasnaseni-mici-uezd-balti,Hăsnășeni-Mici*,Iași,Iași,yes
 h:sat-heredeuca-comuna-badragii-vechi-judet-hotin,Heredeuca*,Hotin,Hotin,possible
-h:sat-izereni-volost-chiscareni-balti,Izereni*,Iași,Iași,yes
+cuatm:7426000,Iezărenii Vechi,Iași,Iași,yes
+cuatm:7426001,Iezărenii Noi,Iași,Iași,yes
 h:sat-leascova-volost-plahteevca-acherman,Leașcova*,Acherman,Acherman,possible
 h:sat-manoilesti-comuna-manoilesti-judet-lapusna,Manoilești,Chișinău,Chișinău,possible
 h:sat-munteni-volost-bolotina-balti,Munteni*,Iași,Iași,yes
 h:sat-navrotchi-volost-plahteevca-acherman,Navroțchi*,Acherman,Acherman,possible
-h:sat-nicolaevca-blagodati-volost-ciocilteni-orheiu,Nicolaevca-Blagodati*,Orheiu,Orheiu,possible
+cuatm:6428000,Neculăieuca,Orheiu,Orheiu,possible
 h:sat-onutul-mic-comuna-balamutca-judet-hotin,Onutul-Mic,Hotin,Hotin,yes
 h:sat-petricani-volost-siret-chisinau,Petricani*,Chișinău,Chișinău,yes
 h:sat-poiana-comuna-cusmirca-judet-soroca,Poiana,Soroca,Soroca,yes
 h:sat-pripiceni-comuna-trifesti-judet-orhei,Pripiceni,Orheiu,Orheiu,yes
-h:sat-raduleni-volost-floresti-soroca,Răduleni*,Soroca,Soroca,yes
+cuatm:4537000,Rădulenii Vechi,Soroca,Soroca,yes
+cuatm:4510003,Rădulenii Noi,Soroca,Soroca,yes
 h:sat-razoaia-comuna-petresti-judet-balti,Răzoaia,Iași,Iași,possible
 h:sat-risca-volost-susleni-orheiu,Rîșca*,Orheiu,Orheiu,yes
 h:sat-sarbaca-volost-zabriceni-balti,Șarbaca*,Iași,Iași,yes

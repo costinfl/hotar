@@ -255,7 +255,7 @@ Soroca,Răut,26,с,Фрумушика,Кошужены,cuatm:4522000,name
 Soroca,Răut,27,х,Трифанешты,,cuatm:4544000,name
 Soroca,Răut,28,с,Сивирова,,cuatm:4540000,name
 Soroca,Răut,29,с,Кишила,,,
-Soroca,Peste Răut,1,с,Брынзены,,h:sat-brinzeni-volost-cazanesti-orheiu,name
+Soroca,Peste Răut,1,с,Брынзены,,cuatm:8912001|cuatm:8912000,divided
 Soroca,Peste Răut,2,с,Пиструены,,cuatm:8929000,name
 Soroca,Peste Răut,3,с,Разалыя,,cuatm:7428002,name
 Soroca,Peste Răut,4,с,Балошешты,,cuatm:7411000,spelling
@@ -315,7 +315,7 @@ Soroca,Mijlocului,19,х,Хутора при Стоеканах,,,left out
 Soroca,Mijlocului,20,с,Солонец,,cuatm:7832001,name
 Soroca,Mijlocului,21,с,Чирипков,,cuatm:4515000,name
 Soroca,Mijlocului,22,с,Припичены,,cuatm:7817000,name
-Soroca,Mijlocului,23,с,Радулены,,h:sat-raduleni-volost-floresti-soroca,name
+Soroca,Mijlocului,23,с,Радулены,,cuatm:4537000|cuatm:4510003,divided
 Soroca,Mijlocului,24,с,Вадени,,cuatm:7838000,name
 Soroca,Mijlocului,25,х,Хутор при Ваденах,,,left out
 Soroca,Mijlocului,26,с,Парканы,,cuatm:7824000,name
@@ -404,7 +404,7 @@ Iași,Prut,1,с,Василиуцы Малые,,cuatm:7113003,by hand
 Iași,Prut,2,с,Балотина,,cuatm:4810000,name
 Iași,Prut,3,с,Балотина резешская,,cuatm:4810000,by hand
 Iași,Prut,4,с,Томешти резешские,,h:sat-munteni-volost-bolotina-balti,name
-Iași,Prut,5,с,Томешти,,h:sat-tomesti-volost-bolotina-balti,by hand
+Iași,Prut,5,с,Томешти,,cuatm:4810004|cuatm:4810003,divided
 Iași,Prut,6,с,Бисерикани,,cuatm:4815001,by hand
 Iași,Prut,7,с,Калдаруша,,,
 Iași,Prut,8,с,Кухнешти,,cuatm:4815000,name
@@ -418,7 +418,7 @@ Iași,Prut,15,с,Кетриш,,cuatm:4314100,name
 Iași,Prut,16,с,Устия,,cuatm:4826000,name
 Iași,Prut,17,с,Навырнец,,cuatm:4328000,name
 Iași,Prut,18,с,Калинешти,,cuatm:4313000,name
-Iași,Prut,19,с,Хончешти,,h:sat-gancesti-volost-bolotina-balti,spelling
+Iași,Prut,19,с,Хончешти,,cuatm:4319100,spelling
 Iași,Prut,20,с,Дружинени,,cuatm:4334002,name
 Iași,Prut,21,с,Коюгини,,cuatm:4334000,by hand
 Iași,Câmpului,1,с,Реча,,cuatm:7130000,by hand
@@ -439,7 +439,7 @@ Iași,Câmpului,14,л,Предместье Фолешти,,,left out
 Iași,Câmpului,15,х,Катранлык,,cuatm:4312000,name
 Iași,Câmpului,16,с,Глинжени,,cuatm:4318000,name
 Iași,Câmpului,17,с,Зимброаны,,,
-Iași,Câmpului,18,с,Езерени,,h:sat-izereni-volost-chiscareni-balti,name
+Iași,Câmpului,18,с,Езерени,,cuatm:7426000|cuatm:7426001,divided
 Iași,Câmpului,19,с,Чучуены,,cuatm:7416000,name
 Iași,Câmpului,20,с,Бурсучени,,cuatm:7414000,name
 Iași,Câmpului,21,с,Кошкоданы,,cuatm:7418000,name
@@ -608,7 +608,7 @@ Orheiu,Răutul de Sus,6,х,Хутор арендатора из Саратен,,
 Orheiu,Răutul de Sus,7,с,Ындерепничи,,cuatm:8927000,name
 Orheiu,Răutul de Sus,8,с,Цынцерены,,cuatm:8935000,name
 Orheiu,Răutul de Sus,9,с,Негурены,,cuatm:8926000,name
-Orheiu,Răutul de Sus,10,с,Тицканы,,h:sat-chitcani-volost-cazanesti-orheiu,name
+Orheiu,Răutul de Sus,10,с,Тицканы,,cuatm:8916000|cuatm:8916001,divided
 Orheiu,Răutul de Sus,11,с,Казанешты,,cuatm:8914000,name
 Orheiu,Răutul de Sus,12,с,Вадулеки,,cuatm:8914001,name
 Orheiu,Răutul de Sus,13,с,Пепены,,cuatm:7428000,name
@@ -840,7 +840,7 @@ Orheiu,Măietinilor,5,с,Чулуканы,,cuatm:8916100,name
 Orheiu,Măietinilor,6,с,Хутор Гиличены,,cuatm:8921000,name
 Orheiu,Măietinilor,7,с,Згардешты,,cuatm:8938000,name
 Orheiu,Măietinilor,8,с,Хутор Згардешты,,cuatm:8938000,name
-Orheiu,Măietinilor,9,с,Кучоя,,h:sat-cucioia-volost-chiscareni-balti,name
+Orheiu,Măietinilor,9,с,Кучоя,,cuatm:8921001|cuatm:8921002,divided
 Orheiu,Măietinilor,10,с,Гиличены,,cuatm:8921000,name
 Orheiu,Măietinilor,11,с,Михалаша,,cuatm:8901001,name
 Orheiu,Măietinilor,12,с,Инешты,,cuatm:8923000,name
@@ -1046,7 +1046,7 @@ Greceni,Cahul,9,с,Тартаул-переселенцы,,cuatm:1740000,by hand
 Greceni,Cahul,10,с,Тараклия,,cuatm:1739000,by hand
 Greceni,Cahul,11,с,Баймаклия,,,
 Greceni,Cahul,12,с,Борчак,,cuatm:1715100,name
-Greceni,Cahul,13,с,Чукур-мише,,h:sat-ciucur-miseni-uezd-izmail,by hand
+Greceni,Cahul,13,с,Чукур-мише,,cuatm:8711001,by hand
 Greceni,Cahul,14,с,Кесолиу Большой,,cuatm:1720000,by hand
 Greceni,Cahul,15,с,Кесолиу Малый,,cuatm:9616100,by hand
 Greceni,Cahul,16,с,Каят,,cuatm:2116000,by hand

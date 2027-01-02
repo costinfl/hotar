@@ -37,7 +37,7 @@ test("the numbers of places do not pass those of the law of 1818", () => {
   for (const [, , from, to] of old) if (from && to) here[`${from}>${to}`] = (here[`${from}>${to}`] ?? 0) + 1;
   for (const [k, n] of Object.entries(here)) assert.ok(n <= law[k], `${k} ${n}`);
   assert.deepEqual(Object.keys(here).sort(), Object.keys(law).sort());
-  assert.ok(old.filter((r) => !r[3]).length <= 65);
+  assert.ok(old.filter((r) => !r[3]).length <= 67);      // 65 villages then; Brînzeni and Chițcani are two each today
 });
 
 test("a county always has its region; a place first found in 1859 is only possible before", () => {

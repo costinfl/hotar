@@ -38,7 +38,7 @@ test("every settlement has one județ, at most one volost of the dictionary, and
 
 test("a settlement without a match has a name and no point", () => {
   const own = file.entities.filter((e) => /^h:sat-.*-(volost|uezd)-/.test(e.id));
-  assert.ok(own.length > 50 && own.length <= 107, String(own.length));
+  assert.ok(own.length > 50 && own.length <= 79, String(own.length));
   for (const e of own) assert.ok(e.names[0].name.length > 2 && !e.coord, e.id);
   assert.ok(index.periods.some((p) => p.area === "areaBessarabia" && p.day === DAY));
 });
@@ -51,4 +51,24 @@ test("the second reading: other names, neighbours, and two misprints of the book
   assert.deepEqual(at("cuatm:1424000"), ["h:volost-edinet-hotin", "h:uezd-hotin"], "Halahora de Sus, then Halahora-Veche");
   // Ciorești is in the Russian list of 1859, so it was not given to Moldavia in 1856
   assert.deepEqual(ids(unitsOn(all, "cuatm:6018000", "1858-07-01"), "county"), ["h:uezd-chisinau"]);
+});
+
+test("the third reading: one village then and two today, a village in two județe, quarters of a town, and one that was gone by 1813", () => {
+  const links = read("links.json"), at = (id, day = DAY) => { const u = unitsOn(all, id, day); return [ids(u, "district")[0], ids(u, "county")[0]]; };
+  const noteOf = (id) => file.claims.find((c) => c.child.includes(id)).note;
+  for (const id of ["cuatm:8912001", "cuatm:8912000"]) {
+    assert.deepEqual(at(id), ["h:volost-cazanesti-orheiu", "h:uezd-orheiu"], "Brînzenii Vechi and Noi");
+    assert.match(noteOf(id), /Brînzeni, one village/);
+    assert.deepEqual(ids(unitsOn(all, id, "1859-07-01"), "county"), ["h:uezd-orheiu"]); assert.deepEqual(ids(unitsOn(all, id, "1817-07-01"), "county"), ["h:tinut-soroca"]);
+  }
+  assert.deepEqual(at("cuatm:6217000"), ["h:volost-climauti-soroca", "h:uezd-soroca"], "Grinăuți-Moldova");
+  assert.deepEqual(at("cuatm:6217001"), ["h:volost-secureni-hotin", "h:uezd-hotin"], "Grinăuți-Raia");
+  assert.deepEqual(at("cuatm:4512000"), ["h:uezd-soroca", "h:uezd-soroca"].map((x, k) => (k ? x : undefined)), "Cașunca, then Casovca");
+  const petricani = "h:sat-petricani-volost-siret-chisinau";
+  assert.ok(links.joined.some(([old, today]) => old === petricani && today === "cuatm:0101000")); assert.equal(at("cuatm:0101000")[0], undefined, "Chișinău was in no volost");
+  assert.match(noteOf(petricani), /Later joined to Chișinău/);
+  const beresti = "h:sat-beresti-comuna-ungheni-judet-balti";      // a quarter of Ungheni, not the Berești across the Prut
+  assert.deepEqual(at(beresti), ["h:volost-ungheni-balti", "h:uezd-balti"]); assert.deepEqual(ids(unitsOn(all, "rohgis:007223", DAY), "state"), ["h:regatul-romaniei"]);
+  assert.ok(links.joined.some(([old, today]) => old === beresti && today === "cuatm:9201000"));
+  assert.equal(unitsOn(all, "h:sat-radoe-uezd-acherman", DAY).county, undefined);
 });
